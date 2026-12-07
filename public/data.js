@@ -147,6 +147,9 @@ window.SITE = {
           { type: "activite", titre: "Activité 2 : émission et absorption de photons par un atome", desc: "Diagrammes de niveaux d'énergie de l'hydrogène (émission) et du sodium (absorption), énergie d'un photon, spectres de raies et spectre du Soleil, avec l'animation", date: "2026-11-27", fichier: "pdf/premiere-spe/modele-lumiere/activite-2-emission-absorption-photons.pdf" },
           { type: "animation", titre: "Émission et absorption de photons par un atome", desc: "Animation : transitions entre niveaux d'énergie de l'atome d'hydrogène (émission) et de l'atome de sodium (absorption), photon émis ou absorbé, représentation de l'atome qui vibre lors d'une transition et du gaz de sodium dont les atomes absorbent les photons, spectre obtenu et calculs de E, ν et λ", date: "2026-11-27", url: "simulations/emission-absorption-photons.html" },
           { type: "animation", titre: "Spectres d'émission et d'absorption des éléments", desc: "Cliquer sur un élément du tableau périodique pour afficher son spectre d'émission ou d'absorption", date: "2026-11-24", url: "https://physique.ostralo.net/spectre_em_abs/" }
+        ] },
+        { id: "reactions-oxydoreduction", titre: "Réactions d'oxydoréduction", ressources: [
+          { type: "activite", titre: "L'oxydoréduction en couleurs : l'ion permanganate", desc: "Activité expérimentale (1 h 30, en binôme) : utiliser les changements de couleur pour écrire deux demi-équations électroniques avec la méthode en 4 étapes, puis l'équation de la réaction ; partie 5 à traiter à la maison", date: "2026-12-07", fichier: "pdf/premiere-spe/oxydoreduction/activite-oxydoreduction-permanganate.pdf" }
         ] }
       ]
     },
