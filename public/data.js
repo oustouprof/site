@@ -164,7 +164,8 @@ window.SITE = {
         ] },
         { id: "reactions-oxydoreduction", titre: "Réactions d'oxydoréduction", ressources: [
           { type: "activite", titre: "L'oxydoréduction en trois capsules vidéo", desc: "Fiche méthode à compléter à la maison à l'aide de trois capsules vidéo : vocabulaire de l'oxydoréduction, demi-équations électroniques en 4 étapes et équation de la réaction entre les ions dichromate et le monoxyde d'azote", date: "2026-12-08", fichier: "pdf/premiere-spe/oxydoreduction/activite-oxydoreduction-capsules-video.pdf" },
-          { type: "activite", titre: "L'oxydoréduction en couleurs : l'ion permanganate", desc: "Activité expérimentale (1 h 30, en binôme) : utiliser les changements de couleur pour écrire deux demi-équations électroniques avec la méthode en 4 étapes, puis l'équation de la réaction ; partie 5 à traiter à la maison", date: "2026-12-07", fichier: "pdf/premiere-spe/oxydoreduction/activite-oxydoreduction-permanganate.pdf" }
+          { type: "activite", titre: "L'oxydoréduction en couleurs : l'ion permanganate", desc: "Activité expérimentale (1 h 30, en binôme) : utiliser les changements de couleur pour écrire deux demi-équations électroniques avec la méthode en 4 étapes, puis l'équation de la réaction ; partie 5 à traiter à la maison", date: "2026-12-07", fichier: "pdf/premiere-spe/oxydoreduction/activite-oxydoreduction-permanganate.pdf" },
+          { type: "exercice", titre: "Oxydoréduction : feuille d'exercices", desc: "2 exercices (30 min) : écrire des demi-équations et des équations d'oxydoréduction ; du zinc dans une solution de sulfate de cuivre (observations, réactifs et produits, équation, réactif limitant)", date: "2026-12-18", fichier: "pdf/premiere-spe/oxydoreduction/exercices-oxydoreduction.pdf" }
         ] }
       ]
     },
