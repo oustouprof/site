@@ -359,6 +359,9 @@ window.SITE = {
         { id: "transferts-thermiques", titre: "Les transferts thermiques", ressources: [
           { type: "cours", titre: "Les transferts thermiques", desc: "Modes de transfert, flux et résistance thermiques, loi de Newton et thermostat, bilan thermique Terre-atmosphère", date: "2026-11-18", fichier: "pdf/terminale-spe/transferts-thermiques/cours-transferts-thermiques.pdf" },
           { type: "exercice", titre: "Les transferts thermiques : feuille d'exercices", desc: "3 exercices d'application et 2 exercices bilan (pompe à chaleur, bouteille au réfrigérateur)", date: "2026-11-18", fichier: "pdf/terminale-spe/transferts-thermiques/exercices-transferts-thermiques.pdf" }
+        ] },
+        { id: "preparation-bac-blanc", titre: "Préparation du bac blanc de janvier 2027", ressources: [
+          { type: "cours", titre: "Fiche méthode : planning de préparation et méthode de travail", desc: "Planning de révision (vacances de Noël puis reprise), méthode pour chaque chapitre, sujets type bac sur Labolycée et fiches résumé", date: "2026-12-19", fichier: "pdf/terminale-spe/preparation-bac-blanc/fiche-methode-planning.pdf" }
         ] }
       ]
     },
