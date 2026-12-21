@@ -4,7 +4,7 @@
 - **Plateforme** : TikTok + Instagram Reels
 - **Durée visée** : 25 à 30 s
 - **Période** : version pour le **23 au 31 décembre 2026** (mise à jour du 21/12/2026)
-- **Produit mis en avant** : affiche portrait de l'animal 21 x 30 cm avec son prénom (39,90 €, livraison incluse), présentée comme **maquette** numérique
+- **Produit mis en avant** : affiche portrait de l'animal 21 x 30 cm avec son prénom (34,90 €, livraison incluse), présentée comme **maquette** numérique
 - **Matériel** : téléphone ou enregistrement d'écran (intégré au téléphone ou à l'ordinateur), une vraie photo de l'animal (le tien ou celui d'un proche, accord écrit), le script d'impression `designs/outils/petite_truffe_designs.py` ou le générateur de maquettes Printful, l'animal pour le dernier plan, la carte imprimable « Votre cadeau est en préparation »
 - **Produit réel nécessaire** : NON (tournable tout de suite)
 
@@ -35,7 +35,7 @@
 
 ## Légende (prête à coller)
 
-Je transforme une photo de mon chien prise sur le canapé en affiche personnalisée, avec son prénom. Ce que tu vois, c'est une maquette : chez Petite Truffe, l'affiche est imprimée à la demande en Europe, seulement quand quelqu'un la commande (39,90 €, livraison incluse). Honnêtement : commandée maintenant, elle arrive en janvier, pas avant Noël. Si c'est un cadeau, tu peux imprimer notre carte « Votre cadeau est en préparation » pour le 24, et la carte cadeau arrive bientôt. Ton conseil : prénom en haut ou en bas ?
+Je transforme une photo de mon chien prise sur le canapé en affiche personnalisée, avec son prénom. Ce que tu vois, c'est une maquette : chez Petite Truffe, l'affiche est imprimée à la demande en Europe, seulement quand quelqu'un la commande (34,90 €, livraison incluse). Honnêtement : commandée maintenant, elle arrive en janvier, pas avant Noël. Si c'est un cadeau, tu peux imprimer notre carte « Votre cadeau est en préparation » pour le 24, et la carte cadeau arrive bientôt. Ton conseil : prénom en haut ou en bas ?
 
 **Hashtags** : #affichepersonnalisee #portraitanimal #chien #cadeaupersonnalise #petitetruffe
 

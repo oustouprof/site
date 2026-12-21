@@ -25,16 +25,16 @@ Bonjour {{ customer.first_name }},
 Un objet avec la bouille d'un animal aimé, c'est un cadeau qu'on ne range pas au fond d'un placard. Quelques idées :
 
 **Pour vous, tout simplement**
-L'**affiche portrait** 21 × 30 cm (39,90 €) ou la **toile** 8 × 10 pouces, environ 20 × 25 cm (54,90 €), pour avoir sa bouille au mur.
+L'**affiche portrait** 21 × 30 cm (34,90 €) ou la **toile** 8 × 10 pouces, environ 20 × 25 cm (59,90 €), pour avoir sa bouille au mur.
 
 **Pour le café du matin**
-Le **mug « Maman de »** à son prénom (32,90 €) ou le **mug portrait** avec sa photo, noir ou blanc intérieur rose (34,90 €).
+Le **mug « Maman de »** à son prénom (29,90 €) ou le **mug portrait** avec sa photo, noir ou blanc intérieur rose (32,90 €).
 
 **Pour un couple dont l'animal est « le bébé »**
 Le **duo de mugs « Maman de » et « Papa de »** (54,90 €). Fini les disputes pour savoir à qui est quel mug.
 
 **Pour faire les choses en grand**
-Le **coffret affiche + mug** (70,90 €) ou le **coffret toile + mug** (82,90 €).
+Le **coffret affiche + mug** (61,90 €) ou le **coffret toile + mug** (82,90 €).
 
 **Pour une adoption**
 Un portrait fait à partir de ses premières photos à la maison : le plus beau des souvenirs de ses débuts.
@@ -68,7 +68,7 @@ Petite Truffe · [ADRESSE PUBLIQUE DE LA BOUTIQUE] · contact@atelierpetitetruff
 
 ## Notes
 
-- Prix vérifiés dans la boutique le 21/12/2026 (7 produits actifs). Si un prix change, le changer ici aussi.
+- Prix mis à jour avec les nouveaux prix du 21/12/2026 au soir (10 produits en vente). Si un prix change, le changer ici aussi.
 - Pas de prix barré ni de « vous économisez » : les coffrets sont présentés à leur prix, sans prix de référence.
 - « Environ trois semaines » : 5 jours ouvrés + 10 jours ouvrés = 15 jours ouvrés au maximum, plus le temps de la photo et de l'aperçu. Ne jamais promettre une date.
 - Paragraphe « compagnon disparu » : sobre, sans humour, sans urgence. Le retirer si le fondateur préfère ne pas l'aborder dans un e-mail marketing.

@@ -3,7 +3,7 @@
 - **Pilier :** P4 Idées cadeaux et moments
 - **Plateforme :** TikTok + Instagram Reels (9:16)
 - **Durée visée :** 18 à 25 secondes
-- **Produit mis en avant :** 3 des 7 produits de la boutique : affiche portrait 21 x 30 cm (39,90 €), mug « Maman de [prénom] » (32,90 €), coffret affiche + mug (70,90 €), livraison incluse
+- **Produit mis en avant :** 3 des 10 produits de la boutique : affiche portrait 21 x 30 cm (34,90 €), mug « Maman de [prénom] » (29,90 €), coffret affiche + mug (61,90 €), livraison incluse
 - **Matériel nécessaire :** téléphone, maquettes des produits sur écran (signalées « maquette »), chat facultatif
 - **Produit réel nécessaire :** NON (maquette signalée « maquette » à l'écran). Plus tard, la photo ou la vidéo d'un produit reçu par un client ou un proche (accord écrit) pourra remplacer la maquette.
 
@@ -36,4 +36,4 @@ Les souris en peluche finissent sous le canapé au bout de 2 jours. Voilà 3 id�
 « Tu ne sais pas quoi offrir à quelqu'un qui a un chat ? Moi si. »
 
 ## Note d'honnêteté
-Le contenu exact du coffret (affiche portrait + mug « Maman de [prénom] ») et son prix doivent correspondre à la fiche produit validée par le tableau des marges (produits/selection.md). Prix validé avec les coûts réels du 21/12/2026 : 70,90 €, livraison incluse. Ne pas dire « le cadeau le plus offert » ou « best-seller » sans données réelles. Le coffret peut arriver en deux colis : ne pas parler d'« un seul paquet » ni d'emballage cadeau inclus [À CONFIRMER : envoi groupé].
+Le contenu exact du coffret (affiche portrait + mug « Maman de [prénom] ») et son prix doivent correspondre à la fiche produit validée par le tableau des marges (produits/selection.md). Prix en ligne depuis le 21/12/2026 au soir : 61,90 €, livraison incluse. Ne pas dire « le cadeau le plus offert » ou « best-seller » sans données réelles. Le coffret peut arriver en deux colis : ne pas parler d'« un seul paquet » ni d'emballage cadeau inclus [À CONFIRMER : envoi groupé].

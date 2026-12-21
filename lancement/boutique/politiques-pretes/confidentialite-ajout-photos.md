@@ -9,12 +9,12 @@
 
 **Photos que vous nous envoyez pour la personnalisation**
 
-Quand vous commandez un produit avec photo, vous nous envoyez une photo de votre animal en répondant à l'e-mail de confirmation de commande.
+Quand vous commandez un produit avec photo, vous ajoutez une photo de votre animal directement sur la fiche du produit (elle est alors enregistrée par Shopify, qui héberge notre boutique), ou vous nous l'envoyez en répondant à l'e-mail de confirmation de commande.
 
 - **Pourquoi nous l'utilisons** : uniquement pour fabriquer votre commande (mise en page du portrait et vérification de la qualité d'impression). Nous ne la publions pas et ne l'utilisons pas pour notre communication sans votre accord écrit, donné à part.
 - **Base légale** : l'exécution du contrat de vente.
 - **Avec qui nous la partageons** : avec notre partenaire d'impression Printful, qui imprime et expédie le produit, et avec les outils qui hébergent notre boutique et notre messagerie (Shopify, notre fournisseur d'e-mails). Printful peut faire imprimer votre commande dans l'un de ses ateliers en Europe.
-- **Combien de temps nous la gardons** : le temps de fabriquer et livrer votre commande, puis jusqu'à la fin du délai de réclamation pour défaut, soit au plus 6 mois après la livraison. Elle est ensuite supprimée de notre messagerie et de nos dossiers. Vous pouvez nous demander de la supprimer plus tôt, une fois la commande livrée.
+- **Combien de temps nous la gardons** : le temps de fabriquer et livrer votre commande, puis jusqu'à la fin du délai de réclamation pour défaut, soit au plus 6 mois après la livraison. Elle est ensuite supprimée de notre boutique, de notre messagerie et de nos dossiers. Vous pouvez nous demander de la supprimer plus tôt, une fois la commande livrée.
 - **Photo d'une personne** : si une personne apparaît sur la photo, nous la recadrons sur l'animal ; merci de privilégier une photo de votre animal seul.
 - **Vos droits** : vous pouvez demander l'accès à vos données, leur rectification ou leur suppression en écrivant à contact@atelierpetitetruffe.fr. Vous pouvez aussi adresser une réclamation à la CNIL (www.cnil.fr).
 

@@ -50,7 +50,7 @@
 | « imprimé à la demande en Europe, par notre partenaire » | « fabriqué en Europe », « Made in France », « fait main », « artisanal », « écologique » |
 | « maquette », « exemple illustré » | « photo réelle », « le voici en vrai » (tant que ce n'est pas vrai) |
 | « je t'envoie un aperçu avant d'imprimer » (produits avec photo) | « BAT », « mockup », « garanti » |
-| « housse de coussin (coussin non fourni) » | « coussin » tout court |
+| « housse de coussin (coussin non fourni) » (en brouillon depuis le 21/12) | « coussin » tout court |
 | « livraison incluse » **seulement quand** le tarif à 7,99 € est supprimé (`JOURNAL-DE-BORD.md` 5.4) | « livraison offerte » tant que ce n'est pas vérifié au panier |
 
 ---
@@ -78,22 +78,22 @@ Le calendrier est écrit en **J1 à J14**. Les dates données en exemple suppose
 
 **Si la boutique n'est pas ouverte à la date prévue :** on peut quand même publier L02, L05, L08 et L09 (aucune vente), sans lien ni code ; L01 devient « la boutique ouvre bientôt ».
 
-### 1.3 Ce qu'on peut montrer (catalogue, prix du journal §3)
+### 1.3 Ce qu'on peut montrer (catalogue, prix en ligne depuis le 21/12 au soir)
 
 | Produit | Prix | Fichiers visuels prêts | Montrable en vidéo ? |
 |---|---|---|---|
-| Mug « Maman de » | 32,90 € | `designs/maquettes-printful/mug-maman-de/`, `pubs/visuels-bienvenue10/05-*` | Oui, c'est le plus simple (prénom seul, pas de photo) |
-| Affiche portrait 21 × 30 | 39,90 € | `designs/maquettes-printful/affiche-portrait-animal/`, `v2/affiche-portrait-animal/` | Oui |
-| Grande affiche 30 × 40 | 49,90 € | `v3/affiche-portrait-animal-30x40/`, `pubs/visuels-bienvenue10/01-*` | Oui |
-| Tote bag brodé « Maman de » | 49,90 € | `v3/tote-bag-brode-maman-de/` (broderie simulée, le dire) | Oui |
-| Housse de coussin 45 × 45 | 49,90 € | `v3/housse-coussin-portrait-animal/` | Oui, en disant « coussin non fourni » |
-| Mug portrait | 34,90 € | `mug-portrait-animal/`, `v2/` | Oui |
+| Mug « Maman de » | 29,90 € | `designs/maquettes-printful/mug-maman-de/`, `pubs/visuels-bienvenue10/05-*` | Oui, c'est le plus simple (prénom seul, pas de photo) |
+| Affiche portrait 21 × 30 | 34,90 € | `designs/maquettes-printful/affiche-portrait-animal/`, `v2/affiche-portrait-animal/` | Oui |
+| Grande affiche 30 × 40 | 44,90 € | `v3/affiche-portrait-animal-30x40/`, `pubs/visuels-bienvenue10/01-*` | Oui |
+| Tote bag brodé « Maman de » | 44,90 € | `v3/tote-bag-brode-maman-de/` (broderie simulée, le dire) | Oui |
+| Housse de coussin 45 × 45 | en brouillon depuis le 21/12 | `v3/housse-coussin-portrait-animal/` | **Non** : retirée de la vente le 21/12 |
+| Mug portrait | 32,90 € | `mug-portrait-animal/`, `v2/` | Oui |
 | Duo de mugs Maman/Papa | 54,90 € | `duo-mugs-maman-papa/` | Oui |
 | Toile 20 × 25 | 59,90 € | `toile-portrait-animal/`, `v2/` | Oui |
-| Coffret affiche + mug | 70,90 € | `coffret-affiche-mug/` | Oui |
-| Plaid 76 × 102 | 82,90 € | `v3/plaid-portrait-animal/`, `pubs/visuels-bienvenue10/03-*` | Oui |
-| Coffret toile + mug | 87,90 € | `coffret-toile-mug/` | Oui |
-| Affiche souvenir | 39,90 / 49,90 € | `v3/affiche-souvenir-animal/` | **Non** (pas de contenu lié au deuil) |
+| Coffret affiche + mug | 61,90 € | `coffret-affiche-mug/` | Oui |
+| Plaid 76 × 102 | en brouillon depuis le 21/12 | `v3/plaid-portrait-animal/`, `pubs/visuels-bienvenue10/03-*` | **Non** : retiré de la vente le 21/12 |
+| Coffret toile + mug | 82,90 € | `coffret-toile-mug/` | Oui |
+| Affiche souvenir | 34,90 / 44,90 € | `v3/affiche-souvenir-animal/` | **Non** (pas de contenu lié au deuil) |
 
 Les prix des toile, coffret toile + mug et tote sont « à valider par le fondateur » dans le journal : les vérifier sur la fiche en ligne le jour de la publication.
 
@@ -137,7 +137,7 @@ Les prix des toile, coffret toile + mug et tote sont « à valider par le fondat
 
 | J | Date | Vidéo TikTok + Reel | Heure | Stories Instagram (2 à 4) | Fil Instagram | Pinterest | Objectif du jour |
 |---|---|---|---|---|---|---|---|
-| **J1** | mer. 23/12 | **L01** Coulisses : « Ma boutique est ouverte, aucun produit n'existe encore » | 19h | 1) « C'est ouvert » + sticker lien (accueil). 2) « Comment ça marche » : infographie `v2/*/…-comment-ca-marche.jpg`. 3) Code BIENVENUE10 sur fond crème + sticker lien. 4) Délais : « Commandes de fin d'année livrées en janvier ». **Tout mettre à la une** : « Comment ça marche », « −10 % », « Délais ». | Carrousel épinglé BIENVENUE10 (`pubs/campagne-bienvenue10.md` §3.2) + Reel L01 épinglé | Créer le compte et les 5 tableaux (`croissance/plan-pinterest.md` §0-1). 3 épingles BIENVENUE10 (§6, P1 à P3) | Annoncer l'ouverture honnêtement |
+| **J1** | mer. 23/12 | **L01** Coulisses : « Ma boutique est ouverte, aucun produit n'existe encore » | 19h | 1) « C'est ouvert » + sticker lien (accueil). 2) « Comment ça marche » : infographie `v2/*/…-comment-ca-marche.jpg`. 3) Code BIENVENUE10 sur fond crème + sticker lien. 4) Délais : « Commandes de fin d'année livrées en janvier ». **Tout mettre à la une** : « Comment ça marche », « −10 % », « Délais ». | Carrousel épinglé BIENVENUE10 (`pubs/campagne-bienvenue10.md` §3.2) + Reel L01 épinglé | Créer le compte et les 5 tableaux (`croissance/plan-pinterest.md` §0-1). 2 épingles BIENVENUE10 (§6, P1 et P2 ; P3 : ne pas utiliser) | Annoncer l'ouverture honnêtement |
 | **J2** | jeu. 24/12 | **L02** « Donne-moi le prénom de ton chien » (appel à commentaires) | 11h | 1) Partage du Reel L02. 2) Sticker **question** : « Il s'appelle comment, ton compagnon ? » (les réponses nourrissent L03). | — | — | Faire commenter (prénoms) |
 | **J3** | **ven. 25/12** | Pas de vidéo | — | 1 seule story, sans vente : photo d'un coin calme de la maison (ou de ton animal endormi), texte « Bonne journée à toutes les boules de poils. » | — | — | Répondre aux prénoms reçus (10 min). Noter les prénoms pour L03 |
 | **J4** | sam. 26/12 | **L03** « Tu m'as donné son prénom, voilà son mug » (réponse aux commentaires) | 11h | 1) Partage de L03. 2) Sondage : « Mug ou affiche ? ». 3) Coulisses : capture de la liste de prénoms reçus (prénoms d'animaux seulement, pas de pseudos). | — | P4, P5 | **Séance B** le matin. Transformer les commentaires en contenu |
@@ -145,7 +145,7 @@ Les prix des toile, coffret toile + mug et tote sont « à valider par le fondat
 | **J6** | lun. 28/12 | **L05** POV : « Tu dois choisir UNE photo de lui pour son affiche » | 19h | 1) Partage de L05. 2) Curseur emoji : « Combien de photos de lui dans ton téléphone ? ». | — | — | Faire rire, faire partager |
 | **J7** | mar. 29/12 | Pas de vidéo | — | 1) Coulisses du tournage (mains, carnet, pas de visage). 2) Quiz : « Le prénom le plus donné cette semaine ? » (vrai résultat). | **Carrousel C2** « Commander en 4 étapes » (§5) | P6, P7, P8 | **Séance C**. Mini-bilan J1-J6 (§10.4) |
 | **J8** | mer. 30/12 | **L06** Idées cadeaux : « 3 cadeaux pour la personne qui parle plus de son chat que de toi » | 19h | 1) Les 3 produits en 3 stories (maquettes) + sticker lien vers « Idées cadeaux ». 2) Rappel délais. | — | — | Seule vidéo franchement commerciale de la semaine |
-| **J9** | jeu. 31/12 | **L08** Réaction : « Je montre son portrait à mon chien (impression maison) » | 11h | 1) Partage de L08. 2) Sondage : « Ton animal regarde la télé ? Oui / Il s'en fiche ». | — | P9, P10 | Format réaction, léger avant le réveillon |
+| **J9** | jeu. 31/12 | **L08** Réaction : « Je montre son portrait à mon chien (impression maison) » | 11h | 1) Partage de L08. 2) Sondage : « Ton animal regarde la télé ? Oui / Il s'en fiche ». | — | P10 (P9 : ne pas utiliser) | Format réaction, léger avant le réveillon |
 | **J10** | **ven. 01/01** | Pas de vidéo | — | 1 story sans vente : « Bonne année. Merci d'être passés par ici pour nos premiers jours. » | — | — | Répondre aux commentaires (10 min) |
 | **J11** | sam. 02/01 | **L07** Coulisses : « Ce qui se passe quand tu commandes chez moi » | 11h | 1) Partage de L07. 2) Sticker question : « Une question sur la commande ou l'aperçu ? » → réponses en stories les jours suivants. | — | P11 | Rassurer sur le processus et les délais |
 | **J12** | dim. 03/01 | **L09** Utile : « 3 photos qui donnent une belle affiche, 3 qui ratent » | 11h | 1) Réponses aux questions de J11 (texte sur fond crème). 2) Lien vers `/pages/guide-photo`. | — | P12 (épingle vidéo de L04 ou L09) | Faire enregistrer |
@@ -188,7 +188,7 @@ Les prix des toile, coffret toile + mug et tote sont « à valider par le fondat
 | Plan | Temps | Ce qu'on filme | Texte à l'écran | Voix off |
 |---|---|---|---|---|
 | 1 | 0-1 s | Écran : fiche produit, mention « Maquette » | Ma boutique est ouverte. Aucun produit n'existe encore. | Ma boutique est ouverte, et aucun produit n'existe encore. |
-| 2 | 1-5 s | Défilement des fiches (affiche, mug, plaid) | Normal : tout est imprimé à la demande | C'est normal : rien n'est en stock. Chaque objet est imprimé seulement quand quelqu'un le commande. |
+| 2 | 1-5 s | Défilement des fiches (affiche, mug, toile) | Normal : tout est imprimé à la demande | C'est normal : rien n'est en stock. Chaque objet est imprimé seulement quand quelqu'un le commande. |
 | 3 | 5-10 s | Les mains écrivent dans le carnet : « 1. modèle 2. prénom 3. photo » | Tu choisis · tu tapes son prénom · tu ajoutes sa photo | Tu choisis un modèle, tu tapes son prénom, tu ajoutes sa photo. |
 | 4 | 10-14 s | Écran : le bouton « Choisir sa photo » sur la fiche | Je t'envoie un aperçu avant d'imprimer | Et avant d'imprimer, je t'envoie un aperçu. |
 | 5 | 14-18 s | Les mains écrivent « janvier » et l'entourent | Commandes de fin d'année livrées en janvier | Je préfère être clair : les commandes de fin d'année arrivent en janvier. Pas avant Noël. |
@@ -196,7 +196,7 @@ Les prix des toile, coffret toile + mug et tote sont « à valider par le fondat
 
 - **Boucle :** le dernier plan revient sur le mot « Maquette » de l'écran du plan 1.
 - **Son :** voix off + musique douce (acoustique ou lo-fi) de la bibliothèque commerciale, à bas volume.
-- **Légende :** « Jour 1 de Petite Truffe. La photo ou le prénom de ton chien ou de ton chat sur une affiche personnalisée, un mug, une toile ou un plaid, imprimés à la demande en Europe. Ce que tu vois, ce sont des maquettes : je te montrerai les vrais objets dès qu'un client accepte de les partager. Commandes de fin d'année livrées en janvier. −10 % sur ta 1re commande avec BIENVENUE10, lien en bio. Tu mettrais quelle photo de ton animal ? 🐾 »
+- **Légende :** « Jour 1 de Petite Truffe. La photo ou le prénom de ton chien ou de ton chat sur une affiche personnalisée, un mug ou une toile, imprimés à la demande en Europe. Ce que tu vois, ce sont des maquettes : je te montrerai les vrais objets dès qu'un client accepte de les partager. Commandes de fin d'année livrées en janvier. −10 % sur ta 1re commande avec BIENVENUE10, lien en bio. Tu mettrais quelle photo de ton animal ? 🐾 »
 - **Hashtags :** #lancementboutique #petitbusiness #cadeaupersonnalise #portraitchien #portraitchat
 - **Variante d'accroche (pour la reprise) :** « Jour 1 : j'ai ouvert une boutique, et je n'ai rien à te montrer en vrai. »
 
@@ -266,7 +266,7 @@ Les prix des toile, coffret toile + mug et tote sont « à valider par le fondat
 
 - **Boucle :** le plan 6 renvoie à L02 (le mug vide) : c'est une série, chaque épisode appelle le suivant.
 - **Son :** le même son que L02 (repère de série).
-- **Légende :** « Épisode 1 : les prénoms que vous m'avez donnés. Tous en maquette, gratuitement. Le vrai mug « Maman de » est à 32,90 €, imprimé à la demande en Europe. Commandes de fin d'année livrées en janvier. −10 % sur ta 1re commande avec BIENVENUE10. Donne-moi le prénom du tien pour l'épisode 2. »
+- **Légende :** « Épisode 1 : les prénoms que vous m'avez donnés. Tous en maquette, gratuitement. Le vrai mug « Maman de » est à 29,90 €, imprimé à la demande en Europe. Commandes de fin d'année livrées en janvier. −10 % sur ta 1re commande avec BIENVENUE10. Donne-moi le prénom du tien pour l'épisode 2. »
 - **Hashtags :** #mugpersonnalise #mamandechien #mamandechat #prenomchat #petitetruffe
 - **Variante d'accroche :** « Le prénom le plus long que vous m'avez donné tient sur un mug ? »
 - **Garde-fous :**
@@ -307,7 +307,7 @@ Les prix des toile, coffret toile + mug et tote sont « à valider par le fondat
 - **Version B :** même montage avec l'image avant/après illustrée ; texte du plan 1 : « Exemple illustré : ton animal ici » ; plan 3 : « Avec ta photo à toi. Maquette. »
 - **Boucle :** fin sur la photo brute = début de la vidéo.
 - **Son :** musique rythmée de la bibliothèque commerciale, transition sur le temps fort.
-- **Légende :** « De la photo de canapé à l'affiche personnalisée de ton chien ou de ton chat : 21 × 30 cm à 39,90 €, 30 × 40 cm à 49,90 €, trois modèles, son prénom en dessous. Imprimée à la demande en Europe, aperçu envoyé avant d'imprimer. Ce que tu vois est une maquette. Commandes de fin d'année livrées en janvier. −10 % sur ta 1re commande : BIENVENUE10. Enregistre pour plus tard 🧡 »
+- **Légende :** « De la photo de canapé à l'affiche personnalisée de ton chien ou de ton chat : 21 × 30 cm à 34,90 €, 30 × 40 cm à 44,90 €, trois modèles, son prénom en dessous. Imprimée à la demande en Europe, aperçu envoyé avant d'imprimer. Ce que tu vois est une maquette. Commandes de fin d'année livrées en janvier. −10 % sur ta 1re commande : BIENVENUE10. Enregistre pour plus tard 🧡 »
 - **Hashtags :** #affichepersonnalisee #portraitchien #portraitchat #avantapres #cadeaupersonnalise
 - **Variante d'accroche :** « Ta photo préférée de lui dort dans ton téléphone. »
 
@@ -366,9 +366,9 @@ Les prix des toile, coffret toile + mug et tote sont « à valider par le fondat
 | Plan | Temps | Ce qu'on filme | Texte à l'écran | Voix off |
 |---|---|---|---|---|
 | 1 | 0-1 s | Carton texte | 3 cadeaux pour la personne qui parle plus de son chat que de toi | Tu connais quelqu'un qui parle plus de son chat que de toi ? |
-| 2 | 1-6 s | Maquette mug « Maman de Olive » | 1. Le mug « Maman de » · 32,90 € | Un : le mug à son prénom. Elle le verra tous les matins. |
-| 3 | 6-11 s | Maquette tote brodé, chat | 2. Le tote brodé · 49,90 € (broderie simulée sur la maquette) | Deux : le tote brodé. Pour emporter son chat partout, en version fil. |
-| 4 | 11-16 s | Maquette coffret affiche + mug | 3. Le coffret affiche + mug · 70,90 € | Trois : le coffret, son portrait et le mug. |
+| 2 | 1-6 s | Maquette mug « Maman de Olive » | 1. Le mug « Maman de » · 29,90 € | Un : le mug à son prénom. Elle le verra tous les matins. |
+| 3 | 6-11 s | Maquette tote brodé, chat | 2. Le tote brodé · 44,90 € (broderie simulée sur la maquette) | Deux : le tote brodé. Pour emporter son chat partout, en version fil. |
+| 4 | 11-16 s | Maquette coffret affiche + mug | 3. Le coffret affiche + mug · 61,90 € | Trois : le coffret, son portrait et le mug. |
 | 5 | 16-19 s | Carton : « Son anniversaire · son anniversaire d'adoption · la Saint-Valentin » | Pour quand ? | Pour son anniversaire, celui de son chat, ou la Saint-Valentin. |
 | 6 | 19-22 s | Carton code + délais | −10 % 1re commande : BIENVENUE10 · Commandes de fin d'année livrées en janvier · Maquettes | Lien en bio. Et pour être honnête : commandé maintenant, c'est livré en janvier. |
 
@@ -548,19 +548,21 @@ Visuels : photos de ton animal (version A de L09) ou pictogrammes simples, sans 
 
 ## 6. Pinterest : 12 épingles sur 14 jours
 
+> Depuis le 21/12, 10 épingles seulement sont à publier : P3 (plaid) et P9 (housse) montrent des produits retirés de la vente.
+
 Règles de `croissance/plan-pinterest.md` : **vouvoiement**, 1000 × 1500 px, « Maquette » sur l'image, **aucune date sur l'image**, mot-clé au début du titre. Lien : la fiche produit avec `?utm_source=pinterest&utm_medium=organic&utm_campaign=bienvenue10&utm_content=pN` (N = numéro ci-dessous). Ajouter en fin de chaque description, jusqu'au 15/01 seulement : « Délais indiqués sur chaque fiche ; commandes de fin d'année livrées en janvier. » (à retirer le 16/01).
 
 | N° | Jour | Visuel | Titre de l'épingle | Description (à coller) | Tableau |
 |---|---|---|---|---|---|
 | P1 | J1 | `pubs/visuels-bienvenue10/05-mug-maman-de-1080x1920.jpg` recadré | Idée cadeau pour une maman de chien : mug personnalisé à son prénom | Le mug « Maman de » avec le prénom de votre chien ou de votre chat, imprimé à la demande en Europe. −10 % sur la 1re commande avec BIENVENUE10. | Idées cadeaux maman de chat (et de chien) |
 | P2 | J1 | `01-affiche-30x40` recadré | Affiche portrait de chat personnalisée, 30 × 40 cm | Le portrait de votre chat sur une affiche 30 × 40 cm, avec son prénom. Trois modèles, aperçu envoyé avant impression. | Cadeau personnalisé chat |
-| P3 | J1 | `03-plaid` recadré | Plaid personnalisé avec le portrait de votre chien | Un plaid 76 × 102 cm avec la photo et le prénom de votre chien. Imprimé à la demande en Europe. | Déco animal de compagnie |
+| P3 | **Ne pas utiliser : produit retiré le 21/12** | `03-plaid` recadré | Plaid personnalisé avec le portrait de votre chien | Un plaid 76 × 102 cm avec la photo et le prénom de votre chien. Imprimé à la demande en Europe. | Déco animal de compagnie |
 | P4 | J4 | Maquette affiche 21 × 30, Arche, chien | Affiche portrait de chien personnalisée avec son prénom | Transformez la photo de votre chien en affiche 21 × 30 cm à son prénom. Imprimée à la demande en Europe, aperçu avant impression. | Cadeau personnalisé chien |
 | P5 | J4 | Maquette mug « Maman de », prénom de chat | Mug personnalisé maman de chat avec le prénom du chat | Pour la maman de chat de votre entourage : un mug à son prénom, à offrir pour un anniversaire ou une adoption. | Cadeau personnalisé chat |
 | P6 | J7 | Planche des 3 modèles | 3 modèles d'affiche portrait d'animal personnalisée | Arche, Médaillon ou Géométrique : trois styles pour le portrait de votre chien ou de votre chat. | Portrait d'animal personnalisé |
 | P7 | J7 | Maquette tote brodé, chien | Tote bag brodé « Maman de » personnalisé au prénom de votre chien | Un tote bag en coton naturel brodé du prénom de votre compagnon. Maquette : broderie simulée. | Idées cadeaux maman de chat (et de chien) |
 | P8 | J7 | Infographie « comment ça marche » | Comment commander un portrait personnalisé de votre animal | Choisissez un modèle, tapez son prénom, ajoutez sa photo, validez l'aperçu : nous imprimons à la demande. | Portrait d'animal personnalisé |
-| P9 | J9 | Maquette housse de coussin, Médaillon, chat | Housse de coussin personnalisée avec le portrait de votre chat | Housse 45 × 45 cm avec la photo et le prénom de votre chat (coussin intérieur non fourni). | Déco animal de compagnie |
+| P9 | **Ne pas utiliser : produit retiré le 21/12** | Maquette housse de coussin, Médaillon, chat | Housse de coussin personnalisée avec le portrait de votre chat | Housse 45 × 45 cm avec la photo et le prénom de votre chat (coussin intérieur non fourni). | Déco animal de compagnie |
 | P10 | J9 | Maquette duo de mugs | Duo de mugs personnalisés Maman et Papa de chien | Pour les couples dont le chien est au centre de la famille : un mug « Maman de », un mug « Papa de ». | Cadeau personnalisé chien |
 | P11 | J11 | Maquette coffret affiche + mug | Coffret cadeau personnalisé : affiche et mug de votre animal | L'affiche portrait et le mug « Maman de » réunis. Peut arriver en deux colis. | Idées cadeaux maman de chat (et de chien) |
 | P12 | J12 | **Épingle vidéo** : L04 (ou L09), sans le texte « livré en janvier » incrusté | Avant / après : la photo de votre chien devient une affiche personnalisée | De la photo prise sur le canapé à l'affiche à son prénom. Maquette. | Portrait d'animal personnalisé |
@@ -581,7 +583,7 @@ Longueurs comptées avec un script (les applications peuvent compter certains sy
 
 **Jusqu'au 15/01 :**
 ```
-Ton chien ou ton chat en affiche, mug, plaid
+Ton chien ou ton chat en affiche, mug, toile
 −10 % 1re commande : BIENVENUE10
 Commandes de fin d'année livrées en janvier ↓
 ```
@@ -589,7 +591,7 @@ Commandes de fin d'année livrées en janvier ↓
 **Après le 15/01 :**
 ```
 Le portrait ou le prénom de ton chien ou chat
-Affiche · mug · toile · plaid · tote
+Affiche · mug · toile · tote
 Imprimé à la demande en Europe
 −10 % 1re commande : BIENVENUE10 ↓
 ```
@@ -607,7 +609,7 @@ Son portrait en mug · BIENVENUE10 · Commandes de fin d'année livrées en janv
 ```
 **Après le 15/01 :**
 ```
-Ton chien ou ton chat en affiche, mug, plaid 🐾 −10 % 1re commande : BIENVENUE10
+Ton chien ou ton chat en affiche, mug, toile 🐾 −10 % 1re commande : BIENVENUE10
 ```
 **Lien :** `https://atelierpetitetruffe.fr/?utm_source=tiktok&utm_medium=bio&utm_campaign=bienvenue10`, si l'application le permet pour un compte professionnel (à vérifier ; sinon s'appuyer sur Instagram et ne pas écrire « lien en bio » dans les légendes TikTok : écrire « atelierpetitetruffe.fr »).
 
@@ -616,11 +618,11 @@ Ton chien ou ton chat en affiche, mug, plaid 🐾 −10 % 1re commande : BIENVEN
 **Nom :** `Petite Truffe · Portrait chien et chat personnalisé` (51 caractères ; raccourcir en `Petite Truffe · chien & chat` si l'application refuse)
 
 ```
-Portraits personnalisés de chiens et de chats : affiche, toile, mug, housse de coussin, plaid et tote bag brodé, avec la photo ou le prénom de votre compagnon. Imprimés à la demande en Europe. Idées cadeaux pour les mamans et papas d'animaux : adoption, anniversaire, Saint-Valentin, fête des mères. −10 % sur votre première commande avec le code BIENVENUE10 (une fois par client, non cumulable).
+Portraits personnalisés de chiens et de chats : affiche, toile, mug et tote bag brodé, avec la photo ou le prénom de votre compagnon. Imprimés à la demande en Europe. Idées cadeaux pour les mamans et papas d'animaux : adoption, anniversaire, Saint-Valentin, fête des mères. −10 % sur votre première commande avec le code BIENVENUE10 (une fois par client, non cumulable).
 ```
 **Site :** `atelierpetitetruffe.fr` (revendiqué, `croissance/plan-pinterest.md` §0).
 
-**Comptes de caractères (script, retours à la ligne compris) :** Instagram 123 puis 148 / 150 ; TikTok 79 puis 79 / 80 (l'émoji 🐾 peut compter pour 2 : la version après le 15/01 reste juste sous la limite, retirer l'émoji si l'application refuse) ; Pinterest 396 / 500.
+**Comptes de caractères (script, retours à la ligne compris) :** Instagram 123 puis 140 / 150 ; TikTok 79 puis 79 / 80 (l'émoji 🐾 peut compter pour 2 : la version après le 15/01 reste juste sous la limite, retirer l'émoji si l'application refuse) ; Pinterest 370 / 500.
 
 ---
 
@@ -716,7 +718,7 @@ Un compte neuf n'a pas de référence : on se compare **à soi-même**, pas à d
 | « Fais le mien » avec une photo de l'animal | « Avec plaisir. Je te fais une maquette en message privé. Tu es d'accord pour que je la montre aussi en vidéo ? Si oui, écris-le moi simplement en message. » Noter l'accord (`photos/licences.md`). Sans « oui » écrit : message privé seulement. |
 | Un prénom d'animal disparu sous L02 | **Pas en vidéo.** En message privé, sobre, sans lien ni code : « Je suis désolé pour [prénom]. Si un jour tu veux un portrait, écris-moi, on regardera ensemble ce que permettent tes photos. » |
 | « Ça passe au lave-vaisselle / c'est sans danger pour mon chat ? » | « Je n'ai pas encore la confirmation écrite du fabricant, donc je préfère ne pas te le promettre. » Aucune affirmation de sécurité. |
-| « C'est cher » | « Je comprends. C'est imprimé à l'unité, à ta commande, avec un aperçu avant d'imprimer. Le mug « Maman de » est à 32,90 €, et BIENVENUE10 fait −10 % sur la 1re commande. » Pas de remise improvisée. |
+| « C'est cher » | « Je comprends. C'est imprimé à l'unité, à ta commande, avec un aperçu avant d'imprimer. Le mug « Maman de » est à 29,90 €, et BIENVENUE10 fait −10 % sur la 1re commande. » Pas de remise improvisée. |
 | « Vous avez des avis ? » | « Pas encore : la boutique vient d'ouvrir et les premiers colis arrivent en janvier. Je préfère attendre de vrais avis plutôt que d'en inventer. » |
 | Critique ou moquerie | Une réponse calme et factuelle, une seule fois. Ne pas supprimer une critique honnête ; masquer les insultes. |
 | Un proche veut aider avec un « super avis » | Refuser gentiment : pas d'avis avant réception, jamais d'avis écrit à la place de quelqu'un. |
@@ -726,8 +728,8 @@ Un compte neuf n'a pas de référence : on se compare **à soi-même**, pas à d
 ## 12. Écarts relevés dans les autres fichiers (à corriger par le fondateur ou Claude)
 
 1. **« Livraison incluse »** apparaît dans `pubs/campagne-bienvenue10.md` (bios, légendes, épingles) alors que le tarif « Standard » à 7,99 € existe encore (`JOURNAL-DE-BORD.md` 5.4). Ne pas publier ces textes tant que le tarif n'est pas supprimé.
-2. **Bio Instagram de la campagne BIENVENUE10** : « un coussin » → c'est une **housse** (coussin non fourni) ; elle est aussi au vouvoiement alors que le profil de marque fixe le tutoiement sur les réseaux. Les bios de la section 7 ci-dessus corrigent les deux.
-3. **Bios de `contenu/bios-et-lien.md`** : écrites quand la gamme comptait 3 produits ; elles ne citent ni la toile, ni le plaid, ni le tote. Utiliser la section 7.
+2. **Bio Instagram de la campagne BIENVENUE10** : « un coussin » → c'est une **housse** (coussin non fourni) **[retiré de la bio le 21/12 : produit en brouillon]** ; elle est aussi au vouvoiement alors que le profil de marque fixe le tutoiement sur les réseaux. Les bios de la section 7 ci-dessus corrigent les deux.
+3. **Bios de `contenu/bios-et-lien.md`** : écrites quand la gamme comptait 3 produits ; elles ne citent ni la toile, ni le tote. Utiliser la section 7.
 4. **Prénom d'exemple « Simba »** (maquettes v2/v3, campagne V1) : c'est aussi le nom d'un personnage de film très connu. Risque faible pour un prénom d'animal, mais pour s'en tenir strictement à la règle « aucun personnage », préférer Pistache, Moka, Olive ou Caramel dans les nouveaux visuels et vidéos. **Fait le 22/12/2026 : « Simba » remplacé par « Caramel » dans tous les visuels régénérés (voir `marque/palettes/REBRAND-22-12.md`).**
 5. **Tableau 2.3 de `croissance/plan-acquisition.md`** : remplacé par ce fichier pour J1 à J14.
 6. Les scripts 01 à 03 de `contenu/scripts/` restent valables ; L01 est plus court et parle de toute la gamme actuelle. Ne pas publier 01 et L01 la même semaine.

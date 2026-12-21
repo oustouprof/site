@@ -4,7 +4,7 @@
 > **Remplace `pubs/plan-pub.md`** pour tout ce qui concerne les seuils et le moment de la publicité (ce fichier avait été écrit avec les anciennes marges et un échantillon prévu). Il **complète** `contenu/plan-30-jours.md`, dont le calendrier supposait un échantillon reçu le 07/01 : le calendrier de la section 2.3 ci-dessous le remplace pour la période 23/12 → 21/01.
 > **Claude ne crée aucun compte, ne publie rien, ne lance aucune publicité.** Tout ce qui suit est préparé pour le fondateur.
 
-**Situation au 21/12/2026 :** boutique fermée par mot de passe (paiement, politiques et médiateur à régler), 0 commande, 7 produits avec photos-maquettes, pas d'échantillon (et il n'y en aura pas), pas de compte TikTok, Instagram ni Pinterest, budget publicitaire : 0 €. Le fondateur n'apparaît pas à l'image (pas de visage).
+**Situation au 21/12/2026 :** boutique fermée par mot de passe (paiement, politiques et médiateur à régler), 0 commande, 10 produits avec photos-maquettes, pas d'échantillon (et il n'y en aura pas), pas de compte TikTok, Instagram ni Pinterest, budget publicitaire : 0 €. Le fondateur n'apparaît pas à l'image (pas de visage).
 
 ---
 
@@ -97,7 +97,7 @@ Total : 21 vidéos en 30 jours (dont 4 reprises). Le script **22** (fête des m�
 
 | Situation | Réponse |
 |---|---|
-| « C'est trop beau, c'est combien ? » | « Merci ! L'affiche est à 39,90 €, le mug « Maman de » à 32,90 €, livraison incluse en France. Tout est sur le lien en bio. » |
+| « C'est trop beau, c'est combien ? » | « Merci ! L'affiche est à 34,90 €, le mug « Maman de » à 29,90 €, livraison incluse en France. Tout est sur le lien en bio. » |
 | « Ça arrive avant Noël ? » | « Non, désolé : c'est imprimé à la demande, une commande de maintenant arrive en janvier. Si c'est pour offrir, il y a une carte à imprimer pour l'annoncer sous le sapin. » |
 | « Vous faites les cartes cadeaux ? » | « Bientôt ! Je te préviens dès qu'elle est en ligne. » (seulement tant qu'elle n'existe pas) |
 | « C'est une vraie photo ? » | « Non, c'est une maquette : la photo du produit de notre imprimeur avec notre design. Je montrerai les vrais dès que des clients acceptent de les partager. » |
@@ -169,7 +169,7 @@ Règles : pas de chiffres inventés (« 87 % des propriétaires… »), sources 
 
 ### 6.1 Seuils recalculés sur les marges actuelles
 
-Source des marges : `JOURNAL-DE-BORD.md`, §3 (marge nette = prix − coût livré Printful − frais Shopify Payments 1,5 % + 0,25 € − 12,4 % de cotisations). **Elles n'ont jamais été vérifiées sur une vraie facture Printful** et ne comptent ni l'abonnement Shopify ni le médiateur : à recalculer après les 10 premières commandes.
+Tableau recalculé avec les prix en ligne depuis le 21/12/2026 au soir. Méthode : `JOURNAL-DE-BORD.md`, §3 (marge nette = prix − coût livré Printful − frais Shopify Payments 1,5 % + 0,25 € − 12,4 % de cotisations). **Elles n'ont jamais été vérifiées sur une vraie facture Printful** et ne comptent ni l'abonnement Shopify ni le médiateur : à recalculer après les 10 premières commandes.
 
 - **Coût par achat maximal** (CPA max) = marge nette : au-delà, chaque vente fait **perdre** de l'argent.
 - **Coût par achat visé** = la moitié de la marge : la vente rapporte encore la moitié de la marge.
@@ -178,17 +178,17 @@ Source des marges : `JOURNAL-DE-BORD.md`, §3 (marge nette = prix − coût livr
 
 | Produit | Prix | Marge nette | CPA max (perte au-delà) | CPA max avec BIENVENUE10 | CPA visé (avec code) | ROAS minimal (avec code) |
 |---|---|---|---|---|---|---|
-| Mug « Maman de » | 32,90 € | ≈ 15,43 € | **15,43 €** | 12,59 € | ≈ 6,30 € | 2,35 |
-| Affiche | 39,90 € | ≈ 18,52 € | **18,52 €** | 15,09 € | ≈ 7,55 € | 2,38 |
-| Mug portrait | 34,90 € | ≈ 14,90 € | 14,90 € | 11,89 € | ≈ 5,95 € | 2,64 |
-| Toile | 54,90 € | ≈ 22,07 € | **22,07 €** | 17,34 € | ≈ 8,65 € | 2,85 |
+| Mug « Maman de » | 29,90 € | ≈ 12,84 € | **12,84 €** | 10,27 € | ≈ 5,15 € | 2,62 |
+| Affiche | 34,90 € | ≈ 14,22 € | **14,22 €** | 11,21 € | ≈ 5,60 € | 2,80 |
+| Mug portrait | 32,90 € | ≈ 13,18 € | 13,18 € | 10,34 € | ≈ 5,15 € | 2,86 |
+| Toile | 59,90 € | ≈ 26,37 € | **26,37 €** | 21,22 € | ≈ 10,60 € | 2,54 |
 | Duo de mugs | 54,90 € | ≈ 25,41 € | 25,41 € | 20,68 € | ≈ 10,35 € | 2,39 |
-| Coffret affiche + mug | 70,90 € | ≈ 32,56 € | 32,56 € | 26,46 € | ≈ 13,25 € | 2,41 |
+| Coffret affiche + mug | 61,90 € | ≈ 24,82 € | 24,82 € | 19,49 € | ≈ 9,75 € | 2,86 |
 | Coffret toile + mug | 82,90 € | ≈ 33,53 € | 33,53 € | 26,39 € | ≈ 13,20 € | 2,83 |
 
-**Lecture :** une publicité qui vend surtout des mugs « Maman de » doit trouver un acheteur pour **moins de 12,59 €** de dépense, sinon elle coûte de l'argent. Pour une jeune boutique sans avis, c'est un seuil exigeant : la publicité n'a de sens que si les vidéos organiques montrent déjà qu'elles convertissent.
+**Lecture :** une publicité qui vend surtout des mugs « Maman de » doit trouver un acheteur pour **moins de 10,27 €** de dépense, sinon elle coûte de l'argent. Pour une jeune boutique sans avis, c'est un seuil exigeant : la publicité n'a de sens que si les vidéos organiques montrent déjà qu'elles convertissent.
 
-**Si PayPal remplace Shopify Payments** (frais plus élevés + 2 % de frais Shopify), toutes les marges baissent (la toile, le mug portrait et le coffret toile + mug passent sous 40 %, journal §2) : recalculer ce tableau avant tout test.
+**Si PayPal remplace Shopify Payments** (frais plus élevés + 2 % de frais Shopify), toutes les marges baissent (l'affiche, les deux mugs et les deux coffrets passent sous 40 %, voir `operations/paiement-checklist.md` §7) : recalculer ce tableau avant tout test.
 
 ### 6.2 Conditions avant le premier euro (toutes obligatoires)
 - [ ] Au moins **10 commandes** traitées, avec le **coût réel** relevé sur la facture Printful pour chaque produit vendu (`produits/marges-reelles.md` à créer).
@@ -202,7 +202,7 @@ Source des marges : `JOURNAL-DE-BORD.md`, §3 (marge nette = prix − coût livr
 - 3 à 5 vidéos (les meilleures organiques), ciblage large France, objectif « Ventes ».
 - Créas probables : « envoie-moi ton chien » (maquette signalée), coulisses, déballage réel (accord publicitaire du client).
 - **Règles d'arrêt par publicité :**
-  - dépense égale au **CPA max avec code du produit mis en avant** (par exemple 12,59 € pour le mug « Maman de ») sans aucun ajout au panier → arrêt ;
+  - dépense égale au **CPA max avec code du produit mis en avant** (par exemple 10,27 € pour le mug « Maman de ») sans aucun ajout au panier → arrêt ;
   - dépense égale à **2 fois le CPA max** sans vente → arrêt ;
   - CPA réel au-dessus du CPA max sur 3 ventes → arrêt.
 - **Règle de montée :** CPA réel sous le CPA visé sur au moins 3 ventes → augmenter le budget quotidien de 20 % au plus, une fois tous les 3 jours.

@@ -28,3 +28,25 @@ Deux conversations Claude travaillent sur Petite Truffe. Ce fichier dit ce que l
 Limite : ce test ne prouve ni que le vrai paiement marche, ni la qualité d'impression. Personne n'aura vu le produit avant le premier client.
 
 Sources : https://help.shopify.com/en/manual/checkout-settings/test-orders · https://support.printful.com/hc/en-us/articles/41396588859281 · https://support.printful.com/hc/en-us/articles/41396667239057
+
+## 21/12/2026, 22 h 30 (heure de Paris) : prix, thème et images mis en ligne
+
+Le fondateur a demandé une boutique prête et tout le nécessaire pour TikTok et Instagram. **À lire avant de modifier la boutique : les valeurs ci-dessous sont en ligne.**
+
+**Prix** (étude et sources : `produits/etude-prix-marche-2026-12.md`)
+- Affiche 34,90 · affiche 30×40 44,90 · souvenir 34,90 / 44,90 · mug « Maman de » 29,90 · mug photo 32,90 · duo 54,90 · toile 59,90 · tote 44,90 · coffret affiche + mug 61,90 · coffret toile + mug 82,90.
+- Plaid, housse et bandana : passés en **brouillon** (prix trop hauts pour le marché). Il reste 10 produits actifs.
+- Sauvegarde avant / après des fiches : `boutique/fiches-en-ligne/fiches-apres-baisse-prix-21-12.json`.
+
+**Fiches**
+- Modèles nommés dans le choix (« 1 · Arche »…) ; taxes décochées sur toutes les variantes.
+- Descriptions : « cœur », lien CGV corrigé, délai « jusqu'à 20 jours ouvrés en période chargée », relance de l'aperçu identique à la FAQ, prix cités à jour.
+- 62 images remplacées : « CŒUR » sur les modèles, mug portrait montré en blanc intérieur rose.
+
+**Pages et collections** : FAQ et Contact mises à jour (produits retirés enlevés, e-mail cliquable) ; descriptions de 5 collections et 3 titres Google.
+
+**Thème publié** : nouvel ordre de l'accueil (produits juste après la bannière), « Dès 29,90 € », texte de la page d'attente (usage de l'e-mail), mentions du panier (« Livraison incluse… TVA non applicable »), ajout rapide coupé, bouton d'achat fixe qui vérifie le prénom, « Vous aimerez aussi » sans le produit affiché.
+
+**Pas possible depuis l'outil** : masquer les collections « Bien-être » et « Page d'accueil » (dépublication bloquée) ; supprimer le tarif « Standard » à 7,99 €. À faire à la main.
+
+**Documents** : e-mails, pubs, calendrier et procédures repassés aux nouveaux prix. Commande test : total attendu **58,32 €**.

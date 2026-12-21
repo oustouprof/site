@@ -10,14 +10,14 @@ D'après le tableau des marges (`lancement/produits/selection.md`), livraison in
 
 | Handle Shopify | Produit | Prix TTC | Personnalisation |
 |---|---|---|---|
-| `affiche-portrait-animal` | Affiche portrait de l'animal, 21 x 30 cm, papier mat, sans cadre | 39,90 € | Prénom sur la fiche + photo par e-mail après la commande |
-| `mug-maman-de` | Mug « Maman de [prénom] » 11 oz | 32,90 € | Prénom sur la fiche |
-| `coffret-affiche-mug` | Coffret affiche portrait + mug « Maman de [prénom] » | 70,90 € (1,90 € de moins que séparément, remise permanente, sans prix barré) | Prénom sur la fiche + photo par e-mail |
+| `affiche-portrait-animal` | Affiche portrait de l'animal, 21 x 30 cm, papier mat, sans cadre | 34,90 € | Prénom sur la fiche + photo par e-mail après la commande |
+| `mug-maman-de` | Mug « Maman de [prénom] » 11 oz | 29,90 € | Prénom sur la fiche |
+| `coffret-affiche-mug` | Coffret affiche portrait + mug « Maman de [prénom] » | 61,90 € (2,90 € de moins que séparément, remise permanente, sans prix barré) | Prénom sur la fiche + photo par e-mail |
 
 - Délai indicatif repris dans les e-mails : production 2 à 5 jours ouvrés + livraison 4 à 10 jours ouvrés, soit **environ 6 à 15 jours ouvrés après réception de la photo, à confirmer** dans le tableau de bord Printful.
 - Origine : les e-mails disent « imprimé(e) à la demande en Europe par notre partenaire d'impression » (impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon (à vérifier dans Printful, champ « Fulfilled in », avant activation)). Ne jamais écrire « fabriqué en Europe » : seule l'impression y est faite.
 - Coffret : deux colis possibles, sans emballage cadeau [À CONFIRMER : envoi groupé].
-- Prix définitifs : 39,90 €, 32,90 € et 70,90 €, validés avec les coûts réels relevés sur printful.com le 21/12/2026 (TTC, livraison Europe ; livraison du coffret estimée, à vérifier). Aucun prix de repli n'est prévu.
+- Prix en ligne depuis le 21/12/2026 au soir : 34,90 €, 29,90 € et 61,90 €, calculés avec les coûts relevés sur printful.com le 21/12/2026 (TTC, livraison Europe ; livraison du coffret estimée, à vérifier). Aucun prix de repli n'est prévu.
 - Aucun autre produit n'est cité dans les e-mails.
 
 ## Vue d'ensemble
@@ -36,7 +36,7 @@ Ordre de mise en place conseillé : 1) remise BIENVENUE10 dans **Remises** (vali
 
 ## 1. Séquence de bienvenue (bienvenue-1 à 3)
 
-1. **Remises > Créer une remise** : code `BIENVENUE10`, 10 % sur la commande, « une utilisation par client », clients sans commande si possible, non cumulable, **sans date de fin** (pas de date limite artificielle). Marges après remise d'après le tableau, avec les coûts réels du 21/12/2026 : affiche 48,1 %, mug 47,7 %, coffret 49,6 % (seuil 30 % ; voir `selection.md`, section 6).
+1. **Remises > Créer une remise** : code `BIENVENUE10`, 10 % sur la commande, « une utilisation par client », clients sans commande si possible, non cumulable, **sans date de fin** (pas de date limite artificielle). Marges après remise, avec les prix du 21/12/2026 au soir et les cotisations : affiche 35,7 %, mug 38,2 %, coffret 35,0 % (seuil 30 %).
 2. **Marketing > Automatisations > Créer une automatisation** > modèle d'accueil des nouveaux abonnés (Shopify Email). Déclencheur : « Client abonné au marketing par e-mail ».
 3. Coller les textes, régler les attentes (0, 2 j, 3 j), ajouter avant les e-mails 2 et 3 une condition « Nombre de commandes = 0 ».
 4. Vérifier que le lien de désinscription est bien présent dans le pied de page (Shopify Email l'ajoute ; ne pas le supprimer).

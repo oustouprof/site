@@ -16,7 +16,7 @@
 
 | On peut dire | On ne peut pas (encore) dire |
 |---|---|
-| 7 produits, prix livraison incluse en France | « Best-seller », « le plus offert », « des centaines de clients » : 0 commande à ce jour |
+| 10 produits, prix livraison incluse en France | « Best-seller », « le plus offert », « des centaines de clients » : 0 commande à ce jour |
 | Imprimé à la demande en Europe par notre partenaire | « Fabriqué en Europe », « fait main », « Made in France » |
 | Fabrication 2 à 5 jours ouvrés + livraison 4 à 10 jours ouvrés | Une date de réception garantie ; **toute livraison avant Noël 2026** |
 | Photos = maquettes (photo du produit Printful + notre design, prénom d'exemple) | « Photo réelle », « voici ce que vous recevrez exactement » |
@@ -34,8 +34,8 @@ Toutes les formulations des sections suivantes respectent ce tableau. Celles mar
 
 | # | Profil | Ce qu'il ressent | Déclencheur d'achat | Produit le plus adapté | Frein principal | Où le toucher |
 |---|---|---|---|---|---|---|
-| 1 | **La « maman de chien/chat »** (25-45 ans, surtout des femmes, hypothèse) | Fierté, tendresse, l'animal est de la famille | Se reconnaître : « Maman de Pilou » | Mug « Maman de » (32,90 €), affiche (39,90 €) | « Est-ce que ce sera beau avec MA photo ? » | Vidéo (humour, identification), accueil |
-| 2 | **La personne qui offre** (conjoint, enfant adulte, amie) | Peur de rater le cadeau, manque d'idée | Originalité, simplicité, délai clair, coffret, carte cadeau (bientôt) | Coffret affiche + mug (70,90 €), duo de mugs, toile | Délai ; « je n'ai pas la photo » | Fiche, accueil (Idées cadeaux), e-mail |
+| 1 | **La « maman de chien/chat »** (25-45 ans, surtout des femmes, hypothèse) | Fierté, tendresse, l'animal est de la famille | Se reconnaître : « Maman de Pilou » | Mug « Maman de » (29,90 €), affiche (34,90 €) | « Est-ce que ce sera beau avec MA photo ? » | Vidéo (humour, identification), accueil |
+| 2 | **La personne qui offre** (conjoint, enfant adulte, amie) | Peur de rater le cadeau, manque d'idée | Originalité, simplicité, délai clair, coffret, carte cadeau (bientôt) | Coffret affiche + mug (61,90 €), duo de mugs, toile | Délai ; « je n'ai pas la photo » | Fiche, accueil (Idées cadeaux), e-mail |
 | 3 | **Le couple** | « C'est notre bébé à tous les deux » | Le duo Maman/Papa | Duo de mugs (54,90 €) | Saisie des deux textes (à vérifier, journal 7) | Vidéo (Saint-Valentin), fiche duo |
 | 4 | **Les grands-parents de l'animal** (parents du propriétaire) | Tendresse, envie d'afficher le « petit-fils à quatre pattes » | Fête des grands-mères (7 mars 2027), fête des grands-pères (3 octobre 2027) | Affiche, toile | Achat en ligne moins familier | E-mail, Pinterest, Facebook (enfants qui offrent) |
 | 5 | **La personne qui vient d'adopter** | Euphorie, dizaines de photos par jour | « Son premier portrait », premier anniversaire d'adoption | Affiche, mug portrait | Photo de chiot qui bouge (floue) | Vidéo (adoption), guide photo |
