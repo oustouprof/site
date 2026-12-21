@@ -119,3 +119,25 @@
 10. Retirer le mot de passe seulement quand 1 à 9 sont faits.
 11. Optionnel : archiver les objets créés par erreur sur l'autre boutique (3ma60i-76).
 - Rien n'a été payé, aucun compte créé, rien supprimé.
+
+## 21/12/2026, fin d'après-midi : suite après le test du panier
+- **Test du panier fait par le propriétaire : OK** (le prénom apparaît dans le panier).
+- **Livraison** : la boutique facturait 7,99 € la livraison standard en France (gratuite seulement dès 65 €) et proposait un Express à 10,99 €, en contradiction avec « livraison incluse ». La boutique utilise la livraison par marché : sur le marché France, l'option standard s'appelle maintenant « Livraison standard (incluse) » et coûte 0 €, et Express est **désactivée** (Printful ne garantit pas d'express ; rien supprimé). Une méthode gratuite a aussi été ajoutée au profil de livraison général, sans effet tant que la livraison par marché est active.
+- **Page Contact** : texte ajouté, sans crochet ni promesse de délai de réponse : formulaire, infos utiles à donner, questions fréquentes, demande des informations de sécurité produit (GPSR), lien vers la politique de confidentialité.
+- **BIENVENUE10 créé** (gid://shopify/DiscountCodeNode/1880334074195) : -10 % sur toute la commande, une utilisation par client, non cumulable, sans date de fin, actif depuis le 21/12/2026. Limite : Shopify ne réserve pas le code aux clients sans commande ; un client qui a déjà commandé peut l'utiliser une fois. La newsletter reste en **version A** (elle ne promet pas de code) tant que l'e-mail de bienvenue n'est pas configuré.
+- **Format des prix** (« €39,90 ») : impossible à changer par l'API, reste à faire à la main.
+- **Contrôle de la boutique en ligne** (relecture seule, captures ordinateur et mobile) : accueil, 3 fiches, panier, collection, page Contact conformes au brief (prix 39,90 / 32,90 / 70,90 €, champ prénom obligatoire, visuels étiquetés « Visuel de design », aucun crochet visible, aucune fausse urgence ni prix barré).
+- **Corrigé après le contrôle** :
+  - FAQ de l'accueil : la réponse sur l'entretien du mug dit maintenant « nous vous conseillons de le laver à la main » (plus d'affirmation lave-vaisselle) ;
+  - pied de page : liens réseaux sociaux génériques (shopify.com) vidés ;
+  - titre interne de BIENVENUE10 corrigé (« une fois par client », il n'était pas réservé à la première commande) ;
+  - descriptions des collections « Pour mon chien » et « Idées cadeaux » : « avec sa photo pour l'affiche, son prénom pour le mug » ;
+  - titres du mug et du coffret : espaces insécables dans « Maman de » pour éviter un retour à la ligne sur mobile ;
+  - thème republié (toujours le thème « Petite Truffe - travail 21/12/2026 », mot de passe toujours actif).
+- **Reste visible sur la boutique, à faire à la main** :
+  - liens `/policies/refund-policy` (3 fiches et FAQ q3) en 404 tant que les politiques ne sont pas collées ;
+  - la politique de confidentialité générée par Shopify affiche « Ma boutique » et l'e-mail personnel : renommer la boutique, changer l'e-mail de contact public, puis régénérer ;
+  - le pied de page affiche « Conditions générales et politiques » mais pas le menu « footer » : à choisir dans l'éditeur de thème ;
+  - bouton Shop Pay affiché sur les fiches (désactivable dans Paramètres > Paiements une fois les paiements configurés) ;
+  - bloc « Vous aimerez aussi » vide tant qu'il n'y a que 3 produits ;
+  - lieux de fabrication écrits comme des faits sur les fiches (Espagne ou Lettonie, Japon, Chine) : à confirmer dans Printful avant l'ouverture.
