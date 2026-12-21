@@ -78,32 +78,42 @@
 
 ## 5. Palette
 
-| Couleur | Hex | Rôle | Usages |
-|---|---|---|---|
-| **Terracotta** | `#C8623E` | Principale | Pictogramme du logo, boutons et liens importants, accents graphiques, titres de grande taille |
-| **Vert sauge** | `#7C9A82` | Secondaire | Fonds de sections, pastilles, illustrations, éléments de décor ; jamais pour du texte courant sur crème |
-| **Crème** | `#F7F1E8` | Fond | Fond du site, des visuels réseaux, des cartes |
-| **Encre** | `#2B2622` | Texte | Texte courant, titres, mot-symbole du logo |
+**Palette A, adoptée le 22/12/2026.** Fond blanc, bleu nuit, rose poudré.
 
-### Contrastes WCAG 2.1 (calculés)
+| Couleur | Hex | RVB | Rôle | Usages |
+|---|---|---|---|---|
+| **Blanc** | `#FFFFFF` | 255, 255, 255 | Fond | Fond du site, des visuels réseaux et des maquettes produits |
+| **Bleu nuit** | `#1B2A4A` | 27, 42, 74 | Principale | Texte courant, titres, mot-symbole du logo, boutons, bandeaux (texte blanc dessus) |
+| **Rose poudré** | `#E8A0B4` | 232, 160, 180 | Accent | Truffe du logo, icône, pastilles numérotées, flèches et décor ; **jamais pour du texte sur blanc** |
+| **Rose très pâle** | `#FCEFF3` | 252, 239, 243 | Fond secondaire | Fonds de cartes, encarts, sections alternées |
+| **Gris texte** | `#5B6475` | 91, 100, 117 | Texte secondaire | Sous-titres, mentions, petites notes, légendes |
+
+### Règles de contraste
+- **Jamais de texte rose poudré sur blanc** (ni sur rose pâle) : le rose poudré est réservé à l'icône, aux pastilles et au décor. Seule exception, dans les designs imprimés : le **rose soutenu `#B84A70`**, sur blanc uniquement (4,94:1 ; 4,42:1 sur rose pâle et 2,88:1 sur bleu nuit, donc pas là).
+- Texte en **bleu nuit** sur blanc ou sur rose pâle ; texte **blanc** sur bleu nuit (boutons, bandeaux).
+- Sur une pastille rose poudré, le texte est **bleu nuit** (6,85:1), jamais blanc (2,08:1).
+- Le gris `#5B6475` sert au texte secondaire, sur blanc ou sur rose pâle seulement.
+
+### Contrastes WCAG 2.1 (calculés le 22/12/2026)
 Seuils : 4,5:1 pour le texte courant (AA), 3:1 pour le grand texte (≥ 24 px, ou ≥ 18,66 px en gras) et les éléments d'interface. Source : https://www.w3.org/TR/WCAG21/#contrast-minimum
 
 | Premier plan / fond | Ratio | Verdict |
 |---|---|---|
-| Encre sur crème | **13,33:1** | AAA, tout texte |
-| Encre sur blanc | 14,97:1 | AAA, tout texte |
-| Terracotta sur crème | **3,55:1** | Grand texte et icônes seulement, **pas** de texte courant |
-| Terracotta sur blanc | 3,98:1 | Grand texte et icônes seulement |
-| Crème sur terracotta (bouton) | 3,55:1 | Seulement si texte en gras ≥ 18,66 px |
-| Encre sur terracotta | 3,76:1 | Grand texte seulement |
-| Encre sur sauge | 4,85:1 | AA, tout texte |
-| Sauge sur crème | 2,75:1 | **Échec** pour du texte : décor uniquement |
-| Sauge sur blanc | 3,09:1 | Grand texte seulement |
-| Terracotta sur sauge | 1,29:1 | **À proscrire** |
+| Bleu nuit sur blanc | **14,22:1** | AAA, tout texte |
+| Blanc sur bleu nuit (bouton, bandeau) | **14,22:1** | AAA, tout texte |
+| Bleu nuit sur rose pâle | **12,72:1** | AAA, tout texte |
+| Bleu nuit sur rose poudré (pastille) | 6,85:1 | AA, tout texte |
+| Rose poudré sur bleu nuit (icône, truffe) | 6,85:1 | Icône et grand texte ; à éviter pour un paragraphe |
+| Gris sur blanc | 5,96:1 | AA, tout texte |
+| Gris sur rose pâle | 5,33:1 | AA, tout texte |
+| Rose poudré sur blanc | 2,08:1 | **Échec** : jamais de texte, décor uniquement |
+| Rose poudré sur rose pâle | 1,86:1 | **À proscrire** pour du texte |
+| Rose pâle sur blanc | 1,12:1 | Fond de carte seulement (le contour se voit à peine : c'est voulu) |
 
-**Variantes d'accessibilité (dérivées, pour le texte uniquement) :**
-- **Terracotta foncé `#A84E2E`** : 4,93:1 sur crème, 5,53:1 avec texte blanc → liens dans le texte, boutons avec petit texte.
-- **Sauge foncé `#587360`** : 4,63:1 sur crème → petites étiquettes ou mentions en vert.
+### Historique
+- **Ancienne palette abandonnée le 22/12/2026, trop proche de l'identité de Claude** : fond crème `#F7F1E8`, terracotta `#C8623E` (et terracotta foncé `#A84E2E`), vert sauge `#7C9A82` (et sauge foncé `#587360`), encre `#2B2622`. Elle ne doit plus servir pour la présentation (site, visuels, pubs, e-mails, logo).
+- **Designs imprimés recolorés aussi le 22/12/2026** (affiches Arche, Médaillon, Géométrique, mugs, toile, housse, plaid, tote, souvenir, avant toute commande) : fonds blanc ou bleu nuit, prénoms bleu nuit, petites phrases en rose soutenu `#B84A70` (texte rose seulement dans cette teinte, 4,94:1 sur blanc), formes en rose poudré, souvenir sobre (blanc ou rose très pâle, gris pour les dates) ; tote brodé en fils 1966 Navy et 1910 Flamingo. Fichiers d'impression et maquettes refaits ensemble : les maquettes montrent exactement ce qui est livré. Détail : `palettes/REBRAND-22-12.md`.
+- Le pictogramme du logo a été redessiné le même jour (truffe « coussin à deux lobes », plus lisible comme un nez) : voir `palettes/truffes-variantes.png`.
 
 ## 6. Typographies
 
