@@ -1,0 +1,117 @@
+{% doc %}
+  Petite Truffe : champ obligatoire « Prénom de l'animal » relié au formulaire d'achat.
+  S'affiche seulement sur les produits qui portent le tag « personnalisable ».
+  La note sur la photo s'affiche seulement si le produit porte aussi le tag « photo-par-email ».
+  La valeur arrive dans le panier et la commande comme propriété de ligne « Prénom de l'animal ».
+
+  @example
+  {% content_for 'block', type: 'personnalisation', id: 'personnalisation' %}
+{% enddoc %}
+
+{%- liquid
+  assign block_settings = block.settings
+  assign pt_product = closest.product
+  assign max_length = block_settings.max_length
+  assign product_form_id = 'BuyButtons-ProductForm-' | append: section.id
+  assign element_id = 'pt-prenom-' | append: block.id
+  assign pt_photo = false
+  if pt_product.tags contains 'photo-par-email'
+    assign pt_photo = true
+  endif
+-%}
+
+{%- if pt_product and pt_product.tags contains 'personnalisable' -%}
+  <div
+    class="pt-personnalisation spacing-style"
+    style="{% render 'spacing-style', settings: block_settings %}"
+    {{ block.shopify_attributes }}
+  >
+    <label class="pt-personnalisation__label" for="{{ element_id }}">
+      {{- 'products.product.personalization.name_label' | t -}}
+      <span aria-hidden="true"> *</span>
+    </label>
+    <input
+      class="field__input pt-personnalisation__champ"
+      type="text"
+      id="{{ element_id }}"
+      name="properties[Prénom de l'animal]"
+      form="{{ product_form_id }}"
+      required
+      aria-required="true"
+      maxlength="{{ max_length }}"
+      autocomplete="off"
+      spellcheck="false"
+      aria-describedby="{{ element_id }}-aide{% if pt_photo %} {{ element_id }}-photo{% endif %}"
+    >
+    <p class="pt-personnalisation__aide" id="{{ element_id }}-aide">
+      {{- 'products.product.personalization.name_help' | t: max: max_length -}}
+    </p>
+    {%- if pt_photo -%}
+      <p class="pt-personnalisation__aide" id="{{ element_id }}-photo">
+        {{- 'products.product.personalization.photo_note' | t -}}
+      </p>
+    {%- endif -%}
+  </div>
+
+  <script>
+    (function () {
+      var champ = document.getElementById('{{ element_id }}');
+      if (!champ || !champ.form) return;
+      champ.form.addEventListener('submit', function (event) {
+        champ.value = champ.value.trim();
+        if (!champ.checkValidity()) {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          champ.reportValidity();
+          champ.focus();
+        }
+      }, true);
+    })();
+  </script>
+{%- endif -%}
+
+{% stylesheet %}
+  .pt-personnalisation {
+    display: flex;
+    flex-direction: column;
+    gap: var(--padding-2xs);
+    width: 100%;
+  }
+
+  .pt-personnalisation__label {
+    font-weight: 600;
+  }
+
+  .pt-personnalisation__champ {
+    width: 100%;
+    max-width: 28rem;
+    min-height: 44px;
+    color: var(--color-input-text);
+    background-color: var(--color-input-background);
+    border: var(--style-border-width-inputs) solid var(--color-input-border);
+    border-radius: var(--style-border-radius-inputs);
+  }
+
+  .pt-personnalisation__champ:focus-visible {
+    outline: var(--focus-outline-width) solid currentcolor;
+    outline-offset: var(--focus-outline-offset);
+  }
+
+  .pt-personnalisation__aide {
+    margin: 0;
+    font-size: min(0.9em, var(--font-paragraph--size));
+    color: rgb(var(--color-foreground-rgb) / var(--opacity-subdued-text));
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "t:names.personalization",
+  "settings": [
+    { "type": "range", "id": "max_length", "label": "t:settings.personalization_max_length", "min": 8, "max": 20, "step": 1, "default": 14 },
+    { "type": "range", "id": "padding-block-start", "label": "t:settings.top", "min": 0, "max": 100, "step": 1, "unit": "px", "default": 0 },
+    { "type": "range", "id": "padding-block-end", "label": "t:settings.bottom", "min": 0, "max": 100, "step": 1, "unit": "px", "default": 0 }
+  ],
+  "presets": [{ "name": "t:names.personalization", "category": "t:categories.product" }]
+}
+{% endschema %}

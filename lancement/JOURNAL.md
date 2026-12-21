@@ -58,3 +58,10 @@
 ## 21/12 10:40 Reconnexion de Shopify
 - Shopify a été reconnecté, mais à la boutique « Ma boutique » (3ma60i-76) : en essai, 0 produit, thème Horizon. Elle ne contient ni « Nid Rangé », ni le thème Stillwell House, ni les produits de rangement. Rien n'y a été modifié (lecture seulement).
 - Sur décision du propriétaire : cette boutique a été déconnectée de Claude pour se connecter à celle de « Nid Rangé ». J'attends la nouvelle autorisation pour appliquer `boutique/APPLIQUER-AVEC-CLAUDE.md`.
+
+## 21/12/2026, après le réveil : application sur Shopify
+
+- Boutique connectée : « Ma boutique » (3ma60i-76.myshopify.com, vide, thème Horizon, protégée par mot de passe), et non « Nid Rangé » introuvable.
+- Créé sur « Ma boutique » : 3 produits en BROUILLON (affiche 16391874052430, mug 16391873888590, coffret 16391874216270 ; prix 39,90 / 32,90 / 70,90, sans prix barré, stock non suivi, catégories affiche et mug renseignées) ; 3 collections intelligentes (pour-mon-chien, pour-mon-chat, idees-cadeaux) publiées sur la boutique en ligne (boutique sous mot de passe) ; copie de thème non publiée « Petite Truffe - travail 21/12/2026 » (213123989838) avec modifications EN ATTENTE, non enregistrées.
+- Puis demande : « fait tout sur la boutique czitmg-q1.myshopify.com ». Connexion Shopify basculée : il faut autoriser czitmg-q1. Rien n'a été supprimé sur « Ma boutique » (à archiver à la main si inutile).
+- Adaptation Horizon enregistrée dans boutique/horizon/.
