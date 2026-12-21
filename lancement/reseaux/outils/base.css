@@ -1,0 +1,23 @@
+/* Petite Truffe, réseaux : palette A (22/12/2026) et polices du dépôt.
+   À inclure depuis reseaux/<dossier>/x.html : ../outils/base.css */
+@font-face{font-family:Fraunces;src:url(../../boutique/maquette/fonts/Fraunces-600.ttf);font-weight:600}
+@font-face{font-family:Fraunces;src:url(../../boutique/maquette/fonts/Fraunces-700.ttf);font-weight:700}
+@font-face{font-family:Inter;src:url(../../boutique/maquette/fonts/Inter-Regular.otf);font-weight:400}
+@font-face{font-family:Inter;src:url(../../boutique/maquette/fonts/Inter-SemiBold.otf);font-weight:600}
+@font-face{font-family:Inter;src:url(../../boutique/maquette/fonts/Inter-Bold.otf);font-weight:700}
+@font-face{font-family:Caveat;src:url(../../boutique/maquette/fonts/Caveat-700.ttf);font-weight:700}
+:root{--nuit:#1B2A4A;--rose:#E8A0B4;--pale:#FCEFF3;--gris:#5B6475;--blanc:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888;font-family:Inter,sans-serif;color:var(--nuit);-webkit-font-smoothing:antialiased}
+h1,h2,.titre{font-family:Fraunces,serif;font-weight:600;line-height:1.08;text-wrap:balance}
+.main{font-family:Caveat,cursive;font-weight:700}
+/* un visuel = <section class="visuel portrait" data-nom="01-xxx"> ; exporté en JPG à la taille CSS exacte */
+.visuel{position:relative;overflow:hidden;background:var(--blanc)}
+.portrait{width:1080px;height:1350px}
+.vertical{width:1080px;height:1920px}
+.carre{width:1080px;height:1080px}
+.nuit{background:var(--nuit);color:#fff}
+.rose{background:var(--rose)}
+.pale{background:var(--pale)}
+/* mention obligatoire dès qu'un produit est montré */
+.mention{position:absolute;font-size:24px;line-height:1.35;font-weight:400;opacity:.85}

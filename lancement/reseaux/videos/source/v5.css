@@ -1,0 +1,18 @@
+/* v5-ouverture et v5-bientot : même mise en scène, voir v5.js */
+body{width:1080px;height:1920px;overflow:hidden;background:var(--nuit)}
+body>*{position:absolute}
+#pale{inset:0;background:var(--pale)}
+.l{display:block;overflow:hidden;white-space:nowrap;padding:.02em 0 .22em;margin-bottom:-.22em}.l>span{display:block}
+.titre{left:0;width:1080px;text-align:center;letter-spacing:-.02em;font-weight:700;line-height:1.05;top:282px;font-size:128px}
+.petit{left:0;width:1080px;text-align:center;font-weight:400;font-size:42px;line-height:1.35}
+#corde{left:0;top:0;width:1080px;height:1920px}
+#corde path{fill:none;stroke:#fff;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+#corde circle{fill:#fff}
+#d{left:0;top:0;width:0;height:0}
+#d>i{position:absolute;left:-460px;top:-460px;width:920px;height:920px;border-radius:50%;background:var(--rose);transform-origin:50% 50%}
+.face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:700 208px/1 Fraunces;letter-spacing:-.02em;color:var(--nuit);white-space:nowrap;visibility:hidden}
+.face.c{font-size:620px;letter-spacing:-.04em}
+.face svg{position:absolute;inset:0;width:100%;height:100%}
+.aff{left:0;top:0;width:616px;height:880px;transform-origin:50% 50%}
+.aff img{width:100%;height:100%;display:block;border-radius:3px;box-shadow:0 30px 60px rgba(27,42,74,.26),0 4px 10px rgba(27,42,74,.18)}
+.mention{font-size:28px;left:0;right:0;top:226px;text-align:center;color:var(--nuit);opacity:1}

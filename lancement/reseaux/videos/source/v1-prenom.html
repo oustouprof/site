@@ -1,0 +1,153 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>v1 · Et le tien, il s’appelle comment ?</title>
+<!-- Vidéo : node ../../outils/rendu.cjs video v1-prenom.html ../v1-prenom.mp4 ; seek(-1) = couverture.
+     Pièces : v1-prenom-pieces.py (vrai design mug_classique, lettres courbées comme sur le mug). -->
+<link rel="stylesheet" href="../../outils/base.css">
+<style>
+body{width:1080px;height:1920px;overflow:hidden;background:var(--rose)}
+.fond{position:absolute;inset:0}
+.fond i{position:absolute;left:0;right:0;top:1396px;bottom:0}
+#tout{position:absolute;inset:0;overflow:hidden}
+.t{position:absolute;left:0;width:1080px;top:0;height:0}
+.t h1{position:absolute;left:70px;width:900px;letter-spacing:-.025em;line-height:1.02;white-space:nowrap;text-wrap:nowrap;transform-origin:0 100%}
+.t .l{display:block;overflow:hidden;padding:0 20px .2em 0;margin-bottom:-.2em}
+.t .l>span{display:inline-block}
+#scene{position:absolute;inset:0;transform-origin:625px 1450px}
+.an{position:absolute;left:315px;width:620px;height:620px;transform-origin:50% 70%}
+.an img{position:absolute;inset:0;width:620px;height:620px}
+#mug{position:absolute;left:55px;top:712px;transform-origin:0 0;transform:scale(1.55);width:563px;height:481px}
+#mug img{position:absolute;transform-origin:50% 100%}
+#mug .encre{mix-blend-mode:multiply}
+#curs{position:absolute;width:5px;height:76px;background:var(--nuit);border-radius:2px}
+#ombre{position:absolute;left:150px;top:1412px;width:850px;height:76px;border-radius:50%;filter:blur(20px);background:#1B2A4A;opacity:.30}
+.pat{position:absolute;overflow:visible}
+.mention{left:70px;top:1470px;font-size:30px;font-weight:600;opacity:1}
+</style>
+<body><div id="tout">
+<div id="fonds"></div>
+<div id="titres"></div>
+<div id="scene">
+  <div id="ombre"></div>
+  <div id="ans"></div>
+  <div id="mug"><img src="v1-prenom/mug.png" style="left:0;top:0;width:563px;height:481px"></div>
+  <div id="pats"></div>
+</div>
+<div class="mention">Maquette · exemple illustré</div>
+</div>
+<script src="v1-prenom/donnees.js"></script>
+<script>
+const $=s=>document.querySelector(s), NUIT='#1B2A4A',ROSE='#E8A0B4',PALE='#FCEFF3',BL='#fff';
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), seg=(t,a,d)=>cl((t-a)/d);
+const out=x=>1-Math.pow(1-x,3), inn=x=>x*x*x, io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=(x,s=1.7)=>1+(s+1)*Math.pow(x-1,3)+s*Math.pow(x-1,2);
+const lerp=(a,b,k)=>a+(b-a)*k;
+window.DUREE=11;
+/* frappe : début, s par lettre ; fini = prénom complet ; eff = début de l'effacement ; q = genre du mug */
+const P=[
+ {q:'maman',a:.85,p:.14, eff:2.35,fond:ROSE,table:PALE,txt:NUIT,titre:['Classique.'],taille:172,pat:['#8F5E40','#6A4129']},
+ {q:'maman',a:2.75,p:.085,eff:4.15, fond:PALE,table:ROSE,txt:NUIT,titre:['Gourmand.'],taille:160,pat:['#E08A47','#B9612C']},
+ {q:'papa', a:4.55,p:.11, eff:6.0, fond:NUIT,table:ROSE,txt:BL,titre:['Il bugue.'],taille:196,pat:['#D3D7E0','#99A0B0']},
+ {q:'maman',a:6.4,p:.075, eff:8.35, fond:PALE,table:ROSE,txt:NUIT,titre:['On ne juge pas.'],taille:124,pat:['#2E3038','#5A5F70']}];
+P.forEach((p,i)=>{p.n=MUG.noms[i];p.nb=p.n.l.length;p.fini=p.a+p.p*(p.nb-1)+.06;p.de=.022*p.nb+.03});
+const FIN=8.62, REPRISE=10.56;
+
+/* fonds : chaque couleur s'ouvre en rond depuis le mug */
+const F=[{fond:ROSE,table:PALE,txt:NUIT,t:-1}];
+P.slice(1).forEach((p,i)=>F.push({...p,t:P[i].eff+.12})); F.push({fond:ROSE,table:PALE,txt:NUIT,t:P[3].eff+.12});
+F.forEach(f=>{const d=document.createElement('div');d.className='fond';d.style.background=f.fond;d.innerHTML=`<i style="background:${f.table}"></i>`;$('#fonds').append(d);f.el=d});
+
+/* titres */
+const T=[{l:['Maman de…','qui ?'],taille:150,y:250,a:-9,b:P[0].fini-.18,txt:NUIT}];
+P.forEach(p=>T.push({l:p.titre,taille:p.taille,y:p.taille<140?286:250,a:p.fini+.02,b:p.eff+.02,txt:p.txt}));
+T.push({l:['Et le tien,','il s’appelle','comment ?'],taille:148,y:226,a:FIN,b:REPRISE-.1,txt:NUIT,mot:1});
+T.forEach(o=>{const d=document.createElement('div');d.className='t';
+  d.innerHTML=`<h1 style="font-size:${o.taille}px;top:${o.y}px;color:${o.txt}">`+o.l.map(x=>`<span class="l"><span>${x}</span></span>`).join('')+'</h1>';
+  $('#titres').append(d);o.el=d;o.sp=[...d.querySelectorAll('.l>span')]});
+
+/* encre du mug */
+const img=(o,par,cls='encre')=>{const e=new Image();e.src='v1-prenom/'+o.f;e.className=cls;Object.assign(e.style,{left:o.x+'px',top:o.y+'px',width:o.w+'px',height:o.h+'px'});par.append(e);return e};
+const Q={maman:img(MUG.maman,$('#mug')),papa:img(MUG.papa,$('#mug'))}; img(MUG.pattes,$('#mug'));
+P.forEach(p=>p.el=p.n.l.map(o=>img(o,$('#mug'))));
+const cur=document.createElement('div');cur.id='curs';$('#mug').append(cur);
+
+/* animaux derrière le mug, pattes posées sur le bord */
+P.forEach((p,i)=>{const s=p.n.nom.toLowerCase();const d=document.createElement('div');d.className='an';
+  d.innerHTML=`<img src="v1-prenom/animal-${s}.png">`.repeat(i==2?4:1);$('#ans').append(d);p.an=d;p.im=[...d.children];
+  p.pa=[-1,1].map(c=>{const w=document.createElement('div');w.className='pat';
+   w.innerHTML=`<svg width="104" height="92" viewBox="0 0 104 92"><path d="M6 46C6 16 26 4 52 4s46 12 46 42-18 42-46 42S6 76 6 46Z" fill="${p.pat[0]}"/><path d="M37 58v26M67 58v26" stroke="${p.pat[1]}" stroke-width="6" stroke-linecap="round"/></svg>`;
+   w.style.left=(625+c*178-52)+'px';w.style.overflow='hidden';$('#pats').append(w);return w})});
+
+function sync(t){           /* position du curseur : milieu -> début -> suit les lettres -> début suivant */
+  const M=368; let x=M;
+  for(const p of P){
+    if(t<p.a-.25)break;
+    if(t<p.a){x=lerp(x,p.n.debut,io(seg(t,p.a-.25,.2)));break}
+    const n=Math.min(p.nb,Math.floor((t-p.a)/p.p)+1);
+    if(t<p.eff){x=p.n.l[n-1].fin;continue}
+    const r=p.nb-Math.floor((t-p.eff)/.022);x=r>0?p.n.l[r-1].fin:p.n.debut;
+    x=lerp(x,M,io(seg(t,p.eff+p.de,.2)));
+  }
+  return x}
+
+window.seek=t0=>{
+  const couv=t0<0, t=couv?8.2:t0;
+  /* fonds */
+  let courant=0;
+  F.forEach((f,i)=>{const k=i?io(seg(t,f.t,.5)):1;f.el.style.display=k>0?'block':'none';
+    f.el.style.clipPath=k<1?`circle(${k*1500}px at 625px 1090px)`:'none';if(k>.55)courant=i});
+  $('.mention').style.color=NUIT;
+  /* titres */
+  T.forEach((o,i)=>{
+    const boucle=i==0&&t>=REPRISE, a=boucle?REPRISE:o.a, vis=couv?0:(boucle||t>=a&&t<o.b+.2);o.el.style.display=vis?'block':'none';if(!vis)return;
+    const e=boucle?0:seg(t,o.b,.18);
+    o.sp.forEach((s,j)=>{const k=a<0?1:boucle?out(seg(t,a+j*.08,.34)):back(seg(t,a+j*(o.mot?.14:.09),.36),1.1);
+      s.style.transform=`translateY(${(1-k)*112-inn(e)*112}%)`});
+    if(i==0)o.el.style.transform='none'});
+  /* mug : il s'enfonce un peu à chaque touche */
+  let push=0,rot=0;
+  P.forEach(p=>{for(let k=0;k<p.nb;k++){const d=t-(p.a+k*p.p);if(d>=0&&d<.16)push=Math.max(push,Math.sin(Math.PI*d/.16)*.009)}
+    const d=t-p.fini;if(d>0&&d<.6)rot+=Math.sin(d*17)*Math.exp(-d*7)*1.1});
+  for(const a of [FIN,9.8]){const d=t-a;if(d>0&&d<.8)rot+=Math.sin(d*15)*Math.exp(-d*5)*1.3}
+  $('#scene').style.transform=`rotate(${rot}deg) scale(${1+push*.7},${1-push})`;
+  /* prénoms */
+  let papa=0;
+  P.forEach((p,i)=>{
+    p.el.forEach((e,k)=>{const a=p.a+k*p.p,vis=t>=a&&t<p.eff+(p.nb-k-1)*.022;
+      e.style.display=vis?'block':'none';if(!vis)return;
+      const s=back(seg(t,a,.16),2.2);e.style.transform=`scale(${lerp(.72,1,s)})`});
+    if(p.q=='papa')papa=cl(seg(t,P[i-1].eff+.1,.26)-seg(t,p.eff+.1,.26))});
+  const om=cl(1-papa*2),op=cl(papa*2-1);Q.maman.style.opacity=om;Q.papa.style.opacity=op;
+  Q.maman.style.transform=`translateY(${-papa*14}px)`;Q.papa.style.transform=`translateY(${(1-papa)*14}px)`;
+  /* curseur */
+  const x=sync(t), frappe=P.some(p=>t>p.a-.25&&t<p.fini+.1||t>p.eff-.05&&t<p.eff+p.de+.1);
+  cur.style.left=x+(Math.abs(x-368)>1?2.5:-2.5)+'px';cur.style.top=(219+13*Math.sqrt(Math.max(0,1-((x-368)/190)**2)))+'px';
+  /* clignotement calé pour que la fin rejoigne l'image 0 (période 0,55 s, 11 s = 20 périodes) */
+  /* prénom complet : le curseur s'efface, sinon il se lit comme une lettre de plus */
+  const lu=P.some(p=>t>p.fini+.02&&t<p.eff-.02);
+  cur.style.opacity=couv||lu?0:(frappe||(t%.55)<.33?1:0);
+  /* animaux : les oreilles montent pendant la frappe, la bouille sort sur la dernière lettre */
+  P.forEach((p,i)=>{
+    const guet=out(seg(t,p.a+p.p*.6,p.fini-p.a-.05)), sort=back(seg(t,p.fini,.42),1.5), part=inn(seg(t,p.eff,.24));
+    const vis=t>p.a&&t<p.eff+.25;p.an.style.display=vis?'block':'none';p.pa.forEach(w=>w.style.display=vis?'block':'none');if(!vis)return;
+    const chat=i%2, cache=chat?660:630, oreilles=chat?550:535, haut=chat?378:366;
+    let y=lerp(lerp(cache,oreilles,guet),haut,sort);
+    y+=Math.sin((t-p.fini)*3.1)*4*seg(t,p.fini+.4,.3); y=lerp(y,cache+60,part);
+    const pen=Math.sin(seg(t,p.fini+.45,.8)*Math.PI)*(chat?5:-6);
+    p.an.style.top=y+'px';p.an.style.transform=`rotate(${pen}deg)`;
+    const s=back(seg(t,p.fini+.04,.3),1.8)*(1-part);
+    p.pa.forEach((w,j)=>{w.style.top='700px';w.style.transformOrigin='50% 8%';w.style.transform=`scale(${lerp(.8,1,cl(s))},${Math.max(0,s)})`;w.style.opacity=s>.02?1:0});
+    /* Pixel bugue : l'image se décale par bandes, deux fois */
+    if(i==2){const g=t-p.fini-.3, on=(g>0&&g<.26)||(g>.72&&g<.92), f=Math.floor(g*15);
+      p.im.forEach((m,k)=>{const a=[0,34,45,57][k],b=[34,45,57,100][k];
+        m.style.clipPath=on?`inset(${a}% -30% ${100-b}% -30%)`:'none';m.style.display=on||k==0?'block':'none';
+        m.style.transform=on?`translateX(${[[-26,44,-58,18],[30,-52,36,-20],[-14,60,-34,26],[22,-38,48,-12]][((f%4)+4)%4][k]}px)`:'none'})}
+  });
+  $('#tout').style.transform='none';
+  let c=$('#couv');
+  if(couv){if(!c){c=document.createElement('div');c.id='couv';c.className='t';
+      c.innerHTML='<h1 style="font-size:150px;top:226px;color:#1B2A4A">Et le tien,<br>il s’appelle ?</h1>';$('#tout').append(c)}
+    c.style.display='block';$('#scene').style.transform='translateY(120px)';$('.mention').style.top='1604px';
+    document.querySelectorAll('.fond i').forEach(e=>e.style.top='1516px')}
+  else{if(c)c.style.display='none';$('.mention').style.top='1470px';document.querySelectorAll('.fond i').forEach(e=>e.style.top='1396px')}
+};
+seek(0);
+</script></body></html>

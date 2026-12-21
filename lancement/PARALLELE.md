@@ -50,3 +50,15 @@ Le fondateur a demandé une boutique prête et tout le nécessaire pour TikTok e
 **Pas possible depuis l'outil** : masquer les collections « Bien-être » et « Page d'accueil » (dépublication bloquée) ; supprimer le tarif « Standard » à 7,99 €. À faire à la main.
 
 **Documents** : e-mails, pubs, calendrier et procédures repassés aux nouveaux prix. Commande test : total attendu **58,32 €**.
+
+## 21/12/2026, 22 h 45 (heure de Paris) : kit TikTok et Instagram
+
+Rien n'est créé ni publié sur les réseaux : le fondateur crée les comptes.
+
+- **Tout est dans `reseaux/`.** Commencer par `reseaux/LISEZ-MOI.md` (quoi publier, jour par jour, avec les légendes) et `reseaux/textes/PROFILS.md` (pseudo, bios, création des comptes, réponses types).
+- Pseudo conseillé : `atelierpetitetruffe` (disponibilité à vérifier dans les applications). Nom affiché : « Petite Truffe · chien & chat ».
+- Contenu : 2 photos de profil, 5 couvertures « à la une », 8 vidéos muettes de 8 à 13 s, 3 carrousels, 6 posts, 12 stories. Tout est dessiné et marqué « maquette » ou « exemple illustré ».
+- Page privée pour téléphone : construite par `reseaux/page/construire.py` à partir de `modele.html` et `kit.json`.
+- **Tant que le mot de passe est actif** : bios « ouverture bientôt », pas de lien, pas de code, pas de carrousel 02, pas de stories 01 et 05.
+- **Ouverture aux ventes** : pas possible le 22/12. Il manque le paiement (donc en pratique le SIRET), le médiateur, les pages légales complétées, le tarif « Standard » à supprimer et la commande test. La page d'attente recueille déjà les e-mails.
+- Visuels à ne plus utiliser : `pubs/visuels-bienvenue10/02-housse-*` et `03-plaid-*` (produits en brouillon).

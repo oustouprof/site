@@ -1,0 +1,146 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>v6 · Son portrait en 4 gestes</title>
+<!-- node ../../outils/rendu.cjs video v6-etapes.html ../v6-etapes.mp4 ; seek(-1) = image de couverture -->
+<link rel="stylesheet" href="../../outils/base.css">
+<style>
+body{width:1080px;height:1920px;overflow:hidden;background:var(--pale)}
+body>*{position:absolute}
+.l{display:block;overflow:hidden;white-space:nowrap;padding:.02em 0 .2em;margin-bottom:-.2em}.l>span{display:block}
+#disque{left:540px;top:1040px;width:0;height:0}
+#disque i{position:absolute;border-radius:50%;background:var(--rose)}
+.titre{left:0;width:1080px;text-align:center;letter-spacing:-.02em;font-weight:700;line-height:1.04}
+#accroche{top:268px;font-size:132px}
+#fin{top:264px;font-size:95px}
+.geste{top:304px;left:296px;font-size:104px;letter-spacing:-.02em;font-weight:700;line-height:1.06}
+#num{left:92px;top:276px;width:180px;height:280px;overflow:hidden}
+#num b{position:absolute;left:0;width:180px;text-align:center;font:700 300px/280px Fraunces;letter-spacing:-.03em}
+#perso{left:0;top:0;width:1080px;height:1920px}
+#perso img{position:absolute;left:32px;top:590px;width:1024px}
+#perso i{position:absolute;left:0;top:1580px;width:1080px;height:360px;background:linear-gradient(#1a1a1b,#131314);clip-path:polygon(235px 0,840px 0,864px 100%,211px 100%)}
+.aff{left:0;top:0;width:616px;height:880px;transform-origin:50% 50%}
+.aff img{width:616px;height:880px;display:block;border-radius:3px}
+.aff,.ombre{box-shadow:0 30px 60px rgba(27,42,74,.28),0 4px 10px rgba(27,42,74,.18)}
+#nom{position:absolute;left:0;width:616px;top:0;text-align:center;font:700 81.97px/1 Fraunces;white-space:nowrap;letter-spacing:0}
+#nom span{display:inline-block;transform-origin:50% 80%}
+#caret{position:absolute;width:6px;height:84px;top:628px;background:var(--rose);border-radius:3px}
+.photo{left:0;top:0;background:#fff;overflow:hidden;box-shadow:0 26px 50px rgba(27,42,74,.32)}
+.photo img{position:absolute;object-fit:cover}
+#tel{left:250px;top:0;width:580px;height:1210px;border:16px solid var(--nuit);border-radius:84px;background:#fff;box-shadow:0 40px 80px rgba(27,42,74,.35)}
+#tel h2{position:absolute;left:0;right:0;top:44px;text-align:center;font-size:54px;font-weight:700;letter-spacing:-.01em}
+#tel p{position:absolute;left:0;right:0;top:108px;text-align:center;font-size:34px;color:var(--gris)}
+#bouton{position:absolute;left:52px;right:52px;top:826px;height:98px;border-radius:49px;font:600 40px/98px Inter;text-align:center;overflow:hidden}
+#bouton span{position:absolute;inset:0}
+#bouton svg{position:absolute;left:104px;top:27px;width:44px;height:44px}
+.doigt{left:0;top:0}
+.doigt i{position:absolute;left:0;top:0;width:92px;height:92px;border-radius:50%}
+.doigt i:first-child{background:rgba(27,42,74,.88);border:8px solid #fff;box-shadow:0 8px 20px rgba(27,42,74,.35)}
+.doigt i:last-child{border:7px solid #fff}
+.mention{font-size:28px;left:0;right:0;top:224px;text-align:center;opacity:1}
+</style>
+<body>
+<div id="disque"><i></i></div>
+<p class="mention">Maquette · exemple illustré</p>
+<div id="perso"><i></i><img src="../../pieces/affiche-medaillon.png"></div>
+<div id="tel"><h2>Ton aperçu</h2><p>reçu par e-mail</p>
+  <div id="bouton"><span class="b1">Je réponds « OK »</span><span class="b2">Validé</span><svg viewBox="0 0 44 44"><path d="M5 24 L17 36 L39 9" fill="none" stroke="#1B2A4A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+<div class="aff" id="a0"><img src="v5-v6-calques/vide-arche.png"></div>
+<div class="aff" id="a2"><img src="v5-v6-calques/vide-geometrique.png"></div>
+<div class="aff" id="a1"><img src="v5-v6-calques/vide-medaillon.png"><div id="nom"></div><i id="caret"></i></div>
+<div class="photo" id="chien"><img src="../../pieces/animal-chien.png"></div>
+<div class="photo" id="chat"><img src="../../pieces/animal-chat.png"></div>
+<div id="num"><b>1</b><b>2</b><b>3</b><b>4</b></div>
+<h1 class="geste"><span class="l"><span>Choisis</span></span><span class="l"><span>ton modèle.</span></span></h1>
+<h1 class="geste"><span class="l"><span>Écris</span></span><span class="l"><span>son prénom.</span></span></h1>
+<h1 class="geste"><span class="l"><span>Ajoute</span></span><span class="l"><span>sa photo.</span></span></h1>
+<h1 class="geste"><span class="l"><span>Valide</span></span><span class="l"><span>l’aperçu.</span></span></h1>
+<h1 class="titre" id="accroche"><span class="l"><span>Son portrait</span></span><span class="l"><span>en 4 gestes.</span></span></h1>
+<h1 class="titre" id="fin"><span class="l"><span>Imprimé</span></span><span class="l"><span>à la demande</span></span><span class="l"><span>en Europe.</span></span></h1>
+<div class="doigt"><i></i><i></i></div>
+<script src="v5-v6-commun.js"></script>
+<script>
+const U=616/2480, PX=540, PY=1040;                 // unité du fichier d'impression ; centre de l'affiche posée
+const NOM='Caramel';
+$('#nom').innerHTML=[...NOM].map(c=>`<span>${c}</span>`).join('');
+$('#nom').style.top=(2815*U-81.97*.80)+'px';
+const G=[1.5,3.65,5.75,8.05,10.3];                 // début de chaque geste, puis de la fin
+const TAP=[3.2,null,6.95,9.35], FRAPPE=4.15, PAS=.15, POSE=7.1, FIN=12.45;
+window.DUREE=13;
+let bornes;
+const nb=n=>n*1;
+function aff(el,x,y,s,r=0,o=1){el.style.transform=`translate(${x-308}px,${y-440}px) rotate(${r}deg) scale(${s})`;el.style.visibility=o?'visible':'hidden'}
+window.seek=t=>{
+  const couv=t<0; if(couv)t=0;
+  const E=$$('.geste'), A=[$('#a0'),$('#a1'),$('#a2')];
+  if(!bornes){bornes=$$('#nom span').map(s=>[s.offsetLeft,s.offsetLeft+s.offsetWidth]);}
+  // --- fond : le disque rose se resserre derrière l'affiche, puis envahit l'écran à la fin
+  const d1=inout(p(t,G[0]-.2,.7)), d2=inout(p(t,G[4]-.15,.75));
+  const pulse=TAP.reduce((s,h)=>h?s+Math.sin(Math.PI*p(t,h,.4))*18:s,0)+Math.sin(Math.PI*p(t,POSE+.58,.4))*26;
+  const R=mix(mix(1420,424,d1),1420,d2)+pulse; const di=$('#disque i');
+  di.style.cssText=`left:${-R}px;top:${-R}px;width:${2*R}px;height:${2*R}px`;
+  // --- titres
+  lignes($('#accroche'),t>6?t:t,t>6?FIN:-1,t>6?null:G[0]-.22);
+  lignes($('#fin'),t,G[4]+.2,FIN-.36);
+  E.forEach((e,i)=>lignes(e,t,G[i]+(i?.12:.16),G[i+1]-(i==3?.45:.2)));
+  $$('#num b').forEach((b,i)=>{
+    const e=ressort(p(t,G[i]+(i?0:.12),.5),1.1), s=inout(p(t,G[i+1]-(i==3?.45:0),.4));
+    b.style.top=((1-(i?inout(p(t,G[i],.4)):e))*300-s*300)+'px'; b.style.visibility=s<1&&(i?t>G[i]:e>0)?'visible':'hidden'});
+  // --- affiche tenue : début et fin
+  const q1=entre(p(t,G[0]-.25,.5)), q2=sort(p(t,G[4]+.02,.8));
+  const yP=t<6?q1*1500:(1-q2)*1450, vie=t<6?t:t-DUREE;
+  $('#perso').style.visibility=(t<6?q1<1:q2>0)?'visible':'hidden';
+  $('#perso').style.transform=`translateY(${yP+Math.sin(vie*2.2)*5}px) rotate(${Math.sin(vie*1.6)*.7}deg)`;
+  $('#perso').style.transformOrigin='540px 1500px';
+  // --- geste 1 : le carrousel des trois modèles
+  let c=mix(-1.9,0,sort(p(t,G[0]-.02,.6))); c=mix(c,1,inout(p(t,2.35,.5)));
+  const ch=inout(p(t,TAP[0]+.12,.45));             // les deux autres s'écartent
+  // --- geste 2 : on s'approche du bandeau (le haut de l'affiche ne bouge pas)
+  const z=inout(p(t,G[1]-.05,.55))*(1-inout(p(t,G[2]-.05,.5)));
+  // --- geste 4 : l'affiche entre dans le téléphone
+  const m=inout(p(t,G[3]-.05,.6)), mo=inout(p(t,G[4]-.25,.6));
+  const vu1=t>G[0]-.02&&t<G[4]+.5;
+  A.forEach((a,i)=>{
+    const u=i-c, au=Math.min(1,Math.abs(u));
+    let x=PX+u*600+(i-1)*ch*620, y=PY, s=mix(1,.8,au), r=u*2;
+    if(i==1){
+      const ap=doux(p(t,TAP[0]-.05,.08))*(1-ressort(p(t,TAP[0]+.05,.35)));
+      s*=1-.05*ap+.0; s*=mix(1,1.13,z); y+=(s-1)*440*(z>0?1:0);
+      s=mix(s,.70,m); y=mix(y,1051,m)-mo*1650; r+=Math.sin(Math.PI*p(t,POSE+.55,.5))*-1.6;
+    }
+    aff(a,x,y,s,r,vu1&&(i==1||(t<TAP[0]+.65&&Math.abs(u)<2.2)));
+  });
+  A[1].style.boxShadow=m>.5?'0 10px 24px rgba(27,42,74,.22)':'';
+  // --- frappe du prénom
+  const n=t<FRAPPE?0:Math.min(NOM.length,Math.floor((t-FRAPPE)/PAS)+1);
+  $$('#nom span').forEach((s,i)=>{const k=ressort(p(t,FRAPPE+i*PAS,.2),2);s.style.opacity=i<n?1:0;s.style.transform=`translateY(${(1-k)*26}px) scale(${.7+.3*k})`});
+  const kx=n?bornes[n-1][1]+5:bornes[0][0]-2, ca=$('#caret');
+  ca.style.left=kx+'px'; ca.style.opacity=t>G[1]+.15&&t<G[2]-.05&&(t>FRAPPE-.1&&t<FRAPPE+NOM.length*PAS+.1||Math.floor((t-FRAPPE)*2.6+50)%2==0)?1:0;
+  // --- geste 3 : deux photos, on touche celle du chat, elle vole dans le médaillon
+  const cote=430, by=1262;
+  const f1=ressort(p(t,G[2]+.22,.55),1.1), f2=ressort(p(t,G[2]+.36,.55),1.1);
+  const part=entre(p(t,TAP[2]+.12,.4));
+  const pose=(el,x,y,w,b,rad,r,o)=>{el.style.cssText+=`;transform:translate(${x-w/2}px,${y-w/2}px) rotate(${r}deg);width:${w}px;height:${w}px;border-radius:${rad}px;visibility:${o?'visible':'hidden'}`;
+    const im=$('img',el);im.style.cssText=`left:${b}px;top:${b}px;width:${w-2*b}px;height:${w-2*b}px;border-radius:${Math.max(0,rad-b)}px`};
+  pose($('#chien'),305,by+(1-f1)*900+part*1000,cote,16,44,-5+part*-14,f1>0&&part<1);
+  {
+    const ap=doux(p(t,TAP[2]-.05,.08))*(1-doux(p(t,TAP[2]+.05,.12))), v=inout(p(t,POSE+.05,.62)), saut=Math.sin(Math.PI*v)*.0;
+    const W=1680*U, B=40*U;
+    // position du médaillon dans l'affiche (suit l'affiche quand elle rejoint le téléphone)
+    const sA=mix(1,.70,m), yA=mix(PY,1051,m)-mo*1650, cx=PX, cy=yA+(1330*U-440)*sA;
+    let w=mix(cote*(1-.06*ap+.05*doux(p(t,TAP[2]+.05,.12))),W,v), x=mix(775,cx,v), y=mix(by+(1-f2)*900,cy,v), b=mix(16,B,v), rad=mix(44,W/2,v), r=mix(4,0,v);
+    if(v>=1){w=W*sA;b=B*sA;rad=w/2;x=cx;y=cy}
+    pose($('#chat'),x,y,w,b,rad,r+(v>=1?Math.sin(Math.PI*p(t,POSE+.55,.5))*-1.6:0),f2>0&&vu1);
+    $('#chat').style.boxShadow=v>=1?'none':`0 26px 50px rgba(27,42,74,${.32*(1-v)})`;
+  }
+  // --- geste 4 : téléphone
+  const te=ressort(p(t,G[3]-.05,.65),.7), tel=$('#tel');
+  tel.style.visibility=t>G[3]-.05&&t<G[4]+.5?'visible':'hidden';
+  tel.style.transform=`translateY(${572+(1-te)*1400-mo*1650}px)`;
+  const ap=doux(p(t,TAP[3]-.05,.08))*(1-ressort(p(t,TAP[3]+.05,.35))), ok=t>=TAP[3]+.04, bt=$('#bouton');
+  bt.style.transform=`scale(${1-.08*ap})`; bt.style.background=ok?'#E8A0B4':'#1B2A4A'; bt.style.color=ok?'#1B2A4A':'#fff';
+  $('.b1').style.visibility=ok?'hidden':'inherit';$('.b2').style.visibility=ok?'inherit':'hidden';$('.b2').style.left='58px';
+  const co=$('#bouton path'),Lc=co.getTotalLength();co.style.strokeDasharray=Lc+' '+Lc;co.style.strokeDashoffset=Lc*(1-sort(p(t,TAP[3]+.08,.3)));$('#bouton svg').style.visibility=ok?'inherit':'hidden';
+  // --- doigt
+  const dg=$('.doigt');
+  if(t<4)appui(dg,t,TAP[0],560,1180); else if(t<8)appui(dg,t,TAP[2],790,by+70); else appui(dg,t,TAP[3],640,1534);
+};
+window.seek(0);
+</script></body></html>

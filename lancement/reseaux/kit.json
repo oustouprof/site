@@ -1,0 +1,360 @@
+{
+  "pseudo": "atelierpetitetruffe",
+  "nom": "Petite Truffe · chien & chat",
+  "replis": [
+    "atelierpetitetruffe.fr",
+    "atelier.petitetruffe",
+    "atelier_petitetruffe",
+    "petitetruffe.atelier"
+  ],
+  "bios": {
+    "tiktok_avant": "Ton chien ou ton chat sur un mug, une affiche, une toile. Ouverture bientôt.",
+    "tiktok_ouverte": "Ton chien ou ton chat sur mug, affiche, toile, tote. atelierpetitetruffe.fr",
+    "instagram_avant": "Ton chien ou ton chat, sa photo, son prénom\nMug · affiche · toile · tote\nImprimé à la demande en Europe\nLa boutique ouvre bientôt",
+    "instagram_ouverte": "Ton chien ou ton chat, sa photo, son prénom\nMug · affiche · toile · tote\nCommandes de fin d’année livrées en janvier\nCrée le sien ↓"
+  },
+  "publications": [
+    {
+      "jour": 1,
+      "reseau": "TikTok",
+      "titre": "Vidéo : le prénom sur le mug",
+      "fichiers": [
+        "videos/v1-prenom.mp4"
+      ],
+      "couverture": "videos/v1-prenom-couverture.jpg",
+      "legende": "Maman de… qui ? Moka, Caramel, Pixel, Gribouille : chien ou chat, son prénom a sa place sur un mug. Même celui trouvé à 2 h du matin. (Maquettes, exemples illustrés.) Et le tien, il s’appelle comment ?\n\n#mugpersonnalisé #prénomchien #prénomchat #chienetchat",
+      "condition": "toujours"
+    },
+    {
+      "jour": 1,
+      "reseau": "Instagram",
+      "titre": "Carrousel : « Mille photos. Zéro au mur. »",
+      "fichiers": [
+        "posts/01-a-bienvenue.jpg",
+        "posts/01-b-bienvenue.jpg",
+        "posts/01-c-bienvenue.jpg",
+        "posts/01-d-bienvenue.jpg",
+        "posts/01-e-bienvenue.jpg",
+        "posts/01-f-bienvenue.jpg"
+      ],
+      "couverture": "posts/01-a-bienvenue.jpg",
+      "legende": "Ta pellicule : 1 000 photos de lui. Ton mur : zéro.\n\nIci, on met la photo et le prénom de ton chien ou de ton chat sur une affiche, une toile ou un mug. Le mug « Maman de » et le tote se contentent de son prénom. Chaque objet est imprimé ou brodé à la demande en Europe, par notre partenaire. Pour les objets avec photo, tu reçois un aperçu avant qu’on imprime.\n\nLes images sont des maquettes, avec Biscuit et Caramel dessinés en exemple.\n\nEt chez toi, il ou elle s’appelle comment ? 🐾\n\nCommandes de fin d’année livrées en janvier.\n\n#affichepersonnalisée #cadeaupersonnalisé #portraitchien #portraitchat",
+      "condition": "toujours"
+    },
+    {
+      "jour": 2,
+      "reseau": "TikTok",
+      "titre": "Vidéo : POV, une photo nette",
+      "fichiers": [
+        "videos/v4-pov.mp4"
+      ],
+      "couverture": "videos/v4-pov-couverture.jpg",
+      "legende": "Des milliers de photos de lui, zéro nette. Flou, parti, vexé… Garde la moins ratée : on la vérifie avant d’imprimer. Maquettes, exemples illustrés. Commandes de fin d’année livrées en janvier. Et le tien, il fait quoi dès que tu sors le téléphone ?\n\n#chien #chat #photodechien #photodechat",
+      "condition": "toujours"
+    },
+    {
+      "jour": 2,
+      "reseau": "Instagram",
+      "titre": "Reel : le prénom sur le mug",
+      "fichiers": [
+        "videos/v1-prenom.mp4"
+      ],
+      "couverture": "videos/v1-prenom-couverture.jpg",
+      "legende": "Maman de… qui ? Moka, Caramel, Pixel, Gribouille : chien ou chat, son prénom a sa place sur un mug. Même celui trouvé à 2 h du matin. (Maquettes, exemples illustrés.) Et le tien, il s’appelle comment ?\n\n#mugpersonnalisé #prénomchien #prénomchat #chienetchat",
+      "condition": "toujours"
+    },
+    {
+      "jour": 3,
+      "reseau": "TikTok",
+      "titre": "Vidéo : l’affiche de Caramel (chat)",
+      "fichiers": [
+        "videos/v2-photo-affiche-chat.mp4"
+      ],
+      "couverture": "videos/v2-photo-affiche-chat-couverture.jpg",
+      "legende": "Ton chat dort partout, même dans ton téléphone. Sa photo est là, entre une sieste et un flou artistique. On l’a sortie, on a écrit son prénom : voilà l’affiche de Caramel (maquette, exemple illustré). Et ton chat, il s’appelle comment ?\n\n#chat #photodechat #affichepersonnalisée #petitetruffe",
+      "condition": "toujours"
+    },
+    {
+      "jour": 3,
+      "reseau": "Instagram",
+      "titre": "Post : la gamelle (chat)",
+      "fichiers": [
+        "posts-simples/1-phrase-chat.jpg"
+      ],
+      "couverture": "posts-simples/1-phrase-chat.jpg",
+      "legende": "Trois croquettes déplacées avec le doigt, et la gamelle est de nouveau pleine.\n\nIdentifie quelqu’un qui secoue la gamelle au lieu de la remplir.\n\n#viedechat #humourchat #chatdelamaison #propriétairedechat",
+      "condition": "toujours"
+    },
+    {
+      "jour": 4,
+      "reseau": "TikTok et Instagram",
+      "titre": "Vidéo et reel : 1, 2 ou 3 ?",
+      "fichiers": [
+        "videos/v3-vote.mp4"
+      ],
+      "couverture": "videos/v3-vote-couverture.jpg",
+      "legende": "1, 2 ou 3 ? L’arche de Biscuit, le médaillon étoilé de Caramel ou les formes géométriques. Une seule place au-dessus du canapé (le canapé, lui, est déjà pris). Maquettes, exemples illustrés. Tu mets laquelle pour ton chien ou ton chat ?\n\n#chien #chat #affichepersonnalisée #décomurale",
+      "condition": "toujours"
+    },
+    {
+      "jour": 5,
+      "reseau": "TikTok",
+      "titre": "Vidéo : son portrait en 4 gestes",
+      "fichiers": [
+        "videos/v6-etapes.mp4"
+      ],
+      "couverture": "videos/v6-etapes-couverture.jpg",
+      "legende": "Son portrait en 4 gestes : un modèle, un prénom, une photo, un aperçu à valider. On n’imprime qu’après ton accord. Maquette, exemple illustré. Commandes de fin d’année livrées en janvier. Tu choisirais quelle photo : la plus belle ou la plus ratée ?\n\n#petitetruffe #affichepersonnalisée #chien #chat",
+      "condition": "toujours"
+    },
+    {
+      "jour": 5,
+      "reseau": "Instagram",
+      "titre": "Carrousel : 6 réflexes photo",
+      "fichiers": [
+        "posts/03-a-photo.jpg",
+        "posts/03-b-photo.jpg",
+        "posts/03-c-photo.jpg",
+        "posts/03-d-photo.jpg",
+        "posts/03-e-photo.jpg",
+        "posts/03-f-photo.jpg",
+        "posts/03-g-photo.jpg"
+      ],
+      "couverture": "posts/03-a-photo.jpg",
+      "legende": "Il était parfait. Puis tu as sorti le téléphone.\n\n6 réflexes pour la photo de son portrait :\n1. La lumière du jour, sans flash.\n2. Le point sur ses yeux.\n3. Le téléphone à sa hauteur.\n4. Toute la tête, oreilles comprises.\n5. Le fichier original, pas une capture d’écran.\n6. Un fond tout simple.\n\nÇa marche pour les chiens comme pour les chats. Enfin, quand ils veulent bien.\n\nGarde ce post pour sa prochaine séance. Le tien, il pose ou il s’enfuit ?\n\nImages : exemples illustrés.\n\n#photodechien #photodechat #portraitanimalier #astucephoto",
+      "condition": "toujours"
+    },
+    {
+      "jour": 6,
+      "reseau": "TikTok",
+      "titre": "Vidéo : l’affiche de Biscuit (chien)",
+      "fichiers": [
+        "videos/v2-photo-affiche-chien.mp4"
+      ],
+      "couverture": "videos/v2-photo-affiche-chien-couverture.jpg",
+      "legende": "La photo qui dort dans ton téléphone mérite mieux qu’une place entre deux captures d’écran. Ici, celle de Biscuit devient une affiche, avec son prénom juste en dessous (maquette, exemple illustré). Et toi, c’est quelle photo de ton chien que tu montres à tout le monde ?\n\n#chien #photodechien #affichepersonnalisée #petitetruffe",
+      "condition": "toujours"
+    },
+    {
+      "jour": 6,
+      "reseau": "Instagram",
+      "titre": "Post : la promenade (chien)",
+      "fichiers": [
+        "posts-simples/6-phrase-chien.jpg"
+      ],
+      "couverture": "posts-simples/6-phrase-chien.jpg",
+      "legende": "On a essayé « la chose », « le tour » et « tu sais quoi ». Il sait quoi.\n\nEt chez toi, c’est quoi le mot de code ?\n\n#viedechien #humourchien #promenadeduchien #propriétairedechien",
+      "condition": "toujours"
+    },
+    {
+      "jour": 7,
+      "reseau": "TikTok et Instagram",
+      "titre": "Vidéo et reel : la boutique ouvre bientôt",
+      "fichiers": [
+        "videos/v5-bientot.mp4"
+      ],
+      "couverture": "videos/v5-bientot-couverture.jpg",
+      "legende": "La boutique ouvre bientôt. Derrière, une seule personne : moi. Ton chien ou ton chat, sa photo, son prénom, imprimés à la demande en Europe. Je raconte l’ouverture ici, sans filtre. (Maquettes, exemples illustrés.) Chez toi, c’est plutôt chien ou chat ?\n\n#petitetruffe #portraitanimal #chien #chat",
+      "condition": "boutique pas encore ouverte"
+    },
+    {
+      "jour": 7,
+      "reseau": "TikTok et Instagram",
+      "titre": "Vidéo et reel : aujourd’hui, j’ouvre ma boutique",
+      "fichiers": [
+        "videos/v5-ouverture.mp4"
+      ],
+      "couverture": "videos/v5-ouverture-couverture.jpg",
+      "legende": "0 commande, 1 personne (moi) et 2 portraits d’exemple : Biscuit le chien, Caramel le chat. C’est tout, et c’est ouvert. Maquettes, exemples illustrés. Commandes de fin d’année livrées en janvier. Il manque le tien : il s’appelle comment ?\n\n#petitetruffe #portraitanimal #chien #chat",
+      "condition": "boutique ouverte"
+    },
+    {
+      "jour": 8,
+      "reseau": "TikTok",
+      "titre": "Mode photo : 6 réflexes photo",
+      "fichiers": [
+        "posts/03-a-photo.jpg",
+        "posts/03-b-photo.jpg",
+        "posts/03-c-photo.jpg",
+        "posts/03-d-photo.jpg",
+        "posts/03-e-photo.jpg",
+        "posts/03-f-photo.jpg",
+        "posts/03-g-photo.jpg"
+      ],
+      "couverture": "posts/03-a-photo.jpg",
+      "legende": "Il était parfait. Puis tu as sorti le téléphone.\n\n6 réflexes pour la photo de son portrait :\n1. La lumière du jour, sans flash.\n2. Le point sur ses yeux.\n3. Le téléphone à sa hauteur.\n4. Toute la tête, oreilles comprises.\n5. Le fichier original, pas une capture d’écran.\n6. Un fond tout simple.\n\nÇa marche pour les chiens comme pour les chats. Enfin, quand ils veulent bien.\n\nGarde ce post pour sa prochaine séance. Le tien, il pose ou il s’enfuit ?\n\nImages : exemples illustrés.\n\n#photodechien #photodechat #portraitanimalier #astucephoto",
+      "condition": "toujours"
+    },
+    {
+      "jour": 8,
+      "reseau": "Instagram",
+      "titre": "Reel : l’affiche de Biscuit (chien)",
+      "fichiers": [
+        "videos/v2-photo-affiche-chien.mp4"
+      ],
+      "couverture": "videos/v2-photo-affiche-chien-couverture.jpg",
+      "legende": "La photo qui dort dans ton téléphone mérite mieux qu’une place entre deux captures d’écran. Ici, celle de Biscuit devient une affiche, avec son prénom juste en dessous (maquette, exemple illustré). Et toi, c’est quelle photo de ton chien que tu montres à tout le monde ?\n\n#chien #photodechien #affichepersonnalisée #petitetruffe",
+      "condition": "toujours"
+    },
+    {
+      "jour": 9,
+      "reseau": "Instagram",
+      "titre": "Reel : POV, une photo nette",
+      "fichiers": [
+        "videos/v4-pov.mp4"
+      ],
+      "couverture": "videos/v4-pov-couverture.jpg",
+      "legende": "Des milliers de photos de lui, zéro nette. Flou, parti, vexé… Garde la moins ratée : on la vérifie avant d’imprimer. Maquettes, exemples illustrés. Commandes de fin d’année livrées en janvier. Et le tien, il fait quoi dès que tu sors le téléphone ?\n\n#chien #chat #photodechien #photodechat",
+      "condition": "toujours"
+    },
+    {
+      "jour": 10,
+      "reseau": "TikTok",
+      "titre": "Mode photo : « Mille photos. Zéro au mur. »",
+      "fichiers": [
+        "posts/01-a-bienvenue.jpg",
+        "posts/01-b-bienvenue.jpg",
+        "posts/01-c-bienvenue.jpg",
+        "posts/01-d-bienvenue.jpg",
+        "posts/01-e-bienvenue.jpg",
+        "posts/01-f-bienvenue.jpg"
+      ],
+      "couverture": "posts/01-a-bienvenue.jpg",
+      "legende": "Ta pellicule : 1 000 photos de lui. Ton mur : zéro.\n\nIci, on met la photo et le prénom de ton chien ou de ton chat sur une affiche, une toile ou un mug. Le mug « Maman de » et le tote se contentent de son prénom. Chaque objet est imprimé ou brodé à la demande en Europe, par notre partenaire. Pour les objets avec photo, tu reçois un aperçu avant qu’on imprime.\n\nLes images sont des maquettes, avec Biscuit et Caramel dessinés en exemple.\n\nEt chez toi, il ou elle s’appelle comment ? 🐾\n\nCommandes de fin d’année livrées en janvier.\n\n#affichepersonnalisée #cadeaupersonnalisé #portraitchien #portraitchat",
+      "condition": "toujours"
+    },
+    {
+      "jour": 10,
+      "reseau": "Instagram",
+      "titre": "Reel : son portrait en 4 gestes",
+      "fichiers": [
+        "videos/v6-etapes.mp4"
+      ],
+      "couverture": "videos/v6-etapes-couverture.jpg",
+      "legende": "Son portrait en 4 gestes : un modèle, un prénom, une photo, un aperçu à valider. On n’imprime qu’après ton accord. Maquette, exemple illustré. Commandes de fin d’année livrées en janvier. Tu choisirais quelle photo : la plus belle ou la plus ratée ?\n\n#petitetruffe #affichepersonnalisée #chien #chat",
+      "condition": "toujours"
+    },
+    {
+      "jour": 11,
+      "reseau": "Instagram",
+      "titre": "Reel : l’affiche de Caramel (chat)",
+      "fichiers": [
+        "videos/v2-photo-affiche-chat.mp4"
+      ],
+      "couverture": "videos/v2-photo-affiche-chat-couverture.jpg",
+      "legende": "Ton chat dort partout, même dans ton téléphone. Sa photo est là, entre une sieste et un flou artistique. On l’a sortie, on a écrit son prénom : voilà l’affiche de Caramel (maquette, exemple illustré). Et ton chat, il s’appelle comment ?\n\n#chat #photodechat #affichepersonnalisée #petitetruffe",
+      "condition": "toujours"
+    },
+    {
+      "jour": 12,
+      "reseau": "Instagram",
+      "titre": "Carrousel : commander en 4 étapes",
+      "fichiers": [
+        "posts/02-a-commander.jpg",
+        "posts/02-b-commander.jpg",
+        "posts/02-c-commander.jpg",
+        "posts/02-d-commander.jpg",
+        "posts/02-e-commander.jpg",
+        "posts/02-f-commander.jpg",
+        "posts/02-g-commander.jpg"
+      ],
+      "couverture": "posts/02-a-commander.jpg",
+      "legende": "Tu sais taper son prénom ? Le plus dur est fait.\n\n1. Choisis son modèle : Arche, Médaillon ou Géométrique pour l’affiche.\n2. Tape son prénom, 14 caractères maximum, espaces compris.\n3. Ajoute sa photo sur la fiche, ou envoie-la après par e-mail.\n4. Valide l’aperçu. Ensuite seulement, on imprime, à la demande en Europe.\n\nLe mug « Maman de » et le tote n’ont pas besoin de photo : son prénom suffit.\n\n−10 % sur ta 1re commande avec BIENVENUE10. Commandes de fin d’année livrées en janvier.\n\nImages : maquettes, exemples illustrés.\n\n#affichepersonnalisée #mugpersonnalisé #cadeaupersonnalisé #portraitchat #portraitchien",
+      "condition": "boutique ouverte"
+    },
+    {
+      "jour": 14,
+      "reseau": "Instagram",
+      "titre": "Post : la toile de Caramel",
+      "fichiers": [
+        "posts-simples/5-toile-caramel.jpg"
+      ],
+      "couverture": "posts-simples/5-toile-caramel.jpg",
+      "legende": "Toi, tu as gardé l’accoudoir. C’est déjà bien.\n\nLa toile avec la photo et le prénom de ton chat ou de ton chien, imprimée à la demande en Europe. Ici, une maquette avec Caramel, notre exemple illustré.\n\nCommandes de fin d’année livrées en janvier. Lien dans la bio.\n\n#toilepersonnalisée #décochat #chatdelamaison #cadeaupersonnalisé",
+      "condition": "boutique ouverte"
+    },
+    {
+      "jour": 16,
+      "reseau": "Instagram",
+      "titre": "Post : le mug « Maman de Biscuit »",
+      "fichiers": [
+        "posts-simples/2-mug-maman-de-biscuit.jpg"
+      ],
+      "couverture": "posts-simples/2-mug-maman-de-biscuit.jpg",
+      "legende": "Tu le dis déjà au voisin, au facteur et à la boulangère. Maintenant, c’est écrit.\n\nLe mug « Maman de », avec le prénom de ton chien ou de ton chat, imprimé à la demande en Europe. L’image est une maquette.\n\nCommandes de fin d’année livrées en janvier. Lien dans la bio.\n\nEt toi, tu es la maman de qui ?\n\n#mugpersonnalisé #mamandechien #mamandechat #cadeaupersonnalisé",
+      "condition": "boutique ouverte"
+    },
+    {
+      "jour": 18,
+      "reseau": "Instagram",
+      "titre": "Post : le duo Maman et Papa",
+      "fichiers": [
+        "posts-simples/4-duo-maman-papa.jpg"
+      ],
+      "couverture": "posts-simples/4-duo-maman-papa.jpg",
+      "legende": "Horaires : quand il miaule. Salaire : un ronron, parfois.\n\nLe duo « Maman de » et « Papa de », avec le prénom de ton chat ou de ton chien, imprimé à la demande en Europe. L’image est une maquette.\n\nCommandes de fin d’année livrées en janvier. Lien dans la bio.\n\nChez toi, qui est de service à 5 h du matin ?\n\n#mugpersonnalisé #papadechat #mamandechat #cadeaucouple",
+      "condition": "boutique ouverte"
+    },
+    {
+      "jour": 20,
+      "reseau": "Instagram",
+      "titre": "Post : l’affiche de Biscuit",
+      "fichiers": [
+        "posts-simples/3-affiche-biscuit.jpg"
+      ],
+      "couverture": "posts-simples/3-affiche-biscuit.jpg",
+      "legende": "Ton fond d’écran, c’est lui. Ta photo de profil, c’est lui. Il restait le mur.\n\nL’affiche avec la photo et le prénom de ton chien ou de ton chat, imprimée à la demande en Europe. Ici, une maquette avec Biscuit, notre exemple illustré.\n\nCommandes de fin d’année livrées en janvier. Lien dans la bio.\n\n#affichepersonnalisée #portraitanimalier #décomurale #chienetchat",
+      "condition": "boutique ouverte"
+    }
+  ],
+  "stories": [
+    {
+      "fichier": "stories/09-comment-ca-marche.jpg",
+      "quoi_faire": "Jour 1, en premier. Aucun autocollant. À la une « Mode d’emploi »."
+    },
+    {
+      "fichier": "stories/04-un-deux-ou-trois.jpg",
+      "quoi_faire": "Jour 1. Autocollant Sondage à 3 réponses dans la case blanche : « Ton préféré ? », 1 / 2 / 3. À la une « Modèles »."
+    },
+    {
+      "fichier": "stories/10-quelle-affiche.jpg",
+      "quoi_faire": "Jour 1, juste après. Autocollant Sondage à 3 réponses dans la case blanche : « Ta préférée ? », 1 / 2 / 3. À la une « Modèles »."
+    },
+    {
+      "fichier": "stories/06-delais.jpg",
+      "quoi_faire": "Jour 1. À la une « Délais ». Boutique fermée : sans lien. Boutique ouverte : autocollant Lien « Lire la FAQ » sous le dernier texte, vers https://atelierpetitetruffe.fr/pages/faq?utm_source=instagram&utm_medium=story&utm_campaign=delais"
+    },
+    {
+      "fichier": "stories/07-guide-photo.jpg",
+      "quoi_faire": "Jour 1. À la une « Guide photo ». Boutique fermée : sans lien. Boutique ouverte : autocollant Lien « Voir le guide photo » sous la liste, vers https://atelierpetitetruffe.fr/pages/guide-photo?utm_source=instagram&utm_medium=story&utm_campaign=guide-photo"
+    },
+    {
+      "fichier": "stories/08-pose-ta-question.jpg",
+      "quoi_faire": "Jour 1. Autocollant Question sous le titre : « Je réponds à tout ». À la une « Questions »."
+    },
+    {
+      "fichier": "stories/02-son-prenom.jpg",
+      "quoi_faire": "Jour 1 au soir, puis une fois par semaine. Autocollant Question dans la médaille : « Écris son prénom ici »."
+    },
+    {
+      "fichier": "stories/03-chien-ou-chat.jpg",
+      "quoi_faire": "Jour 2, puis une ou deux fois par mois. Autocollant Sondage sous le rond « ou » : « Tu es plutôt ? », Chien / Chat. Laisse voir « Exemples illustrés »."
+    },
+    {
+      "fichier": "stories/01-ouverture.jpg",
+      "quoi_faire": "Boutique ouverte seulement : le jour où tu retires le mot de passe, une seule fois. Autocollant Lien « Voir la boutique » entre le texte et le museau, vers https://atelierpetitetruffe.fr/?utm_source=instagram&utm_medium=story&utm_campaign=ouverture"
+    },
+    {
+      "fichier": "stories/05-bienvenue10.jpg",
+      "quoi_faire": "Boutique ouverte seulement, une fois par semaine au plus. Autocollant Lien « Utiliser mon code » entre le ruban et la phrase du bas, vers https://atelierpetitetruffe.fr/?utm_source=instagram&utm_medium=story&utm_campaign=bienvenue10"
+    },
+    {
+      "fichier": "stories/05-bis-bienvenue10-apres-le-15-janvier.jpg",
+      "quoi_faire": "Remplace la story 05 après le 15 janvier 2027. Même autocollant, même lien."
+    },
+    {
+      "fichier": "stories/06-bis-delais-apres-le-15-janvier.jpg",
+      "quoi_faire": "Remplace la story 06 après le 15 janvier 2027, y compris dans l’à la une « Délais ». Même autocollant, même lien."
+    }
+  ]
+}

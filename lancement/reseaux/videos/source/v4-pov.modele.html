@@ -1,0 +1,109 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>v4 · POV : une photo nette</title>
+<!-- Modèle : modifier ce fichier puis lancer v4-pov.py, qui écrit v4-pov.html. seek(-1) = image de couverture -->
+<link rel="stylesheet" href="../../outils/base.css">
+<style>
+body{width:1080px;height:1920px;overflow:hidden;background:var(--nuit)}
+.scene{position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden}
+#A{background:var(--nuit);color:#fff}
+#B{background:var(--rose);color:var(--nuit)}
+.accroche,.promesse,.enfin{position:absolute;left:0;right:0;text-align:center;letter-spacing:-.018em;white-space:nowrap}
+.accroche{top:236px;font-size:98px;line-height:110px}
+.accroche b{color:var(--rose);font-weight:600}
+.photo{position:absolute;left:160px;top:610px;width:760px;height:700px;border-radius:30px;overflow:hidden}
+.photo svg{display:block;width:100%;height:100%}
+.leg{position:absolute;left:0;right:0;top:1334px;text-align:center;font-size:92px;line-height:1;font-family:Fraunces;font-weight:600;letter-spacing:-.01em}
+.enfin{top:300px;font-size:240px;line-height:1}
+.promesse{top:240px;font-size:112px;line-height:116px}
+.promesse span{display:block}
+.poster{position:absolute;left:0;top:0;width:910px;height:1300px;transform-origin:0 0}
+.poster img{width:100%;height:100%;display:block;border-radius:5px;box-shadow:0 50px 90px rgba(27,42,74,.30),0 6px 14px rgba(27,42,74,.2)}
+#bonne{position:absolute;overflow:hidden}
+#bonne svg{display:block;width:100%;height:100%}
+#trait{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
+.mention{left:0;right:0;text-align:center;top:1446px;font-size:28px;opacity:1}
+</style><body>
+<div class="scene" id="B">
+  <h1 class="enfin">Enfin.</h1>
+  <h1 class="promesse"><span>On vérifie</span><span>ta photo avant</span><span>d’imprimer.</span></h1>
+  <svg id="trait"><g fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(30 0)" d="M262 1366 C274 1378 283 1390 291 1404 C303 1376 322 1350 346 1330"/><path transform="translate(6 0)" d="M698 1366 C710 1378 719 1390 727 1404 C739 1376 758 1350 782 1330"/></g></svg>
+  <div class="poster" id="chat"><img src="../../pieces/design-affiche-medaillon.png"></div>
+  <div class="poster" id="chien"><img src="../../pieces/design-affiche-arche.png"></div>
+</div>
+<div class="scene" id="A">
+  <h1 class="accroche">POV&nbsp;: tu cherches<br><b>UNE</b> photo nette<br>de lui</h1>
+@@PHOTOS@@
+  <p class="leg">Flou.</p><p class="leg">Parti.</p><p class="leg">Atchoum.</p><p class="leg">Vexé.</p><p class="leg">Bonjour.</p>
+</div>
+<div id="bonne">@@PORTRAIT@@</div>
+<p class="mention" id="m"></p>
+<script>
+const $=(s,e=document)=>e.querySelector(s), $$=(s,e=document)=>[...e.querySelectorAll(s)];
+const lim=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p=(t,a,d)=>lim((t-a)/d), mix=(a,b,k)=>a+(b-a)*k;
+const inout=x=>x<.5?8*x**4:1-Math.pow(-2*x+2,4)/2, out=x=>1-Math.pow(1-x,4);
+const ressort=x=>{const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const attr=(e,v)=>e.setAttribute('transform',v), op=(e,v)=>{e.style.opacity=v;e.style.visibility=v>0?'visible':'hidden'};
+const T=[0,1.4,2.4,3.4,4.4];              // arrivée de chaque photo ratée
+const Z=5.45, IMP=6.8, R=9.35;            // recul vers la bonne photo, passage en affiche, retour au début
+window.DUREE=9.9;
+const PAS=800;                            // largeur photo + intervalle
+const CARTE={x:160,y:610,w:760,h:700,r:30}, ECH=384/910, AFF=[{x:334,y:1010},{x:746,y:1010}];
+const ARCHE={x:143,y:121,w:624,h:734};    // fenêtre photo mesurée sur le design de l'affiche (910 x 1300)
+function photos(t){
+  // 1. il se secoue
+  const s=Math.sin(t*2*Math.PI*2.5+.9);
+  attr($('#p1 .net'),`rotate(${s*7} 500 900) translate(${s*46} 0)`);
+  attr($('#p1 .fant'),`rotate(${-s*9} 500 900) translate(${-s*92} 0)`);
+  // 2. il s'en va
+  const a=p(t,T[1]-.2,1.5);
+  attr($('.chat2'),`translate(${mix(-90,70,out(a))} ${-Math.abs(Math.sin(t*9))*8})`);
+  attr($('.queue'),`rotate(${Math.sin(t*5.2)*9} 742 520)`);
+  // 3. inspiration, puis l'éternuement
+  const i=inout(p(t,T[2]-.1,.4)), e=ressort(p(t,T[2]+.36,.22)), P=$('#p3'), r=p(t,T[2]+.6,.5);
+  attr($('.tete',P),`translate(0 ${-34*i*(1-e)+58*e-12*r}) rotate(${-7*i*(1-e)+4*e} 500 700)`);
+  attr($('.og',P),`rotate(${10*i+(62-24*r)*e} 335 330)`);attr($('.od',P),`rotate(${-10*i-(62-24*r)*e} 665 330)`);
+  const g=$('.gouttes',P);g.style.opacity=e>0?1-r:0;attr(g,`translate(500 660) scale(${1+.4*out(p(t,T[2]+.4,.5))}) translate(-500 -660)`);
+  // 4. il boude : la queue bat, une oreille se tourne vers nous
+  attr($('.bout'),`rotate(${Math.sin(t*6)*7} 610 850)`);
+  attr($('.o2'),`rotate(${22*inout(p(t,T[3]+.35,.18))*(1-inout(p(t,T[3]+.75,.2)))} 640 300)`);
+}
+window.seek=t=>{
+  const couv=t<0; if(couv)t=3.02;        // couverture : l'éternuement
+  const A=$('#A'), B=$('#B'), D=$('#bonne'), boucle=inout(p(t,R,.55)), revient=t>=R;
+  const tt=revient?t-DUREE:t;             // la fin rejoue l'instant qui précède l'image 0
+  photos(tt);
+  // galerie : une photo toutes les secondes, voisines visibles au bord
+  let pos=0; if(!revient) for(let i=1;i<5;i++) pos+=inout(p(t,T[i]-.17,.42));
+  $$('.photo').forEach((e,i)=>e.style.transform=`translateX(${(i-pos)*PAS}px)`);
+  $$('.leg').forEach((e,i)=>{const d=i-pos;e.style.transform=`translateX(${d*PAS*.55}px)`;op(e,lim(1-Math.abs(d)*2.2)*(revient?1:1-p(t,Z+.15,.25)))});
+  // disque rose qui s'ouvre derrière la bonne photo
+  const o=inout(p(t,Z+.28,.75));
+  A.style.zIndex=1;B.style.zIndex=2;D.style.zIndex=3;$('#m').style.zIndex=5;
+  B.style.clipPath=o>=1?'none':`circle(${o*1420}px at 540px 960px)`;B.style.visibility=o>0?'visible':'hidden';
+  if(revient){A.style.zIndex=4;A.style.transform=`translateX(${(1-boucle)*1080}px)`}else A.style.transform='none';
+  // la bonne photo : collée à la truffe, puis recul, puis elle devient l'affiche
+  const z=inout(p(t,Z,.62)), av=out(p(t,T[4]-.1,.75)), renifle=Math.sin(t*17)*.02*(1-z);
+  const zoom=Math.exp(mix(Math.log(mix(3.4,5.4,av)*(1+renifle)),0,z)), V=1000/zoom;
+  $('#cam').setAttribute('viewBox',`${mix(500,500,z)-V/2} ${mix(478,500,z)-V/2} ${V} ${V}`);
+  const q=inout(p(t,IMP,.62)), g=inout(p(t,IMP+.42,.6)), S=ECH*mix(1.12,1,q);
+  const c={x:mix(540,AFF[0].x,g),y:mix(960,AFF[0].y,g)};
+  const fin={x:c.x+(ARCHE.x-455)*S,y:c.y+(ARCHE.y-650)*S,w:ARCHE.w*S,h:ARCHE.h*S};
+  const saut=1+.05*Math.sin(Math.PI*p(t,Z+.3,.5)), w=mix(CARTE.w*saut,fin.w,q), h=mix(CARTE.h*saut,fin.h,q);
+  const x=mix(540-CARTE.w*saut/2,fin.x,q)+(revient?0:(4-pos)*PAS), y=mix(960-CARTE.h*saut/2,fin.y,q);
+  const pousse=boucle*-420; const rr=mix(CARTE.r,fin.w/2,q), rb=mix(CARTE.r,0,q);
+  Object.assign(D.style,{left:x+pousse+'px',top:y+'px',width:w+'px',height:h+'px',borderRadius:`${rr}px ${rr}px ${rb}px ${rb}px`});
+  D.style.visibility=pos>2.5||revient?'visible':'hidden';
+  const pose=(e,cx,cy,r)=>e.style.transform=`translate(${cx+pousse}px,${cy}px) rotate(${r}deg) scale(${S}) translate(-455px,-650px)`;
+  pose($('#chien'),c.x,c.y,0);$('#chien').style.visibility=t>=IMP?'visible':'hidden';
+  const k=ressort(p(t,IMP+.5,.7));pose($('#chat'),mix(1400,AFF[1].x,k),AFF[1].y,mix(14,0,k));
+  // textes de la fin
+  const en=ressort(p(t,Z+.5,.45)), es=inout(p(t,IMP+.0,.35)), E=$('.enfin');
+  E.style.transform=`translate(${pousse}px,${(1-en)*70-es*120}px)`;op(E,lim(p(t,Z+.5,.12)-es*1.5));
+  $$('.promesse span').forEach((e,i)=>{const a=IMP+.3+i*.12,m=ressort(p(t,a,.5));e.style.transform=`translate(${pousse}px,${(1-m)*80}px)`;op(e,p(t,a,.12))});
+  // une coche par affiche
+  $$('#trait path').forEach((tr,i)=>{const L=tr.getTotalLength(),l=inout(p(t,IMP+1.3+i*.4,.4));tr.style.strokeDasharray=L+' '+L;tr.style.strokeDashoffset=L*(1-l);op(tr,l>0?1:0)});
+  $('#trait').style.transform=`translateX(${pousse}px)`;
+  const m=$('#m'), clair=t<Z+.68||t>R+.27; m.textContent=(t>=IMP&&t<R+.27)?'Maquettes · exemples illustrés':'Exemples illustrés';m.style.color=clair?'#fff':'#1B2A4A';
+};
+window.seek(0);
+</script></body></html>
