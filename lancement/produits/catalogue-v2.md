@@ -10,17 +10,33 @@ Règle de la boutique : marge nette ≥ 40 % **et** ≥ 10 €.
 
 Règle : produits tagués `personnalisable`. Elle compte 7 produits, dont 3 déjà en ligne.
 
-| Produit | Statut | Prix | Coût livré (pire cas) | Marge nette |
-|---|---|---|---|---|
-| Affiche portrait | Actif | 39,90 € | (déjà calculé, voir `marges.xlsx`) | – |
-| Mug « Maman de » | Actif | 32,90 € | (idem) | – |
-| Coffret affiche + mug | Actif | 70,90 € | (idem) | – |
-| Toile portrait (`toile-portrait-animal`) | Brouillon | 54,90 € | 21,23 € | 25,79 € (47 %) |
-| Mug portrait (`mug-portrait-animal`), noir ou intérieur coloré | Brouillon | 34,90 € | 13,78 € | 16,02 € (46 %) |
-| Duo de mugs Maman/Papa (`duo-mugs-maman-papa`) | Brouillon | 54,90 € | 22,26 € | 24,76 € (45 %) |
-| Coffret toile + mug (`coffret-toile-mug`) | Brouillon | 79,90 € | 35,01 € (2 ports pleins) | 33,53 € (42 %) |
+Coûts vérifiés le 21/12/2026 dans le catalogue public Printful (API `api.printful.com/products`) et sur son barème d'expédition (`printful.com/shipping`, tarif « Europe »). Ces sources donnent les prix en USD. Conversion en euros TTC avec le rapport constaté sur les prix en euros publiés par Printful : 1 $ ≈ 1,104 € TTC (par exemple, toile 8×10 : 15,81 $, soit 17,45 € TTC publié).
 
-Les coûts de la toile et du mug portrait viennent de pages Printful pour l'Allemagne ou les Pays-Bas, à une date inconnue : **à revérifier dans le tableau de bord Printful (région France)** avant publication.
+| Produit | Statut | Prix | Coût livré vérifié | Marge nette | Ancienne hypothèse |
+|---|---|---|---|---|---|
+| Affiche portrait 21×30 | Actif | 39,90 € | 9,19 + port 6,39 = 15,58 € | 18,52 € (46 %) | 13,40 € (52 %) |
+| Mug « Maman de » (blanc 11 oz) | Actif | 32,90 € | 6,70 + port 5,95 = 12,65 € | 15,43 € (47 %) | 11,13 € (52 %) |
+| Coffret affiche + mug | Actif | 70,90 € | 28,23 € (2 ports pleins) | 32,56 € (46 %) | 24,53 € (51 %) |
+| Toile portrait 8×10 in, environ 20×25 cm (`toile-portrait-animal`) | Brouillon | 54,90 € | 17,45 + port 7,50 = 24,95 € | 22,07 € (40,2 %) | 21,23 € : c'était le prix de la toile 6×6, pas de la 8×10 |
+| Mug portrait noir ou à intérieur coloré (`mug-portrait-animal`) | Brouillon | 34,90 € | 8,95 + port 5,95 = 14,90 € | 14,90 € (43 %) | 13,78 € |
+| Duo de mugs (`duo-mugs-maman-papa`) | Brouillon | 54,90 € | 2 × 6,70 + 5,95 + 2,26 (2e mug) = 21,61 € | 25,41 € (46 %) | 22,26 € |
+| Coffret toile + mug « Maman de » (`coffret-toile-mug`) | Brouillon | **82,90 €** (avant : 79,90 €) | 37,60 € (2 ports pleins) | 33,53 € (40,4 %) | 32,36 € |
+
+Barème Printful Europe en USD, 1er article + article supplémentaire :
+- mugs 11 oz blanc ou noir : 5,39 $ + 2,05 $ ;
+- affiches 21×30 : 5,79 $ + 0,30 $ ;
+- petites toiles (6×6 à 10×10) : 6,79 $ + 6,49 $.
+
+Le mug à intérieur coloré n'a pas de ligne à lui dans le barème : je lui ai appliqué le tarif des mugs 11 oz. Des articles de catégories différentes paient chacun un port plein.
+
+Conséquences :
+- À 79,90 €, le coffret toile + mug tombait à 38,7 %, sous la règle des 40 %. Son prix est passé à 82,90 €, et sa fiche dit maintenant « Le coffret est à 82,90 € », toujours moins cher que 87,80 € séparément.
+- La toile est juste au-dessus de la règle (40,2 %). Si le prix Printful est facturé avec la TVA française à 20 % plutôt qu'à 19 %, la marge baisse d'environ 0,15 €. À surveiller.
+- Le port réel des mugs (environ 5,95 € TTC) est plus élevé que les 4,49 € supposés : les marges des produits déjà en ligne baissent d'environ 5 points, mais restent au-dessus de 40 %.
+- `marges.xlsx` contient encore les anciennes hypothèses pour les 3 produits actifs : c'est le tableau ci-dessus qui fait foi.
+- Le chiffre exact reste celui du calculateur du tableau de bord Printful (région France), à relever lors de la première commande d'échantillons.
+- Printful ne permet pas de choisir l'atelier : le routage est automatique. On peut seulement se désinscrire des ateliers de secours (Dashboard → Settings → Store settings → Orders → Order fulfillment centers). Les mugs et toiles utilisés sont en stock en Lettonie et en Espagne. Sans cette désinscription, la mention « imprimé en Europe » n'est pas garantie à 100 %.
+
 Le duo n'affiche aucun « au lieu de » : un mug « Papa de » n'est pas vendu seul.
 
 ## 2. Collection « Bien-être » (fournisseur : à choisir, Syncee ou CJ, entrepôt UE)
@@ -37,6 +53,16 @@ Règle : produits tagués `bien-etre`. Elle compte 7 produits, tous en brouillon
 | Gants de toilettage en silicone (`gants-toilettage-silicone`) | 19,90 € | 6,88 € |
 | Kit brossage de saison (`kit-brossage-saison`) | 34,90 € | 15,83 € |
 | Gamelle surélevée chat (`gamelle-surelevee-chat`) | 29,90 € | 13,53 € |
+
+Vérification du 21/12/2026 :
+- **Coûts fournisseurs :** aucun coût livré en France depuis un entrepôt UE n'est visible sans compte, ni chez CJ, ni chez Syncee, ni chez BigBuy. Les seuls coûts publics viennent de CJ, en USD hors taxes, sans entrepôt confirmé : lick mat 5,42 à 8,76 $, gamelle anti-glouton 1,29 à 2,11 $, brosse autonettoyante 6,42 $ (depuis la Chine), gant 0,66 à 6,96 $ (lots de 1 à 6), lit rond en peluche 10,91 à 34,77 $. Ces prix sont compatibles avec les plafonds avant port, mais le port depuis l'UE reste à relever une fois connecté.
+- **Prix du marché en France (zooplus, Kaufland, ManoMano) :**
+  - tapis de fouille : Trixie à 22,49 €, Sunnyflower à 11,99 € ;
+  - gants silicone par 2 : 18,59 à 20,49 € ;
+  - brosse autonettoyante : 12,99 à 25,69 € ;
+  - lit donut 60 cm : 37,95 à 54 € ;
+  - gamelle surélevée en céramique : Trixie à **7,99 €**, modèles design de 30,59 à 39,99 €.
+- **Conclusion :** nos prix sont crédibles, sauf la **gamelle surélevée à 29,90 €**. Elle n'est défendable que pour un modèle design. Pour un modèle simple, il faut baisser le prix (le plafond de coût devient alors très bas) ou retirer le produit.
 
 Un produit n'est publié que si ces trois conditions sont remplies :
 1. le coût livré réel est **au plus égal au plafond** (sinon : écarter le produit ou revoir son prix) ;
