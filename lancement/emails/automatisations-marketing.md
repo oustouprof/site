@@ -76,7 +76,7 @@ COLIS LIVRÉ (tous les colis) ──> +3 j ──> problème ou souvenir ? ─�
 ## 0.2 Règles de saisie, valables pour tous les e-mails
 
 - **Prénom du client** : là où le texte dit `[Prénom]`, utilisez le bouton de personnalisation de l'éditeur (« Personnaliser » > « Prénom du client ») et réglez la **valeur par défaut** sur `à vous` [à vérifier]. Résultat : « Bonjour Camille, » ou « Bonjour à vous, » (jamais « Bonjour , »).
-- **Bouton** : fond terracotta foncé `#A84E2E`, texte blanc en gras (contraste 5,53:1, `marque/brand-profile.md` §5). Pas de terracotta clair `#C8623E` sous un petit texte.
+- **Bouton** : fond bleu nuit `#1B2A4A`, texte blanc en gras. Jamais de texte blanc sur le rose `#E8A0B4`.
 - **Signature** : toujours « L'atelier Petite Truffe ». Aucun prénom, aucune donnée personnelle du fondateur.
 - **Pied de page** : celui de Shopify Messaging (nom de la boutique, adresse, lien de désinscription). **Ne jamais retirer le lien de désinscription.** Ajouter au-dessus, si l'éditeur le permet : « Une question ? Écrivez à contact@atelierpetitetruffe.fr. »
 - **Aucun émoji, aucun point d'exclamation en série, aucune majuscule pour crier.**

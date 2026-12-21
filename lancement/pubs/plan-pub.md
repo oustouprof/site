@@ -164,7 +164,7 @@ Format 9:16, 15 à 25 s, sous-titres incrustés (beaucoup regardent sans le son)
 |---|---|---|---|
 | 0-2 s | Pouce qui fait défiler une galerie remplie de photos du même chien | « 2 437 photos de lui dans mon téléphone » *(remplacer par le vrai nombre de votre galerie)* | « Toutes ces photos… » |
 | 2-5 s | Le pouce s'arrête sur LA photo | « Et une seule au mur » | « …et aucune au mur. » |
-| 5-10 s | Enregistrement d'écran : la photo recadrée, fond crème, prénom en Fraunces | « On met en page son portrait nous-mêmes » | « Alors on en a fait un portrait. » |
+| 5-10 s | Enregistrement d'écran : la photo recadrée, fond blanc, prénom bleu nuit en Fraunces | « On met en page son portrait nous-mêmes » | « Alors on en a fait un portrait. » |
 | 10-16 s | Mains qui sortent l'affiche (échantillon réel) et la posent dans un cadre | « Affiche 21 x 30, papier mat » | — |
 | 16-20 s | Plan large : l'affiche au mur, le chien passe devant | « Petite Truffe · 39,90 €, livraison incluse » | « Le sien, maintenant. » |
 
@@ -201,7 +201,7 @@ Version chat : le chat assis sur le clavier de l'ordinateur, « Réunion importa
 | 3-9 s | Ouverture : l'affiche du chat apparaît | « Son portrait en affiche… » |
 | 9-14 s | Le mug « Maman de Pacha » sort du papier | « …et un mug à son prénom » |
 | 14-19 s | Les deux objets posés côte à côte, le chat qui renifle | « Le coffret : 70,90 €, livraison incluse » |
-| 19-22 s | Logo Petite Truffe sur fond crème | « Il peut arriver en deux colis » (petite ligne honnête) |
+| 19-22 s | Logo Petite Truffe sur fond blanc | « Il peut arriver en deux colis » (petite ligne honnête) |
 
 ### Script P5 : « Son premier anniversaire » (angle C, moment de vie) : 16 s
 

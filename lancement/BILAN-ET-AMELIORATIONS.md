@@ -16,7 +16,7 @@
 | Domaine | Fait | Vérifié comment |
 |---|---|---|
 | Boutique | Thème, accueil, menus, 8 collections, pages légales en brouillon, page de rétractation | Captures ordinateur et mobile |
-| Catalogue | 12 produits actifs, titres et descriptions réécrits pour Google le 22/12 | Relus dans Shopify |
+| Catalogue | 13 produits actifs, titres et descriptions réécrits pour Google le 22/12 | Relus dans Shopify |
 | Personnalisation | Champ prénom, aperçu du prénom, **photo ajoutable sur la fiche** | Affichage seulement : **aucune commande test passée** |
 | Identité | Palette et logo choisis par le fondateur, en ligne | Captures |
 | Offre | Code BIENVENUE10 : −10 %, une fois par client | Réglages lus dans Shopify |
@@ -30,12 +30,12 @@
 | Problème | Correction | État |
 |---|---|---|
 | Couleurs et logo « site Claude » | Nouvelle palette, nouveau logo | Fait |
-| Photos produits et designs encore en crème et orange | Designs imprimés et visuels recolorés ensemble | Voir le journal |
+| Photos produits et designs encore en crème et orange | Designs imprimés et visuels recolorés ensemble | Fait |
 | Deux textes se contredisaient sur l'aperçu (« seulement après votre accord » sur le site, validation sans réponse après rappel dans les CGV) | Site et fiches alignés sur l'article 4.4 des CGV | Fait sur le site. **Il faut recoller les CGV** |
 | « Coussin » alors que c'est une housse sans coussin | « Housse de coussin » sur l'accueil | Fait |
 | Prénom d'exemple « Simba », nom d'un personnage connu | Remplacé par « Caramel » | Fait dans le dépôt |
 | « Livraison incluse » affiché, mais un tarif à 7,99 € existe encore | À supprimer dans Paramètres > Expédition et livraison | **Fondateur** |
-| Peu d'accessoires pour l'animal | Bandana au prénom, puis médaille et collier | Bandana en préparation |
+| Peu d'accessoires pour l'animal | Bandana au prénom, puis médaille et collier | Bandana en vente. Médaille et collier : attendre les prix de Red Dingo |
 | Aucun avis client | On n'en invente pas. On les demande après les premières livraisons | Après les ventes |
 | Aucune photo réelle d'un produit livré | Dès la commande test reçue : photos et vidéo d'ouverture du colis | Après le test |
 
@@ -53,7 +53,7 @@ Détail et sources : `croissance/etude-niches-reseaux-2026.md`.
 
 | Ordre | Produit | Prix visé | Ce qui manque |
 |---|---|---|---|
-| 1 | Bandana au prénom (Printful, Lettonie) | 39,90 € | Rien. Attention : prix haut face au marché (5 à 25 €) |
+| 1 | Bandana au prénom (Printful, Lettonie) | 39,90 € | **En vente.** À vérifier dans Printful : fichier d'impression et port. Attention : prix haut face au marché (5 à 25 €) |
 | 2 | Pack collier + médaille gravée | 39,90 € | Prix de Red Dingo : il faut **18,18 € livré au maximum** |
 | 3 | Médaille gravée seule | 19,90 € | Prix de Red Dingo : **8,94 € livré au maximum** |
 | 4 | Kit de balade, tapis de fouille, kit de brossage | 23 à 50 € | Fournisseur européen (Syncee ou BigBuy), quand il y aura des ventes |

@@ -63,7 +63,7 @@ Règles respectées : aucune promesse de délai, aucune affirmation de qualité 
 
 - Fichier : `lancement/marque/icone-1080.png` (1080 x 1080 px).
 - Les deux plateformes affichent la photo de profil en **cercle** : vérifier que le pictogramme reste entièrement visible dans le cercle et lisible en tout petit (environ 110 px de diamètre à l'écran).
-- Fond crème #F7F1E8 ou terracotta #C8623E uni, pas de texte fin dans l'icône. Même photo sur les deux réseaux pour être reconnu.
+- Icône `marque/icone-1080.png` (disque rose sur bleu nuit), pas de texte fin dans l'icône. Même photo sur les deux réseaux pour être reconnu.
 
 ## 6. Stratégie de lien en bio
 

@@ -8,7 +8,7 @@
 - **Produit réel nécessaire :** NON (maquette signalée « maquette » à l'écran). Plus tard, la photo ou la vidéo d'un produit reçu par un client ou un proche (accord écrit) pourra remplacer la maquette.
 
 ## Accroche (0 à 2 s)
-- **Image :** texte plein écran sur fond crème #F7F1E8, terracotta.
+- **Image :** texte plein écran sur fond blanc, texte bleu nuit #1B2A4A.
 - **Texte à l'écran :** « Tu connais quelqu'un qui montre la photo de son chien avant celle de ses enfants ? »
 - **Voix off :** même phrase, ton complice.
 

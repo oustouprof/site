@@ -51,17 +51,18 @@ def ellipse(cx, cy, rx, ry, rot_deg):
             f"A{rx},{ry} {rot_deg} 1 0 {cx+dx:.2f},{cy+dy:.2f} Z")
 
 
-def museau(ox, oy, k, couleur):
-    """Pictogramme « museau » (choisi le 22/12/2026, planche palettes/museau-essais.png) :
-    truffe pleine avec son reflet (trou transparent) et petit sourire. Boîte 100x100 à
-    l'échelle k, origine (ox, oy) ; le dessin occupe x 16-84 et y 12-80."""
-    nez = ("M50,12 C70,12 84,17 84,30 C84,42 64,56 50,56 C36,56 16,42 16,30 "
-           "C16,17 30,12 50,12 Z " + ellipse(39, 24, 9, 4, -14))
+def museau(ox, oy, k, disque=ROSE, trait=NUIT, reflet=BLANC):
+    """Pictogramme « museau » (22/12/2026, planche palettes/museau-essais-2.png, dessin 2) :
+    disque rose, truffe bleu nuit avec reflet, petit sourire. Lisible dès 16 px, chien ou
+    chat. Boîte 100x100 à l'échelle k, origine (ox, oy) ; disque de rayon 46 centré."""
     return (f'<g transform="translate({ox:.2f},{oy:.2f}) scale({k:.4f})">'
-            f'<path fill="{couleur}" fill-rule="evenodd" d="{nez}"/>'
-            f'<path d="M50,54 V64 M50,64 C50,76 34,80 25,70 M50,64 C50,76 66,80 75,70" '
-            f'fill="none" stroke="{couleur}" stroke-width="7" stroke-linecap="round" '
-            f'stroke-linejoin="round"/></g>')
+            f'<circle cx="50" cy="50" r="46" fill="{disque}"/>'
+            f'<path transform="translate(50 38) scale(.62)" fill="{trait}" '
+            f'd="M0,-22 C20,-22 34,-17 34,-4 C34,8 14,22 0,22 C-14,22 -34,8 -34,-4 '
+            f'C-34,-17 -20,-22 0,-22 Z"/>'
+            f'<ellipse cx="42" cy="31" rx="6" ry="2.8" fill="{reflet}" transform="rotate(-14 42 31)"/>'
+            f'<path d="M50,51 V59 C48,71 32,73 25,62 M50,59 C52,71 68,73 75,62" fill="none" '
+            f'stroke="{trait}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>')
 
 
 def svg_doc(w, h, body, bg=None):
@@ -73,14 +74,14 @@ def svg_doc(w, h, body, bg=None):
 
 # ---------- Logo horizontal ----------
 SIZE = 200                      # corps du texte (unités SVG)
-icon_k = 2.35                   # pictogramme ~190 px
+icon_k = 2.05                   # pictogramme ~190 px
 pad = 24
 icon_w = 100 * icon_k
-gap = 12
+gap = 26
 baseline = pad + 150            # aligne la truffe sur la hauteur de capitale
 d_txt, adv, bb = text_path("Petite Truffe", SIZE, pad + icon_w + gap, baseline)
 cap = 1400 / 2000 * SIZE
-icon_top = baseline - cap / 2 - 46 * icon_k  # centre du museau à y=46
+icon_top = baseline - cap / 2 - 50 * icon_k
 W = int(math.ceil(bb[2] + pad))
 H = int(math.ceil(max(bb[3], icon_top + icon_w) + pad))
 top_shift = -(min(bb[1], icon_top) - pad)  # recadrage vertical
@@ -89,7 +90,7 @@ H = int(math.ceil(H + top_shift))
 
 def lockup(text_col, icon_col, bg=None):
     body = (f'<g transform="translate(0,{top_shift:.2f})">'
-            f'{museau(pad, icon_top, icon_k, icon_col)}'
+            f'{museau(pad, icon_top, icon_k)}'
             f'<path fill="{text_col}" d="{d_txt}"/></g>')
     return svg_doc(W, H, body, bg)
 
@@ -112,20 +113,20 @@ open(f"{OUT}/logo-blanc.svg", "w").write(variants["logo-blanc"])
 S = 1080
 k = 8.0                          # truffe d'environ 730 px (reste dans le cercle de recadrage)
 ix = (S - 100 * k) / 2
-iy = S / 2 - 46 * k               # centre la truffe (boîte utile y 8→86)
+iy = S / 2 - 50 * k               # centre la truffe (boîte utile y 8→86)
 icon_svg = svg_doc(S, S,
-                   museau(ix, iy, k, ROSE),
+                   museau(ix, iy, k),
                    bg=NUIT)
 open(f"{OUT}/icone.svg", "w").write(icon_svg)
 cairosvg.svg2png(bytestring=icon_svg.encode(), write_to=f"{OUT}/icone-1080.png",
                  output_width=1080)
 
 # ---------- Favicons (truffe plus grande pour la lisibilité) ----------
-kf = 12.4                         # truffe quasi bord à bord : lisible en 32 px
+kf = 11.2                         # truffe quasi bord à bord : lisible en 32 px
 fx = (S - 100 * kf) / 2
-fy = S / 2 - 46 * kf
+fy = S / 2 - 50 * kf
 fav_svg = svg_doc(S, S,
-                  museau(fx, fy, kf, ROSE),
+                  museau(fx, fy, kf),
                   bg=NUIT)
 open(TMP + "/favicon.svg", "w").write(fav_svg)
 for px in (32, 180):

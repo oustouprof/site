@@ -30,7 +30,7 @@ Pour un coffret envoyé en deux colis par Printful : traiter chaque article avec
   <p>{% if pt_liste.size > 0 %}Le colis de {{ pt_qui }} a quitté l'atelier d'impression.{% else %}Votre colis a quitté l'atelier d'impression.{% endif %} Il est entre les mains du transporteur, et nous, on a déjà un peu hâte que vous l'ouvriez.</p>
 
   <h3 style="margin: 24px 0 8px;">Quand arrive-t-il ?</h3>
-  <p>Comptez 4 à 10 jours ouvrés de livraison (les week-ends et jours fériés ne comptent pas), en France métropolitaine. Le suivi ci-dessous se met à jour au fil du trajet ; il peut rester muet un jour ou deux au début, c'est normal.</p>
+  <p>Comptez le plus souvent 4 à 10 jours ouvrés de livraison (les week-ends et jours fériés ne comptent pas), en France métropolitaine. Le suivi ci-dessous se met à jour au fil du trajet ; il peut rester muet un jour ou deux au début, c'est normal.</p>
   <p>Si votre commande contient plusieurs objets, ils peuvent voyager dans des colis séparés et arriver à quelques jours d'écart. Vous recevez alors un e-mail comme celui-ci pour chaque colis.</p>
 
   <h3 style="margin: 24px 0 8px;">À la réception</h3>

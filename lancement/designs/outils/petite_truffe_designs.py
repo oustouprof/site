@@ -45,7 +45,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)  # .../designs
 FONTDIRS = [POLICES, os.path.expanduser("~/.fonts")]  # les polices du dépôt d'abord
 
+# Anciennes couleurs (abandonnées le 22/12/2026, trop proches de l'identité de Claude). Gardées
+# seulement pour les scripts qui les importent encore ; les designs utilisent la palette A ci-dessous.
 TERRA, SAUGE, CREME, ENCRE = "#C8623E", "#7C9A82", "#F7F1E8", "#2B2622"
+# Palette A des designs imprimés (22/12/2026) : ROSE_S = rose soutenu pour les petits textes
+# (4,94:1 sur blanc), ROSE = rose poudré réservé au décor (jamais de texte rose poudré sur blanc).
+NUIT, ROSE, ROSE_S, ROSE_PALE, BLANC = "#1B2A4A", "#E8A0B4", "#B84A70", "#FCEFF3", "#FFFFFF"
 MENTION = "Visuel de design, ce n'est pas une photo du produit"
 
 def _f(name):
@@ -155,21 +160,21 @@ def photo_zone(clip_id, shape_svg, bbox, mode, photo_b64=None):
     elif mode == "apercu":
         # photo factice : formes abstraites (pas une photo d'animal)
         body = (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="url(#{clip_id}-g)"/>'
-                f'<circle cx="{x+w*0.30}" cy="{y+h*0.35}" r="{w*0.32}" fill="{TERRA}" opacity="0.55"/>'
-                f'<circle cx="{x+w*0.72}" cy="{y+h*0.62}" r="{w*0.36}" fill="{SAUGE}" opacity="0.6"/>'
-                f'<ellipse cx="{x+w*0.5}" cy="{y+h*0.95}" rx="{w*0.6}" ry="{h*0.22}" fill="{ENCRE}" opacity="0.18"/>')
+                f'<circle cx="{x+w*0.30}" cy="{y+h*0.35}" r="{w*0.32}" fill="{ROSE}" opacity="0.55"/>'
+                f'<circle cx="{x+w*0.72}" cy="{y+h*0.62}" r="{w*0.36}" fill="{NUIT}" opacity="0.35"/>'
+                f'<ellipse cx="{x+w*0.5}" cy="{y+h*0.95}" rx="{w*0.6}" ry="{h*0.22}" fill="{NUIT}" opacity="0.18"/>')
         defs += (f'<linearGradient id="{clip_id}-g" x1="0" y1="0" x2="1" y2="1">'
-                 f'<stop offset="0" stop-color="#EFD9C6"/><stop offset="1" stop-color="#C9D6CB"/></linearGradient>')
+                 f'<stop offset="0" stop-color="#FCEFF3"/><stop offset="1" stop-color="#DDE3EE"/></linearGradient>')
     else:  # template : cadre clairement marqué
         fs = max(min(w, h) * 0.075, 40)
-        body = (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#E6DCCD"/>'
-                f'<g stroke="#D4C6B2" stroke-width="{fs*0.18:.1f}">'
+        body = (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{ROSE_PALE}"/>'
+                f'<g stroke="#F3D5DF" stroke-width="{fs*0.18:.1f}">'
                 + "".join(f'<line x1="{x+i*w/14:.1f}" y1="{y}" x2="{x+i*w/14 - h:.1f}" y2="{y+h}"/>' for i in range(0, 29))
                 + '</g>'
                 f'<text x="{x+w/2}" y="{y+h/2}" font-family="Inter" font-weight="bold" font-size="{fs:.0f}" '
-                f'fill="{ENCRE}" text-anchor="middle">VOTRE PHOTO ICI</text>'
+                f'fill="{NUIT}" text-anchor="middle">VOTRE PHOTO ICI</text>'
                 f'<text x="{x+w/2}" y="{y+h/2+fs*1.1:.0f}" font-family="Inter" font-weight="normal" font-size="{fs*0.36:.0f}" '
-                f'fill="{ENCRE}" text-anchor="middle">(photo de l’animal, recadrée dans ce cadre)</text>')
+                f'fill="{NUIT}" text-anchor="middle">(photo de l’animal, recadrée dans ce cadre)</text>')
     content = f'<g id="zone-photo" clip-path="url(#{clip_id})">{body}</g>'
     return defs, content
 
@@ -195,57 +200,56 @@ def aff_arche(name, mode, photo_b64=None, sub="notre petite truffe adorée"):
     o = 46
     arch2 = f'M{x0-o},{bot+o} L{x0-o},{top+r} A{r+o},{r+o} 0 0 1 {x1+o},{top+r} L{x1+o},{bot+o} Z'
     lines, size, ok = fit_name(name, "Fraunces", "bold", 400, 200, 2000, allow_two_lines=False)
-    body = [f'<rect width="{AW}" height="{AH}" fill="{CREME}"/>',
-            pz, f'<path d="{arch2}" fill="none" stroke="{TERRA}" stroke-width="16"/>',
-            text_el(lines, AW/2, 2800, "Fraunces", "bold", size, ENCRE, el_id="prenom", line_gap=0.95),
-            text_el([sub], AW/2, 3040, "Caveat", "bold", 150, TERRA, el_id="sous-titre")]
+    body = [f'<rect width="{AW}" height="{AH}" fill="{BLANC}"/>',
+            pz, f'<path d="{arch2}" fill="none" stroke="{ROSE_S}" stroke-width="16"/>',
+            text_el(lines, AW/2, 2800, "Fraunces", "bold", size, NUIT, el_id="prenom", line_gap=0.95),
+            text_el([sub], AW/2, 3040, "Caveat", "bold", 150, ROSE_S, el_id="sous-titre")]
     for i in range(5):
-        body.append(paw(AW/2 + (i - 2) * 170, 3260, 70, SAUGE, rot=(-12 if i % 2 else 12)))
+        body.append(paw(AW/2 + (i - 2) * 170, 3260, 70, ROSE, rot=(-12 if i % 2 else 12)))
     return svg_doc(AW, AH, d, "\n".join(body), AFF_NOTE), ok, size, lines
 
 def aff_medaillon(name, mode, photo_b64=None, sub="PETIT CŒUR À QUATRE PATTES"):
     cx, cy, r = AW/2, 1330, 800
     d, pz = photo_zone("clip-medaillon", f'<circle cx="{cx}" cy="{cy}" r="{r}"/>', (cx-r, cy-r, 2*r, 2*r), mode, photo_b64)
-    body = [f'<rect width="{AW}" height="{AH}" fill="{SAUGE}"/>',
-            f'<circle cx="{cx}" cy="{cy}" r="{r+40}" fill="{CREME}"/>', pz,
-            f'<circle cx="{cx}" cy="{cy}" r="{r+95}" fill="none" stroke="{CREME}" stroke-width="8" stroke-dasharray="4 30" stroke-linecap="round"/>']
+    body = [f'<rect width="{AW}" height="{AH}" fill="{NUIT}"/>',
+            f'<circle cx="{cx}" cy="{cy}" r="{r+40}" fill="{BLANC}"/>', pz,
+            f'<circle cx="{cx}" cy="{cy}" r="{r+95}" fill="none" stroke="{BLANC}" stroke-width="8" stroke-dasharray="4 30" stroke-linecap="round"/>']
     for i in range(12):
         a = math.radians(-90 + i * 30 + 15)
         px, py = cx + (r + 190) * math.cos(a), cy + (r + 190) * math.sin(a)
         if py > cy + r * 0.55:  # pas de décor sous le médaillon (place de la bannière)
             continue
-        body.append(star(px, py, 70, CREME, rot=i*7) if i % 2 == 0 else heart(px, py, 55, TERRA))
+        body.append(star(px, py, 70, BLANC, rot=i*7) if i % 2 == 0 else heart(px, py, 55, ROSE))
     # bannière
     by, bh, bx0, bx1 = 2420, 560, 280, 2200
-    body.append(f'<path d="M{bx0-120},{by+70} L{bx0},{by+70} L{bx0},{by+bh-70} L{bx0-120},{by+bh-70} L{bx0-50},{by+bh/2} Z" fill="{TERRA}"/>')
-    body.append(f'<path d="M{bx1+120},{by+70} L{bx1},{by+70} L{bx1},{by+bh-70} L{bx1+120},{by+bh-70} L{bx1+50},{by+bh/2} Z" fill="{TERRA}"/>')
-    body.append(f'<rect x="{bx0}" y="{by}" width="{bx1-bx0}" height="{bh}" rx="40" fill="{CREME}"/>')
+    body.append(f'<path d="M{bx0-120},{by+70} L{bx0},{by+70} L{bx0},{by+bh-70} L{bx0-120},{by+bh-70} L{bx0-50},{by+bh/2} Z" fill="{ROSE}"/>')
+    body.append(f'<path d="M{bx1+120},{by+70} L{bx1},{by+70} L{bx1},{by+bh-70} L{bx1+120},{by+bh-70} L{bx1+50},{by+bh/2} Z" fill="{ROSE}"/>')
+    body.append(f'<rect x="{bx0}" y="{by}" width="{bx1-bx0}" height="{bh}" rx="40" fill="{BLANC}"/>')
     lines, size, ok = fit_name(name, "Fraunces", "bold", 330, 170, 1700, allow_two_lines=False)
     base = by + bh/2 + size*0.35 + (size*0.45 if len(lines) == 2 else 0)
-    body.append(text_el(lines, AW/2, base, "Fraunces", "bold", size, TERRA, el_id="prenom", line_gap=0.95))
-    body.append(text_el([sub], AW/2, 3260, "Inter", "bold", 84, CREME, ls_em=0.18, el_id="sous-titre"))
+    body.append(text_el(lines, AW/2, base, "Fraunces", "bold", size, NUIT, el_id="prenom", line_gap=0.95))
+    body.append(text_el([sub], AW/2, 3260, "Inter", "bold", 84, BLANC, ls_em=0.18, el_id="sous-titre"))
     return svg_doc(AW, AH, d, "\n".join(body), AFF_NOTE), ok, size, lines
 
 def aff_geometrique(name, mode, photo_b64=None, sub="petit nom, grand cœur"):
     x, y, w, h = 340, 400, 1800, 1800
     d, pz = photo_zone("clip-geo", f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="90"/>', (x, y, w, h), mode, photo_b64)
-    body = [f'<rect width="{AW}" height="{AH}" fill="{CREME}"/>',
-            f'<circle cx="0" cy="0" r="1050" fill="{SAUGE}"/>',
-            f'<circle cx="{AW}" cy="{AH}" r="680" fill="{TERRA}"/>',
-            f'<rect x="{AW-620}" y="240" width="380" height="380" fill="none" stroke="{TERRA}" stroke-width="14" transform="rotate(12 {AW-430} 430)"/>']
+    body = [f'<rect width="{AW}" height="{AH}" fill="{BLANC}"/>',
+            f'<circle cx="0" cy="0" r="1050" fill="{NUIT}"/>',
+            f'<circle cx="{AW}" cy="{AH}" r="680" fill="{ROSE}"/>',
+            f'<rect x="{AW-620}" y="240" width="380" height="380" fill="none" stroke="{ROSE}" stroke-width="14" transform="rotate(12 {AW-430} 430)"/>']
     for i in range(6):
         for j in range(4):
-            body.append(f'<circle cx="{200+i*70}" cy="{2700+j*70}" r="11" fill="{ENCRE}" opacity="0.55"/>')
-    body.append(f'<rect x="{x+28}" y="{y+28}" width="{w}" height="{h}" rx="90" fill="{ENCRE}"/>')
+            body.append(f'<circle cx="{200+i*70}" cy="{2700+j*70}" r="11" fill="{NUIT}" opacity="0.55"/>')
+    body.append(f'<rect x="{x+28}" y="{y+28}" width="{w}" height="{h}" rx="90" fill="{ROSE}"/>')
     body.append(pz)
     lines, size, ok = fit_name(name.upper(), "Inter", "bold", 300, 150, 1900, ls_em=0.06, allow_two_lines=False)
-    body.append(text_el(lines, AW/2, 2640, "Inter", "bold", size, ENCRE, ls_em=0.06, el_id="prenom", line_gap=1.0))
-    icons = [bone(0, 0, 0, TERRA)]
+    body.append(text_el(lines, AW/2, 2640, "Inter", "bold", size, NUIT, ls_em=0.06, el_id="prenom", line_gap=1.0))
     xs = [AW/2 + (i - 2) * 230 for i in range(5)]
     yy = 2930
-    body += [bone(xs[0], yy, 110, TERRA, -20), fish(xs[1], yy, 100, TERRA, CREME), heart(xs[2], yy, 85, TERRA),
-             star(xs[3], yy, 95, TERRA, 10), paw(xs[4], yy, 95, TERRA, 15)]
-    body.append(text_el([sub], AW/2, 3200, "Caveat", "bold", 140, ENCRE, el_id="sous-titre"))
+    body += [bone(xs[0], yy, 110, ROSE, -20), fish(xs[1], yy, 100, ROSE, BLANC), heart(xs[2], yy, 85, ROSE),
+             star(xs[3], yy, 95, ROSE, 10), paw(xs[4], yy, 95, ROSE, 15)]
+    body.append(text_el([sub], AW/2, 3200, "Caveat", "bold", 140, NUIT, el_id="sous-titre"))
     return svg_doc(AW, AH, d, "\n".join(body), AFF_NOTE), ok, size, lines
 
 # =====================================================================
@@ -257,13 +261,13 @@ MUG_NOTE = "Mug 11 oz, tour complet 2700 x 1050 px (9 x 3,5 po à 300 dpi) PAR H
 
 def mug_face_classique(cx, name, prefix):
     lines, size, ok = fit_name(name, "Fraunces", "bold", 300, 130, 1020)
-    out = [text_el([prefix], cx, 330, "Caveat", "bold", 190, TERRA, el_id=None)]
+    out = [text_el([prefix], cx, 330, "Caveat", "bold", 190, ROSE_S, el_id=None)]
     nb = 640 if len(lines) == 1 else 700
-    out.append(text_el(lines, cx, nb, "Fraunces", "bold", size, ENCRE, line_gap=0.92))
-    out.append(heart(cx, 815, 46, TERRA))
+    out.append(text_el(lines, cx, nb, "Fraunces", "bold", size, NUIT, line_gap=0.92))
+    out.append(heart(cx, 815, 46, ROSE_S))
     for k in (-1, 1):
-        out.append(paw(cx + k * 150, 820, 50, SAUGE, rot=k * 15))
-        out.append(paw(cx + k * 290, 800, 42, SAUGE, rot=k * 25))
+        out.append(paw(cx + k * 150, 820, 50, ROSE, rot=k * 15))
+        out.append(paw(cx + k * 290, 800, 42, ROSE, rot=k * 25))
     return out, ok, size, lines
 
 def mug_classique(name, mode, photo_b64=None, prefix="Maman de"):
@@ -284,19 +288,19 @@ def mug_classique(name, mode, photo_b64=None, prefix="Maman de"):
 
 def mug_badge(name, mode, photo_b64=None, prefix="MAMAN DE"):
     cx, cy, r = MW/2, MH/2, 420
-    body = [f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{TERRA}"/>',
-            f'<circle cx="{cx}" cy="{cy}" r="{r-30}" fill="none" stroke="{CREME}" stroke-width="6" stroke-dasharray="2 22" stroke-linecap="round"/>',
-            text_el([prefix], cx, cy - 120, "Inter", "bold", 64, CREME, ls_em=0.2, el_id="prefixe")]
+    body = [f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{NUIT}"/>',
+            f'<circle cx="{cx}" cy="{cy}" r="{r-30}" fill="none" stroke="{BLANC}" stroke-width="6" stroke-dasharray="2 22" stroke-linecap="round"/>',
+            text_el([prefix], cx, cy - 120, "Inter", "bold", 64, BLANC, ls_em=0.2, el_id="prefixe")]
     lines, size, ok = fit_name(name, "Fraunces", "bold", 210, 95, 640)
     base = cy + size*0.35 + 20 + (size*0.45 if len(lines) == 2 else 0)
-    body.append(text_el(lines, cx, base, "Fraunces", "bold", size, CREME, el_id="prenom", line_gap=0.92))
-    body.append(star(cx, cy + 250, 50, CREME))
+    body.append(text_el(lines, cx, base, "Fraunces", "bold", size, BLANC, el_id="prenom", line_gap=0.92))
+    body.append(star(cx, cy + 250, 50, ROSE))
     # chemin de pattes de part et d'autre du badge
     for side in (-1, 1):
         for k in range(5):
             px = cx + side * (560 + k * 150)
             py = cy + (110 if k % 2 == 0 else -110) + side * 30
-            body.append(paw(px, py, 78, SAUGE, rot=90 * side + (15 if k % 2 else -15)))
+            body.append(paw(px, py, 78, ROSE, rot=90 * side + (15 if k % 2 else -15)))
     return svg_doc(MW, MH, "", "\n".join(body), MUG_NOTE), ok, size, lines
 
 def mug_etoiles(name, mode, photo_b64=None, prefix="MAMAN DE"):
@@ -304,11 +308,11 @@ def mug_etoiles(name, mode, photo_b64=None, prefix="MAMAN DE"):
     res = None
     for i, cx in enumerate((675, 2025)):
         pid = ' id="prefixe"' if i == 0 else ""
-        body.append(text_el([prefix], cx, 300, "Inter", "bold", 78, ENCRE, ls_em=0.3, el_id=("prefixe" if i == 0 else None)))
-        body.append(f'<rect x="{cx-60}" y="340" width="120" height="8" rx="4" fill="{TERRA}"/>')
+        body.append(text_el([prefix], cx, 300, "Inter", "bold", 78, NUIT, ls_em=0.3, el_id=("prefixe" if i == 0 else None)))
+        body.append(f'<rect x="{cx-60}" y="340" width="120" height="8" rx="4" fill="{ROSE}"/>')
         lines, size, ok = fit_name(name, "Fraunces", "normal", 280, 120, 1000)
         nb = 620 if len(lines) == 1 else 690
-        body.append(text_el(lines, cx, nb, "Fraunces", "normal", size, SAUGE, el_id=("prenom" if i == 0 else f"prenom-{i+1}"), line_gap=0.92))
+        body.append(text_el(lines, cx, nb, "Fraunces", "normal", size, NUIT, el_id=("prenom" if i == 0 else f"prenom-{i+1}"), line_gap=0.92))
         res = (ok, size, lines)
         # frise : os, poisson, coeur, étoile
         items = [star, bone, heart, fish, star, bone, heart]
@@ -316,13 +320,13 @@ def mug_etoiles(name, mode, photo_b64=None, prefix="MAMAN DE"):
             x = cx + (k - 3) * 135
             y = 830 + (14 if k % 2 else -14)
             if fn is fish:
-                body.append(fish(x, y, 62, TERRA, "#FFFFFF"))
+                body.append(fish(x, y, 62, ROSE, "#FFFFFF"))
             elif fn is bone:
-                body.append(bone(x, y, 62, SAUGE, rot=-25))
+                body.append(bone(x, y, 62, ROSE_S, rot=-25))
             elif fn is heart:
-                body.append(heart(x, y, 46, TERRA))
+                body.append(heart(x, y, 46, ROSE))
             else:
-                body.append(star(x, y, 50, ENCRE, rot=k * 9))
+                body.append(star(x, y, 50, NUIT, rot=k * 9))
     return svg_doc(MW, MH, "", "\n".join(body), MUG_NOTE), *res
 
 # =====================================================================
@@ -348,9 +352,13 @@ NOMS = {"modele-1-arche": "arche", "modele-2-medaillon": "médaillon", "modele-3
         "modele-1-classique": "classique", "modele-2-badge-pattes": "badge et pattes", "modele-3-etoiles": "étoiles"}
 FACE_CX = {"modele-2-badge-pattes": 1350}
 
+# Couleurs de PRÉSENTATION des aperçus (palette A, 22/12/2026) : fond, traits, titre, bandeau.
+# Le design lui-même est rendu tel qu'il sera imprimé (palette A des designs, ci-dessus).
+PRES_NUIT, PRES_BLANC, PRES_FOND, PRES_TRAIT = "#1B2A4A", "#FFFFFF", "#FCEFF3", "#C9CED8"
+
 def apercu(product, title, design_img, path, face_cx=675):
     W, H = 1200, 1200
-    bg = Image.new("RGB", (W, H), "#E9DCCB" if product.startswith("affiche") else "#DCE5DE")
+    bg = Image.new("RGB", (W, H), PRES_FOND)
     dr = ImageDraw.Draw(bg)
     if product.startswith("affiche"):
         dh = 920
@@ -358,7 +366,7 @@ def apercu(product, title, design_img, path, face_cx=675):
         dimg = design_img.resize((dw, dh), Image.LANCZOS).convert("RGB")
         x, y = (W - dw) // 2, 80
         sh = Image.new("RGBA", (dw + 60, dh + 60), (0, 0, 0, 0))
-        ImageDraw.Draw(sh).rectangle([30, 30, dw + 30, dh + 30], fill=(43, 38, 34, 90))
+        ImageDraw.Draw(sh).rectangle([30, 30, dw + 30, dh + 30], fill=(27, 42, 74, 80))
         sh = sh.filter(ImageFilter.GaussianBlur(14))
         bg.paste(sh, (x - 18, y - 12), sh)
         bg.paste(dimg, (x, y))
@@ -366,10 +374,10 @@ def apercu(product, title, design_img, path, face_cx=675):
         # silhouette simple de mug + fichier à plat
         body_w, body_h = 520, 560
         bx, by = 300, 70
-        dr.rounded_rectangle([bx, by, bx + body_w, by + body_h], 40, fill="#FFFFFF", outline="#B9C4BC", width=4)
+        dr.rounded_rectangle([bx, by, bx + body_w, by + body_h], 40, fill="#FFFFFF", outline=PRES_TRAIT, width=4)
         dr.ellipse([bx + body_w - 40, by + 120, bx + body_w + 170, by + 420], outline="#FFFFFF", width=48)
-        dr.ellipse([bx + body_w - 40, by + 120, bx + body_w + 170, by + 420], outline="#B9C4BC", width=3)
-        dr.rounded_rectangle([bx, by, bx + body_w, by + body_h], 40, fill="#FFFFFF", outline="#B9C4BC", width=4)
+        dr.ellipse([bx + body_w - 40, by + 120, bx + body_w + 170, by + 420], outline=PRES_TRAIT, width=3)
+        dr.rounded_rectangle([bx, by, bx + body_w, by + body_h], 40, fill="#FFFFFF", outline=PRES_TRAIT, width=4)
         # face visible = moitié gauche du fichier (x 0..1350) centrée sur le corps
         face = design_img.crop((face_cx - 525, 0, face_cx + 525, 1050))
         fw = body_w - 40
@@ -381,12 +389,12 @@ def apercu(product, title, design_img, path, face_cx=675):
         fh2 = int(design_img.height * fw2 / design_img.width)
         flat = design_img.resize((fw2, fh2), Image.LANCZOS)
         fx, fy = 150, 665
-        dr.rectangle([fx - 2, fy - 2, fx + fw2 + 2, fy + fh2 + 2], fill="#FFFFFF", outline="#B9C4BC", width=2)
+        dr.rectangle([fx - 2, fy - 2, fx + fw2 + 2, fy + fh2 + 2], fill="#FFFFFF", outline=PRES_TRAIT, width=2)
         bg.paste(flat, (fx, fy), flat)
-        dr.text((fx, fy + fh2 + 8), "Fichier à plat : tour complet du mug (anse sur les bords)", font=label_font(22), fill=ENCRE)
-    dr.text((W // 2, H - 100), title, font=label_font(34, True), fill=ENCRE, anchor="mm")
-    dr.rectangle([0, H - 64, W, H], fill=ENCRE)
-    dr.text((W // 2, H - 32), MENTION, font=label_font(30), fill=CREME, anchor="mm")
+        dr.text((fx, fy + fh2 + 8), "Fichier à plat : tour complet du mug (anse sur les bords)", font=label_font(22), fill=PRES_NUIT)
+    dr.text((W // 2, H - 100), title, font=label_font(34, True), fill=PRES_NUIT, anchor="mm")
+    dr.rectangle([0, H - 64, W, H], fill=PRES_NUIT)
+    dr.text((W // 2, H - 32), MENTION, font=label_font(30), fill=PRES_BLANC, anchor="mm")
     bg.save(path, optimize=True)
 
 def save_print_png(img, path, transparent):
@@ -651,59 +659,59 @@ def housse_arche(name, mode, photo_b64=None, sub="notre petite truffe adorée"):
     o = 40
     arch2 = f'M{x0-o},{bot+o} L{x0-o},{top+r} A{r+o},{r+o} 0 0 1 {x1+o},{top+r} L{x1+o},{bot+o} Z'
     lines, size, ok = fit_name(name, "Fraunces", "bold", 360, 180, 2200, allow_two_lines=False)
-    body = [f'<rect width="{HS}" height="{HS}" fill="{CREME}"/>', pz,
-            f'<path d="{arch2}" fill="none" stroke="{TERRA}" stroke-width="14"/>',
-            text_el(lines, HS/2, 2240, "Fraunces", "bold", size, ENCRE, el_id="prenom"),
-            text_el([sub], HS/2, 2440, "Caveat", "bold", 140, TERRA, el_id="sous-titre")]
+    body = [f'<rect width="{HS}" height="{HS}" fill="{BLANC}"/>', pz,
+            f'<path d="{arch2}" fill="none" stroke="{ROSE_S}" stroke-width="14"/>',
+            text_el(lines, HS/2, 2240, "Fraunces", "bold", size, NUIT, el_id="prenom"),
+            text_el([sub], HS/2, 2440, "Caveat", "bold", 140, ROSE_S, el_id="sous-titre")]
     for i in range(5):
-        body.append(paw(HS/2 + (i - 2) * 160, 2575, 60, SAUGE, rot=(-12 if i % 2 else 12)))
+        body.append(paw(HS/2 + (i - 2) * 160, 2575, 60, ROSE, rot=(-12 if i % 2 else 12)))
     return _hdoc(defs, body), ok, size, lines
 
 def housse_medaillon(name, mode, photo_b64=None, sub="PETIT CŒUR À QUATRE PATTES"):
     cx, cy, r = HS/2, 1110, 700
     defs, pz = photo_zone("clip-h-med", f'<circle cx="{cx}" cy="{cy}" r="{r}"/>', (cx-r, cy-r, 2*r, 2*r), mode, photo_b64)
-    body = [f'<rect width="{HS}" height="{HS}" fill="{SAUGE}"/>',
-            f'<circle cx="{cx}" cy="{cy}" r="{r+40}" fill="{CREME}"/>', pz,
-            f'<circle cx="{cx}" cy="{cy}" r="{r+95}" fill="none" stroke="{CREME}" stroke-width="8" stroke-dasharray="4 30" stroke-linecap="round"/>']
+    body = [f'<rect width="{HS}" height="{HS}" fill="{NUIT}"/>',
+            f'<circle cx="{cx}" cy="{cy}" r="{r+40}" fill="{BLANC}"/>', pz,
+            f'<circle cx="{cx}" cy="{cy}" r="{r+95}" fill="none" stroke="{BLANC}" stroke-width="8" stroke-dasharray="4 30" stroke-linecap="round"/>']
     for i in range(12):
         a = math.radians(-90 + i * 30 + 15)
         px, py = cx + (r + 185) * math.cos(a), cy + (r + 185) * math.sin(a)
         if py > cy + r * 0.55:
             continue
-        body.append(star(px, py, 64, CREME, rot=i*7) if i % 2 == 0 else heart(px, py, 50, TERRA))
+        body.append(star(px, py, 64, BLANC, rot=i*7) if i % 2 == 0 else heart(px, py, 50, ROSE))
     by, bh, bx0, bx1 = 1990, 430, 560, 2290
-    body.append(f'<path d="M{bx0-110},{by+60} L{bx0},{by+60} L{bx0},{by+bh-60} L{bx0-110},{by+bh-60} L{bx0-45},{by+bh/2} Z" fill="{TERRA}"/>')
-    body.append(f'<path d="M{bx1+110},{by+60} L{bx1},{by+60} L{bx1},{by+bh-60} L{bx1+110},{by+bh-60} L{bx1+45},{by+bh/2} Z" fill="{TERRA}"/>')
-    body.append(f'<rect x="{bx0}" y="{by}" width="{bx1-bx0}" height="{bh}" rx="40" fill="{CREME}"/>')
+    body.append(f'<path d="M{bx0-110},{by+60} L{bx0},{by+60} L{bx0},{by+bh-60} L{bx0-110},{by+bh-60} L{bx0-45},{by+bh/2} Z" fill="{ROSE}"/>')
+    body.append(f'<path d="M{bx1+110},{by+60} L{bx1},{by+60} L{bx1},{by+bh-60} L{bx1+110},{by+bh-60} L{bx1+45},{by+bh/2} Z" fill="{ROSE}"/>')
+    body.append(f'<rect x="{bx0}" y="{by}" width="{bx1-bx0}" height="{bh}" rx="40" fill="{BLANC}"/>')
     lines, size, ok = fit_name(name, "Fraunces", "bold", 310, 160, 1550, allow_two_lines=False)
-    body.append(text_el(lines, HS/2, by + bh/2 + size*0.35, "Fraunces", "bold", size, TERRA, el_id="prenom"))
-    body.append(text_el([sub], HS/2, 2565, "Inter", "bold", 74, CREME, ls_em=0.18, el_id="sous-titre"))
+    body.append(text_el(lines, HS/2, by + bh/2 + size*0.35, "Fraunces", "bold", size, NUIT, el_id="prenom"))
+    body.append(text_el([sub], HS/2, 2565, "Inter", "bold", 74, BLANC, ls_em=0.18, el_id="sous-titre"))
     return _hdoc(defs, body), ok, size, lines
 
 def housse_geometrique(name, mode, photo_b64=None, sub="petit nom, grand cœur"):
     x, y, w, h = 675, 300, 1500, 1500
     defs, pz = photo_zone("clip-h-geo", f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="90"/>', (x, y, w, h), mode, photo_b64)
-    body = [f'<rect width="{HS}" height="{HS}" fill="{CREME}"/>',
-            f'<circle cx="0" cy="0" r="1050" fill="{SAUGE}"/>',
-            f'<circle cx="{HS}" cy="{HS}" r="680" fill="{TERRA}"/>',
-            f'<rect x="{HS-600}" y="260" width="340" height="340" fill="none" stroke="{TERRA}" stroke-width="13" transform="rotate(12 {HS-430} 430)"/>']
+    body = [f'<rect width="{HS}" height="{HS}" fill="{BLANC}"/>',
+            f'<circle cx="0" cy="0" r="1050" fill="{NUIT}"/>',
+            f'<circle cx="{HS}" cy="{HS}" r="680" fill="{ROSE}"/>',
+            f'<rect x="{HS-600}" y="260" width="340" height="340" fill="none" stroke="{ROSE}" stroke-width="13" transform="rotate(12 {HS-430} 430)"/>']
     for i in range(5):
         for j in range(4):
-            body.append(f'<circle cx="{300+i*66}" cy="{2240+j*66}" r="10" fill="{ENCRE}" opacity="0.55"/>')
-    body.append(f'<rect x="{x+26}" y="{y+26}" width="{w}" height="{h}" rx="90" fill="{ENCRE}"/>')
+            body.append(f'<circle cx="{300+i*66}" cy="{2240+j*66}" r="10" fill="{NUIT}" opacity="0.55"/>')
+    body.append(f'<rect x="{x+26}" y="{y+26}" width="{w}" height="{h}" rx="90" fill="{ROSE}"/>')
     body.append(pz)
     lines, size, ok = fit_name(name.upper(), "Inter", "bold", 290, 140, 1950, ls_em=0.06, allow_two_lines=False)
-    body.append(text_el(lines, HS/2, 2120, "Inter", "bold", size, ENCRE, ls_em=0.06, el_id="prenom"))
+    body.append(text_el(lines, HS/2, 2120, "Inter", "bold", size, NUIT, ls_em=0.06, el_id="prenom"))
     xs = [HS/2 + (i - 2) * 220 for i in range(5)]
     yy = 2350
-    body += [bone(xs[0], yy, 100, TERRA, -20), fish(xs[1], yy, 92, TERRA, CREME), heart(xs[2], yy, 78, TERRA),
-             star(xs[3], yy, 88, TERRA, 10), paw(xs[4], yy, 88, TERRA, 15)]
-    body.append(text_el([sub], HS/2, 2570, "Caveat", "bold", 125, ENCRE, el_id="sous-titre"))
+    body += [bone(xs[0], yy, 100, ROSE, -20), fish(xs[1], yy, 92, ROSE, BLANC), heart(xs[2], yy, 78, ROSE),
+             star(xs[3], yy, 88, ROSE, 10), paw(xs[4], yy, 88, ROSE, 15)]
+    body.append(text_el([sub], HS/2, 2570, "Caveat", "bold", 125, NUIT, el_id="sous-titre"))
     return _hdoc(defs, body), ok, size, lines
 
 HOUSSE_MODELES = [("modele-1-arche", housse_arche), ("modele-2-medaillon", housse_medaillon),
                   ("modele-3-geometrique", housse_geometrique)]
-HOUSSE_FOND = {1: CREME, 2: SAUGE, 3: CREME}  # couleur du verso uni
+HOUSSE_FOND = {1: BLANC, 2: NUIT, 3: BLANC}  # couleur du verso uni (palette A)
 HOUSSE_CADRES = {1: (1300, 1530), 2: (1400, 1400), 3: (1500, 1500)}
 
 # ---------- 3. Tote bag brodé « Maman de » (Printful 1553 / 49323, coton naturel) ----------
@@ -712,7 +720,10 @@ HOUSSE_CADRES = {1: (1300, 1530), 2: (1400, 1400), 3: (1500, 1500)}
 # Pas de photo : texte + petite silhouette, 2 couleurs de fil du nuancier Printful.
 BS, BDPI = 1200, 300
 TOTE_MAX = 14
-FILS = {"1800 Black": "#000000", "1672 Old Gold": "#A67843", "1987 Orange": "#E25C27"}
+# Fils de la liste officielle Printful (api.printful.com/products/1553, option « thread_colors_apparel »,
+# relevé du 21/12/2026). Palette A (22/12/2026) : bleu marine 1966 Navy + rose 1910 Flamingo pour les
+# 3 modèles (remplacent 1800 Black, 1672 Old Gold et 1987 Orange).
+FILS = {"1966 Navy": "#333366", "1910 Flamingo": "#CC3366"}
 TOTE_NOTE = ("Tote bag brodé (Printful 1553 / 49323), broderie avant « embroidery_apparel_front », fichier "
              "1200 x 1200 px à 300 dpi (≈ 10 x 10 cm, zone maximale À VÉRIFIER dans l'éditeur Printful). "
              "Fond transparent, aplats de 2 couleurs de fil du nuancier Printful, pas de dégradé.")
@@ -738,27 +749,26 @@ def pattes_motif(c, c2=None):
     """Trois empreintes en diagonale (boîte 400 x 420)."""
     return paw(82, 330, 135, c, -20) + paw(200, 210, 135, c, -8) + paw(318, 92, 135, c, 8)
 
-TOTE_MODELES = {1: ("modele-1-chien", "Chien", silhouette_chien, "1672 Old Gold"),
-                2: ("modele-2-chat", "Chat", silhouette_chat, "1800 Black"),
-                3: ("modele-3-pattes", "Pattes", pattes_motif, "1987 Orange")}
+TOTE_MODELES = {1: ("modele-1-chien", "Chien", silhouette_chien, "1910 Flamingo"),
+                2: ("modele-2-chat", "Chat", silhouette_chat, "1966 Navy"),
+                3: ("modele-3-pattes", "Pattes", pattes_motif, "1910 Flamingo")}
 
 def tote_svg(model, name, prefix="Maman de"):
     """Renvoie (svg, ok, taille, lignes, fils). ok = False si le prénom dépasse 14 caractères ou ne
     tient pas à 130 px (hauteur des capitales ≈ 8 mm, minimum conseillé pour la broderie : 6 mm)."""
     slug, nom, fn, fil1 = TOTE_MODELES[model]
-    fil_texte = "1800 Black" if model != 2 else "1987 Orange"
-    c1, c2 = FILS[fil1], FILS["1800 Black"]
+    c1, c2 = FILS[fil1], FILS["1966 Navy"]
     sil_h, sil_y = 470, 70
     k = sil_h / 420
     body = [f'<g id="motif" transform="translate({BS/2 - 200*k:.1f},{sil_y}) scale({k:.4f})">{fn(c1, c2)}</g>']
-    # « Maman de » : même fil que le motif (chat : 2e fil orange, la silhouette étant noire)
-    c_pref = c1 if model != 2 else FILS["1987 Orange"]
+    # « Maman de » : même fil que le motif (chat : 2e fil rose Flamingo, la silhouette étant marine)
+    c_pref = c1 if model != 2 else FILS["1910 Flamingo"]
     body.append(text_el([prefix], BS/2, 770, "Caveat", "bold", 200, c_pref, el_id="prefixe"))
     lines, size, ok = fit_name(name, "Fraunces", "bold", 280, 130, 1140, allow_two_lines=False)
     if len(name.strip()) > TOTE_MAX:
         ok = False
     body.append(text_el(lines, BS/2, 1050, "Fraunces", "bold", size, c2, el_id="prenom"))
-    fils = sorted({fil1, "1800 Black"} | ({"1987 Orange"} if model == 2 else set()))
+    fils = sorted({fil1, "1966 Navy"} | ({"1910 Flamingo"} if model == 2 else set()))
     svg = (f'<?xml version="1.0" encoding="UTF-8"?>\n<!-- Petite Truffe - broderie tote « Maman de », modèle {model} '
            f'{nom}. {TOTE_NOTE} Fils : {", ".join(fils)}. -->\n'
            f'<svg xmlns="http://www.w3.org/2000/svg" width="{BS}" height="{BS}" viewBox="0 0 {BS} {BS}">\n'

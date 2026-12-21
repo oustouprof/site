@@ -4,24 +4,24 @@
      Pour un fichier final, préférer outils/petite_truffe_designs.py (ajuste la taille du prénom). -->
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2700" height="1050" viewBox="0 0 2700 1050">
 <defs></defs>
-<text id="prefixe" x="675" font-family="Inter" font-weight="bold" font-size="78" fill="#2B2622" text-anchor="middle" letter-spacing="23.4"><tspan x="675" y="300.0">MAMAN DE</tspan></text>
-<rect x="615" y="340" width="120" height="8" rx="4" fill="#C8623E"/>
-<text id="prenom" x="675" font-family="Fraunces" font-weight="normal" font-size="280" fill="#7C9A82" text-anchor="middle"><tspan x="675" y="620.0">Biscuit</tspan></text>
-<g transform="translate(270.0,816.0) rotate(0) scale(0.5000)"><polygon fill="#2B2622" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
-<g transform="translate(405.0,844.0) rotate(-25) scale(0.6200)" fill="#7C9A82"><rect x="-34" y="-9" width="68" height="18" rx="4"/><circle cx="-36" cy="-11" r="13"/><circle cx="-36" cy="11" r="13"/><circle cx="36" cy="-11" r="13"/><circle cx="36" cy="11" r="13"/></g>
-<g transform="translate(540.0,816.0) rotate(0) scale(0.4600)"><path fill="#C8623E" d="M0,-18 C-10,-42 -48,-38 -48,-8 C-48,16 -18,30 0,46 C18,30 48,16 48,-8 C48,-38 10,-42 0,-18 Z"/></g>
-<g transform="translate(675.0,844.0) rotate(0) scale(0.6200)"><ellipse cx="-8" cy="0" rx="34" ry="20" fill="#C8623E"/><path d="M20,0 L46,-20 L46,20 Z" fill="#C8623E"/><circle cx="-26" cy="-5" r="4.5" fill="#FFFFFF"/></g>
-<g transform="translate(810.0,816.0) rotate(36) scale(0.5000)"><polygon fill="#2B2622" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
-<g transform="translate(945.0,844.0) rotate(-25) scale(0.6200)" fill="#7C9A82"><rect x="-34" y="-9" width="68" height="18" rx="4"/><circle cx="-36" cy="-11" r="13"/><circle cx="-36" cy="11" r="13"/><circle cx="36" cy="-11" r="13"/><circle cx="36" cy="11" r="13"/></g>
-<g transform="translate(1080.0,816.0) rotate(0) scale(0.4600)"><path fill="#C8623E" d="M0,-18 C-10,-42 -48,-38 -48,-8 C-48,16 -18,30 0,46 C18,30 48,16 48,-8 C48,-38 10,-42 0,-18 Z"/></g>
-<text x="2025" font-family="Inter" font-weight="bold" font-size="78" fill="#2B2622" text-anchor="middle" letter-spacing="23.4"><tspan x="2025" y="300.0">MAMAN DE</tspan></text>
-<rect x="1965" y="340" width="120" height="8" rx="4" fill="#C8623E"/>
-<text id="prenom-2" x="2025" font-family="Fraunces" font-weight="normal" font-size="280" fill="#7C9A82" text-anchor="middle"><tspan x="2025" y="620.0">Biscuit</tspan></text>
-<g transform="translate(1620.0,816.0) rotate(0) scale(0.5000)"><polygon fill="#2B2622" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
-<g transform="translate(1755.0,844.0) rotate(-25) scale(0.6200)" fill="#7C9A82"><rect x="-34" y="-9" width="68" height="18" rx="4"/><circle cx="-36" cy="-11" r="13"/><circle cx="-36" cy="11" r="13"/><circle cx="36" cy="-11" r="13"/><circle cx="36" cy="11" r="13"/></g>
-<g transform="translate(1890.0,816.0) rotate(0) scale(0.4600)"><path fill="#C8623E" d="M0,-18 C-10,-42 -48,-38 -48,-8 C-48,16 -18,30 0,46 C18,30 48,16 48,-8 C48,-38 10,-42 0,-18 Z"/></g>
-<g transform="translate(2025.0,844.0) rotate(0) scale(0.6200)"><ellipse cx="-8" cy="0" rx="34" ry="20" fill="#C8623E"/><path d="M20,0 L46,-20 L46,20 Z" fill="#C8623E"/><circle cx="-26" cy="-5" r="4.5" fill="#FFFFFF"/></g>
-<g transform="translate(2160.0,816.0) rotate(36) scale(0.5000)"><polygon fill="#2B2622" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
-<g transform="translate(2295.0,844.0) rotate(-25) scale(0.6200)" fill="#7C9A82"><rect x="-34" y="-9" width="68" height="18" rx="4"/><circle cx="-36" cy="-11" r="13"/><circle cx="-36" cy="11" r="13"/><circle cx="36" cy="-11" r="13"/><circle cx="36" cy="11" r="13"/></g>
-<g transform="translate(2430.0,816.0) rotate(0) scale(0.4600)"><path fill="#C8623E" d="M0,-18 C-10,-42 -48,-38 -48,-8 C-48,16 -18,30 0,46 C18,30 48,16 48,-8 C48,-38 10,-42 0,-18 Z"/></g>
+<text id="prefixe" x="675" font-family="Inter" font-weight="bold" font-size="78" fill="#1B2A4A" text-anchor="middle" letter-spacing="23.4"><tspan x="675" y="300.0">MAMAN DE</tspan></text>
+<rect x="615" y="340" width="120" height="8" rx="4" fill="#E8A0B4"/>
+<text id="prenom" x="675" font-family="Fraunces" font-weight="normal" font-size="280" fill="#1B2A4A" text-anchor="middle"><tspan x="675" y="620.0">Biscuit</tspan></text>
+<g transform="translate(270.0,816.0) rotate(0) scale(0.5000)"><polygon fill="#1B2A4A" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(405.0,844.0) rotate(-25) scale(0.6200)" fill="#B84A70"><rect x="-34" y="-9" width="68" height="18" rx="4"/><circle cx="-36" cy="-11" r="13"/><circle cx="-36" cy="11" r="13"/><circle cx="36" cy="-11" r="13"/><circle cx="36" cy="11" r="13"/></g>
+<g transform="translate(540.0,816.0) rotate(0) scale(0.4600)"><path fill="#E8A0B4" d="M0,-18 C-10,-42 -48,-38 -48,-8 C-48,16 -18,30 0,46 C18,30 48,16 48,-8 C48,-38 10,-42 0,-18 Z"/></g>
+<g transform="translate(675.0,844.0) rotate(0) scale(0.6200)"><ellipse cx="-8" cy="0" rx="34" ry="20" fill="#E8A0B4"/><path d="M20,0 L46,-20 L46,20 Z" fill="#E8A0B4"/><circle cx="-26" cy="-5" r="4.5" fill="#FFFFFF"/></g>
+<g transform="translate(810.0,816.0) rotate(36) scale(0.5000)"><polygon fill="#1B2A4A" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(945.0,844.0) rotate(-25) scale(0.6200)" fill="#B84A70"><rect x="-34" y="-9" width="68" height="18" rx="4"/><circle cx="-36" cy="-11" r="13"/><circle cx="-36" cy="11" r="13"/><circle cx="36" cy="-11" r="13"/><circle cx="36" cy="11" r="13"/></g>
+<g transform="translate(1080.0,816.0) rotate(0) scale(0.4600)"><path fill="#E8A0B4" d="M0,-18 C-10,-42 -48,-38 -48,-8 C-48,16 -18,30 0,46 C18,30 48,16 48,-8 C48,-38 10,-42 0,-18 Z"/></g>
+<text x="2025" font-family="Inter" font-weight="bold" font-size="78" fill="#1B2A4A" text-anchor="middle" letter-spacing="23.4"><tspan x="2025" y="300.0">MAMAN DE</tspan></text>
+<rect x="1965" y="340" width="120" height="8" rx="4" fill="#E8A0B4"/>
+<text id="prenom-2" x="2025" font-family="Fraunces" font-weight="normal" font-size="280" fill="#1B2A4A" text-anchor="middle"><tspan x="2025" y="620.0">Biscuit</tspan></text>
+<g transform="translate(1620.0,816.0) rotate(0) scale(0.5000)"><polygon fill="#1B2A4A" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(1755.0,844.0) rotate(-25) scale(0.6200)" fill="#B84A70"><rect x="-34" y="-9" width="68" height="18" rx="4"/><circle cx="-36" cy="-11" r="13"/><circle cx="-36" cy="11" r="13"/><circle cx="36" cy="-11" r="13"/><circle cx="36" cy="11" r="13"/></g>
+<g transform="translate(1890.0,816.0) rotate(0) scale(0.4600)"><path fill="#E8A0B4" d="M0,-18 C-10,-42 -48,-38 -48,-8 C-48,16 -18,30 0,46 C18,30 48,16 48,-8 C48,-38 10,-42 0,-18 Z"/></g>
+<g transform="translate(2025.0,844.0) rotate(0) scale(0.6200)"><ellipse cx="-8" cy="0" rx="34" ry="20" fill="#E8A0B4"/><path d="M20,0 L46,-20 L46,20 Z" fill="#E8A0B4"/><circle cx="-26" cy="-5" r="4.5" fill="#FFFFFF"/></g>
+<g transform="translate(2160.0,816.0) rotate(36) scale(0.5000)"><polygon fill="#1B2A4A" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(2295.0,844.0) rotate(-25) scale(0.6200)" fill="#B84A70"><rect x="-34" y="-9" width="68" height="18" rx="4"/><circle cx="-36" cy="-11" r="13"/><circle cx="-36" cy="11" r="13"/><circle cx="36" cy="-11" r="13"/><circle cx="36" cy="11" r="13"/></g>
+<g transform="translate(2430.0,816.0) rotate(0) scale(0.4600)"><path fill="#E8A0B4" d="M0,-18 C-10,-42 -48,-38 -48,-8 C-48,16 -18,30 0,46 C18,30 48,16 48,-8 C48,-38 10,-42 0,-18 Z"/></g>
 </svg>

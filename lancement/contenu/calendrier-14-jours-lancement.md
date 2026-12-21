@@ -29,7 +29,7 @@
 ## 0. Les règles à relire avant chaque publication
 
 **Case à cocher, publication par publication :**
-- [ ] Le mot **« Maquette »** est lisible à l'écran chaque fois qu'un produit apparaît (et « Exemple illustré » quand l'animal est le dessin Biscuit ou Simba).
+- [ ] Le mot **« Maquette »** est lisible à l'écran chaque fois qu'un produit apparaît (et « Exemple illustré » quand l'animal est le dessin Biscuit ou Caramel).
 - [ ] Si la vidéo parle d'acheter : la phrase **« Commandes de fin d'année livrées en janvier »** est à l'écran ou en légende (obligatoire jusqu'au 15/01/2027). Jamais « pour Noël », « à temps », « livré vite ».
 - [ ] Le code est dit exactement : « −10 % sur ta 1re commande avec BIENVENUE10 », sans date de fin, sans « dernière chance », sans compte à rebours.
 - [ ] Aucun avis, témoignage, « déjà X clients », « best-seller », « stock limité ». Les chiffres montrés sont les vrais.
@@ -728,6 +728,6 @@ Un compte neuf n'a pas de référence : on se compare **à soi-même**, pas à d
 1. **« Livraison incluse »** apparaît dans `pubs/campagne-bienvenue10.md` (bios, légendes, épingles) alors que le tarif « Standard » à 7,99 € existe encore (`JOURNAL-DE-BORD.md` 5.4). Ne pas publier ces textes tant que le tarif n'est pas supprimé.
 2. **Bio Instagram de la campagne BIENVENUE10** : « un coussin » → c'est une **housse** (coussin non fourni) ; elle est aussi au vouvoiement alors que le profil de marque fixe le tutoiement sur les réseaux. Les bios de la section 7 ci-dessus corrigent les deux.
 3. **Bios de `contenu/bios-et-lien.md`** : écrites quand la gamme comptait 3 produits ; elles ne citent ni la toile, ni le plaid, ni le tote. Utiliser la section 7.
-4. **Prénom d'exemple « Simba »** (maquettes v2/v3, campagne V1) : c'est aussi le nom d'un personnage de film très connu. Risque faible pour un prénom d'animal, mais pour s'en tenir strictement à la règle « aucun personnage », préférer Pistache, Moka, Olive ou Caramel dans les nouveaux visuels et vidéos.
+4. **Prénom d'exemple « Simba »** (maquettes v2/v3, campagne V1) : c'est aussi le nom d'un personnage de film très connu. Risque faible pour un prénom d'animal, mais pour s'en tenir strictement à la règle « aucun personnage », préférer Pistache, Moka, Olive ou Caramel dans les nouveaux visuels et vidéos. **Fait le 22/12/2026 : « Simba » remplacé par « Caramel » dans tous les visuels régénérés (voir `marque/palettes/REBRAND-22-12.md`).**
 5. **Tableau 2.3 de `croissance/plan-acquisition.md`** : remplacé par ce fichier pour J1 à J14.
 6. Les scripts 01 à 03 de `contenu/scripts/` restent valables ; L01 est plus court et parle de toute la gamme actuelle. Ne pas publier 01 et L01 la même semaine.

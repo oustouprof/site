@@ -25,7 +25,7 @@ La personne qui achète la carte cadeau reçoit cet e-mail avec le **code** (aff
 
 {%- if URL_PDF_CARTE != "A_REMPLACER" %}
   <h3 style="margin: 24px 0 8px;">Une carte à offrir en main propre</h3>
-  <p>Un code dans un e-mail, c'est pratique, mais un peu léger à offrir. On vous a préparé une jolie carte à imprimer : <a href="{{ URL_PDF_CARTE }}" style="color: #A84E2E; text-decoration: underline;">télécharger la carte (PDF, A5)</a>.</p>
+  <p>Un code dans un e-mail, c'est pratique, mais un peu léger à offrir. On vous a préparé une jolie carte à imprimer : <a href="{{ URL_PDF_CARTE }}" style="color: #1B2A4A; text-decoration: underline;">télécharger la carte (PDF, A5)</a>.</p>
   <ol style="padding-left: 20px; margin: 0 0 16px;">
     <li>Imprimez-la en « taille réelle » (100 %), sur du papier A5, ou sur du A4 puis coupez le long du cadre.</li>
     <li>Écrivez le prénom de la personne, le vôtre et le montant.</li>
@@ -33,7 +33,7 @@ La personne qui achète la carte cadeau reçoit cet e-mail avec le **code** (aff
   </ol>
 {%- endif %}
 
-  <p>Une question ? Répondez à cet e-mail ou écrivez à <a href="mailto:contact@atelierpetitetruffe.fr" style="color: #A84E2E;">contact@atelierpetitetruffe.fr</a>.</p>
+  <p>Une question ? Répondez à cet e-mail ou écrivez à <a href="mailto:contact@atelierpetitetruffe.fr" style="color: #1B2A4A;">contact@atelierpetitetruffe.fr</a>.</p>
   <p>À très vite,<br>Petite Truffe</p>
 </div>
 ```

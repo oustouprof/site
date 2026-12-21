@@ -21,7 +21,7 @@
 | 1 | 0–2 s | Photo brute de l'animal plein écran | Je transforme cette photo en affiche (maquette) | Cette photo va devenir une affiche. |
 | 2 | 2–7 s | Enregistrement d'écran : import de la photo | Étape 1 : une photo nette, bien éclairée | Je choisis une photo nette, avec de la lumière. |
 | 3 | 7–12 s | Recadrage au format portrait : on centre la tête, on vérifie que les oreilles ne sont pas coupées | Étape 2 : recadrer (garder les oreilles !) | Je recadre. Règle numéro un : on ne coupe pas les oreilles. |
-| 4 | 12–17 s | Ajout du prénom sous le portrait, en Fraunces ou Caveat, couleur terracotta | Étape 3 : ajouter son prénom | J'ajoute son prénom. |
+| 4 | 12–17 s | Ajout du prénom sous le portrait, en Fraunces ou Caveat, couleur bleu nuit | Étape 3 : ajouter son prénom | J'ajoute son prénom. |
 | 5 | 17–22 s | Maquette de l'affiche qui apparaît, zoom lent ; mention « Maquette » visible | Maquette. La vraie est imprimée seulement quand on la commande. | Voilà la maquette. La vraie affiche est imprimée en Europe, seulement quand quelqu'un la commande. |
 | 6 | 22–25 s | Les mains posent la carte « Votre cadeau est en préparation » à côté du téléphone | Commandée maintenant : reçue en janvier. Pour le 24 : une carte à imprimer. | Commandée maintenant, elle arrive en janvier. Pour le 24, il y a une carte à imprimer. |
 | 7 | 25–28 s | L'animal sur le canapé, à l'endroit exact de la photo d'origine | Il ne sait pas encore | Lui, il ne se doute de rien. |

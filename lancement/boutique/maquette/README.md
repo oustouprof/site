@@ -27,7 +27,7 @@ Les textes sont **repris tels quels** de `page-accueil.md`, `fiche-produit-eleme
 
 ## Points relevés en construisant la maquette (à décider ce matin)
 
-- **Description des modèles** : réglé. Les descriptions de l'affiche, du mug et du coffret (CSV, `fiches-produits.md`, `gen_produits.py`, cette maquette) correspondent aux aperçus de `designs/` (affiche : 1 Arche fond crème, 2 Médaillon fond sauge, 3 Géométrique fond crème ; mug : 1 Classique, 2 Badge et pattes, 3 Étoiles ; coffret : 3 paires assorties, même numéro de modèle).
+- **Description des modèles** : réglé. Les descriptions de l'affiche, du mug et du coffret (CSV, `fiches-produits.md`, `gen_produits.py`, cette maquette) correspondent aux aperçus de `designs/` (affiche : 1 Arche fond blanc, 2 Médaillon fond bleu nuit, 3 Géométrique fond blanc, palette du 22/12/2026 ; mug : 1 Classique, 2 Badge et pattes, 3 Étoiles ; coffret : 3 paires assorties, même numéro de modèle).
 - **Longueur du prénom** : réglé, 14 caractères partout (snippet, fiches, FAQ, `designs/README.md`, maquette). Les affiches tiennent jusqu'à 17-18 ; 14 est gardé par prudence pour le mug (voir `designs/README.md`).
 - **Doublon description / accordéons** : réglé. « Livraison et retours » et le bloc sécurité restent dans la description ; les accordéons proposés ont été retirés de la maquette et de `fiche-produit-elements.md`.
 - **« Nos créations » et non « Best-sellers »** : la boutique n'a aucune vente, le titre « Best-sellers » serait faux (`page-accueil.md`).

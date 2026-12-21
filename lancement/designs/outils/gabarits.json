@@ -100,7 +100,7 @@
       "fond": "transparent",
       "technique": "EMBROIDERY",
       "emplacement": "embroidery_apparel_front",
-      "fils": {"1800 Black": "#000000", "1672 Old Gold": "#A67843", "1987 Orange": "#E25C27"},
+      "fils": {"1966 Navy": "#333366", "1910 Flamingo": "#CC3366"},
       "prenom_max_caracteres": 14,
       "modeles": ["1 Chien", "2 Chat", "3 Pattes"],
       "note": "à vérifier",

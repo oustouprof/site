@@ -8,9 +8,9 @@ Le coffret cadeau (`coffret-affiche-mug`) n'a pas de design propre : il reprend 
 
 | Produit | Modèle | Dossier | Fichier d'impression | Fond | Polices | Prénom « Biscuit » | Test « Princesse Caramel » (17 car.) | Longueur max. mesurée (limite du design, la boutique applique 14) |
 |---|---|---|---|---|---|---|---|---|
-| Affiche 21 x 30 cm | 1 Arche | `affiche-portrait-animal/modele-1-arche/` | 2480 x 3543 px, 300 dpi | plein (crème) | Fraunces Bold (prénom), Caveat Bold (sous-titre) | 400 px | tient sur 1 ligne (214 px) | **17 caractères** (18 au maximum testé) |
-| Affiche 21 x 30 cm | 2 Médaillon | `affiche-portrait-animal/modele-2-medaillon/` | 2480 x 3543 px, 300 dpi | plein (sauge) | Fraunces Bold, Inter Bold (sous-titre en capitales) | 330 px | tient sur 1 ligne (180 px) | **17 caractères** (18 au maximum testé) |
-| Affiche 21 x 30 cm | 3 Géométrique | `affiche-portrait-animal/modele-3-geometrique/` | 2480 x 3543 px, 300 dpi | plein (crème) | Inter Bold en capitales (prénom), Caveat Bold | 300 px | tient sur 1 ligne (160 px) | **17 caractères** (17 pour un mot sans espace) |
+| Affiche 21 x 30 cm | 1 Arche | `affiche-portrait-animal/modele-1-arche/` | 2480 x 3543 px, 300 dpi | plein (blanc) | Fraunces Bold (prénom), Caveat Bold (sous-titre) | 400 px | tient sur 1 ligne (214 px) | **17 caractères** (18 au maximum testé) |
+| Affiche 21 x 30 cm | 2 Médaillon | `affiche-portrait-animal/modele-2-medaillon/` | 2480 x 3543 px, 300 dpi | plein (bleu nuit) | Fraunces Bold, Inter Bold (sous-titre en capitales) | 330 px | tient sur 1 ligne (180 px) | **17 caractères** (18 au maximum testé) |
+| Affiche 21 x 30 cm | 3 Géométrique | `affiche-portrait-animal/modele-3-geometrique/` | 2480 x 3543 px, 300 dpi | plein (blanc) | Inter Bold en capitales (prénom), Caveat Bold | 300 px | tient sur 1 ligne (160 px) | **17 caractères** (17 pour un mot sans espace) |
 | Mug 11 oz | 1 Classique | `mug-maman-de/modele-1-classique/` | 2700 x 1050 px, 300 dpi (**à vérifier**) | **transparent** | Caveat Bold (« Maman de »), Fraunces Bold | 288 px | passe sur 2 lignes (205 px) | 14 pour un mot sans espace, 24 avec un espace |
 | Mug 11 oz | 2 Badge et pattes | `mug-maman-de/modele-2-badge-pattes/` | 2700 x 1050 px, 300 dpi (**à vérifier**) | **transparent** | Inter Bold (« MAMAN DE »), Fraunces Bold | 179 px | passe sur 2 lignes (130 px) | **12 pour un mot sans espace**, 22 avec un espace |
 | Mug 11 oz | 3 Étoiles | `mug-maman-de/modele-3-etoiles/` | 2700 x 1050 px, 300 dpi (**à vérifier**) | **transparent** | Inter Bold (« MAMAN DE »), Fraunces Regular | 280 px | passe sur 2 lignes (221 px) | 16 pour un mot sans espace, 27 avec un espace |
@@ -101,4 +101,4 @@ python3 petite_truffe_designs.py --produit mug-maman-de --modele 1 --prenom "Bis
 - [ ] Réglage Printful pour que les commandes Shopify attendent une validation manuelle avant production.
 - [ ] Ajout du champ « Prénom de l'animal » dans le thème et de l'option de variante « Modèle » sur les 3 fiches.
 - [ ] Phrase « envoyez la photo à contact@atelierpetitetruffe.fr avec votre numéro de commande » sur la fiche de l'affiche, sur celle du coffret et dans l'e-mail de confirmation.
-- [ ] Commander un échantillon de chaque produit pour valider les couleurs (terracotta et sauge à l'impression) : à décider, car c'est payant.
+- [ ] Commander un échantillon de chaque produit pour valider les couleurs (bleu nuit et roses à l'impression) : à décider, car c'est payant.

@@ -55,14 +55,14 @@ Les 5 visuels `pubs/visuels-bienvenue10/*-1080x1350.jpg`, dans l'ordre 01 → 05
 ### 3.3 Stories (Instagram et Facebook), à mettre « à la une » sous le nom « −10 % »
 1. Visuel `01-affiche-30x40-1080x1920.jpg` + sticker lien vers la collection « Personnalisé ».
 2. Visuel `05-mug-maman-de-1080x1920.jpg` + sticker sondage « Il s'appelle comment, votre compagnon ? » (vraies réponses uniquement).
-3. Texte sur fond crème : « Le code BIENVENUE10 : −10 % sur votre 1re commande. À saisir au paiement. » + sticker lien.
+3. Texte sur fond blanc : « Le code BIENVENUE10 : −10 % sur votre 1re commande. À saisir au paiement. » + sticker lien.
 
 ### 3.4 Trois vidéos courtes (TikTok et Reels), tournables sans produit réel
 Les maquettes sont toujours signalées à l'écran : « maquette ».
 
 **V1 « Donne-moi son prénom » (15 s)**
 - 0-2 s, accroche à l'écran : « Donne-moi le prénom de ton chien, je te montre son mug. »
-- 2-10 s : défilé de 3 maquettes du mug « Maman de » avec des prénoms d'exemple (Biscuit, Simba, Noisette).
+- 2-10 s : défilé de 3 maquettes du mug « Maman de » avec des prénoms d'exemple (Biscuit, Caramel, Noisette).
 - 10-15 s : « −10 % sur ta 1re commande : BIENVENUE10. Lien en bio. » Petite ligne : « Maquettes · livré en janvier pour les commandes de fin d'année. »
 - Le tutoiement est permis dans les vidéos (ton réseaux), le vouvoiement reste sur le site.
 
