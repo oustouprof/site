@@ -62,11 +62,7 @@
 <h3>8.1 Produits personnalisés : exception possible</h3>
 <p>Conformément à l'article <strong>L221-28, 3°</strong> du Code de la consommation, le droit de rétractation ne peut pas être exercé pour la fourniture de biens <strong>« confectionnés selon les spécifications du consommateur ou nettement personnalisés »</strong>.</p>
 <p>Sont concernés, chez Petite Truffe, les produits <strong>fabriqués avec la photo et/ou le texte que vous avez fournis</strong> (par exemple : affiche portrait avec la photo et le prénom de votre animal, mug « Maman de » au prénom de votre animal, coffret affiche + mug). Cette information est rappelée sur la fiche produit.</p>
-<p><strong>Ne sont pas concernés</strong> par cette exception, et restent donc soumis au droit de rétractation de 14 jours :</p>
-<ul>
-<li>les produits vendus sans photo ni texte fourni par vous (par exemple un design choisi dans notre catalogue sans personnalisation) ;</li>
-<li>les éléments non personnalisés d'un coffret, lorsqu'ils peuvent être distingués des éléments personnalisés.</li>
-</ul>
+<p><strong>Ne sont pas concernés</strong> par cette exception, et restent donc soumis au droit de rétractation de 14 jours : les produits vendus sans photo ni texte fourni par vous (aucun à ce jour). Le coffret affiche + mug contient deux produits personnalisés : il relève de l'exception.</p>
 <p><strong>Important</strong> : l'exception porte uniquement sur le droit de changer d'avis. Elle ne vous prive <strong>jamais</strong> de vos garanties légales (article 9) : un produit personnalisé défectueux, abîmé ou non conforme à votre commande est réparé, remplacé ou remboursé.</p>
 <h3>8.2 Produits soumis au droit de rétractation</h3>
 <p>Pour les produits qui ne relèvent pas de l'exception, vous disposez de <strong>14 jours</strong> à compter de la réception du produit pour vous rétracter, sans avoir à justifier de motif.</p>
@@ -104,7 +100,7 @@
 </blockquote>
 <p>Petite Truffe ne propose pas de garantie commerciale en plus des garanties légales.</p>
 <h2>Article 10 - Service client et réclamations</h2>
-<p>Pour toute question ou réclamation : [EMAIL] ou [ADRESSE]. Nous répondons dans les délais indiqués sur notre page Contact.</p>
+<p>Pour toute question ou réclamation : [EMAIL], [ADRESSE], ou depuis notre <a href="/pages/contact">page Contact</a>.</p>
 <h2>Article 11 - Médiation de la consommation</h2>
 <p>Si votre réclamation écrite auprès de notre service client n'a pas abouti, vous pouvez recourir <strong>gratuitement</strong> au médiateur de la consommation dont nous relevons (articles L611-1 et suivants du Code de la consommation) :</p>
 <ul>
