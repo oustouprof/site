@@ -10,7 +10,7 @@
 
 Ne rien envoyer tant que ces 5 points ne sont pas cochés : un proche qui tombe sur une boutique fermée ou un paiement qui échoue ne reviendra pas.
 
-- [ ] La boutique est **ouverte** (mot de passe retiré) et **un paiement réel a fonctionné** (commande test, `operations/commande-test.md`).
+- [ ] La boutique est **ouverte** (mot de passe retiré) la commande test gratuite a réussi (`operations/commande-test.md`) et le paiement de test est désactivé.
 - [ ] Les politiques sont en ligne sans crochets, le médiateur est indiqué.
 - [ ] La livraison affiche bien 0 € au panier.
 - [ ] L'e-mail de confirmation demande bien la photo (bloc collé dans Shopify).

@@ -1,7 +1,7 @@
 # Paiement : activer un moyen de paiement qui marche vraiment
 
 > Préparé le 21/12/2026 pour l'ouverture prévue le 22/12/2026.
-> **Règle absolue : pas d'ouverture sans un paiement réel réussi lors de la commande test** (voir la section 8 et `commande-test.md`).
+> **Le parcours se teste gratuitement** avec le paiement de test de Shopify (`commande-test.md`) : le fondateur ne veut rien dépenser en produits. Le vrai paiement se vérifie à la première vente ; pour le vérifier avant, on peut payer une commande soi-même puis la rembourser, mais les frais de paiement (environ 1 €) peuvent rester perdus : facultatif.
 
 **Limite de ce document.** Les pages officielles de Shopify (shopify.com) et de PayPal (paypal.com) n'ont **pas pu être ouvertes directement** depuis l'environnement de Claude le 21/12/2026 : ces sites sont bloqués par les réglages réseau de la session. Les chiffres ci-dessous viennent des **extraits de ces pages officielles affichés par un moteur de recherche**, lus le 21/12/2026. Ils sont donc tous marqués « à vérifier » : le chiffre qui fait foi est celui que Shopify et PayPal t'affichent dans ton propre compte.
 
@@ -97,7 +97,7 @@ Les intitulés exacts peuvent changer un peu. Voici quoi répondre à chaque cha
 1. Ouvrir le compte sur paypal.com/fr > **Professionnel** > **Ouvrir un compte**, type « Entrepreneur individuel » ou « Particulier / individuel » selon ce que PayPal propose sans SIRET.
 2. Relier ton IBAN (à ton nom) et confirmer ton adresse e-mail.
 3. Dans Shopify : **Paramètres** > **Paiements** > **PayPal** > **Activer** (ou **Connecter**), puis se connecter avec le compte PayPal Professionnel.
-4. Faire la commande test (voir `commande-test.md`) en payant avec PayPal.
+4. Faire la commande test (voir `commande-test.md`), gratuite, avec la fausse carte.
 
 **Message prêt à envoyer au service client PayPal** (sur paypal.com/fr, rubrique **Aide** > **Nous contacter**, par messagerie) :
 
@@ -169,7 +169,7 @@ Les frais de PayPal peuvent varier selon l'éligibilité ou un contrat personnal
 ## 8. La règle : aucune ouverture sans paiement réel réussi
 
 - [ ] Un moyen de paiement est activé (Shopify Payments **ou** PayPal), **pas en mode test**.
-- [ ] La commande test (`commande-test.md`) a été **payée pour de vrai** avec ta propre carte ou ton propre compte PayPal.
+- [ ] La commande test gratuite (`commande-test.md`) est réussie, puis « Bogus Gateway » est désactivé.
 - [ ] La commande apparaît dans Shopify avec le statut **« Payée »**.
 - [ ] Le paiement apparaît côté Shopify Payments (Finances > Virements) ou côté PayPal (Activité), même si le virement vers ta banque est encore en attente.
 

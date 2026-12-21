@@ -97,7 +97,7 @@ Pas d'avis demandé avant réception, et pas d'avis rédigé à la place de quel
 
 ### 4.1 Conditions avant de dépenser le premier euro (toutes obligatoires)
 - [ ] Boutique ouverte : paiement actif, politiques complètes, médiateur, tarif de livraison à 7,99 € supprimé.
-- [ ] Au moins **une vraie commande test** passée de bout en bout, pour connaître le vrai coût Printful.
+- [ ] Commande test **gratuite** réussie (`operations/commande-test.md`) et vrai coût lu dans Printful, sans confirmer.
 - [ ] Application **Facebook & Instagram** de Shopify installée par le fondateur, pixel et API Conversions actifs, domaine vérifié dans le Business Manager.
 - [ ] **Bandeau cookies** actif (Paramètres > Confidentialité des clients) : sans consentement, pas de pixel.
 - [ ] Moyen de paiement publicitaire ajouté par le fondateur, et **plafond de dépense du compte** réglé (Paramètres de paiement > Limite de dépenses du compte), par exemple à 50 €.
@@ -136,7 +136,7 @@ Le plan d'acquisition conseillait d'attendre 10 commandes. Le fondateur veut all
 Chaque visuel porte déjà en bas la mention « Maquette : produit Printful + notre design, animal illustré et prénom d'exemple ». Ne pas la recadrer.
 
 ### 4.4 Combien une vente peut coûter au maximum (avec le code)
-Source : `JOURNAL-DE-BORD.md` §3 (colonne « Après BIENVENUE10 »). Ces marges ne sont **pas encore vérifiées sur une vraie facture Printful** : à refaire après la commande test.
+Source : `JOURNAL-DE-BORD.md` §3 (colonne « Après BIENVENUE10 »). Ces marges ne sont **pas encore vérifiées sur une vraie facture Printful** : à refaire avec les prix affichés dans Printful.
 
 | Produit mis en avant | Prix | Marge nette après −10 % = coût par achat maximal | Coût par achat visé (moitié) |
 |---|---|---|---|

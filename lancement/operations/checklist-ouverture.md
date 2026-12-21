@@ -11,7 +11,7 @@
 
 - [ ] Shopify Payments **ou** PayPal Professionnel est activé, hors mode test (Paramètres > Paiements). **Fondateur**
 - [ ] La réponse écrite du support Shopify (et de PayPal si besoin) sur l'absence de SIRET est gardée en capture. **Fondateur**
-- [ ] La commande test a été **payée pour de vrai** et apparaît « Payée » (`commande-test.md`). **Fondateur**
+- [ ] La commande test **gratuite** (fausse carte) est réussie, photo comprise (`commande-test.md`), et le paiement de test « Bogus Gateway » est **désactivé**. **Fondateur**
 - [ ] Le paiement test apparaît dans Finances > Virements ou dans l'activité PayPal. **Fondateur**
 - [ ] Le libellé sur le relevé bancaire du client est « PETITE TRUFFE » ou équivalent reconnaissable. **Fondateur**
 - [ ] Les frais réellement affichés dans le compte (Shopify Payments ou PayPal) sont notés et envoyés à Claude pour recalculer les marges. **Fondateur**
