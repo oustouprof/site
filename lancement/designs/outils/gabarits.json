@@ -1,0 +1,75 @@
+{
+  "_lisez_moi": "Gabarits d'impression Petite Truffe utilisés par petite_truffe_designs.py. « confirmé » = vérifié dans le catalogue public Printful (api.printful.com/products/variant/<id>, 21/12/2026). « à vérifier » = calcul ou hypothèse, à confirmer dans l'éditeur de commande Printful (les gabarits de fichiers demandent une connexion). Le champ « note » résume le produit : il reste « à vérifier » tant que la taille en px n'est pas confirmée.",
+  "produits": {
+    "affiche-portrait-animal": {
+      "printful_produit": 268,
+      "printful_variante": 8947,
+      "nom_printful": "Enhanced Matte Paper Poster 21×30 cm",
+      "taille_px": [2480, 3543],
+      "dpi": 300,
+      "fond": "plein",
+      "modeles": ["1 Arche", "2 Médaillon", "3 Géométrique"],
+      "note": "à vérifier",
+      "statut_ids": "confirmé",
+      "statut_taille": "à vérifier",
+      "detail": "21 x 30 cm à 300 dpi (calcul). Fond perdu non confirmé : textes et photo à plus de 120 px des bords."
+    },
+    "mug-maman-de": {
+      "printful_produit": 19,
+      "printful_variante": 1320,
+      "nom_printful": "White Glossy Mug 11 oz",
+      "taille_px": [2700, 1050],
+      "dpi": 300,
+      "fond": "transparent",
+      "modeles": ["1 Classique", "2 Badge et pattes", "3 Étoiles"],
+      "note": "à vérifier",
+      "statut_ids": "confirmé",
+      "statut_taille": "à vérifier",
+      "detail": "Tour complet 9 x 3,5 po à 300 dpi (hypothèse). Anse sur les bords gauche et droit : rien d'important à moins de 150 px des bords. Option --prefixe \"Papa de\" pour le duo."
+    },
+    "toile-portrait-animal": {
+      "printful_produit": 3,
+      "printful_variante": 19293,
+      "nom_printful": "Canvas (in) 8″×10″",
+      "taille_px": [2400, 3000],
+      "dpi": 300,
+      "fond": "plein",
+      "modeles": ["1 Arche", "2 Médaillon", "3 Géométrique"],
+      "note": "à vérifier",
+      "statut_ids": "confirmé",
+      "statut_taille": "à vérifier",
+      "detail": "Face 8 x 10 po à 300 dpi (calcul). Le design doit couvrir toute la zone d'impression. Bords du châssis (miroir, couleur unie ou image prolongée) non documentés publiquement : option --bord-toile miroir (marge de 375 px = 1,25 po par côté, soit 3150 x 3750 px, épaisseur supposée, réglable avec --marge-toile). Dimensions exactes à confirmer dans l'éditeur de commande Printful."
+    },
+    "mug-portrait-animal": {
+      "variantes": [
+        {"couleur": "noir brillant", "printful_produit": 300, "printful_variante": 9323, "nom_printful": "Black Glossy Mug (11 oz)"},
+        {"couleur": "blanc, intérieur rose", "printful_produit": 403, "printful_variante": 12578, "nom_printful": "Ceramic Mug with Color Inside (Pink / 11 oz)"}
+      ],
+      "taille_px": [2700, 1050],
+      "dpi": 300,
+      "fond": "transparent",
+      "modeles": ["1 Arche", "2 Médaillon", "3 Géométrique"],
+      "note": "à vérifier",
+      "statut_ids": "confirmé",
+      "statut_taille": "à vérifier",
+      "detail": "Même fichier pour les deux variantes : le design de l'affiche (990 px de haut) répété deux fois, centres à x = 675 et x = 2025. Format 2700 x 1050 non confirmé officiellement. Mug noir : rendu des couleurs claires (encre blanche ou non) à confirmer."
+    },
+    "coffret-toile-mug": {
+      "fichiers": [
+        {"suffixe": "-toile", "gabarit": "toile-portrait-animal", "modele": "N (1 Arche, 2 Médaillon, 3 Géométrique)"},
+        {"suffixe": "-mug", "gabarit": "mug-maman-de", "modele": "N assorti (1 Classique, 2 Badge et pattes, 3 Étoiles)"}
+      ],
+      "note": "à vérifier",
+      "statut_ids": "confirmé",
+      "statut_taille": "à vérifier",
+      "detail": "Pas de gabarit propre : deux fichiers, toile Printful 3 / 19293 et mug blanc Printful 19 / 1320. Mêmes réserves que la toile et le mug."
+    }
+  },
+  "controle_photo": {
+    "resolution_dpi_dans_le_cadre": {"refus_sous": 150, "ok_des": 200},
+    "nettete_variance_laplacien": {"refus_sous": 50, "ok_des": 150, "mesure": "image ramenée à 1000 px max (ou à la taille du cadre imprimé), contraste étiré, 90e centile des carreaux 8 x 8"},
+    "exposition_luminosite_moyenne": {"refus_hors": [40, 225], "ok_entre": [70, 195]},
+    "note": "à vérifier",
+    "detail": "Seuils réglés sur des photos de test synthétiques : à ajuster avec les premières vraies photos de clients."
+  }
+}

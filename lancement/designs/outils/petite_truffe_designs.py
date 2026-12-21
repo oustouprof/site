@@ -9,6 +9,19 @@ Usage :
   python3 petite_truffe_designs.py --produit affiche-portrait-animal --modele 1 \
       --prenom "Princesse Caramel" --photo /chemin/photo.jpg --sortie commande-1001.png
 
+  # nouveaux produits (catalogue v2)
+  python3 petite_truffe_designs.py --produit toile-portrait-animal --modele 2 --prenom "Biscuit" \
+      --photo photo.jpg --sortie toile-1002.png [--bord-toile miroir]
+  python3 petite_truffe_designs.py --produit mug-portrait-animal --modele 3 --prenom "Biscuit" \
+      --photo photo.jpg --sortie mug-portrait-1003.png
+  python3 petite_truffe_designs.py --produit coffret-toile-mug --modele 1 --prenom "Biscuit" \
+      --photo photo.jpg --sortie coffret-1004.png   # écrit coffret-1004-toile.png et coffret-1004-mug.png
+
+  # contrôler seulement la photo du client (résolution, netteté, exposition)
+  python3 petite_truffe_designs.py --controle-seul --produit toile-portrait-animal --modele 2 --photo photo.jpg
+
+Dimensions et identifiants Printful : voir gabarits.json (à côté de ce script).
+
 Polices : Fraunces (Bold/Regular), Caveat (Bold/Regular), Inter (Bold/Regular), licences OFL.
 Le texte est mesuré avec Pillow pour réduire la taille du prénom si besoin, puis
 passer sur 2 lignes (coupure à l'espace) si le prénom contient un espace.
@@ -400,41 +413,237 @@ def build_all():
             print(product, mname, "Biscuit", size, "| long:", lines_t, size_t, ok_t, "| max 1 mot:", mx1, "| max composé:", mx2)
     return report
 
-def build_final(product, model, name, photo, out, prefix=None):
+# =====================================================================
+# CONTRÔLE DE LA PHOTO DU CLIENT (résolution, netteté, exposition), numpy seulement
+# =====================================================================
+# Cadre photo de chaque modèle d'affiche, en px dans le fichier 2480 x 3543 (voir aff_*).
+CADRES_AFFICHE = {1: (1700, 2000), 2: (1600, 1600), 3: (1800, 1800)}
+# Résolution effective de la photo dans son cadre (dpi) : refus sous 150 (minimum Printful), OK dès 200.
+DPI_REFUS, DPI_OK = 150, 200
+# Netteté : variance du laplacien (image ramenée à 1000 px de grand côté, niveaux 0-255),
+# prise sur les 10 % de carreaux les plus nets (le sujet peut être net sur un fond flou).
+NET_REFUS, NET_OK = 50, 150
+# Exposition : luminosité moyenne (0 = noir, 255 = blanc).
+EXPO_REFUS, EXPO_OK = (40, 225), (70, 195)
+VERDICTS = ["OK", "Limite (prévenir le client)", "Refus (demander une autre photo)"]
+
+def charger_photo(photo):
+    """Ouvre la photo (orientation EXIF corrigée) et renvoie (image RGB, base64 JPEG)."""
+    from PIL import ImageOps
+    im = ImageOps.exif_transpose(Image.open(photo)).convert("RGB")
+    buf = io.BytesIO(); im.save(buf, "JPEG", quality=95)
+    return im, base64.b64encode(buf.getvalue()).decode()
+
+def nettete(im, taille=1000):
+    """Variance du laplacien. L'image est ramenée à `taille` px de grand côté (au plus 1000, la
+    taille du cadre à l'impression pour un petit produit) et son contraste est étiré (1er-99e
+    centile) : une photo sombre mais nette n'est pas comptée comme floue."""
+    import numpy as np
+    g = im.convert("L")
+    if max(g.size) > taille:
+        r = taille / max(g.size)
+        g = g.resize((max(1, round(g.width * r)), max(1, round(g.height * r))), Image.LANCZOS)
+    a = np.asarray(g, dtype=np.float32)
+    lo, hi = np.percentile(a, (1, 99))
+    a = (a - lo) * (255.0 / max(hi - lo, 1.0))
+    lap = a[:-2, 1:-1] + a[2:, 1:-1] + a[1:-1, :-2] + a[1:-1, 2:] - 4 * a[1:-1, 1:-1]
+    n = 8
+    hs, ws = lap.shape[0] // n, lap.shape[1] // n
+    if hs < 4 or ws < 4:
+        return float(lap.var())
+    tiles = [lap[i*hs:(i+1)*hs, j*ws:(j+1)*ws].var() for i in range(n) for j in range(n)]
+    return float(np.percentile(tiles, 90))
+
+def cadre_photo_px(product, model):
+    """Taille (l, h) du cadre photo dans le fichier d'impression du produit."""
+    fw, fh = CADRES_AFFICHE[model]
+    k = {"affiche-portrait-animal": 1.0, "toile-portrait-animal": TH / AH,
+         "coffret-toile-mug": TH / AH, "mug-portrait-animal": MUG_PORTRAIT_H / AH}[product]
+    return round(fw * k), round(fh * k)
+
+def controle_photo(im, product, model, label="photo", avant_generation=True):
+    """Affiche le contrôle et renvoie l'indice du verdict (0 OK, 1 Limite, 2 Refus)."""
+    import numpy as np
+    pw, ph = im.size
+    fw, fh = cadre_photo_px(product, model)
+    dpi = 300 / max(fw / pw, fh / ph)  # la photo couvre le cadre (recadrage centré)
+    r_res = 2 if dpi < DPI_REFUS else (1 if dpi < DPI_OK else 0)
+    mini = (math.ceil(fw * DPI_REFUS / 300), math.ceil(fh * DPI_REFUS / 300))
+    conseil = (math.ceil(fw * DPI_OK / 300), math.ceil(fh * DPI_OK / 300))
+    v = nettete(im, min(1000, max(fw, fh)))
+    r_net = 2 if v < NET_REFUS else (1 if v < NET_OK else 0)
+    m = float(np.asarray(im.convert("L"), dtype=np.float32).mean())
+    r_exp = 2 if (m < EXPO_REFUS[0] or m > EXPO_REFUS[1]) else (1 if (m < EXPO_OK[0] or m > EXPO_OK[1]) else 0)
+    sens = " (trop sombre)" if m < EXPO_OK[0] else (" (trop claire)" if m > EXPO_OK[1] else "")
+    court = ["OK", "Limite", "Refus"]
+    print(f"Contrôle de la {label} ({pw} x {ph} px) pour {product}, modèle {model} :")
+    print(f"  - Résolution : {court[r_res]} : environ {dpi:.0f} dpi dans le cadre photo de {fw} x {fh} px "
+          f"(la partie gardée après recadrage doit faire au moins {mini[0]} x {mini[1]} px, conseillé {conseil[0]} x {conseil[1]} px)")
+    print(f"  - Netteté : {court[r_net]} : variance du laplacien {v:.0f} (refus sous {NET_REFUS}, OK dès {NET_OK})")
+    print(f"  - Exposition : {court[r_exp]} : luminosité moyenne {m:.0f}/255{sens} (OK entre {EXPO_OK[0]} et {EXPO_OK[1]})")
+    verdict = max(r_res, r_net, r_exp)
+    print(f"  => {VERDICTS[verdict]}")
+    if verdict == 2 and avant_generation:
+        print("  Les fichiers sont quand même produits pour contrôle : ne pas les envoyer à Printful.")
+    return verdict
+
+# =====================================================================
+# TOILE 8 x 10 po (Printful 3 / 19293) : face 2400 x 3000 px à 300 dpi, mêmes modèles que l'affiche.
+# Le design de l'affiche (rapport 0,70) est mis à la hauteur de la toile (rapport 0,80) ; le fond
+# et les formes décoratives sont prolongés à gauche et à droite (viewBox élargi), rien n'est étiré.
+# Bords du châssis : NON DOCUMENTÉS publiquement. Dimensions à confirmer dans l'éditeur de commande Printful.
+# =====================================================================
+TW, TH = 2400, 3000
+MARGE_MIROIR_PX = 375  # 1,25 po à 300 dpi : épaisseur de châssis SUPPOSÉE, à confirmer chez Printful
+TOILE_NOTE = ("Toile 8 x 10 po (Printful 3 / 19293), face 2400 x 3000 px à 300 dpi (calcul, À CONFIRMER dans "
+              "l'éditeur de commande Printful). Bords du châssis non documentés : voir l'option « bord-toile » du script.")
+AVERT_TOILE = ("ATTENTION toile : dimensions et bords (miroir, couleur unie ou image prolongée) À CONFIRMER dans "
+               "l'éditeur de commande Printful avant d'envoyer le fichier.")
+
+def toile_svg(fn, name, mode, photo_b64=None):
+    svg, ok, size, lines = fn(name, mode, photo_b64)
+    vw = AH * TW / TH            # largeur du viewBox en unités de l'affiche
+    x0 = -(vw - AW) / 2          # bande ajoutée de chaque côté
+    head_old = f'width="{AW}" height="{AH}" viewBox="0 0 {AW} {AH}"'
+    head_new = f'width="{TW}" height="{TH}" viewBox="{x0:.1f} 0 {vw:.1f} {AH}"'
+    bg_old = f'<rect width="{AW}" height="{AH}" fill='
+    bg_new = f'<rect x="{x0:.1f}" width="{vw:.1f}" height="{AH}" fill='
+    assert svg.count(head_old) == 1 and svg.count(bg_old) == 1, "gabarit d'affiche inattendu"
+    svg = svg.replace(head_old, head_new).replace(bg_old, bg_new).replace(AFF_NOTE, TOILE_NOTE)
+    return svg, ok, size, lines
+
+def bord_miroir(img, m):
+    """Ajoute une marge de m px sur les 4 côtés, remplie par le bord de l'image en miroir."""
+    T = Image.Transpose
+    w, h = img.size
+    m = min(m, w, h)
+    out = Image.new(img.mode, (w + 2 * m, h + 2 * m))
+    out.paste(img, (m, m))
+    out.paste(img.crop((0, 0, m, h)).transpose(T.FLIP_LEFT_RIGHT), (0, m))
+    out.paste(img.crop((w - m, 0, w, h)).transpose(T.FLIP_LEFT_RIGHT), (w + m, m))
+    out.paste(img.crop((0, 0, w, m)).transpose(T.FLIP_TOP_BOTTOM), (m, 0))
+    out.paste(img.crop((0, h - m, w, h)).transpose(T.FLIP_TOP_BOTTOM), (m, h + m))
+    for (cx, cy), (px, py) in [((0, 0), (0, 0)), ((w - m, 0), (w + m, 0)),
+                               ((0, h - m), (0, h + m)), ((w - m, h - m), (w + m, h + m))]:
+        out.paste(img.crop((cx, cy, cx + m, cy + m)).transpose(T.ROTATE_180), (px, py))
+    return out
+
+# =====================================================================
+# MUG PORTRAIT 11 oz : noir brillant (Printful 300 / 9323) ou blanc intérieur rose (403 / 12578).
+# Même fichier pour les deux : 2700 x 1050 px transparent, design de l'affiche répété sur les deux
+# faces (comme portrait_mug_design() dans maquettes_printful.py). Format NON confirmé officiellement.
+# =====================================================================
+MUG_PORTRAIT_H = MH - 60
+MUG_PORTRAIT_FACES = (675, 2025)
+AVERT_MUG = ("ATTENTION mug : le format 2700 x 1050 px n'est pas confirmé officiellement par Printful. "
+             "Vérifier dans l'éditeur de commande Printful (zone d'impression et position de l'anse).")
+
+def mug_portrait_img(fn, name, mode, photo_b64=None):
+    svg, ok, size, lines = fn(name, mode, photo_b64)
+    aff = render_png(svg, AW, AH).convert("RGB")
+    f = Image.new("RGBA", (MW, MH), (0, 0, 0, 0))
+    h = MUG_PORTRAIT_H
+    w = int(AW * h / AH)
+    a = aff.resize((w, h), Image.LANCZOS).convert("RGBA")
+    for c in MUG_PORTRAIT_FACES:
+        f.paste(a, (c - w // 2, (MH - h) // 2), a)
+    return f, ok, size, lines
+
+# Produits du catalogue v2 (préparation de commande seulement, pas dans --tout).
+AFF_MODELES = PRODUCTS["affiche-portrait-animal"]["models"]
+NOUVEAUX = {
+    "toile-portrait-animal": {"size": (TW, TH), "photo": True},
+    "mug-portrait-animal": {"size": (MW, MH), "photo": True},
+    "coffret-toile-mug": {"photo": True},  # toile modèle N + mug « Maman de » modèle N
+}
+
+def _resultat(ok, out, w, h, size, lines, extra=""):
+    print(f"{'OK' if ok else 'À REFAIRE (prénom trop long)'} {out} ({w}x{h}px{extra}) taille prénom {size}px, lignes {lines}")
+    if not ok:
+        print("ATTENTION : le prénom ne tient pas à la taille minimale. Raccourcir le prénom.", file=sys.stderr)
+    return ok
+
+def _final_standard(product, model, name, b64, out, prefix=None):
     spec = PRODUCTS[product]
     mname, fn = spec["models"][model - 1]
-    b64 = None
-    if photo:
-        from PIL import ImageOps
-        im = ImageOps.exif_transpose(Image.open(photo)).convert("RGB")
-        if min(im.size) < 900:
-            print(f"ATTENTION : photo petite ({im.size[0]}x{im.size[1]} px). Sous 150 dpi dans le cadre : demander une photo plus grande.", file=sys.stderr)
-        buf = io.BytesIO(); im.save(buf, "JPEG", quality=95)
-        b64 = base64.b64encode(buf.getvalue()).decode()
     kwargs = {"prefix": prefix} if prefix and not spec["photo"] else {}
     svg, ok, size, lines = fn(name, "final" if b64 else "template", b64, **kwargs)
-    if not ok:
-        print(f"ATTENTION : « {name} » ne tient pas à la taille minimale. Raccourcir le prénom.", file=sys.stderr)
     w, h = spec["size"]
     save_print_png(render_png(svg, w, h), out, spec["transparent"])
     open(os.path.splitext(out)[0] + ".svg", "w", encoding="utf-8").write(svg)
-    print(f"{'OK' if ok else 'À REFAIRE (prénom trop long)'} {out} ({w}x{h}px) taille prénom {size}px, lignes {lines}")
+    return _resultat(ok, out, w, h, size, lines)
+
+def _final_toile(model, name, b64, out, bord="aucun", marge=MARGE_MIROIR_PX):
+    fn = AFF_MODELES[model - 1][1]
+    svg, ok, size, lines = toile_svg(fn, name, "final" if b64 else "template", b64)
+    img = render_png(svg, TW, TH)
+    open(os.path.splitext(out)[0] + ".svg", "w", encoding="utf-8").write(svg)  # face seule
+    extra = ", face seule"
+    if bord == "miroir":
+        img = bord_miroir(img.convert("RGB"), marge)
+        extra = f", face {TW}x{TH} + bord miroir de {marge} px"
+    save_print_png(img, out, False)
+    print(AVERT_TOILE, file=sys.stderr)
+    return _resultat(ok, out, img.width, img.height, round(size * TH / AH, 1), lines, extra)
+
+def _final_mug_portrait(model, name, b64, out):
+    fn = AFF_MODELES[model - 1][1]
+    img, ok, size, lines = mug_portrait_img(fn, name, "final" if b64 else "template", b64)
+    save_print_png(img, out, True)
+    print(AVERT_MUG, file=sys.stderr)
+    print("Même fichier pour le mug noir (Printful 300 / 9323) et le mug blanc à intérieur rose (Printful 403 / 12578).")
+    return _resultat(ok, out, MW, MH, round(size * MUG_PORTRAIT_H / AH, 1), lines, ", fond transparent")
+
+def build_final(product, model, name, photo, out, prefix=None, bord="aucun", marge=MARGE_MIROIR_PX):
+    a_photo = PRODUCTS[product]["photo"] if product in PRODUCTS else NOUVEAUX[product]["photo"]
+    b64 = None
+    if photo and a_photo:
+        im, b64 = charger_photo(photo)
+        controle_photo(im, product, model)
+    elif photo:
+        print(f"Remarque : {product} n'utilise pas de photo, elle est ignorée.", file=sys.stderr)
+    elif a_photo:
+        print("Remarque : pas de --photo, le cadre « VOTRE PHOTO ICI » est laissé vide (fichier de contrôle).", file=sys.stderr)
+    if prefix and product in ("affiche-portrait-animal", "toile-portrait-animal", "mug-portrait-animal"):
+        print(f"Remarque : --prefixe ne sert pas pour {product}, il est ignoré.", file=sys.stderr)
+    if product in PRODUCTS:
+        ok = _final_standard(product, model, name, b64, out, prefix)
+    elif product == "toile-portrait-animal":
+        ok = _final_toile(model, name, b64, out, bord, marge)
+    elif product == "mug-portrait-animal":
+        ok = _final_mug_portrait(model, name, b64, out)
+    else:  # coffret-toile-mug : deux fichiers, modèles assortis (1 Arche + Classique, etc.)
+        base, ext = os.path.splitext(out)
+        ext = ext or ".png"
+        ok1 = _final_toile(model, name, b64, f"{base}-toile{ext}", bord, marge)
+        ok2 = _final_standard("mug-maman-de", model, name, None, f"{base}-mug{ext}", prefix)
+        ok = ok1 and ok2
     if not ok:
         sys.exit(2)
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--tout", action="store_true")
-    ap.add_argument("--produit", choices=list(PRODUCTS))
+    ap.add_argument("--produit", choices=list(PRODUCTS) + list(NOUVEAUX))
     ap.add_argument("--modele", type=int, choices=[1, 2, 3])
     ap.add_argument("--prenom")
-    ap.add_argument("--prefixe", help="mug : texte avant le prénom (ex. « Papa de »)")
+    ap.add_argument("--prefixe", help="mug « Maman de » et coffrets : texte avant le prénom (ex. « Papa de »)")
     ap.add_argument("--photo")
     ap.add_argument("--sortie")
+    ap.add_argument("--bord-toile", choices=["aucun", "miroir"], default="aucun",
+                    help="toile : aucun = face seule 2400x3000 ; miroir = marge en miroir autour (à confirmer chez Printful)")
+    ap.add_argument("--marge-toile", type=int, default=MARGE_MIROIR_PX,
+                    help=f"toile, avec --bord-toile miroir : largeur de la marge en px (défaut {MARGE_MIROIR_PX} = 1,25 po, à confirmer)")
+    ap.add_argument("--controle-seul", action="store_true", help="contrôler la photo sans produire de fichier")
     a = ap.parse_args()
     if a.tout:
         build_all()
+    elif a.controle_seul:
+        prods = ["affiche-portrait-animal"] + [p for p in NOUVEAUX]
+        if a.produit not in prods or not a.modele or not a.photo:
+            ap.error("--controle-seul demande --produit (avec photo), --modele et --photo")
+        sys.exit(3 if controle_photo(charger_photo(a.photo)[0], a.produit, a.modele, avant_generation=False) == 2 else 0)
     elif a.produit and a.modele and a.prenom and a.sortie:
-        build_final(a.produit, a.modele, a.prenom, a.photo, a.sortie, a.prefixe)
+        build_final(a.produit, a.modele, a.prenom, a.photo, a.sortie, a.prefixe, a.bord_toile, a.marge_toile)
     else:
         ap.print_help()
