@@ -1,4 +1,4 @@
-﻿<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
+<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
 <p><em>Dernière mise à jour : 21 décembre 2026</em></p>
 <h2>Article 1 - Qui sommes-nous ?</h2>
 <p>Les présentes conditions générales de vente (CGV) s'appliquent aux ventes conclues sur le site <strong>Petite Truffe</strong> (https://atelierpetitetruffe.fr) entre :</p>
@@ -7,50 +7,50 @@
 <li>et toute personne physique agissant en qualité de consommateur (ci-après « vous » ou « le client »).</li>
 </ul>
 <p>Le site propose des accessoires personnalisés pour chiens et chats et pour leurs propriétaires (au lancement : affiches portrait, mugs et coffrets affiche + mug), fabriqués à la demande.</p>
-<p>Les CGV applicables sont celles en vigueur à la date de votre commande. Vous les acceptez en cochant la case prévue avant de valider votre commande. Vous pouvez les enregistrer ou les imprimer.</p>
+<p>Les CGV applicables sont celles en vigueur à la date de votre commande. Elles sont accessibles en bas de chaque page du site et de la page de paiement, et vous les acceptez en passant commande [À FAIRE RELIRE : ajouter une case ou une mention d'acceptation au paiement]. Vous pouvez les enregistrer ou les imprimer.</p>
 <h2>Article 2 - Produits</h2>
 <p>Les caractéristiques essentielles de chaque produit (dimensions, matière, entretien, options de personnalisation, délai de fabrication) sont présentées sur sa fiche produit. Les photos et visuels de démonstration sont non contractuels quant au rendu exact : les couleurs peuvent varier légèrement selon votre écran et selon la photo que vous fournissez.</p>
-<p>Chaque produit étant fabriqué à l'unité, l'aperçu affiché à l'écran est une simulation. Le rendu final dépend de la qualité et de la résolution de la photo fournie.</p>
+<p>Les visuels affichés sur les fiches sont des visuels de design, avec un prénom d'exemple. Le rendu final dépend de la qualité et de la résolution de la photo fournie.</p>
 <h2>Article 3 - Commande</h2>
 <p>Pour commander :</p>
 <ol>
-<li>choisissez le produit et ses options ;</li>
-<li>ajoutez votre photo et/ou votre texte (prénom de l'animal, message) dans les champs prévus ;</li>
-<li><strong>vérifiez l'aperçu, l'orthographe du texte et le cadrage de la photo</strong> ;</li>
+<li>choisissez le produit et son modèle ;</li>
+<li>indiquez le prénom de votre animal et <strong>vérifiez son orthographe</strong> ;</li>
 <li>renseignez vos coordonnées et l'adresse de livraison ;</li>
 <li>acceptez les présentes CGV ;</li>
-<li>validez la commande en cliquant sur le bouton « Commander avec obligation de paiement » (ou formule équivalente) et procédez au paiement.</li>
+<li>validez la commande en cliquant sur le bouton « Commander avec obligation de paiement » (ou formule équivalente) et procédez au paiement ;</li>
+<li>pour l'affiche et le coffret, envoyez la photo de votre animal en répondant à l'e-mail reçu après la commande.</li>
 </ol>
 <p>Le contrat est conclu à la confirmation du paiement. Un e-mail de confirmation récapitulant votre commande vous est envoyé à l'adresse indiquée.</p>
 <p><strong>Modification ou annulation avant fabrication</strong> : la fabrication démarrant rapidement, vous pouvez nous demander de corriger ou d'annuler une commande en nous écrivant à [EMAIL] dans un délai de [DÉLAI À CONFIRMER, par exemple 12 heures] après la commande. Passé ce délai, la fabrication peut avoir commencé et la modification n'est plus possible.</p>
 <p>Nous pouvons refuser ou annuler une commande, avec remboursement intégral, en cas de contenu non conforme à l'article 4, de litige antérieur de paiement, ou d'impossibilité de fabrication. Vous en êtes informé par e-mail.</p>
 <h2>Article 4 - Photos et textes fournis par le client</h2>
 <h3>4.1 Votre responsabilité sur le contenu</h3>
-<p>Vous êtes seul responsable de la photo et du texte que vous nous transmettez. <strong>Nous fabriquons le produit tel que vous l'avez validé</strong> : nous ne corrigeons pas l'orthographe ni le cadrage, sauf erreur de notre part ou de notre partenaire de fabrication.</p>
+<p>Vous êtes seul responsable de la photo et du texte que vous nous transmettez. <strong>Nous imprimons le prénom tel que vous l'avez saisi</strong> : nous ne corrigeons pas son orthographe. Le cadrage de la photo est fait par nous.</p>
 <p>Vous garantissez que :</p>
 <ul>
 <li>vous êtes l'auteur de la photo ou disposez de l'autorisation de son auteur pour l'utiliser ;</li>
 <li>la photo ne représente pas une personne identifiable sans son accord ;</li>
-<li>le contenu ne reprend aucune marque, logo, personnage ou oeuvre protégés appartenant à un tiers ;</li>
+<li>le contenu ne reprend aucune marque, logo, personnage ou œuvre protégés appartenant à un tiers ;</li>
 <li>le contenu n'est ni injurieux, ni diffamatoire, ni discriminatoire, ni contraire à la loi.</li>
 </ul>
 <p>Nous pouvons refuser un contenu qui ne respecte pas ces règles. Vous êtes alors remboursé intégralement.</p>
 <h3>4.2 Qualité de la photo</h3>
-<p>Nous vous recommandons une photo nette, bien éclairée, d'une résolution suffisante ([RÉSOLUTION MINIMALE RECOMMANDÉE À CONFIRMER AVEC LE FOURNISSEUR]). Une photo floue ou trop petite donnera un résultat flou ou pixellisé : ce rendu ne constitue pas un défaut de conformité, dès lors qu'il résulte de la photo fournie. Si nous constatons que votre photo risque de donner un mauvais résultat, nous pouvons vous contacter avant fabrication.</p>
+<p>Nous vous recommandons une photo nette, bien éclairée, d'une résolution suffisante (au moins 1 500 pixels de côté ; l'original de votre téléphone est idéal). Une photo floue ou trop petite donnera un résultat flou ou pixellisé : ce rendu ne constitue pas un défaut de conformité, dès lors qu'il résulte de la photo fournie. Si votre photo risque de donner un mauvais résultat, nous vous prévenons avant impression.</p>
 <h3>4.3 Droits sur la photo envoyée</h3>
 <p>Vous restez propriétaire de votre photo et de vos textes. Vous nous accordez, ainsi qu'à notre partenaire de fabrication, une autorisation <strong>gratuite, non exclusive et limitée</strong> à la reproduction de la photo et du texte <strong>pour la seule fabrication, l'expédition et le suivi de votre commande</strong> (y compris le service après-vente).</p>
 <p><strong>Nous n'utilisons pas votre photo ni la photo de votre produit pour notre communication</strong> (site, réseaux sociaux, publicité) sans votre accord écrit, exprès et distinct, que vous pouvez retirer à tout moment.</p>
-<p>Les fichiers sont conservés pendant la durée indiquée dans notre Politique de confidentialité, puis supprimés.</p>
+<p>Les fichiers sont conservés [DURÉE À FIXER] après la livraison, puis supprimés.</p>
 <h2>Article 5 - Prix</h2>
 <p>Les prix sont indiqués <strong>en euros</strong>. Petite Truffe bénéficiant de la franchise en base de TVA, <strong>TVA non applicable, art. 293 B du CGI</strong> : le prix affiché est le prix final payé pour le produit.</p>
-<p>Les frais de livraison sont indiqués avant la validation de la commande et ajoutés au prix des produits. Le montant total est récapitulé avant le paiement.</p>
+<p>La livraison en France métropolitaine est incluse dans le prix des produits : aucun frais de livraison n'est ajouté au moment du paiement. Le montant total est récapitulé avant le paiement.</p>
 <p>Nous pouvons modifier nos prix à tout moment ; le prix applicable est celui affiché au moment de votre commande.</p>
 <h2>Article 6 - Paiement</h2>
-<p>Le paiement s'effectue en ligne au moment de la commande, par les moyens proposés sur la page de paiement ([MOYENS DE PAIEMENT À CONFIRMER : carte bancaire via Shopify Payments, PayPal, etc.]). Les paiements sont traités par Shopify Payments ; Petite Truffe n'a jamais accès à vos coordonnées bancaires complètes.</p>
+<p>Le paiement s'effectue en ligne au moment de la commande, par les moyens proposés sur la page de paiement ([MOYENS DE PAIEMENT À CONFIRMER une fois les paiements activés]). Les paiements sont traités par notre prestataire de paiement [À CONFIRMER : Shopify Payments une fois activé] ; Petite Truffe n'a jamais accès à vos coordonnées bancaires complètes.</p>
 <p>La fabrication n'est lancée qu'après confirmation du paiement.</p>
 <h2>Article 7 - Fabrication et livraison</h2>
 <h3>7.1 Délais</h3>
-<p>Chaque produit est fabriqué à la demande et imprimé en Europe (Espagne ou Lettonie) [à vérifier dans Printful] par notre partenaire d'impression Printful. <strong>Le délai de fabrication et le délai de livraison estimés sont indiqués sur chaque fiche produit et rappelés avant la validation de la commande.</strong> Le délai total s'entend à compter de la confirmation du paiement.</p>
+<p>Chaque produit est fabriqué à la demande et imprimé en Europe (Espagne ou Lettonie) par notre partenaire d'impression Printful. <strong>Le délai de fabrication et le délai de livraison sont indiqués sur chaque fiche produit.</strong> Le délai court à compter de la confirmation du paiement pour le mug, et à compter de la réception de votre photo pour l'affiche et le coffret (photo demandée par e-mail juste après la commande). [À FAIRE RELIRE : point de départ du délai, art. L216-1]</p>
 <p>À défaut d'indication de délai, la livraison intervient au plus tard <strong>30 jours</strong> après la conclusion du contrat (art. L216-1 du Code de la consommation).</p>
 <h3>7.2 Zone de livraison</h3>
 <p>Nous livrons en France métropolitaine. Les modalités détaillées figurent dans notre <a href="/policies/shipping-policy">Politique de livraison</a>.</p>
@@ -61,7 +61,7 @@
 <h2>Article 8 - Droit de rétractation</h2>
 <h3>8.1 Produits personnalisés : exception possible</h3>
 <p>Conformément à l'article <strong>L221-28, 3°</strong> du Code de la consommation, le droit de rétractation ne peut pas être exercé pour la fourniture de biens <strong>« confectionnés selon les spécifications du consommateur ou nettement personnalisés »</strong>.</p>
-<p>Sont concernés, chez Petite Truffe, les produits <strong>fabriqués avec la photo et/ou le texte que vous avez fournis</strong> (par exemple : affiche portrait avec la photo et le prénom de votre animal, mug « Maman de » au prénom de votre animal avec le prénom de votre animal, coffret affiche + mug). Cette information est rappelée sur la fiche produit et avant la validation de la commande.</p>
+<p>Sont concernés, chez Petite Truffe, les produits <strong>fabriqués avec la photo et/ou le texte que vous avez fournis</strong> (par exemple : affiche portrait avec la photo et le prénom de votre animal, mug « Maman de » au prénom de votre animal, coffret affiche + mug). Cette information est rappelée sur la fiche produit.</p>
 <p><strong>Ne sont pas concernés</strong> par cette exception, et restent donc soumis au droit de rétractation de 14 jours :</p>
 <ul>
 <li>les produits vendus sans photo ni texte fourni par vous (par exemple un design choisi dans notre catalogue sans personnalisation) ;</li>
@@ -81,10 +81,10 @@
 <h2>Article 9 - Garanties légales</h2>
 <p>Tous nos produits, personnalisés ou non, bénéficient de la <strong>garantie légale de conformité</strong> (articles L217-3 et suivants du Code de la consommation) et de la <strong>garantie légale des vices cachés</strong> (articles 1641 à 1649 du Code civil).</p>
 <p>Pour faire jouer une garantie : écrivez à [EMAIL] avec votre numéro de commande, une description du problème et <strong>une ou plusieurs photos</strong> du produit (et de l'emballage s'il est abîmé). La procédure est détaillée dans notre Politique de retours.</p>
-<h3>Encadré obligatoire sur les garanties légales</h3>
+<h3>Informations sur les garanties légales</h3>
 <blockquote>
 <p><strong>[À VÉRIFIER : recopier mot pour mot le texte officiel de l'annexe à l'article D211-2 du Code de la consommation depuis Légifrance. Le texte ci-dessous reprend la version connue et ne doit pas être publié sans cette vérification.]</strong></p>
-<p>Le consommateur dispose d'un délai de deux ans à compter de la délivrance du bien pour obtenir la mise en oeuvre de la garantie légale de conformité en cas d'apparition d'un défaut de conformité. Durant ce délai, le consommateur n'est tenu d'établir que l'existence du défaut de conformité et non la date d'apparition de celui-ci.</p>
+<p>Le consommateur dispose d'un délai de deux ans à compter de la délivrance du bien pour obtenir la mise en œuvre de la garantie légale de conformité en cas d'apparition d'un défaut de conformité. Durant ce délai, le consommateur n'est tenu d'établir que l'existence du défaut de conformité et non la date d'apparition de celui-ci.</p>
 <p>Lorsque le contrat de vente du bien prévoit la fourniture d'un contenu numérique ou d'un service numérique de manière continue pendant une durée supérieure à deux ans, la garantie légale est applicable à ce contenu numérique ou ce service numérique tout au long de la période de fourniture prévue. Durant ce délai, le consommateur n'est tenu d'établir que l'existence du défaut de conformité affectant le contenu numérique ou le service numérique et non la date d'apparition de celui-ci.</p>
 <p>La garantie légale de conformité emporte obligation pour le professionnel, le cas échéant, de fournir toutes les mises à jour nécessaires au maintien de la conformité du bien.</p>
 <p>La garantie légale de conformité donne au consommateur droit à la réparation ou au remplacement du bien dans un délai de trente jours suivant sa demande, sans frais et sans inconvénient majeur pour lui.</p>
@@ -99,7 +99,7 @@
 <p>Le consommateur n'a pas droit à la résolution de la vente si le défaut de conformité est mineur.</p>
 <p>Toute période d'immobilisation du bien en vue de sa réparation ou de son remplacement suspend la garantie qui restait à courir jusqu'à la délivrance du bien remis en état.</p>
 <p>Les droits mentionnés ci-dessus résultent de l'application des articles L. 217-1 à L. 217-32 du code de la consommation.</p>
-<p>Le vendeur qui fait obstacle de mauvaise foi à la mise en oeuvre de la garantie légale de conformité encourt une amende civile d'un montant maximal de 300 000 euros, qui peut être porté jusqu'à 10 % du chiffre d'affaires moyen annuel (article L. 241-5 du code de la consommation).</p>
+<p>Le vendeur qui fait obstacle de mauvaise foi à la mise en œuvre de la garantie légale de conformité encourt une amende civile d'un montant maximal de 300 000 euros, qui peut être porté jusqu'à 10 % du chiffre d'affaires moyen annuel (article L. 241-5 du code de la consommation).</p>
 <p>Le consommateur bénéficie également de la garantie légale des vices cachés en application des articles 1641 à 1649 du code civil, pendant une durée de deux ans à compter de la découverte du défaut. Cette garantie donne droit à une réduction de prix si le bien est conservé ou à un remboursement intégral contre restitution du bien.</p>
 </blockquote>
 <p>Petite Truffe ne propose pas de garantie commerciale en plus des garanties légales.</p>

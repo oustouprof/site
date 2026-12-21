@@ -1,4 +1,4 @@
-﻿<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
+<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
 <p><em>Dernière mise à jour : 21 décembre 2026</em></p>
 <h2>1. Éditeur du site</h2>
 <p>Le site <strong>Petite Truffe</strong> (accessible à l'adresse https://atelierpetitetruffe.fr) est édité par :</p>
@@ -30,14 +30,14 @@
 <h2>4. Propriété intellectuelle</h2>
 <p>Le nom « Petite Truffe », le logo, les textes, illustrations et visuels créés pour ce site sont la propriété de [PRÉNOM NOM], sauf mention contraire. Toute reproduction sans autorisation écrite est interdite.</p>
 <p>Les polices de caractères utilisées (Fraunces, Inter, Caveat) sont diffusées sous licence SIL Open Font License.</p>
-<p>Les photos envoyées par les clients pour la personnalisation restent leur propriété (voir nos Conditions générales de vente, article « Photos et textes fournis »).</p>
+<p>Les photos envoyées par les clients pour la personnalisation restent leur propriété (voir nos Conditions générales de vente, article 4 « Photos et textes fournis par le client »).</p>
 <h2>5. Données personnelles et cookies</h2>
-<p>Le traitement de vos données personnelles et l'utilisation de cookies sont décrits dans notre <a href="/policies/privacy-policy">Politique de confidentialité</a>. Vous pouvez modifier vos choix de cookies à tout moment via le lien « Gérer mes cookies » en bas de chaque page.</p>
+<p>Le traitement de vos données personnelles et l'utilisation de cookies sont décrits dans notre <a href="/policies/privacy-policy">Politique de confidentialité</a>. Vous pouvez modifier vos choix de cookies à tout moment [À COMPLÉTER une fois le bandeau de consentement Shopify activé : nom exact du lien en bas de page].</p>
 <h2>6. Informations sur la sécurité des produits (règlement (UE) 2023/988)</h2>
 <ul>
 <li><strong>Fabricant / responsable de la mise sur le marché</strong> : [PRÉNOM NOM] EI, « Petite Truffe », [ADRESSE], [EMAIL]</li>
-<li><strong>Fabrication et origine</strong> : produit imprimé à la demande par notre partenaire d'impression Printful, dans un de ses ateliers en Europe (Espagne ou Lettonie) ; mug vierge fabriqué en Chine, papier de l'affiche fabriqué au Japon [à vérifier dans Printful].</li>
-<li><strong>Identification du produit</strong> : photo, nom du produit, référence [RÉFÉRENCE PRODUIT], matière [MATIÈRE].</li>
+<li><strong>Fabrication et origine</strong> : produit imprimé à la demande par notre partenaire d'impression Printful, dans un de ses ateliers en Europe (Espagne ou Lettonie) ; mug vierge fabriqué en Chine, papier de l'affiche fabriqué au Japon.</li>
+<li><strong>Identification du produit</strong> : affiche portrait 21 x 30 cm (papier) ; mug « Maman de » 11 oz (céramique) ; coffret affiche + mug. Références : [RÉFÉRENCES PRODUIT].</li>
 <li><strong>Avertissements et consignes</strong> : [AVERTISSEMENTS ET CONSIGNES D'ENTRETIEN FOURNIS PAR LE FABRICANT, EN FRANÇAIS]</li>
 </ul>
 <h2>7. Contact</h2>

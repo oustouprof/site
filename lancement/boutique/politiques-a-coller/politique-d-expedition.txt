@@ -1,7 +1,7 @@
-﻿<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
+<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
 <p><em>Dernière mise à jour : 21 décembre 2026</em></p>
-<h2>1. Imprimé à la demande en Europe (Espagne ou Lettonie) [à vérifier dans Printful]</h2>
-<p>Chaque produit Petite Truffe est fabriqué <strong>uniquement après votre commande</strong>, à l'unité, avec la photo ou le prénom de votre animal. L'impression est assurée par notre partenaire d'impression <strong>Printful</strong>, dans un de ses ateliers en Europe (Espagne ou Lettonie) [à vérifier dans Printful]. Le mug vierge est fabriqué en Chine et le papier de l'affiche au Japon [à vérifier dans Printful]. Le partenaire choisit l'atelier le plus adapté au produit et à l'adresse de livraison.</p>
+<h2>1. Imprimé à la demande en Europe (Espagne ou Lettonie)</h2>
+<p>Chaque produit Petite Truffe est fabriqué <strong>uniquement après votre commande</strong>, à l'unité, avec la photo ou le prénom de votre animal. L'impression est assurée par notre partenaire d'impression <strong>Printful</strong>, dans un de ses ateliers en Europe (Espagne ou Lettonie). Le mug vierge est fabriqué en Chine et le papier de l'affiche au Japon. Le partenaire choisit l'atelier le plus adapté au produit et à l'adresse de livraison.</p>
 <p>Nous n'avons pas de stock : c'est ce qui nous permet de personnaliser chaque pièce.</p>
 <h2>2. Délais</h2>
 <p>Le délai total = <strong>délai de fabrication + délai de transport</strong>. Il court à partir de la confirmation de votre paiement ; pour un produit avec photo, la fabrication démarre à la réception de votre photo, que nous vous demandons par e-mail juste après la commande [À CONFIRMER : point de départ exact du délai, à faire relire].</p>
@@ -31,8 +31,8 @@
 </tr>
 </tbody>
 </table>
-<p>Ces délais sont indicatifs (environ 6 à 15 jours ouvrés au total). <strong>Le délai qui fait foi est celui indiqué sur la fiche du produit et rappelé avant la validation de la commande.</strong> À défaut d'indication, la livraison intervient au plus tard 30 jours après la commande (art. L216-1 du Code de la consommation).</p>
-<p><strong>Commande de plusieurs produits</strong> : les produits peuvent être fabriqués dans des ateliers différents et arriver en <strong>plusieurs colis</strong>, à des dates différentes. [À CONFIRMER selon le fournisseur]</p>
+<p>Soit environ 6 à 15 jours ouvrés au total. <strong>Le délai de chaque produit est indiqué sur sa fiche.</strong> [À FAIRE RELIRE : délai ferme ou indicatif, et mention du délai au moment du paiement] À défaut d'indication, la livraison intervient au plus tard 30 jours après la commande (art. L216-1 du Code de la consommation).</p>
+<p><strong>Commande de plusieurs produits</strong> : les produits peuvent être fabriqués dans des ateliers différents et arriver en <strong>plusieurs colis</strong>, à des dates différentes.</p>
 <p><strong>Périodes de forte demande</strong> (fêtes de fin d'année, Saint-Valentin, Fête des mères) : les délais peuvent être plus longs. Les dates limites de commande conseillées seront indiquées sur le site [DATES À CONFIRMER AVEC LE FOURNISSEUR]. Nous n'affichons pas de date que nous ne pouvons pas tenir.</p>
 <h2>3. Zones et frais de livraison</h2>
 <ul>
@@ -53,4 +53,4 @@
 <li><strong>Colis abîmé</strong> : si possible, émettez des réserves auprès du livreur. Dans tous les cas, prenez des <strong>photos</strong> du colis et du produit et envoyez-les à [EMAIL] avec votre numéro de commande. Voir notre Politique de retours, section 1.</li>
 </ul>
 <h2>7. Contact</h2>
-<p>[EMAIL] - [TÉLÉPHONE] - voir aussi la page Contact.</p>
+<p>[EMAIL], [TÉLÉPHONE], ou depuis la <a href="/pages/contact">page Contact</a>.</p>

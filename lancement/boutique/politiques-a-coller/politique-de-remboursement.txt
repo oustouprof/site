@@ -1,4 +1,4 @@
-﻿<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
+<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
 <p><em>Dernière mise à jour : 21 décembre 2026</em></p>
 <p>Chaque produit Petite Truffe est fabriqué à la demande, à l'unité, avec la photo ou le prénom de votre animal. Voici, simplement, ce que vous pouvez faire si quelque chose ne va pas.</p>
 <h2>1. Votre produit est arrivé abîmé, défectueux ou ne correspond pas à votre commande</h2>
@@ -8,24 +8,24 @@
 <li>Écrivez-nous à <strong>[EMAIL]</strong>, idéalement dans les jours qui suivent la réception (cela nous aide à faire une réclamation auprès du transporteur ou de notre partenaire de fabrication ; ce délai conseillé ne réduit pas votre garantie légale de 2 ans).</li>
 <li>Indiquez votre <strong>numéro de commande</strong> et décrivez le problème en quelques mots.</li>
 <li>Joignez <strong>une ou plusieurs photos</strong> : le défaut en gros plan, le produit en entier, et le colis ou l'emballage s'il est abîmé. Si possible, une photo de l'étiquette du colis.</li>
-<li>Nous vous répondons avec une solution : <strong>remplacement (refabrication) ou réparation, ou à défaut remboursement</strong>, dans les conditions de la garantie légale de conformité. Les frais éventuels de retour sont alors à notre charge.</li>
+<li>Vous pouvez demander le <strong>remplacement (refabrication)</strong> de votre produit ; si ce n'est pas possible, vous pouvez obtenir une <strong>réduction du prix ou le remboursement</strong>, dans les conditions de la garantie légale de conformité. Les frais éventuels de retour sont alors à notre charge.</li>
 </ol>
 <p>Dans la plupart des cas, nous ne vous demanderons pas de renvoyer un produit personnalisé défectueux. Si un retour est nécessaire, nous vous fournissons l'étiquette ou nous vous remboursons les frais.</p>
-<p><strong>Exemples de défauts couverts</strong> : impression décalée, couleurs nettement différentes de l'aperçu validé (au-delà de variations normales liées à l'écran), photo ou texte différents de ceux validés, couture défaite, produit cassé à la réception, mauvais produit ou mauvaise taille livrés.</p>
-<p><strong>Ce qui n'est pas un défaut</strong> : un rendu flou dû à une photo de faible qualité fournie par le client, une faute d'orthographe présente dans le texte saisi et validé par le client, une légère variation de teinte entre écran et produit, l'usure normale, ou un dommage lié à un usage ou un entretien non conforme aux consignes. En cas de doute, écrivez-nous : nous regardons chaque situation.</p>
+<p><strong>Exemples de défauts couverts</strong> : impression décalée, couleurs nettement différentes du visuel du modèle choisi (au-delà de variations normales liées à l'écran), photo ou prénom différents de ceux que vous nous avez donnés, mug fêlé ou cassé, affiche pliée ou déchirée à la réception, mauvais produit ou mauvais modèle livré.</p>
+<p><strong>Ce qui n'est pas un défaut</strong> : un rendu flou dû à une photo de faible qualité fournie par le client, une faute d'orthographe présente dans le prénom saisi par le client, une légère variation de teinte entre écran et produit, l'usure normale, ou un dommage causé par une chute, un choc ou un usage anormal après la livraison. En cas de doute, écrivez-nous : nous regardons chaque situation.</p>
 <h2>2. Vous avez changé d'avis : produits personnalisés</h2>
 <p>Les produits <strong>fabriqués avec la photo et/ou le texte que vous avez fournis</strong> (affiche portrait avec la photo et le prénom de votre animal, mug « Maman de » au prénom de votre animal, coffret affiche + mug) sont fabriqués spécialement pour vous. Ils relèvent de l'exception prévue à l'<strong>article L221-28, 3° du Code de la consommation</strong> (biens « confectionnés selon les spécifications du consommateur ou nettement personnalisés ») : <strong>le droit de rétractation ne peut donc pas être exercé</strong> pour un simple changement d'avis.</p>
 <p>Cette exception ne s'applique <strong>pas</strong> aux défauts : voir la section 1.</p>
 <p><strong>Avant fabrication</strong>, vous pouvez nous demander une correction ou une annulation dans un délai de [DÉLAI À CONFIRMER, par exemple 12 heures] après votre commande, à [EMAIL]. Passé ce délai, la fabrication peut avoir commencé.</p>
 <h2>3. Vous avez changé d'avis : produits non personnalisés</h2>
-<p>Les produits vendus <strong>sans photo ni texte de votre part</strong> (par exemple un design choisi dans notre catalogue, sans prénom) peuvent être retournés.</p>
+<p>Si nous proposons un jour des produits vendus <strong>sans photo ni texte de votre part</strong> (aucun à ce jour), ils peuvent être retournés :</p>
 <ul>
 <li><strong>Délai</strong> : 14 jours à compter de la réception du produit pour nous informer de votre décision, sans avoir à vous justifier.</li>
 <li><strong>Comment</strong> : via la fonction <strong>« Renoncer au contrat ici »</strong> [LIEN DE LA PAGE], par e-mail à [EMAIL] avec le formulaire ci-dessous, ou par toute autre déclaration claire.</li>
 <li><strong>Retour du produit</strong> : dans les 14 jours suivant votre déclaration, à l'adresse que nous vous communiquons, dans son état d'origine. <strong>Frais de retour à votre charge</strong> [À CONFIRMER].</li>
 <li><strong>Remboursement</strong> : dans les 14 jours suivant votre déclaration, frais de livraison initiaux inclus (sur la base du mode de livraison standard le moins cher), par le même moyen de paiement. Nous pouvons attendre d'avoir reçu le produit ou une preuve d'expédition.</li>
 </ul>
-<p><strong>Coffrets</strong> : si un coffret contient à la fois un produit personnalisé et un produit non personnalisé, le produit non personnalisé peut être retourné dans ces conditions [À FAIRE VALIDER : traitement exact des coffrets].</p>
+<p><strong>Coffret</strong> : le coffret affiche + mug contient deux produits personnalisés. Il n'ouvre pas droit à rétractation (voir section 2), mais reste couvert par les garanties (section 1).</p>
 <h2>4. Formulaire type de rétractation</h2>
 <blockquote>
 <p><strong>[À VÉRIFIER : recopier mot pour mot le modèle officiel depuis Légifrance (annexe à l'article R221-1 du Code de la consommation, version en vigueur). Le texte ci-dessous reprend la version connue.]</strong></p>
@@ -43,4 +43,4 @@
 <p>(*) Rayez la mention inutile.</p>
 <hr />
 <h2>5. Contact</h2>
-<p>Une question sur un retour ? [EMAIL] - nous répondons dans les délais indiqués sur la page Contact.</p>
+<p>Une question sur un retour ? Écrivez-nous à [EMAIL] ou depuis la <a href="/pages/contact">page Contact</a>.</p>

@@ -1,4 +1,4 @@
-﻿<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
+<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
 <p><strong>Petite Truffe</strong> est une marque exploitée par [PRÉNOM NOM], entrepreneur individuel (EI).</p>
 <ul>
 <li>Adresse : [ADRESSE]</li>
@@ -6,6 +6,6 @@
 <li>Téléphone : [TÉLÉPHONE]</li>
 <li>SIRET : [SIRET]</li>
 <li>Immatriculation : [RCS VILLE + NUMÉRO, ou mention RNE, selon l'inscription réelle]</li>
-<li>TVA : [« TVA non applicable, art. 293 B du CGI » si franchise en base, sinon numéro de TVA intracommunautaire]</li>
+<li>TVA : TVA non applicable, art. 293 B du CGI [À CONFIRMER selon ta situation, comme dans les mentions légales et les CGV]</li>
 </ul>
-<p>Vous pouvez aussi nous écrire depuis la page Contact du site.</p>
+<p>Vous pouvez aussi nous écrire depuis la <a href="/pages/contact">page Contact</a> du site.</p>
