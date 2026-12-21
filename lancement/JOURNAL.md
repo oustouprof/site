@@ -142,3 +142,4 @@
   - bloc « Vous aimerez aussi » vide tant qu'il n'y a que 3 produits ;
   - lieux de fabrication écrits comme des faits sur les fiches (Espagne ou Lettonie, Japon, Chine) : à confirmer dans Printful avant l'ouverture.
 - **Format des prix corrigé par le propriétaire** (21/12) : « 32,90 € » au lieu de « €32,90 », vérifié par l'API et sur la fiche du mug. Le nom de la boutique (« Ma boutique ») et l'e-mail de contact public n'avaient pas encore changé au moment de la vérification.
+- **Boutique renommée « Petite Truffe » par le propriétaire** (21/12), vérifié par l'API. La politique de confidentialité générée par Shopify dit maintenant « Petite Truffe ». Elle donne toujours l'e-mail de contact de la boutique (adresse personnelle) et renvoie à une « politique relative aux coordonnées » qui n'est pas encore remplie.

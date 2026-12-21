@@ -57,7 +57,7 @@ Les liens Shopify pointent vers ta boutique czitmg-q1.
 - 3 produits **actifs** et publiés (affiche 39,90 €, mug 32,90 €, coffret 70,90 €), avec les visuels de design marqués comme tels. Pas de prix barré, stock non suivi.
 - Thème « Petite Truffe - travail 21/12/2026 » **publié**. **La boutique reste protégée par mot de passe.**
 - **Fait** : test du panier (par toi, OK), livraison à 0 € sur le marché France (Express désactivée), page Contact, code BIENVENUE10 (créé, non annoncé).
-- **Non fait** : pages légales (liens « retours » en 404 en attendant), GPSR (fabricant, personne responsable UE), paiements, SIRET, nom de la boutique. Format des prix corrigé (« 32,90 € »).
+- **Non fait** : pages légales (liens « retours » en 404 en attendant), GPSR (fabricant, personne responsable UE), paiements, SIRET. Faits par toi : format des prix (« 32,90 € ») et nom de la boutique (« Petite Truffe »).
 - Liste de tout ce qui reste, dans l'ordre : dernière entrée de `JOURNAL.md`. Crochets restants dans les fichiers : `rapport/crochets-restants.md`.
 
 **Ne rien publier tant qu'un crochet `[…]` reste visible** sur une fiche ou une page.
