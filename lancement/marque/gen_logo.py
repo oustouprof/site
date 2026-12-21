@@ -13,7 +13,8 @@ OUT = os.path.dirname(os.path.abspath(__file__))
 import tempfile
 TMP = tempfile.gettempdir()
 FONT = "/root/.fonts/Fraunces-600.ttf"
-TERRA, SAUGE, CREME, ENCRE = "#C8623E", "#7C9A82", "#F7F1E8", "#2B2622"
+# Palette A (22/12/2026) — remplace terracotta/crème/sauge, jugées trop proches de l'identité de Claude
+NUIT, ROSE, ROSE_PALE, BLANC = "#1B2A4A", "#E8A0B4", "#FCEFF3", "#FFFFFF"
 os.makedirs(OUT, exist_ok=True)
 
 
@@ -50,29 +51,17 @@ def ellipse(cx, cy, rx, ry, rot_deg):
             f"A{rx},{ry} {rot_deg} 1 0 {cx+dx:.2f},{cy+dy:.2f} Z")
 
 
-def truffe(ox, oy, k):
-    """Pictogramme « truffe » dans une boîte 100x100 mise à l'échelle k, origine (ox, oy).
-    Contour large et arrondi (léger creux en haut, encoche en bas) + 2 narines en
-    virgule + sillon central, le tout en evenodd (les trous laissent voir le fond)."""
-    def P(x, y):
-        return f"{ox + x*k:.2f},{oy + (y + 13)*k:.2f}"
-    outer = (f"M{P(50,9)} C{P(58,4)} {P(74,2)} {P(86,6)} "
-             f"C{P(96,10)} {P(100,21)} {P(99,32)} "
-             f"C{P(98,47)} {P(88,61)} {P(73,69)} "
-             f"C{P(65,73)} {P(58,74)} {P(54.5,73)} "
-             f"C{P(52.5,72.5)} {P(51.2,70)} {P(50,68)} "
-             f"C{P(48.8,70)} {P(47.5,72.5)} {P(45.5,73)} "
-             f"C{P(42,74)} {P(35,73)} {P(27,69)} "
-             f"C{P(12,61)} {P(2,47)} {P(1,32)} "
-             f"C{P(0,21)} {P(4,10)} {P(14,6)} "
-             f"C{P(26,2)} {P(42,4)} {P(50,9)} Z")
-    # narine gauche : tête ronde vers le centre, queue qui file vers l'extérieur
-    nl = (f"M{P(42,46)} C{P(42,39)} {P(34,36.5)} {P(27,39.5)} C{P(21,42.5)} {P(17,47.5)} {P(15.5,52.5)} C{P(21,50.5)} {P(25,50.5)} {P(30,52)} C{P(37,54)} {P(42,52)} {P(42,46)} Z")
-    nr = (f"M{P(58,46)} C{P(58,39)} {P(66,36.5)} {P(73,39.5)} C{P(79,42.5)} {P(83,47.5)} {P(84.5,52.5)} C{P(79,50.5)} {P(75,50.5)} {P(70,52)} C{P(63,54)} {P(58,52)} {P(58,46)} Z")
-    w = 1.8
-    groove = (f"M{P(50-w,52)} A{w*k},{w*k} 0 0 1 {P(50+w,52)} L{P(50+w,62)} "
-              f"A{w*k},{w*k} 0 0 1 {P(50-w,62)} Z")
-    return " ".join([outer, nl, nr, groove])
+def museau(ox, oy, k, couleur):
+    """Pictogramme « museau » (choisi le 22/12/2026, planche palettes/museau-essais.png) :
+    truffe pleine avec son reflet (trou transparent) et petit sourire. Boîte 100x100 à
+    l'échelle k, origine (ox, oy) ; le dessin occupe x 16-84 et y 12-80."""
+    nez = ("M50,12 C70,12 84,17 84,30 C84,42 64,56 50,56 C36,56 16,42 16,30 "
+           "C16,17 30,12 50,12 Z " + ellipse(39, 24, 9, 4, -14))
+    return (f'<g transform="translate({ox:.2f},{oy:.2f}) scale({k:.4f})">'
+            f'<path fill="{couleur}" fill-rule="evenodd" d="{nez}"/>'
+            f'<path d="M50,54 V64 M50,64 C50,76 34,80 25,70 M50,64 C50,76 66,80 75,70" '
+            f'fill="none" stroke="{couleur}" stroke-width="7" stroke-linecap="round" '
+            f'stroke-linejoin="round"/></g>')
 
 
 def svg_doc(w, h, body, bg=None):
@@ -84,14 +73,14 @@ def svg_doc(w, h, body, bg=None):
 
 # ---------- Logo horizontal ----------
 SIZE = 200                      # corps du texte (unités SVG)
-icon_k = 1.9                    # pictogramme ~190 px
-pad = 40
+icon_k = 2.35                   # pictogramme ~190 px
+pad = 24
 icon_w = 100 * icon_k
-gap = 46
+gap = 12
 baseline = pad + 150            # aligne la truffe sur la hauteur de capitale
 d_txt, adv, bb = text_path("Petite Truffe", SIZE, pad + icon_w + gap, baseline)
 cap = 1400 / 2000 * SIZE
-icon_top = baseline - cap / 2 - icon_w * 0.52
+icon_top = baseline - cap / 2 - 46 * icon_k  # centre du museau à y=46
 W = int(math.ceil(bb[2] + pad))
 H = int(math.ceil(max(bb[3], icon_top + icon_w) + pad))
 top_shift = -(min(bb[1], icon_top) - pad)  # recadrage vertical
@@ -100,15 +89,15 @@ H = int(math.ceil(H + top_shift))
 
 def lockup(text_col, icon_col, bg=None):
     body = (f'<g transform="translate(0,{top_shift:.2f})">'
-            f'<path fill="{icon_col}" fill-rule="evenodd" d="{truffe(pad, icon_top, icon_k)}"/>'
+            f'{museau(pad, icon_top, icon_k, icon_col)}'
             f'<path fill="{text_col}" d="{d_txt}"/></g>')
     return svg_doc(W, H, body, bg)
 
 
 variants = {
-    "logo": lockup(ENCRE, TERRA),
-    "logo-creme": lockup(ENCRE, TERRA, CREME),
-    "logo-blanc": lockup("#FFFFFF", "#FFFFFF"),
+    "logo": lockup(NUIT, ROSE),                    # fond transparent, pour fonds clairs
+    "logo-fond-blanc": lockup(NUIT, ROSE, BLANC),  # remplace logo-creme (palette A)
+    "logo-blanc": lockup(BLANC, BLANC),            # pour fond bleu nuit ou photo sombre
 }
 for name, svg in variants.items():
     if name == "logo":
@@ -121,23 +110,23 @@ open(f"{OUT}/logo-blanc.svg", "w").write(variants["logo-blanc"])
 
 # ---------- Icône carrée ----------
 S = 1080
-k = 6.2                          # truffe de 620 px
+k = 8.0                          # truffe d'environ 730 px (reste dans le cercle de recadrage)
 ix = (S - 100 * k) / 2
-iy = (S - 100 * k) / 2 + 10      # légère compensation optique
+iy = S / 2 - 46 * k               # centre la truffe (boîte utile y 8→86)
 icon_svg = svg_doc(S, S,
-                   f'<path fill="{CREME}" fill-rule="evenodd" d="{truffe(ix, iy, k)}"/>',
-                   bg=TERRA)
+                   museau(ix, iy, k, ROSE),
+                   bg=NUIT)
 open(f"{OUT}/icone.svg", "w").write(icon_svg)
 cairosvg.svg2png(bytestring=icon_svg.encode(), write_to=f"{OUT}/icone-1080.png",
                  output_width=1080)
 
 # ---------- Favicons (truffe plus grande pour la lisibilité) ----------
-kf = 7.6
+kf = 12.4                         # truffe quasi bord à bord : lisible en 32 px
 fx = (S - 100 * kf) / 2
-fy = (S - 100 * kf) / 2 + 12
+fy = S / 2 - 46 * kf
 fav_svg = svg_doc(S, S,
-                  f'<path fill="{CREME}" fill-rule="evenodd" d="{truffe(fx, fy, kf)}"/>',
-                  bg=TERRA)
+                  museau(fx, fy, kf, ROSE),
+                  bg=NUIT)
 open(TMP + "/favicon.svg", "w").write(fav_svg)
 for px in (32, 180):
     cairosvg.svg2png(bytestring=fav_svg.encode(), write_to=f"{OUT}/favicon-{px}.png",
