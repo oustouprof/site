@@ -44,7 +44,7 @@ ORIGINE_COFFRET = "affiche et mug imprimés en Europe (Espagne ou Lettonie) ; pa
 def gpsr(origine, extra=""):
     return ("<h3>Informations sur la sécurité du produit</h3>\n"
             "<p>Fabricant : [À COMPLÉTER depuis l'app Printful : réglages GPSR de la boutique]<br>\n"
-            "Personne responsable dans l'UE : Petite Truffe, [NOM], [ADRESSE], [EMAIL]<br>\n"
+            "Personne responsable dans l'UE : Petite Truffe, [NOM], [ADRESSE], contact@atelierpetitetruffe.fr<br>\n"
             "Origine : " + origine
             + extra + "</p>\n")
 
@@ -220,7 +220,7 @@ for n, p in enumerate(PRODUCTS, start=1):
     md.write(f"| SEO, méta-description ({len(p['seo_desc'])} car.) | {p['seo_desc']} |\n\n")
     md.write("### Bloc GPSR (à compléter)\n\n")
     md.write("- Fabricant : [À COMPLÉTER depuis l'app Printful], réglages GPSR de la boutique (Printful indique qu'un vendeur établi dans l'UE utilise ses propres coordonnées comme personne responsable).\n")
-    md.write("- Personne responsable dans l'UE : Petite Truffe, [NOM], [ADRESSE], [EMAIL].\n")
+    md.write("- Personne responsable dans l'UE : Petite Truffe, [NOM], [ADRESSE], contact@atelierpetitetruffe.fr.\n")
     md.write(f"- Origine : {p['origine']} (à vérifier dans Printful, champ « Fulfilled in »). Écrire « imprimé en Europe », jamais « fabriqué en Europe ».\n")
     md.write("- Source : https://support.printful.com/hc/en-us/articles/41396590225297-How-do-I-make-my-products-compliant-with-the-GPSR-requirements (non consultable cette nuit, réseau bloqué ; repris de `produits/fournisseur-printful.md`).\n\n")
     md.write("### Description (HTML, identique au CSV)\n\n```html\n" + p["body"] + "```\n\n")

@@ -11,7 +11,7 @@ Le nom apparaît à **deux endroits différents** : les changer tous les deux.
 | Réglage du thème `storefront_name` (en-tête, pied de page du site) | Nid Rangé | **Petite Truffe** | Boutique en ligne > Thèmes > Personnaliser > Paramètres du thème (icône engrenage) > réglage du nom affiché (nom exact à vérifier). Dans le code : `config/settings_data.json`, clé `storefront_name`, **sur la copie du thème**. |
 | Nom de la boutique Shopify (`shop.name` : e-mails de notification, page de paiement, onglet du navigateur, factures) | probablement Nid Rangé, à vérifier | **Petite Truffe** | Paramètres > Détails de la boutique (ou Paramètres > Général) > Nom de la boutique |
 
-Adresse e-mail d'expéditeur et de contact : Paramètres > Détails de la boutique / Notifications : [EMAIL]. Nom de l'expéditeur : Petite Truffe.
+Adresse e-mail d'expéditeur et de contact : Paramètres > Détails de la boutique / Notifications : contact@atelierpetitetruffe.fr. Nom de l'expéditeur : Petite Truffe.
 
 Logo : `/home/user/site/lancement/marque/logo.png` (fond clair) et `logo-blanc.png` ; favicon : `marque/favicon-32.png`. Paramètres du thème > Logo / Favicon.
 
@@ -54,7 +54,7 @@ Chemin : même écran, menu **Pied de page** (créer un 2e menu « Aide » si le
 | Contact | `/pages/contact` (page avec formulaire) ou `/policies/contact-information` | `legal/06-contact.md` |
 
 Texte libre du pied de page (bloc « Texte » de la section pied de page, ou clé du fichier de langue) :
-> Petite Truffe : des objets personnalisés avec la photo et le prénom de votre chien ou de votre chat, fabriqués à la demande. Une question ? [EMAIL]
+> Petite Truffe : des objets personnalisés avec la photo et le prénom de votre chien ou de votre chat, fabriqués à la demande. Une question ? contact@atelierpetitetruffe.fr
 
 Copyright : « © 2026 Petite Truffe » (en général automatique, avec `shop.name` : d'où l'importance de changer le nom de la boutique).
 

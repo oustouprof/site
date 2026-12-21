@@ -61,7 +61,7 @@ Bloc conseillé : « Icône avec texte » / « Liste » de la section produit, s
 | Colis | Livraison incluse en France métropolitaine | `products.product.trust.shipping` | Tarif d'expédition à 0 € réglé dans Paramètres > Expédition et livraison |
 | Pinceau | Fichier mis en page par nos soins, avec votre photo | `products.product.trust.handmade_file` | Vrai au lancement (préparation manuelle). Ne pas promettre d'aperçu systématique : on prévient seulement si la photo risque de donner un résultat flou |
 | Cadenas | Paiement sécurisé | `products.product.trust.payment` | Shopify Payments activé |
-| Bulle | Une question ? Réponse en français, par e-mail : [EMAIL] | `products.product.trust.support` | Adresse e-mail réelle renseignée |
+| Bulle | Une question ? Réponse en français, par e-mail : contact@atelierpetitetruffe.fr | `products.product.trust.support` | Adresse e-mail réelle renseignée |
 
 Ligne « Imprimé à la demande en Europe » (clé `products.product.trust.made_to_order`) : impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon ; à vérifier dans Printful, champ « Fulfilled in ». Ne jamais écrire « fabriqué en Europe ».
 

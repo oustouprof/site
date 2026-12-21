@@ -39,7 +39,7 @@ Section existante « bandeau de confiance » (souvent « Multicolonne » ou « I
 | 1 | Imprimé à la demande en Europe | Chaque pièce est imprimée après votre commande, par notre partenaire d'impression en Europe. | Origine (impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon ; à vérifier dans Printful, champ « Fulfilled in »). Ne jamais écrire « fabriqué en Europe ». |
 | 2 | Livraison suivie, incluse | Livraison incluse en France métropolitaine, avec un numéro de suivi par colis. | **À CONFIRMER** : suivi fourni par Printful pour chaque envoi vers la France (à vérifier sur la commande échantillon). |
 | 3 | Paiement sécurisé | Carte bancaire et moyens de paiement gérés par Shopify Payments. | Shopify Payments activé (Paramètres > Paiements). |
-| 4 | Service client en français | Une question avant ou après la commande ? Écrivez-nous : [EMAIL]. | Adresse e-mail réelle et délai de réponse réaliste (pas de « réponse en 1 h »). |
+| 4 | Service client en français | Une question avant ou après la commande ? Écrivez-nous : contact@atelierpetitetruffe.fr. | Adresse e-mail réelle et délai de réponse réaliste (pas de « réponse en 1 h »). |
 
 Où : Éditeur > section du bandeau > chaque bloc (« Titre », « Texte », icône). Clés de secours : `sections.trust_bar.item_1_title` à `item_4_text`.
 

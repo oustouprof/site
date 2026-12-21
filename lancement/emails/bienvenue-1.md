@@ -53,7 +53,7 @@ Dans les prochains jours, nous vous enverrons deux courts e-mails : comment ça 
 
 ## Pied de page
 
-Petite Truffe · [ADRESSE] · [EMAIL]
+Petite Truffe · [ADRESSE] · contact@atelierpetitetruffe.fr
 Vous recevez cet e-mail car vous vous êtes inscrit(e) à notre lettre d'information sur [URL BOUTIQUE].
 [Se désinscrire] (lien de désinscription Shopify, obligatoire)
 

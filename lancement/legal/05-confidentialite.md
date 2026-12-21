@@ -10,7 +10,7 @@ Chez Petite Truffe, vous nous confiez parfois la photo de votre compagnon. Nous 
 ## 1. Responsable du traitement
 
 **[PRÉNOM NOM]**, entrepreneur individuel, « Petite Truffe », [ADRESSE], SIRET [SIRET].
-Contact pour toute question sur vos données : **[EMAIL]**.
+Contact pour toute question sur vos données : **contact@atelierpetitetruffe.fr**.
 
 ## 2. Données collectées, finalités, bases légales et durées
 
@@ -51,7 +51,7 @@ Nous utilisons des prestataires qui appliquent des mesures de sécurité adapté
 
 Vous disposez des droits suivants sur vos données : **accès, rectification, effacement, limitation, opposition** (notamment, à tout moment et sans motif, à la prospection commerciale), **portabilité**, **retrait de votre consentement** à tout moment, et droit de définir des **directives sur le sort de vos données après votre décès**.
 
-Pour les exercer : écrivez à **[EMAIL]** (ou par courrier à [ADRESSE]). Nous répondons dans un délai d'un mois, qui peut être prolongé de deux mois en cas de demande complexe ; nous vous en informerions. Nous pouvons vous demander de justifier de votre identité en cas de doute raisonnable.
+Pour les exercer : écrivez à **contact@atelierpetitetruffe.fr** (ou par courrier à [ADRESSE]). Nous répondons dans un délai d'un mois, qui peut être prolongé de deux mois en cas de demande complexe ; nous vous en informerions. Nous pouvons vous demander de justifier de votre identité en cas de doute raisonnable.
 
 Chaque lettre d'information contient un lien de désinscription.
 

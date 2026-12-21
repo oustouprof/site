@@ -64,7 +64,7 @@ Brouillon, à faire relire.
 
 Ce que dit l'article d'aide Gelato sur le GPSR (extraits relevés par recherche) :
 
-- **Si le marchand est établi dans l'UE**, il doit **s'identifier lui-même comme fabricant** et donner ses propres coordonnées. C'est le cas d'une entreprise française : Petite Truffe devra donc indiquer [NOM], [ADRESSE], [EMAIL] comme fabricant / opérateur responsable.
+- **Si le marchand est établi dans l'UE**, il doit **s'identifier lui-même comme fabricant** et donner ses propres coordonnées. C'est le cas d'une entreprise française : Petite Truffe devra donc indiquer [NOM], [ADRESSE], contact@atelierpetitetruffe.fr comme fabricant / opérateur responsable.
 - Si le marchand **n'a pas** de personne responsable dans l'UE (cas d'un vendeur hors UE), Gelato propose d'indiquer **Gelato Estonia OÜ** comme personne responsable dans l'UE.
 - Adresse de Gelato Estonia OÜ : non visible dans l'extrait officiel. Les registres d'entreprises estoniens (sources tierces, pas Gelato) donnent **Rotermanni tn 6, 10111 Tallinn, Estonie**, code registre 12862451. À recopier uniquement depuis l'article officiel de Gelato.
 - Sur les pages produit, Gelato affiche comme contact fabricant : **Gelato, support@gelato.com, Dronning Eufemias gate 8, 0191 Oslo, Norvège** (la Norvège est dans l'EEE, pas dans l'UE), avec une garantie de 2 ans pour les ventes aux consommateurs.

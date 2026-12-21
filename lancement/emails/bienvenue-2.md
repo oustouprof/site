@@ -54,7 +54,7 @@ Belle journée,
 
 ## Pied de page
 
-Petite Truffe · [ADRESSE] · [EMAIL]
+Petite Truffe · [ADRESSE] · contact@atelierpetitetruffe.fr
 [Se désinscrire]
 
 ## Notes

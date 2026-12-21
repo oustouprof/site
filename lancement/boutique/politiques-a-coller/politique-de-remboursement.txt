@@ -5,7 +5,7 @@
 <p>C'est à nous de régler le problème, <strong>que le produit soit personnalisé ou non</strong>. Vous bénéficiez de la garantie légale de conformité (2 ans à compter de la livraison) et de la garantie des vices cachés (voir nos CGV, article 9).</p>
 <p><strong>Comment faire :</strong></p>
 <ol>
-<li>Écrivez-nous à <strong>[EMAIL]</strong>, idéalement dans les jours qui suivent la réception (cela nous aide à faire une réclamation auprès du transporteur ou de notre partenaire de fabrication ; ce délai conseillé ne réduit pas votre garantie légale de 2 ans).</li>
+<li>Écrivez-nous à <strong>contact@atelierpetitetruffe.fr</strong>, idéalement dans les jours qui suivent la réception (cela nous aide à faire une réclamation auprès du transporteur ou de notre partenaire de fabrication ; ce délai conseillé ne réduit pas votre garantie légale de 2 ans).</li>
 <li>Indiquez votre <strong>numéro de commande</strong> et décrivez le problème en quelques mots.</li>
 <li>Joignez <strong>une ou plusieurs photos</strong> : le défaut en gros plan, le produit en entier, et le colis ou l'emballage s'il est abîmé. Si possible, une photo de l'étiquette du colis.</li>
 <li>Vous pouvez demander le <strong>remplacement (refabrication)</strong> de votre produit ; si ce n'est pas possible, vous pouvez obtenir une <strong>réduction du prix ou le remboursement</strong>, dans les conditions de la garantie légale de conformité. Les frais éventuels de retour sont alors à notre charge.</li>
@@ -16,12 +16,12 @@
 <h2>2. Vous avez changé d'avis : produits personnalisés</h2>
 <p>Les produits <strong>fabriqués avec la photo et/ou le texte que vous avez fournis</strong> (affiche portrait avec la photo et le prénom de votre animal, mug « Maman de » au prénom de votre animal, coffret affiche + mug) sont fabriqués spécialement pour vous. Ils relèvent de l'exception prévue à l'<strong>article L221-28, 3° du Code de la consommation</strong> (biens « confectionnés selon les spécifications du consommateur ou nettement personnalisés ») : <strong>le droit de rétractation ne peut donc pas être exercé</strong> pour un simple changement d'avis.</p>
 <p>Cette exception ne s'applique <strong>pas</strong> aux défauts : voir la section 1.</p>
-<p><strong>Avant fabrication</strong>, vous pouvez nous demander une correction ou une annulation dans un délai de [DÉLAI À CONFIRMER, par exemple 12 heures] après votre commande, à [EMAIL]. Passé ce délai, la fabrication peut avoir commencé.</p>
+<p><strong>Avant fabrication</strong>, vous pouvez nous demander une correction ou une annulation dans un délai de [DÉLAI À CONFIRMER, par exemple 12 heures] après votre commande, à contact@atelierpetitetruffe.fr. Passé ce délai, la fabrication peut avoir commencé.</p>
 <h2>3. Vous avez changé d'avis : produits non personnalisés</h2>
 <p>Si nous proposons un jour des produits vendus <strong>sans photo ni texte de votre part</strong> (aucun à ce jour), ils peuvent être retournés :</p>
 <ul>
 <li><strong>Délai</strong> : 14 jours à compter de la réception du produit pour nous informer de votre décision, sans avoir à vous justifier.</li>
-<li><strong>Comment</strong> : via la fonction <strong>« Renoncer au contrat ici »</strong> [LIEN DE LA PAGE], par e-mail à [EMAIL] avec le formulaire ci-dessous, ou par toute autre déclaration claire.</li>
+<li><strong>Comment</strong> : via la fonction <strong>« Renoncer au contrat ici »</strong> [LIEN DE LA PAGE], par e-mail à contact@atelierpetitetruffe.fr avec le formulaire ci-dessous, ou par toute autre déclaration claire.</li>
 <li><strong>Retour du produit</strong> : dans les 14 jours suivant votre déclaration, à l'adresse que nous vous communiquons, dans son état d'origine. <strong>Frais de retour à votre charge</strong> [À CONFIRMER].</li>
 <li><strong>Remboursement</strong> : dans les 14 jours suivant votre déclaration, frais de livraison initiaux inclus (sur la base du mode de livraison standard le moins cher), par le même moyen de paiement. Nous pouvons attendre d'avoir reçu le produit ou une preuve d'expédition.</li>
 </ul>
@@ -33,7 +33,7 @@
 <hr />
 <p><strong>Modèle de formulaire de rétractation</strong></p>
 <p>(Veuillez compléter et renvoyer le présent formulaire uniquement si vous souhaitez vous rétracter du contrat.)</p>
-<p>A l'attention de [PRÉNOM NOM] EI - Petite Truffe, [ADRESSE], [EMAIL] :</p>
+<p>A l'attention de [PRÉNOM NOM] EI - Petite Truffe, [ADRESSE], contact@atelierpetitetruffe.fr :</p>
 <p>Je/nous (*) vous notifie/notifions (*) par la présente ma/notre (*) rétractation du contrat portant sur la vente du bien (*)/pour la prestation de services (*) ci-dessous :</p>
 <p>Commandé le (*)/reçu le (*) :</p>
 <p>Nom du (des) consommateur(s) :</p>
@@ -43,4 +43,4 @@
 <p>(*) Rayez la mention inutile.</p>
 <hr />
 <h2>5. Contact</h2>
-<p>Une question sur un retour ? Écrivez-nous à [EMAIL] ou depuis la <a href="/pages/contact">page Contact</a>.</p>
+<p>Une question sur un retour ? Écrivez-nous à contact@atelierpetitetruffe.fr ou depuis la <a href="/pages/contact">page Contact</a>.</p>

@@ -9,7 +9,7 @@
 
 Derrière Petite Truffe, il y a une toute petite équipe : [une seule personne / À CONFIRMER], qui lit chaque message elle-même. Pas de robot, pas de réponse automatique déguisée.
 
-**Par e-mail** : [EMAIL]
+**Par e-mail** : contact@atelierpetitetruffe.fr
 **Par le formulaire** ci-dessous
 **Par téléphone** : [TÉLÉPHONE] [À CONFIRMER : jours et horaires, ou supprimer si pas de ligne dédiée]
 

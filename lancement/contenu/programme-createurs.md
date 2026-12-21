@@ -49,7 +49,7 @@ Vouvoiement par défaut ; passer au tutoiement seulement si le créateur tutoie 
 >
 > Merci et belle journée à vous et à [PRÉNOM DE L'ANIMAL],
 > [NOM] — Petite Truffe
-> [EMAIL]
+> contact@atelierpetitetruffe.fr
 
 Règles : un message personnalisé par créateur (le compliment doit porter sur un vrai contenu vu) ; pas de message copié en masse ; pas de lien raccourci suspect ; aucune adresse demandée dans le premier message.
 
@@ -84,7 +84,7 @@ Après cette relance : ne plus recontacter. Supprimer les informations du créat
 
 **Droits :** nous ne réutilisons pas votre contenu (site, publicité, e-mail) sans votre accord écrit préalable, qui précisera les usages, la durée et les supports.
 
-**Contact :** [EMAIL]
+**Contact :** contact@atelierpetitetruffe.fr
 
 ## 6. Rappel des obligations légales — Brouillon, à faire relire
 

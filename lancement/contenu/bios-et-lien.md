@@ -57,7 +57,7 @@ Règles respectées : aucune promesse de délai, aucune affirmation de qualité 
 
 - **TikTok :** passer en compte professionnel (Business), catégorie la plus proche parmi celles proposées, par exemple une catégorie « Animaux de compagnie » ou « Commerce / Shopping » (liste exacte à vérifier dans l'application). Rappel : un compte professionnel TikTok n'a accès qu'à la Commercial Music Library.
 - **Instagram :** compte professionnel, type « Entreprise » (plutôt que « Créateur », pour les outils boutique), catégorie à choisir parmi les propositions de l'application, par exemple « Animalerie » ou « Site web de commerce en ligne » (libellés exacts à vérifier). Ne pas afficher la catégorie sur le profil si elle sonne mal (option « Afficher la catégorie » désactivable).
-- Coordonnées pro (e-mail, adresse) : ne rien afficher tant que les vraies informations ne sont pas choisies : [EMAIL], [ADRESSE]. Inutile d'afficher une adresse personnelle.
+- Coordonnées pro (e-mail, adresse) : ne rien afficher tant que les vraies informations ne sont pas choisies : contact@atelierpetitetruffe.fr, [ADRESSE]. Inutile d'afficher une adresse personnelle.
 
 ## 5. Photo de profil
 

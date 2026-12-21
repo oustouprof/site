@@ -67,7 +67,7 @@ Les fichiers de Fraunces et Caveat installés ne contiennent que le jeu latin de
    <p>Le prénom est imprimé tel que vous l'écrivez (majuscules et accents compris).</p>
    ```
    Le mug porte toujours « Maman de ». Une propriété « Texte avant le prénom » (Maman de / Papa de) pourra s'ajouter plus tard, car le script la gère déjà (`--prefixe "Papa de"`).
-3. **Photo (affiche et coffret) : envoi par e-mail après la commande**, avec le numéro de commande. Une phrase sur la fiche produit et dans l'e-mail de confirmation l'annonce : « Après votre commande, envoyez la photo de votre animal à [EMAIL] en indiquant votre numéro de commande. » Recommandations à donner au client : photo nette, bien éclairée, animal centré, fichier d'origine (pas une capture d'écran). Côté technique, le grand côté du cadre fait environ 1 600 à 2 000 px. La photo devrait donc faire **au moins 1 800 px de large pour une qualité optimale (300 dpi)**. **En dessous de 900 px** (environ 150 dpi, le minimum de Printful), il faut demander une autre photo. Le script affiche un avertissement dans ce cas.
+3. **Photo (affiche et coffret) : envoi par e-mail après la commande**, avec le numéro de commande. Une phrase sur la fiche produit et dans l'e-mail de confirmation l'annonce : « Après votre commande, envoyez la photo de votre animal à contact@atelierpetitetruffe.fr en indiquant votre numéro de commande. » Recommandations à donner au client : photo nette, bien éclairée, animal centré, fichier d'origine (pas une capture d'écran). Côté technique, le grand côté du cadre fait environ 1 600 à 2 000 px. La photo devrait donc faire **au moins 1 800 px de large pour une qualité optimale (300 dpi)**. **En dessous de 900 px** (environ 150 dpi, le minimum de Printful), il faut demander une autre photo. Le script affiche un avertissement dans ce cas.
 4. **Printful ne doit pas imprimer le fichier d'exemple.** Il faut régler l'envoi des commandes Shopify vers Printful pour qu'elles **attendent une validation manuelle** (nom exact du réglage à vérifier dans le tableau de bord). On remplace ensuite le fichier par le fichier final de la commande avant de valider.
 5. Il est conseillé d'envoyer au client par e-mail un aperçu du fichier final avant de valider la production (bon à tirer). C'est manuel, puis on attend sa réponse.
 
@@ -100,5 +100,5 @@ python3 petite_truffe_designs.py --produit mug-maman-de --modele 1 --prenom "Bis
 - [ ] Fond perdu de l'affiche Printful.
 - [ ] Réglage Printful pour que les commandes Shopify attendent une validation manuelle avant production.
 - [ ] Ajout du champ « Prénom de l'animal » dans le thème et de l'option de variante « Modèle » sur les 3 fiches.
-- [ ] Phrase « envoyez la photo à [EMAIL] avec votre numéro de commande » sur la fiche de l'affiche, sur celle du coffret et dans l'e-mail de confirmation.
+- [ ] Phrase « envoyez la photo à contact@atelierpetitetruffe.fr avec votre numéro de commande » sur la fiche de l'affiche, sur celle du coffret et dans l'e-mail de confirmation.
 - [ ] Commander un échantillon de chaque produit pour valider les couleurs (terracotta et sauge à l'impression) : à décider, car c'est payant.

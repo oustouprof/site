@@ -40,7 +40,7 @@ Ordre de mise en place conseillé : 1) remise BIENVENUE10 dans **Remises** (vali
 2. **Marketing > Automatisations > Créer une automatisation** > modèle d'accueil des nouveaux abonnés (Shopify Email). Déclencheur : « Client abonné au marketing par e-mail ».
 3. Coller les textes, régler les attentes (0, 2 j, 3 j), ajouter avant les e-mails 2 et 3 une condition « Nombre de commandes = 0 ».
 4. Vérifier que le lien de désinscription est bien présent dans le pied de page (Shopify Email l'ajoute ; ne pas le supprimer).
-5. Envoyer un test à [EMAIL] et l'ouvrir sur téléphone avant d'activer.
+5. Envoyer un test à contact@atelierpetitetruffe.fr et l'ouvrir sur téléphone avant d'activer.
 
 ## 2. Relance de panier (panier-abandonne-1 et 2)
 
@@ -69,7 +69,7 @@ Il n'y a **pas d'outil de personnalisation photo** sur le site (Printful ne le g
 
 Prévoir l'étiquette produit `photo-par-email` sur `affiche-portrait-animal` et `coffret-affiche-mug` (pas sur `mug-maman-de`, qui n'a besoin que du prénom) [À VÉRIFIER]. Tester avec une commande test (mode test du paiement, aucun vrai paiement).
 
-**Option B (manuelle)** : **Shopify Flow** (application gratuite) : déclencheur « Commande créée » > condition « un produit porte l'étiquette photo-par-email » > action « Ajouter l'étiquette photo-attendue à la commande » + e-mail interne à [EMAIL]. Le fondateur envoie ensuite le texte depuis la commande (bouton « Contacter le client »).
+**Option B (manuelle)** : **Shopify Flow** (application gratuite) : déclencheur « Commande créée » > condition « un produit porte l'étiquette photo-par-email » > action « Ajouter l'étiquette photo-attendue à la commande » + e-mail interne à contact@atelierpetitetruffe.fr. Le fondateur envoie ensuite le texte depuis la commande (bouton « Contacter le client »).
 
 Dans les deux cas, ajouter une étiquette `photo-recue` quand la photo arrive, pour suivre le délai de [X] jours ouvrés [À DÉFINIR].
 
@@ -87,7 +87,7 @@ Dans les deux cas, ajouter une étiquette `photo-recue` quand la photo arrive, p
 - **Double opt-in** (confirmation par e-mail) recommandé : option dans **Paramètres > Notifications** (confirmation d'abonnement au marketing) [À VÉRIFIER]. Il prouve le consentement.
 - **Lien de désinscription** dans chaque e-mail marketing (bienvenue, panier, après-achat s'il passe par Shopify Email), en un clic, sans connexion au compte. Shopify Email l'ajoute automatiquement : ne pas le retirer du pied de page.
 - Les e-mails transactionnels (confirmation, envoi de la photo, expédition) ne contiennent **aucune promotion**.
-- Pied de page de chaque e-mail : nom de la boutique, [ADRESSE], [EMAIL]. Ne jamais inventer ces données.
+- Pied de page de chaque e-mail : nom de la boutique, [ADRESSE], contact@atelierpetitetruffe.fr. Ne jamais inventer ces données.
 - Source CNIL à lire avant lancement : https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique
 
 ## Règles de contenu rappelées

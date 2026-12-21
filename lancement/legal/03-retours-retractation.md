@@ -13,7 +13,7 @@ C'est à nous de régler le problème, **que le produit soit personnalisé ou no
 
 **Comment faire :**
 
-1. Écrivez-nous à **[EMAIL]**, idéalement dans les jours qui suivent la réception (cela nous aide à faire une réclamation auprès du transporteur ou de notre partenaire de fabrication ; ce délai conseillé ne réduit pas votre garantie légale de 2 ans).
+1. Écrivez-nous à **contact@atelierpetitetruffe.fr**, idéalement dans les jours qui suivent la réception (cela nous aide à faire une réclamation auprès du transporteur ou de notre partenaire de fabrication ; ce délai conseillé ne réduit pas votre garantie légale de 2 ans).
 2. Indiquez votre **numéro de commande** et décrivez le problème en quelques mots.
 3. Joignez **une ou plusieurs photos** : le défaut en gros plan, le produit en entier, et le colis ou l'emballage s'il est abîmé. Si possible, une photo de l'étiquette du colis.
 4. Nous vous répondons avec une solution : **remplacement (refabrication) ou réparation, ou à défaut remboursement**, dans les conditions de la garantie légale de conformité. Les frais éventuels de retour sont alors à notre charge.
@@ -30,14 +30,14 @@ Les produits **fabriqués avec la photo et/ou le texte que vous avez fournis** (
 
 Cette exception ne s'applique **pas** aux défauts : voir la section 1.
 
-**Avant fabrication**, vous pouvez nous demander une correction ou une annulation dans un délai de [DÉLAI À CONFIRMER, par exemple 12 heures] après votre commande, à [EMAIL]. Passé ce délai, la fabrication peut avoir commencé.
+**Avant fabrication**, vous pouvez nous demander une correction ou une annulation dans un délai de [DÉLAI À CONFIRMER, par exemple 12 heures] après votre commande, à contact@atelierpetitetruffe.fr. Passé ce délai, la fabrication peut avoir commencé.
 
 ## 3. Vous avez changé d'avis : produits non personnalisés
 
 Les produits vendus **sans photo ni texte de votre part** (par exemple un design choisi dans notre catalogue, sans prénom) peuvent être retournés.
 
 - **Délai** : 14 jours à compter de la réception du produit pour nous informer de votre décision, sans avoir à vous justifier.
-- **Comment** : via la fonction **« Renoncer au contrat ici »** [LIEN DE LA PAGE], par e-mail à [EMAIL] avec le formulaire ci-dessous, ou par toute autre déclaration claire.
+- **Comment** : via la fonction **« Renoncer au contrat ici »** [LIEN DE LA PAGE], par e-mail à contact@atelierpetitetruffe.fr avec le formulaire ci-dessous, ou par toute autre déclaration claire.
 - **Retour du produit** : dans les 14 jours suivant votre déclaration, à l'adresse que nous vous communiquons, dans son état d'origine. **Frais de retour à votre charge** [À CONFIRMER].
 - **Remboursement** : dans les 14 jours suivant votre déclaration, frais de livraison initiaux inclus (sur la base du mode de livraison standard le moins cher), par le même moyen de paiement. Nous pouvons attendre d'avoir reçu le produit ou une preuve d'expédition.
 
@@ -53,7 +53,7 @@ Les produits vendus **sans photo ni texte de votre part** (par exemple un design
 
 (Veuillez compléter et renvoyer le présent formulaire uniquement si vous souhaitez vous rétracter du contrat.)
 
-A l'attention de [PRÉNOM NOM] EI - Petite Truffe, [ADRESSE], [EMAIL] :
+A l'attention de [PRÉNOM NOM] EI - Petite Truffe, [ADRESSE], contact@atelierpetitetruffe.fr :
 
 Je/nous (*) vous notifie/notifions (*) par la présente ma/notre (*) rétractation du contrat portant sur la vente du bien (*)/pour la prestation de services (*) ci-dessous :
 
@@ -81,8 +81,8 @@ Texte de la page proposé :
 >
 > Vous souhaitez exercer votre droit de rétractation pour un produit non personnalisé ? Remplissez ce formulaire. Vous recevrez un accusé de réception par e-mail, puis nos instructions de retour.
 >
-> Rappel : les produits fabriqués avec votre photo ou votre texte ne sont pas concernés par le droit de rétractation (article L221-28, 3° du Code de la consommation). En revanche, si votre produit est abîmé ou défectueux, écrivez-nous à [EMAIL] avec des photos : nous trouverons une solution.
+> Rappel : les produits fabriqués avec votre photo ou votre texte ne sont pas concernés par le droit de rétractation (article L221-28, 3° du Code de la consommation). En revanche, si votre produit est abîmé ou défectueux, écrivez-nous à contact@atelierpetitetruffe.fr avec des photos : nous trouverons une solution.
 
 ## 6. Contact
 
-Une question sur un retour ? [EMAIL] - nous répondons dans les délais indiqués sur la page Contact.
+Une question sur un retour ? contact@atelierpetitetruffe.fr - nous répondons dans les délais indiqués sur la page Contact.

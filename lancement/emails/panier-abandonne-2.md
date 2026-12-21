@@ -37,7 +37,7 @@ Votre panier reste disponible :
 Ce sera notre dernier rappel pour ce panier. Merci d'avoir pensé à Petite Truffe.
 
 [NOM], pour Petite Truffe
-Service client : [EMAIL] · réponse sous [DÉLAI DE RÉPONSE À DÉFINIR, par exemple 48 h ouvrées]
+Service client : contact@atelierpetitetruffe.fr · réponse sous [DÉLAI DE RÉPONSE À DÉFINIR, par exemple 48 h ouvrées]
 
 ## Bouton
 
@@ -45,7 +45,7 @@ Service client : [EMAIL] · réponse sous [DÉLAI DE RÉPONSE À DÉFINIR, par e
 
 ## Pied de page
 
-Petite Truffe · [ADRESSE] · [EMAIL]
+Petite Truffe · [ADRESSE] · contact@atelierpetitetruffe.fr
 [Se désinscrire]
 
 ## Option (à décider par le fondateur, pas activée par défaut)

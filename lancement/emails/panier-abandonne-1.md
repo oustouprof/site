@@ -45,7 +45,7 @@ Une autre question ? Répondez simplement à cet e-mail, une vraie personne vous
 
 ## Pied de page
 
-Petite Truffe · [ADRESSE] · [EMAIL]
+Petite Truffe · [ADRESSE] · contact@atelierpetitetruffe.fr
 [Se désinscrire]
 
 ## À ne pas faire

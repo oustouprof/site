@@ -50,11 +50,11 @@ Si la photo reçue n'est pas assez nette pour l'impression, nous vous prévenons
 
 Merci, et à très vite,
 [NOM], pour Petite Truffe
-[EMAIL] · [TÉLÉPHONE si affiché]
+contact@atelierpetitetruffe.fr · [TÉLÉPHONE si affiché]
 
 ## Bouton
 
-**Répondre avec ma photo** → `mailto:[EMAIL]?subject=Photo%20commande%20{{ order.name }}`
+**Répondre avec ma photo** → `mailto:contact@atelierpetitetruffe.fr?subject=Photo%20commande%20{{ order.name }}`
 (Alternative : lien vers un formulaire de dépôt [LIEN FORMULAIRE À CRÉER].)
 
 ## Notes

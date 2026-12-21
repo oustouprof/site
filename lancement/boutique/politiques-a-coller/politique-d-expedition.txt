@@ -41,16 +41,16 @@
 <li><strong>Transporteur</strong> : [TRANSPORTEUR(S) À CONFIRMER, selon le partenaire d'impression].</li>
 </ul>
 <h2>4. Suivi de commande</h2>
-<p>Dès l'expédition, vous recevez un e-mail avec un <strong>numéro de suivi</strong> et un lien vers le site du transporteur [À CONFIRMER : suivi disponible pour tous les produits ?]. Vous pouvez aussi nous écrire à [EMAIL] avec votre numéro de commande.</p>
+<p>Dès l'expédition, vous recevez un e-mail avec un <strong>numéro de suivi</strong> et un lien vers le site du transporteur [À CONFIRMER : suivi disponible pour tous les produits ?]. Vous pouvez aussi nous écrire à contact@atelierpetitetruffe.fr avec votre numéro de commande.</p>
 <h2>5. Adresse de livraison</h2>
-<p>Merci de vérifier votre adresse avant de valider la commande (numéro, bâtiment, code d'accès, nom sur la boîte aux lettres). Si vous constatez une erreur, écrivez-nous <strong>au plus vite</strong> à [EMAIL] : nous ferons notre possible pour la corriger avant l'expédition, sans pouvoir le garantir une fois le colis parti.</p>
+<p>Merci de vérifier votre adresse avant de valider la commande (numéro, bâtiment, code d'accès, nom sur la boîte aux lettres). Si vous constatez une erreur, écrivez-nous <strong>au plus vite</strong> à contact@atelierpetitetruffe.fr : nous ferons notre possible pour la corriger avant l'expédition, sans pouvoir le garantir une fois le colis parti.</p>
 <p>Un colis renvoyé à l'expéditeur à cause d'une adresse incomplète ou erronée fournie par le client pourra être réexpédié moyennant de nouveaux frais de livraison [À FAIRE VALIDER].</p>
 <h2>6. Colis en retard, perdu ou abîmé</h2>
 <p><strong>Le produit voyage sous notre responsabilité jusqu'à ce que vous en preniez possession</strong> (art. L216-4 du Code de la consommation).</p>
 <ul>
-<li><strong>Retard</strong> : si le délai indiqué est dépassé, écrivez-nous à [EMAIL]. Nous contactons le transporteur et notre partenaire. Si le produit n'est toujours pas livré après une mise en demeure de votre part fixant un délai supplémentaire raisonnable, vous pouvez annuler la commande et être remboursé (art. L216-6).</li>
+<li><strong>Retard</strong> : si le délai indiqué est dépassé, écrivez-nous à contact@atelierpetitetruffe.fr. Nous contactons le transporteur et notre partenaire. Si le produit n'est toujours pas livré après une mise en demeure de votre part fixant un délai supplémentaire raisonnable, vous pouvez annuler la commande et être remboursé (art. L216-6).</li>
 <li><strong>Colis perdu</strong> : si le suivi n'évolue plus depuis [DÉLAI À CONFIRMER, par exemple 7 jours ouvrés] ou si le colis est indiqué livré mais que vous ne l'avez pas reçu, écrivez-nous. Après enquête auprès du transporteur, nous <strong>refabriquons et réexpédions le produit, ou vous remboursons</strong>. Pour un colis indiqué « livré », nous pourrons vous demander une attestation sur l'honneur de non-réception [À FAIRE VALIDER].</li>
-<li><strong>Colis abîmé</strong> : si possible, émettez des réserves auprès du livreur. Dans tous les cas, prenez des <strong>photos</strong> du colis et du produit et envoyez-les à [EMAIL] avec votre numéro de commande. Voir notre Politique de retours, section 1.</li>
+<li><strong>Colis abîmé</strong> : si possible, émettez des réserves auprès du livreur. Dans tous les cas, prenez des <strong>photos</strong> du colis et du produit et envoyez-les à contact@atelierpetitetruffe.fr avec votre numéro de commande. Voir notre Politique de retours, section 1.</li>
 </ul>
 <h2>7. Contact</h2>
-<p>[EMAIL], [TÉLÉPHONE], ou depuis la <a href="/pages/contact">page Contact</a>.</p>
+<p>contact@atelierpetitetruffe.fr, [TÉLÉPHONE], ou depuis la <a href="/pages/contact">page Contact</a>.</p>

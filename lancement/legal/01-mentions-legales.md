@@ -12,7 +12,7 @@ Le site **Petite Truffe** (accessible à l'adresse [ADRESSE DU SITE]) est édit�
 - **[PRÉNOM NOM]**, entrepreneur individuel (EI), exerçant sous le nom commercial « Petite Truffe »
 - Adresse : [ADRESSE]
 - Téléphone : [TÉLÉPHONE]
-- E-mail : [EMAIL]
+- E-mail : contact@atelierpetitetruffe.fr
 - SIRET : [SIRET]
 - Immatriculation : [RCS VILLE + NUMÉRO, ou mention RNE, selon l'inscription réelle]
 - TVA : TVA non applicable, art. 293 B du CGI
@@ -37,7 +37,7 @@ Conformément aux articles L611-1 et suivants du Code de la consommation, en cas
 - Adresse : [ADRESSE DU MÉDIATEUR]
 - Site internet : [SITE DU MÉDIATEUR]
 
-Avant de saisir le médiateur, vous devez d'abord avoir adressé une réclamation écrite à notre service client ([EMAIL]).
+Avant de saisir le médiateur, vous devez d'abord avoir adressé une réclamation écrite à notre service client (contact@atelierpetitetruffe.fr).
 
 ## 4. Propriété intellectuelle
 
@@ -55,7 +55,7 @@ Le traitement de vos données personnelles et l'utilisation de cookies sont déc
 
 *(Bloc à reprendre aussi sur chaque fiche produit, par exemple dans un onglet « Informations produit et sécurité ».)*
 
-- **Fabricant / responsable de la mise sur le marché** : [PRÉNOM NOM] EI, « Petite Truffe », [ADRESSE], [EMAIL]
+- **Fabricant / responsable de la mise sur le marché** : [PRÉNOM NOM] EI, « Petite Truffe », [ADRESSE], contact@atelierpetitetruffe.fr
   *(À faire confirmer : la boutique, qui vend sous sa marque des produits fabriqués à sa demande, peut être considérée comme « fabricant » au sens du règlement. Voir 00-verifications.md, section 8.)*
 - **Fabrication et origine** : produit imprimé à la demande par notre partenaire d'impression [NOM DU FOURNISSEUR], dans un de ses ateliers en Europe (Espagne ou Lettonie) ; mug vierge fabriqué en Chine, papier de l'affiche fabriqué au Japon [à vérifier dans Printful].
 - **Identification du produit** : photo, nom du produit, référence [RÉFÉRENCE PRODUIT], matière [MATIÈRE].
@@ -63,4 +63,4 @@ Le traitement de vos données personnelles et l'utilisation de cookies sont déc
 
 ## 7. Contact
 
-Pour toute question : [EMAIL] ou via notre [page Contact](/pages/contact).
+Pour toute question : contact@atelierpetitetruffe.fr ou via notre [page Contact](/pages/contact).

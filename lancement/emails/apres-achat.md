@@ -41,7 +41,7 @@ Si vous êtes d'accord pour que nous la partagions, **écrivez dans votre répon
 
 > « J'accepte que Petite Truffe publie cette photo sur son site et ses réseaux sociaux, avec le prénom de mon animal (sans mon nom). »
 
-Sans cette phrase ou cette case cochée, votre photo reste entre nous : nous ne la publions jamais. Vous pouvez retirer votre accord à tout moment en écrivant à [EMAIL], et nous la retirerons.
+Sans cette phrase ou cette case cochée, votre photo reste entre nous : nous ne la publions jamais. Vous pouvez retirer votre accord à tout moment en écrivant à contact@atelierpetitetruffe.fr, et nous la retirerons.
 
 Merci encore pour votre confiance,
 [NOM], pour Petite Truffe
@@ -52,7 +52,7 @@ Merci encore pour votre confiance,
 
 ## Pied de page
 
-Petite Truffe · [ADRESSE] · [EMAIL]
+Petite Truffe · [ADRESSE] · contact@atelierpetitetruffe.fr
 Vous recevez cet e-mail suite à votre commande n° {{ order.name }}.
 [Se désinscrire des e-mails marketing] (si l'e-mail part par Shopify Email)
 

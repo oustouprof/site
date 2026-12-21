@@ -9,7 +9,7 @@
 
 Les présentes conditions générales de vente (CGV) s'appliquent aux ventes conclues sur le site **Petite Truffe** ([ADRESSE DU SITE]) entre :
 
-- **[PRÉNOM NOM]**, entrepreneur individuel (EI), nom commercial « Petite Truffe », [ADRESSE], SIRET [SIRET], e-mail [EMAIL], téléphone [TÉLÉPHONE] (ci-après « Petite Truffe » ou « nous ») ;
+- **[PRÉNOM NOM]**, entrepreneur individuel (EI), nom commercial « Petite Truffe », [ADRESSE], SIRET [SIRET], e-mail contact@atelierpetitetruffe.fr, téléphone [TÉLÉPHONE] (ci-après « Petite Truffe » ou « nous ») ;
 - et toute personne physique agissant en qualité de consommateur (ci-après « vous » ou « le client »).
 
 Le site propose des accessoires personnalisés pour chiens et chats et pour leurs propriétaires (au lancement : affiches portrait, mugs et coffrets affiche + mug), fabriqués à la demande.
@@ -35,7 +35,7 @@ Pour commander :
 
 Le contrat est conclu à la confirmation du paiement. Un e-mail de confirmation récapitulant votre commande vous est envoyé à l'adresse indiquée.
 
-**Modification ou annulation avant fabrication** : la fabrication démarrant rapidement, vous pouvez nous demander de corriger ou d'annuler une commande en nous écrivant à [EMAIL] dans un délai de [DÉLAI À CONFIRMER, par exemple 12 heures] après la commande. Passé ce délai, la fabrication peut avoir commencé et la modification n'est plus possible.
+**Modification ou annulation avant fabrication** : la fabrication démarrant rapidement, vous pouvez nous demander de corriger ou d'annuler une commande en nous écrivant à contact@atelierpetitetruffe.fr dans un délai de [DÉLAI À CONFIRMER, par exemple 12 heures] après la commande. Passé ce délai, la fabrication peut avoir commencé et la modification n'est plus possible.
 
 Nous pouvons refuser ou annuler une commande, avec remboursement intégral, en cas de contenu non conforme à l'article 4, de litige antérieur de paiement, ou d'impossibilité de fabrication. Vous en êtes informé par e-mail.
 
@@ -94,7 +94,7 @@ Nous livrons en [ZONES DE LIVRAISON À CONFIRMER : France métropolitaine, Belgi
 
 ### 7.3 Retard de livraison
 
-En cas de retard, contactez-nous à [EMAIL]. Si le produit n'est pas livré à la date ou dans le délai prévu, vous pouvez, après nous avoir enjoint par écrit d'effectuer la livraison dans un délai supplémentaire raisonnable et si nous ne nous sommes pas exécutés, résoudre le contrat par écrit (art. L216-6 du Code de la consommation). Vous êtes alors remboursé de toutes les sommes versées au plus tard dans les 14 jours.
+En cas de retard, contactez-nous à contact@atelierpetitetruffe.fr. Si le produit n'est pas livré à la date ou dans le délai prévu, vous pouvez, après nous avoir enjoint par écrit d'effectuer la livraison dans un délai supplémentaire raisonnable et si nous ne nous sommes pas exécutés, résoudre le contrat par écrit (art. L216-6 du Code de la consommation). Vous êtes alors remboursé de toutes les sommes versées au plus tard dans les 14 jours.
 
 ### 7.4 Risques
 
@@ -124,7 +124,7 @@ Pour les produits qui ne relèvent pas de l'exception, vous disposez de **14 jou
 Pour l'exercer, vous pouvez :
 
 - utiliser la fonction **« Renoncer au contrat ici »** accessible sur notre site [LIEN DE LA PAGE] ;
-- ou nous envoyer le formulaire type de rétractation (reproduit dans notre Politique de retours) ou toute autre déclaration dénuée d'ambiguïté, par e-mail à [EMAIL] ou par courrier à [ADRESSE].
+- ou nous envoyer le formulaire type de rétractation (reproduit dans notre Politique de retours) ou toute autre déclaration dénuée d'ambiguïté, par e-mail à contact@atelierpetitetruffe.fr ou par courrier à [ADRESSE].
 
 Vous devez renvoyer le produit au plus tard 14 jours après nous avoir informés de votre décision, à l'adresse que nous vous indiquerons. **Les frais de retour sont à votre charge** [À CONFIRMER : ou pris en charge par Petite Truffe].
 
@@ -136,7 +136,7 @@ Votre responsabilité peut être engagée en cas de dépréciation du produit r�
 
 Tous nos produits, personnalisés ou non, bénéficient de la **garantie légale de conformité** (articles L217-3 et suivants du Code de la consommation) et de la **garantie légale des vices cachés** (articles 1641 à 1649 du Code civil).
 
-Pour faire jouer une garantie : écrivez à [EMAIL] avec votre numéro de commande, une description du problème et **une ou plusieurs photos** du produit (et de l'emballage s'il est abîmé). La procédure est détaillée dans notre Politique de retours.
+Pour faire jouer une garantie : écrivez à contact@atelierpetitetruffe.fr avec votre numéro de commande, une description du problème et **une ou plusieurs photos** du produit (et de l'emballage s'il est abîmé). La procédure est détaillée dans notre Politique de retours.
 
 ### Encadré obligatoire sur les garanties légales
 
@@ -180,7 +180,7 @@ Petite Truffe ne propose pas de garantie commerciale en plus des garanties léga
 
 ## Article 10 - Service client et réclamations
 
-Pour toute question ou réclamation : [EMAIL] ou [ADRESSE]. Nous répondons dans les délais indiqués sur notre page Contact.
+Pour toute question ou réclamation : contact@atelierpetitetruffe.fr ou [ADRESSE]. Nous répondons dans les délais indiqués sur notre page Contact.
 
 ## Article 11 - Médiation de la consommation
 
