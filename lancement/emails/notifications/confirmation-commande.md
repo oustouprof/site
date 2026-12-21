@@ -98,7 +98,7 @@ Détection d'un produit avec photo, dans cet ordre :
 {%- endif %}
 
   <h3 style="margin: 24px 0 8px;">Les délais, honnêtement</h3>
-  <p>Fabrication : 2 à 5 jours ouvrés {% if pt_photo %}à partir de votre validation de l'aperçu{% else %}à partir de votre commande{% endif %}. Livraison : 4 à 10 jours ouvrés ensuite, incluse en France métropolitaine. Ces délais sont indicatifs ; vous recevez un e-mail avec le suivi dès l'expédition.</p>
+  <p>Fabrication : 2 à 5 jours ouvrés {% if pt_photo %}à partir de votre validation de l'aperçu{% else %}à partir de votre commande{% endif %}. Livraison : 4 à 10 jours ouvrés le plus souvent, incluse en France métropolitaine. Ces délais sont indicatifs ; vous recevez un e-mail avec le suivi dès l'expédition.</p>
 {%- if pt_mmjj >= 1218 and pt_mmjj <= 1231 %}
   <p><strong>Votre commande arrivera après Noël, en janvier.</strong> On préfère vous le dire tout de suite.</p>
 {%- elsif pt_mmjj >= 1210 and pt_mmjj <= 1217 %}
@@ -107,9 +107,9 @@ Détection d'un produit avec photo, dans cet ordre :
 
   <h3 style="margin: 24px 0 8px;">Retours et garanties</h3>
   <p>Vos objets sont fabriqués rien que pour vous, avec {% if pt_photo %}votre photo et {% endif %}le prénom que vous avez choisi. C'est pour cela que les produits personnalisés ne sont ni repris ni échangés, sauf défaut. Les garanties légales s'appliquent toujours (garantie légale de conformité et garantie des vices cachés) : un défaut d'impression, un objet abîmé ou une erreur de notre part ? Répondez à cet e-mail avec une photo du problème, on s'en occupe.</p>
-  <p>Pour exercer votre droit de rétractation, lorsqu'il s'applique : <a href="{{ shop.url }}/pages/renoncer-au-contrat" style="color: #A84E2E; text-decoration: underline;">Renoncer au contrat</a>.</p>
+  <p>Pour exercer votre droit de rétractation, lorsqu'il s'applique : <a href="{{ shop.url }}/pages/renoncer-au-contrat" style="color: #1B2A4A; text-decoration: underline;">Renoncer au contrat</a>.</p>
 
-  <p>Une question ? Répondez à cet e-mail ou écrivez à <a href="mailto:contact@atelierpetitetruffe.fr" style="color: #A84E2E;">contact@atelierpetitetruffe.fr</a>. C'est une vraie personne qui lit.</p>
+  <p>Une question ? Répondez à cet e-mail ou écrivez à <a href="mailto:contact@atelierpetitetruffe.fr" style="color: #1B2A4A;">contact@atelierpetitetruffe.fr</a>. C'est une vraie personne qui lit.</p>
   <p>À très vite,<br>Petite Truffe</p>
 </div>
 ```
@@ -129,7 +129,7 @@ L'ancien paragraphe FACULTATIF A fait maintenant partie du bloc ci-dessus : il s
 ```liquid
 {%- assign URL_PDF_ANNONCE = "A_REMPLACER" -%}
 {%- if pt_mmjj >= 1210 and pt_mmjj <= 1231 and URL_PDF_ANNONCE != "A_REMPLACER" %}
-  <p>C'est un cadeau ? Pour ne pas arriver les mains vides le jour J, vous pouvez imprimer notre petite carte « Votre cadeau est en préparation » et la glisser sous le sapin : <a href="{{ URL_PDF_ANNONCE }}" style="color: #A84E2E; text-decoration: underline;">télécharger la carte (PDF, A5)</a>.</p>
+  <p>C'est un cadeau ? Pour ne pas arriver les mains vides le jour J, vous pouvez imprimer notre petite carte « Votre cadeau est en préparation » et la glisser sous le sapin : <a href="{{ URL_PDF_ANNONCE }}" style="color: #1B2A4A; text-decoration: underline;">télécharger la carte (PDF, A5)</a>.</p>
 {%- endif %}
 ```
 

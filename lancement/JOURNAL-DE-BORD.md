@@ -1,6 +1,6 @@
 # Journal de bord : Petite Truffe
 
-> **Dernière mise à jour : 22/12/2026, nuit (12 produits en vente, accueil avec photos d'ambiance, photo ajoutée par le client sur le site).** Ce journal est mis à jour après chaque grosse action.
+> **Dernière mise à jour : 22/12/2026, nuit (13 produits en vente, nouvelle identité bleu nuit et rose en ligne, corrections de l'audit appliquées).** Ce journal est mis à jour après chaque grosse action.
 > Il est fait pour être lu seul, sans la conversation qui l'a produit. Il peut être transmis tel quel à une autre conversation Claude.
 > **Source qui fait foi :** ce fichier, et la boutique Shopify en direct. Certains anciens fichiers du dépôt sont périmés (voir section 8).
 
@@ -30,7 +30,7 @@
 | Fournisseur | **Printful** (impression à la demande en Europe). App installée, commandes en confirmation manuelle |
 | Statut juridique | Micro-entreprise **déclarée le 21/12/2026** sur le guichet unique : vente à distance, début d'activité le 21/12/2026, nom commercial « Petite Truffe ». **SIRET en attente** (1 à 4 semaines) |
 | Modèle économique | Le client paie d'abord. Ensuite, le fondateur crée la commande dans Printful, qui débite sa carte. Pas de stock, pas d'échantillons (décision du fondateur) |
-| Boutique en ligne ? | **Non : protégée par mot de passe.** 12 produits actifs, derrière le mot de passe |
+| Boutique en ligne ? | **Non : protégée par mot de passe.** 13 produits actifs, derrière le mot de passe |
 | Commandes reçues | 0 (aucune commande test non plus) |
 
 **Verdict honnête pour le 22/12.** Ouvrir demain n'est possible que si **deux conditions** sont remplies :
@@ -143,14 +143,24 @@ Un prompt écrit par une autre conversation Claude a été reçu. Il fixe la pri
 
 ### 22/12 : nouvelle identité (palette A) et nouvelle truffe
 - **Ancienne palette abandonnée** (crème, terracotta, sauge : trop proche de l'identité de Claude). **Palette A** : blanc `#FFFFFF`, bleu nuit `#1B2A4A`, rose poudré `#E8A0B4`, rose très pâle `#FCEFF3`, gris `#5B6475`. Jamais de texte rose sur blanc. Détail : `marque/kit-marque.md`, `marque/brand-profile.md` §5.
-- **Truffe du logo redessinée** (variante « coussin à deux lobes », lisible comme un nez à 32 px, planche `marque/palettes/truffes-variantes.png`) ; logo, logo blanc, logo sur fond blanc (remplace `logo-creme.png`, gardé en `logo-creme-ancien.png`), icône rose sur bleu nuit, favicons régénérés.
+- **Truffe du logo redessinée** (premier essai « coussin à deux lobes » abandonné ; version finale : disque rose, truffe bleu nuit et sourire, planche `marque/palettes/museau-essais-2.png`, dessin 2) ; logo, logo blanc, logo sur fond blanc (remplace `logo-creme.png`, gardé en `logo-creme-ancien.png`), icône rose sur bleu nuit, favicons régénérés.
 - **71 images de fiches, 12 aperçus de design, 8 exemples souvenir et 10 pubs BIENVENUE10 régénérés** sous les mêmes noms (1re passe : couleurs de présentation seulement ; designs imprimés refaits dans la 2e passe ci-dessous). Prénom d'exemple « Simba » remplacé par « Caramel ».
-- **Rien n'est encore dans Shopify** : liste exacte des fichiers à ré-uploader, produit par produit, et de ce qui reste à faire (couleurs du thème, textes alternatifs, cartes cadeaux, maquette HTML) dans `marque/palettes/REBRAND-22-12.md`. Pas de commit.
+- Remarque de la 1re passe, dépassée : tout est maintenant dans Shopify (voir le bloc suivant). Liste exacte des fichiers à ré-uploader, produit par produit, et de ce qui reste à faire (couleurs du thème, textes alternatifs, cartes cadeaux, maquette HTML) dans `marque/palettes/REBRAND-22-12.md`. Pas de commit.
 - **2e passe, designs imprimés recolorés aussi** (aucune commande n'existait) : Arche et Géométrique sur fond blanc, Médaillon sur fond bleu nuit, prénoms bleu nuit, petites phrases rose soutenu `#B84A70` (4,94:1 sur blanc), formes rose poudré ; mugs, housse, plaid et souvenir (sobre) dans la même logique ; tote brodé en fils Printful 1966 Navy + 1910 Flamingo ; animal illustré : collier bleu nuit, médaille rose. Fichiers d'impression (affiche, mug, plaid, souvenir), 71 images de fiches, aperçus et pubs refaits ensemble ; couleurs vérifiées entre maquette et fichier `build_final`. Planches des 3 modèles agrandies (moins de vide). Mots de couleur des modèles corrigés dans `fiches-seo-22-12.json` (8 handles) et les textes du dépôt. Détail : `marque/palettes/REBRAND-22-12.md`. Pas encore dans Shopify, pas de commit.
+
+### 22/12, nuit (fin) : mise à jour totale du site
+- **Palette et logo choisis par le fondateur**, en ligne sur le thème (fond blanc, boutons bleu nuit, bandeau BIENVENUE10 rose), favicon et logo pour e-mails envoyés dans Shopify > Fichiers (`petite-truffe-logo-emails.png`).
+- **13e produit : bandana au prénom** (`bandana-personnalise`, 15665021288787), 3 tailles x 3 modèles, 39,90 €, Printful 630, fabriqué en Lettonie. Marge calculée 17,20 € (43 %), 13,76 € (38 %) après BIENVENUE10. À vérifier dans Printful : taille du fichier d'impression et port. Script : `designs/outils/bandana_designs.py`. Prix haut face au marché (5 à 25 € sans prénom).
+- **Fiches réécrites pour Google** (titres, descriptions, SEO, tags) : `boutique/fiches-optimisees/`, avec sauvegarde de l'état d'avant.
+- **71 images remplacées dans Shopify** par la nouvelle identité (correspondance : `marque/palettes/correspondance-images.json`).
+- **Audit conversion** (`BILAN/audit-conversion-22-12.md`) et corrections faites : FAQ en questions dépliantes, guide photo, Contact et 7 collections raccourcis et cohérents (« ajoutez la photo sur la fiche, ou envoyez-la après ») ; « Livraison incluse » sous le prix ; fiches allégées ; coffret proposé seulement sur l'affiche 21x30, le mug « Maman de » et la toile ; suggestions sans l'affiche de deuil ; mention « propulsé par Shopify » retirée ; duo de mugs « Maman de / Papa de ». Modèles de fiche : `product`, `product.cadeau`, `product.coffret`, `product.toile`, `product.souvenir`.
+- **Délais** : « 4 à 10 jours ouvrés le plus souvent, jusqu'à 20 en période chargée » (les deux chiffres viennent de Printful).
+- **Prêts, non activés** : campagne BIENVENUE10 (`pubs/campagne-bienvenue10.md`), calendrier 14 jours (`contenu/calendrier-14-jours-lancement.md`), e-mails automatiques (`emails/automatisations-marketing.md`).
+- **Études** : `croissance/etude-niches-reseaux-2026.md`, `produits/fournisseurs-accessoires-animaux-ue.md`. Bilan général : `BILAN-ET-AMELIORATIONS.md`.
 
 ---
 
-## 3. Catalogue (12 produits actifs, tous Printful)
+## 3. Catalogue (13 produits actifs, tous Printful)
 
 Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 %), avec le port Europe. Marge nette = prix − coût livré − frais de paiement (1,5 % + 0,25 €) − 12,4 % de cotisations URSSAF.
 
@@ -168,6 +178,7 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 | Tote bag brodé « Maman de » (`tote-bag-brode-maman-de`) | **49,90 €** (39,90 € prévu au départ) | 20,00 € | 22,71 € (45,5 %) | 18,41 € (41,0 %) |
 | Plaid 76×102 (`plaid-portrait-animal`) | 82,90 € | 35,23 € | 35,90 € (43,3 %) | 28,76 € (38,5 %) |
 | Affiche souvenir 21×30 / 30×40 (`affiche-souvenir-animal`) | 39,90 € / 49,90 € | comme l'affiche | comme l'affiche | comme l'affiche |
+| Bandana au prénom (`bandana-personnalise`) | 39,90 € | 16,94 € | 17,20 € (43,1 %) | 13,76 € (38,3 %) |
 
 **À savoir sur les marges :**
 - Elles n'ont **jamais été vérifiées sur une vraie facture Printful** (TVA réellement facturée, devise, frais de change).
@@ -183,7 +194,7 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 **Comment se passe une commande :**
 1. Le client choisit le modèle et tape le prénom de son animal.
 2. Il paie.
-3. Il envoie sa photo en répondant à l'e-mail (toile, affiche, mug portrait et coffrets).
+3. Pour les 9 produits avec photo, il l'ajoute sur la fiche avant l'achat, ou l'envoie ensuite en répondant à l'e-mail.
 4. Le fondateur prépare le fichier d'impression avec le script.
 5. Il crée la commande à la main dans Printful et la confirme. Printful débite sa carte.
 6. Printful imprime et expédie.
@@ -192,7 +203,7 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 
 ## 4. Ce qui est prêt
 
-- **Thème :** publié, en français. Accueil avec photo d'ambiance et bandeau BIENVENUE10, fiches, champ prénom obligatoire, **bouton « Choisir sa photo »** sur les 9 produits avec photo, aucun crochet visible sur les 12 produits en vente.
+- **Thème :** publié, en français. Accueil avec photo d'ambiance et bandeau BIENVENUE10, fiches, champ prénom obligatoire, **bouton « Choisir sa photo »** sur les 9 produits avec photo, aucun crochet visible sur les 13 produits en vente.
 - **Domaine et marché :** domaine et SSL OK. Marché France actif, les autres marchés en brouillon. Devise EUR.
 - **Navigation :** collections Personnalisé, Pour mon chien, Pour mon chat, Idées cadeaux, À offrir à moins de 40 €, Pour les amoureux, Pour la maison, Pour toujours dans nos cœurs. Menu principal : Personnalisé, Pour mon chien, Pour mon chat, Idées cadeaux (avec 3 sous-menus), Questions fréquentes, Contact. Pied de page : pages légales, FAQ, guide photo, collection souvenir.
 - **Pages :** FAQ (`/pages/faq`) et guide photo (`/pages/guide-photo`).
@@ -203,7 +214,7 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - **Rétractation :** page « Renoncer au contrat » publiée, lien dans le pied de page, phrase sous le champ prénom.
 - **Paiement rapide :** Shop Pay et autres boutons masqués sur les fiches (pas de commande sans prénom).
 - **Délais :** bandeau honnête « Commandes de fin d'année livrées en janvier ».
-- **Exploitation :** procédures prêtes dans `operations/`, gabarits d'impression pour les 12 produits (ceux du 22/12 à vérifier dans l'éditeur Printful), e-mails de notification à coller, cartes A5 imprimables.
+- **Exploitation :** procédures prêtes dans `operations/`, gabarits d'impression pour les 13 produits (ceux du 22/12 à vérifier dans l'éditeur Printful), e-mails de notification à coller, cartes A5 imprimables.
 
 ---
 
@@ -221,7 +232,7 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 | 5.9 | **Notifications** | Fondateur | Coller les blocs de `emails/notifications/` dans Paramètres > Notifications (confirmation de commande **version 3** et expédition). Sans eux, le client qui n'a pas ajouté sa photo sur le site n'est pas invité à l'envoyer. |
 | 5.10 | **Cartes cadeaux** (facultatif) | Fondateur, puis Claude | Activer les cartes cadeaux dans Shopify (`operations/carte-cadeau.md`) ; Claude crée ensuite le produit. |
 | 5.8 | **Printful prêt à produire** | Fondateur | Enregistrer une carte dans Printful (Billing). Désinscrire les ateliers de secours hors UE (Settings > Orders > Order fulfillment centers), sinon « imprimé en Europe » n'est pas garanti. Vérifier que les produits ou modèles Printful correspondent aux 7 fiches. Aucune variante n'est rattachée au lieu Printful : chaque commande se crée **à la main** dans Printful (c'est normal ici, à cause de la photo et du prénom). |
-| 5.11 | **Recoller 3 politiques mises à jour (+ confidentialité)** | Fondateur | CGV (article 4.4 « Aperçu avant impression » avec l'exception souvenir, liste des 12 produits, photo ajoutable sur la fiche), Expédition (tableau des 12 produits, délai à partir de la validation de l'aperçu, « livrées en janvier »), Remboursement (liste des produits). Politique de confidentialité : ajouter la ligne Shopify « stockage de la photo ajoutée sur la fiche produit » (`legal/05-confidentialite.md`). Fichiers : `boutique/politiques-a-coller/`. Toujours des brouillons à faire relire. |
+| 5.11 | **Recoller 3 politiques mises à jour (+ confidentialité)** | Fondateur | CGV (article 4.4 « Aperçu avant impression » avec l'exception souvenir, liste des 13 produits, photo ajoutable sur la fiche), Expédition (tableau des 13 produits, délai à partir de la validation de l'aperçu, « livrées en janvier »), Remboursement (liste des produits). Politique de confidentialité : ajouter la ligne Shopify « stockage de la photo ajoutée sur la fiche produit » (`legal/05-confidentialite.md`). Fichiers : `boutique/politiques-a-coller/`. Toujours des brouillons à faire relire. |
 
 ---
 
@@ -343,3 +354,4 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - **21/12/2026, fin de soirée :** livrables du « prompt maître » : page de rétractation, pied de page, Shop Pay masqué, bandeau délais, encart toile, documents `operations/`, gabarits d'impression, e-mails de notification (vouvoiement), cartes A5, ajout confidentialité, 21 points de la checklist vérifiés. Carte cadeau bloquée (activation par le fondateur).
 - **22/12/2026, nuit :** prix toile et coffret toile, aperçu avant impression partout, accueil refait, 4 collections, FAQ et guide photo, 27 visuels v2 en ligne, 5 nouveaux produits Printful en brouillon, colliers et laisses écartés (fabriqués hors UE), CGV/expédition/remboursement à recoller.
 - **22/12/2026, nuit (suite) :** 5 nouveaux produits actifs (12 en vente), tote à 49,90 €, accueil avec photos d'ambiance et bandeau BIENVENUE10, vignettes plus jolies, photo ajoutable sur la fiche produit, modèle de fiche souvenir, politiques et e-mails mis à jour.
+- **22/12/2026, nuit (fin) :** nouvelle identité et nouveau logo en ligne, bandana (13 produits), fiches SEO, 71 images remplacées, audit et corrections, campagne, contenu et e-mails prêts, études niches et fournisseurs, bilan.
