@@ -4,8 +4,8 @@
 - **Plateforme** : TikTok + Instagram Reels
 - **Durée visée** : 25 à 30 s
 - **Produit mis en avant** : affiche portrait de l'animal (et principe valable pour le mug et le coffret)
-- **Matériel** : téléphone, écran de la boutique et du tableau de bord Printful (sans données client visibles), carnet avec schéma dessiné à la main, l'animal ; si reçu, le colis et son bordereau
-- **Échantillon nécessaire** : NON (mieux avec le colis de l'affiche reçu pour le dernier plan)
+- **Matériel** : téléphone, écran de la boutique et du tableau de bord Printful (sans données client visibles), carnet avec schéma dessiné à la main, l'animal
+- **Produit réel nécessaire** : NON
 
 ## Accroche des 2 premières secondes
 
@@ -22,7 +22,7 @@
 | 3 | 8–14 s | Écran : le design avec la photo est envoyé au partenaire d'impression (flouter toute donnée client) | Imprimée en Europe par notre partenaire d'impression | Elle est imprimée par notre partenaire d'impression, en Europe. |
 | 4 | 14–20 s | Plan sur la carte d'Europe dessinée dans le carnet, un point sur l'Espagne et un sur la Lettonie (ateliers possibles, à vérifier dans Printful avant de filmer ; sinon supprimer le plan) | Atelier : Espagne ou Lettonie | — |
 | 5 | 20–25 s | L'animal couché, regard caméra | Pas de stock qui dort. Juste lui. | Pas de stock qui dort dans un entrepôt. Le seul qui dort ici, c'est lui. |
-| 6 | 25–28 s | (si reçu) Le colis de l'échantillon | Délai : je te le dis honnêtement en commentaire | — |
+| 6 | 25–28 s | Le schéma du carnet, les délais écrits à la main | Fabrication 2 à 5 jours ouvrés + livraison 4 à 10 jours ouvrés | Le délai, je te le dis honnêtement : deux à cinq jours de fabrication, puis quatre à dix de livraison. |
 
 ## Son
 
@@ -38,12 +38,12 @@ Chez Petite Truffe, il n'y a pas de stock : chaque affiche est imprimée à la d
 
 ## Variante d'accroche
 
-- Image : le colis qui arrive à la porte (si reçu).
-- Texte : « Cette affiche n'existait pas il y a une semaine » (adapter au vrai délai observé)
+- Image : le placard vide, puis le carnet avec le schéma.
+- Texte : « Cette affiche n'existe pas encore. Et c'est normal. »
 
 ## Note d'honnêteté
 
 - Ne jamais écrire « fabriqué en Europe » : seule l'impression est faite en Europe (Espagne ou Lettonie), et le papier est fabriqué au Japon. Écrire « imprimée en Europe ». À vérifier dans Printful (champ « Fulfilled in » du tableau de bord ; Printful choisit l'atelier selon le produit et la destination). Avant publication, retirer les marqueurs [À CONFIRMER] restants : soit en les remplaçant par l'information vérifiée, soit en supprimant la mention.
 - Ne pas dire « écologique », « zéro déchet » ni « local » : la phrase sur le stock reste factuelle.
-- Délai : 2 à 5 jours ouvrés de production + 4 à 10 jours ouvrés de livraison, soit environ 6 à 15 jours ouvrés, à confirmer ; plus long en période de fêtes. Nous sommes juste avant Noël : ne jamais laisser croire à une livraison pour Noël sans l'avoir vérifiée.
+- Délai : 2 à 5 jours ouvrés de production + 4 à 10 jours ouvrés de livraison, soit environ 6 à 15 jours ouvrés, à confirmer ; plus long en période de fêtes. Aucune livraison avant Noël 2026 n'est possible : une commande de fin décembre arrive en janvier. Ne jamais laisser croire le contraire.
 - La phrase « je prépare le fichier » correspond au processus prévu au lancement (photo par e-mail, fichier préparé à la main, commande validée dans Printful) : la retirer si ce processus change.

@@ -5,7 +5,7 @@
 - **Durée visée** : 25 à 30 s
 - **Produit mis en avant** : affiche portrait de l'animal (le contrôle vaut aussi pour le mug « Maman de [prénom] » et le coffret)
 - **Matériel** : enregistrement d'écran, un design de TEST fait avec la photo de son propre animal (jamais la photo ou le prénom d'un vrai client sans son accord écrit), une liste de contrôle papier
-- **Échantillon nécessaire** : NON
+- **Produit réel nécessaire** : NON
 
 ## Accroche des 2 premières secondes
 

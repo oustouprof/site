@@ -1,5 +1,10 @@
 # Plan publicitaire Petite Truffe : préparé, JAMAIS lancé
 
+> ### PÉRIMÉ en partie (21/12/2026)
+> **Ne pas suivre ce fichier pour décider d'une publicité.** Il a été écrit avec les **anciennes marges** (51 à 53 %, 3 produits) et suppose un **échantillon** reçu et filmé, alors que le fondateur a décidé de ne pas en commander. La boutique compte aujourd'hui 7 produits, avec des marges nettes d'environ 15 € (mug « Maman de »), 18,5 € (affiche) et 22 € (toile).
+> **À la place, lire `croissance/plan-acquisition.md`** : ordre de priorité des canaux, conditions avant tout premier euro (10 commandes, marges réelles, budget décidé par le fondateur), coût par achat maximal recalculé pour chaque produit, règles d'arrêt.
+> Ce qui reste utilisable ici, en le relisant : les règles d'honnêteté (section 0), les angles et textes d'annonce (sections 2 et 3, sans échantillon ni promesse de date), les règles de conformité (section 8). Rien n'a été supprimé de ce fichier.
+
 > Rédigé le 21/12/2026 vers 04h45. **Aucune campagne n'a été créée, aucun compte publicitaire ouvert, aucun euro dépensé.** Ce fichier sert de mode d'emploi pour le jour où les conditions de lancement (section 1) seront réunies.
 >
 > Gamme et chiffres repris de `/home/user/site/lancement/produits/selection.md` et `/home/user/site/lancement/produits/marges.xlsx` (colonnes AE à AI pour les seuils pub). **Mis à jour le 21/12/2026 avec les coûts réels** (relevé printful.com le 21/12/2026, TTC, livraison Europe ; frais Shopify Payments 1,5 % + 0,25 €). **Seule exception : la livraison du coffret (7,98 €) est une estimation, à vérifier.** Si un coût change, recalculer les seuils des sections 6 et 7 avec les nouvelles marges.

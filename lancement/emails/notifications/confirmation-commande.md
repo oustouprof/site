@@ -1,6 +1,6 @@
 # Notification « Confirmation de commande » : bloc Petite Truffe
 
-> **Préparation, version 1 du 21/12/2026.** À coller dans Shopify par le fondateur, puis à tester avec une vraie commande test (journal de bord, point 5.7).
+> **Préparation, version 2 du 21/12/2026** (la version 1 rendait l'aperçu facultatif ; il est maintenant envoyé à chaque commande avec photo). À coller dans Shopify par le fondateur, puis à tester avec une vraie commande test (journal de bord, point 5.7).
 > Textes juridiques : **brouillon, à faire relire.**
 > Ton : vouvoiement (règle de la marque : vouvoiement sur le site et dans les e-mails). Aucun émoji, aucune promotion : c'est un e-mail transactionnel.
 
@@ -9,7 +9,7 @@
 | Cas | Ce qui s'affiche |
 |---|---|
 | Toujours | Le ou les prénoms saisis (« Prénom de l'animal »), le délai honnête, le rappel sur les retours et les garanties légales, le lien « Renoncer au contrat » |
-| Commande avec au moins un produit **avec photo** (affiche, toile, mug portrait, coffret affiche + mug, coffret toile + mug) | En plus : la demande de photo en réponse à l'e-mail et le guide photo en 5 points |
+| Commande avec au moins un produit **avec photo** (affiche, toile, mug portrait, coffret affiche + mug, coffret toile + mug) | En plus : la demande de photo en réponse à l'e-mail, le guide photo en 5 points et l'annonce de l'aperçu envoyé avant impression ; le délai de fabrication démarre à la validation de l'aperçu |
 | Commande **sans photo** (mug « Maman de », duo de mugs) | Pas de demande de photo ; le délai démarre à la commande |
 | Commande passée du 10 au 31 décembre | Une phrase honnête : pas de livraison avant Noël |
 
@@ -22,7 +22,7 @@ Détection d'un produit avec photo, dans cet ordre :
 
 ```liquid
 {%- comment -%}
-  PETITE TRUFFE : bloc prénom + photo + délais + retours. Version 1 (21/12/2026).
+  PETITE TRUFFE : bloc prénom + photo + aperçu + délais + retours. Version 2 (21/12/2026).
   À coller juste après la ligne <p>{{ email_body }}</p>. Voir la procédure dans confirmation-commande.md.
 {%- endcomment -%}
 {%- assign pt_handles_photo = "affiche-portrait-animal,toile-portrait-animal,mug-portrait-animal,coffret-affiche-mug,coffret-toile-mug" | split: "," -%}
@@ -79,10 +79,11 @@ Détection d'un produit avec photo, dans cet ordre :
     <li>Un fond simple, si possible.</li>
   </ol>
   <p>Pas sûr de votre photo ? Envoyez-la quand même : si elle ne convient pas pour l'impression, on vous le dit avant de lancer quoi que ce soit.</p>
+  <p><strong>Avant l'impression, on vous envoie un aperçu par e-mail.</strong> Vous vérifiez le cadrage et l'orthographe du prénom, puis vous répondez « C'est parfait » ou vous nous dites ce qu'il faut changer. On lance l'impression après votre accord, et le délai de fabrication démarre à ce moment-là. Sans réponse de votre part, on vous fait signe deux jours plus tard ; si l'on n'a toujours pas de nouvelles 3 jours ouvrés après ce rappel, on imprime votre commande telle que sur l'aperçu.</p>
 {%- endif %}
 
   <h3 style="margin: 24px 0 8px;">Les délais, honnêtement</h3>
-  <p>Fabrication : 2 à 5 jours ouvrés {% if pt_photo %}à partir de la réception de votre photo{% else %}à partir de votre commande{% endif %}. Livraison : 4 à 10 jours ouvrés ensuite, incluse en France métropolitaine. Ces délais sont indicatifs ; vous recevez un e-mail avec le suivi dès l'expédition.</p>
+  <p>Fabrication : 2 à 5 jours ouvrés {% if pt_photo %}à partir de votre validation de l'aperçu{% else %}à partir de votre commande{% endif %}. Livraison : 4 à 10 jours ouvrés ensuite, incluse en France métropolitaine. Ces délais sont indicatifs ; vous recevez un e-mail avec le suivi dès l'expédition.</p>
 {%- if pt_mmjj >= 1218 and pt_mmjj <= 1231 %}
   <p><strong>Votre commande arrivera après Noël : comptez plutôt sur début janvier.</strong> On préfère vous le dire tout de suite.</p>
 {%- elsif pt_mmjj >= 1210 and pt_mmjj <= 1217 %}
@@ -98,13 +99,13 @@ Détection d'un produit avec photo, dans cet ordre :
 </div>
 ```
 
-## Paragraphe FACULTATIF A : aperçu à valider avant impression
+## Aperçu avant impression : intégré au bloc par défaut (version 2)
 
-> **FACULTATIF, pas dans le bloc par défaut.** À ajouter seulement si le fondateur décide d'envoyer un aperçu à chaque client avant impression (étape manuelle de plus pour lui, à chaque commande). Il se colle dans le bloc ci-dessus, juste avant la ligne `{%- endif %}` qui suit « Pas sûr de votre photo ? ». Si on l'ajoute, mettre aussi à jour le texte des délais (« à partir de votre validation de l'aperçu ») et les relances.
+L'ancien paragraphe FACULTATIF A fait maintenant partie du bloc ci-dessus : il s'affiche dans le bloc photo, juste après « Pas sûr de votre photo ? », et le texte des délais dit « à partir de votre validation de l'aperçu » pour les commandes avec photo. **Ne pas le coller une deuxième fois.**
 
-```liquid
-  <p><strong>Avant l'impression, on vous envoie un aperçu par e-mail.</strong> Vous regardez le cadrage et l'orthographe du prénom, puis vous répondez « C'est parfait » ou vous nous dites ce qu'il faut changer. On ne lance l'impression qu'après votre accord ; le délai de fabrication démarre à ce moment-là.</p>
-```
+- Envoi de l'aperçu, relance à 48 h et message final avant impression : `emails/bat-apercu.md`.
+- La règle « sans réponse 3 jours ouvrés après le rappel, on imprime » est **à faire relire et à inscrire dans les CGV** (proposition de clause dans `emails/bat-apercu.md`). Tant qu'elle n'est pas dans les CGV en ligne, ne pas imprimer sans accord écrit, même si cet e-mail l'annonce.
+- Les relances photo (`relance-photo.md`, version 1) disent encore que la fabrication démarre à la réception de la photo : à aligner lors de leur prochaine mise à jour (avec l'aperçu, elle démarre à la validation).
 
 ## Paragraphe FACULTATIF B : carte « Votre cadeau est en préparation »
 
@@ -132,7 +133,7 @@ Détection d'un produit avec photo, dans cet ordre :
 6. Facultatif, pour un ton cohérent : tout en haut du code, entre `{% capture email_title %}` et `{% endcapture %}`, remplacer le texte par `Merci pour votre commande !`. Ne pas toucher au reste des `capture` s'ils contiennent des conditions (`{% if %}`).
 7. Cliquer sur **Enregistrer**.
 8. **Aperçu :** l'aperçu de Shopify utilise une commande d'exemple, sans nos tags ni « Prénom de l'animal » : le bloc photo n'y apparaîtra pas. Pour le voir, ajouter **temporairement** la ligne `{%- assign pt_photo = true -%}` juste avant `<div style="margin: 24px 0;`, prévisualiser, puis **retirer la ligne** et enregistrer.
-9. **Vrai test :** passer la commande test du point 5.7 (une affiche + un mug « Maman de »). Vérifier dans l'e-mail reçu : le prénom, la demande de photo, le guide en 5 points, le lien « Renoncer au contrat ». Puis une commande avec seulement un mug « Maman de » : il ne doit **pas** y avoir de demande de photo.
+9. **Vrai test :** passer la commande test du point 5.7 (une affiche + un mug « Maman de »). Vérifier dans l'e-mail reçu : le prénom, la demande de photo, le guide en 5 points, l'annonce de l'aperçu, le délai « à partir de votre validation de l'aperçu », le lien « Renoncer au contrat ». Puis une commande avec seulement un mug « Maman de » : il ne doit **pas** y avoir de demande de photo.
 10. En cas de problème : recoller le code d'origine gardé avant de commencer, et enregistrer.
 
 ## Points à vérifier [À VÉRIFIER]

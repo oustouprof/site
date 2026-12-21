@@ -5,7 +5,7 @@
 - **Durée visée :** 12 à 18 secondes
 - **Produit mis en avant :** affiche portrait de l'animal 21 x 30 cm
 - **Matériel nécessaire :** téléphone, 3 photos du chien imprimées sur papier (feuilles A4, imprimante de la maison) OU affichées sur une tablette posée au sol, friandises identiques sous chaque feuille, chien
-- **Échantillon nécessaire :** NON
+- **Produit réel nécessaire :** NON
 
 ## Accroche (0 à 2 s)
 - **Image :** 3 feuilles posées au sol avec 3 photos différentes du chien, le chien assis devant.

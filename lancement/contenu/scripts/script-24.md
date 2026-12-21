@@ -4,8 +4,8 @@
 - **Plateforme :** TikTok + Instagram Reels (9:16)
 - **Durée visée :** 10 à 14 secondes
 - **Produit mis en avant :** affiche portrait de l'animal (clin d'oeil final, plan 5)
-- **Matériel nécessaire :** téléphone, chien, laisse ; affiche réelle accrochée au mur recommandée (sinon maquette à l'écran)
-- **Échantillon nécessaire :** NON (fonctionne avec la maquette), recommandé (le plan 5 est plus drôle avec la vraie affiche au mur)
+- **Matériel nécessaire :** téléphone, chien, laisse ; maquette de l'affiche à l'écran (signalée « maquette »)
+- **Produit réel nécessaire :** NON (maquette signalée « maquette » à l'écran). Plus tard, la photo ou la vidéo d'un produit reçu par un client ou un proche (accord écrit) pourra remplacer la maquette.
 
 ## Accroche (0 à 2 s)
 - **Image :** chien couché, oreilles à plat, l'air endormi.
@@ -20,7 +20,7 @@
 | 2 | 2-5 s | Chien qui bondit, tourne, va vers la porte | (pas de texte, laisser l'image) | Son direct |
 | 3 | 5-7 s | Écran noir 0,5 s puis chien couché à nouveau | « Je dis “bain” : » | « Bon… c'est l'heure du bain. » (hors champ) |
 | 4 | 7-10 s | Chien qui ne bouge plus, ou part se cacher (seulement si réel) | « Il n'a jamais entendu ce mot. » | Son direct |
-| 5 | 10-13 s | Plan fixe sur l'affiche avec son portrait, l'air très sage (ou maquette) | « Sur son portrait officiel, il a l'air si obéissant. » | — |
+| 5 | 10-13 s | Plan fixe sur la maquette de l'affiche avec son portrait, l'air très sage | « Sur son portrait officiel, il a l'air si obéissant. » | — |
 
 ## Son
 Son direct (la réaction réelle est le sujet) + petit bruitage « rembobinage » entre les deux parties. Si musique : style « comique rythmé » de la Commercial Music Library TikTok, bibliothèque autorisée compte pro sur Instagram.
@@ -36,4 +36,4 @@ Sélectif, le garçon. Il entend « promenade » à trois pièces de distance, m
 « Mon chien est sourd. Sauf pour un mot. »
 
 ## Note d'honnêteté
-Réaction réelle uniquement ; ne pas faire peur à l'animal pour obtenir la réaction « bain ». Si le chien adore le bain, inverser la blague avec un autre mot réel (« vétérinaire », « on rentre »). Si le plan 5 montre une maquette, écrire « aperçu, maquette » ; affiche vendue sans cadre.
+Réaction réelle uniquement ; ne pas faire peur à l'animal pour obtenir la réaction « bain ». Si le chien adore le bain, inverser la blague avec un autre mot réel (« vétérinaire », « on rentre »). Si le plan 5 montre une maquette, écrire « maquette » ; affiche vendue sans cadre.

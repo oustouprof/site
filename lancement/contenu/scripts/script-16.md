@@ -4,8 +4,8 @@
 - **Plateforme :** TikTok + Instagram Reels (9:16)
 - **Durée visée :** 12 à 15 secondes
 - **Produit mis en avant :** affiche portrait de l'animal 21 x 30 cm (produit d'appel)
-- **Matériel nécessaire :** téléphone sur pied ou posé, animal, canapé, **échantillon reçu obligatoire** (l'affiche doit être réelle, accrochée au mur au-dessus du canapé ; cadre non fourni, voir la note d'honnêteté)
-- **Échantillon nécessaire :** OUI
+- **Matériel nécessaire :** téléphone sur pied ou posé, animal, canapé, **affiche réelle obligatoire** (chez un proche ou un client qui accepte par écrit, accrochée au-dessus du canapé ; cadre non fourni, voir la note d'honnêteté)
+- **Produit réel nécessaire :** OUI. **En attente** : à tourner seulement quand un vrai produit existe, c'est-à-dire une commande reçue par un client ou un proche qui accepte par écrit d'être filmé (ou qui filme lui-même et autorise la publication). D'ici là, ne pas publier ce script.
 
 ## Accroche (0 à 2 s)
 - **Image :** plan large sur le canapé : l'affiche avec le portrait du chien accrochée juste au-dessus, et le vrai chien déjà couché dessous, roulé en boule.
@@ -36,4 +36,4 @@ Accrochée pour moi. Adoptée par lui en 4 secondes. L'affiche portrait avec la 
 Texte : « Le salon avait UNE seule règle : pas de photo du chien au mur. » (plan : chien déjà installé sous l'affiche).
 
 ## Note d'honnêteté
-Ne filmer que ce que l'animal fait vraiment : s'il ne se couche pas sous l'affiche, ne pas le forcer. On peut l'y inviter avec une friandise, mais pas présenter une mise en scène longue comme un comportement spontané. L'affiche est vendue **sans cadre** : si elle est filmée encadrée, écrire à l'écran « cadre non inclus ». Ne pas annoncer de délai ni de qualité non vérifiés (papier, rendu des couleurs) tant que l'échantillon n'a pas été examiné, et ne pas écrire « fabriqué en Europe » : seulement « imprimée en Europe » (impression en Espagne ou en Lettonie, papier fabriqué au Japon ; à vérifier dans Printful).
+Ne filmer que ce que l'animal fait vraiment : s'il ne se couche pas sous l'affiche, ne pas le forcer. On peut l'y inviter avec une friandise, mais pas présenter une mise en scène longue comme un comportement spontané. L'affiche est vendue **sans cadre** : si elle est filmée encadrée, écrire à l'écran « cadre non inclus ». Ne pas annoncer de délai ni de qualité non vérifiés (papier, rendu des couleurs) tant qu'un produit réel n'a pas été examiné, et ne pas écrire « fabriqué en Europe » : seulement « imprimée en Europe » (impression en Espagne ou en Lettonie, papier fabriqué au Japon ; à vérifier dans Printful).

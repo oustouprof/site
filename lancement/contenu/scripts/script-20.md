@@ -4,8 +4,8 @@
 - **Plateforme :** TikTok + Instagram Reels (9:16)
 - **Durée visée :** 15 à 20 secondes
 - **Produit mis en avant :** affiche portrait de l'animal 21 x 30 cm (variante : coffret affiche + mug « Maman de [prénom] »)
-- **Matériel nécessaire :** téléphone, animal, porte d'entrée ; maquette de l'affiche à l'écran (aperçu préparé à la main) ou échantillon pour la fin
-- **Échantillon nécessaire :** NON (maquette possible), recommandé pour le dernier plan
+- **Matériel nécessaire :** téléphone, animal, porte d'entrée ; maquette de l'affiche à l'écran (préparée à la main, signalée « maquette »)
+- **Produit réel nécessaire :** NON (maquette signalée « maquette » à l'écran). Plus tard, la photo ou la vidéo d'un produit reçu par un client ou un proche (accord écrit) pourra remplacer la maquette.
 - **Publication conseillée :** début janvier, avant la date limite de commande Saint-Valentin (voir saisonnalite.md)
 
 ## Accroche (0 à 2 s)
@@ -20,7 +20,7 @@
 | 2 | 2-6 s | Animal qui suit son humain (pieds seulement) dans la cuisine | « Il me suit dans toutes les pièces. » | — |
 | 3 | 6-9 s | Animal couché sur les pieds ou contre la jambe | « Il ne regarde jamais son téléphone. » | — |
 | 4 | 9-13 s | Écran : la photo de l'animal, puis la maquette de l'affiche portrait réalisée à partir de cette photo | « Cette année, c'est lui que je fête. » | — |
-| 5 | 13-17 s | Affiche accrochée au mur (échantillon) ou maquette, animal devant si possible | « Valentin à quatre pattes. Commande avant le [DATE LIMITE]. » | — |
+| 5 | 13-17 s | Maquette de l'affiche (signalée « maquette »), animal devant si possible | « Valentin à quatre pattes. Commande avant le [DATE LIMITE]. » | — |
 
 ## Son
 Musique « romantique décalée » (violons légers, ton humoristique) dans la Commercial Music Library TikTok ; sur Instagram, musique autorisée pour compte pro. Variante : voix off douce qui lit les textes.
@@ -36,4 +36,4 @@ Il m'attend tous les soirs, il ne juge pas mes séries, il ne prend jamais toute
 « Le seul Valentin qui ne m'a jamais oublié(e) le 14 février. »
 
 ## Note d'honnêteté
-La date limite de commande doit être calculée à partir du vrai délai Printful (production 2 à 5 jours ouvrés + livraison 4 à 10 jours ouvrés, soit environ 6 à 15 jours ouvrés, à confirmer) + le temps de réception de la photo + une marge (voir saisonnalite.md), et vérifiée avant publication. C'est une information, pas une fausse urgence : pas de compte à rebours ni de « dernières pièces ». Éviter « il prend jamais la couette » si c'est faux pour l'animal filmé. Ajouter un texte du type « Mon Valentin » sur l'affiche seulement si la fiche produit le propose [À CONFIRMER]. Affiche vendue sans cadre.
+La date limite de commande doit être calculée à partir du vrai délai Printful (production 2 à 5 jours ouvrés + livraison 4 à 10 jours ouvrés, soit environ 6 à 15 jours ouvrés, à confirmer) + le temps de réception de la photo + une marge (voir saisonnalite.md), et vérifiée avant publication. Calcul prudent au 21/12/2026 : **lundi 18 janvier 2027** (`croissance/calendrier-2027.md`) ; à remplacer par la date recalculée avec les délais réels. C'est une information, pas une fausse urgence : pas de compte à rebours ni de « dernières pièces ». Éviter « il prend jamais la couette » si c'est faux pour l'animal filmé. Ajouter un texte du type « Mon Valentin » sur l'affiche seulement si la fiche produit le propose [À CONFIRMER]. Affiche vendue sans cadre.

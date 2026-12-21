@@ -4,8 +4,8 @@
 - **Plateforme :** TikTok + Instagram Reels (9:16)
 - **Durée visée :** 10 à 15 secondes
 - **Produit mis en avant :** affiche portrait de l'animal 21 x 30 cm
-- **Matériel nécessaire :** téléphone, chat (ou chien), colis réel avec son emballage d'origine (tube ou carton, selon ce que le fournisseur envoie vraiment), **échantillon reçu obligatoire**
-- **Échantillon nécessaire :** OUI
+- **Matériel nécessaire :** téléphone, chat (ou chien), colis réel avec son emballage d'origine (tube ou carton, selon ce que le fournisseur envoie vraiment), **affiche réelle obligatoire** (reçue par un proche ou un client qui filme lui-même et autorise la publication par écrit)
+- **Produit réel nécessaire :** OUI. **En attente** : à tourner seulement quand un vrai produit existe, c'est-à-dire une commande reçue par un client ou un proche qui accepte par écrit d'être filmé (ou qui filme lui-même et autorise la publication). D'ici là, ne pas publier ce script.
 
 ## Accroche (0 à 2 s)
 - **Image :** mains qui sortent de son emballage l'affiche avec le portrait du chat et la déroulent.

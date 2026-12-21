@@ -4,8 +4,8 @@
 - **Plateforme :** TikTok + Instagram Reels (9:16)
 - **Durée visée :** 15 à 25 secondes
 - **Produit mis en avant :** coffret affiche + mug : affiche portrait du chat 21 x 30 cm + mug « Maman de Mochi »
-- **Matériel nécessaire :** téléphone en plongée (vue du dessus), table, **échantillons reçus obligatoires** (affiche et mug), papier de soie, ruban, carte manuscrite (police Caveat ou écriture réelle)
-- **Échantillon nécessaire :** OUI
+- **Matériel nécessaire :** téléphone en plongée (vue du dessus), table, **affiche et mug réels obligatoires** (commande d'un proche ou d'un client qui accepte par écrit qu'on filme ses produits), papier de soie, ruban, carte manuscrite (police Caveat ou écriture réelle)
+- **Produit réel nécessaire :** OUI. **En attente** : à tourner seulement quand un vrai produit existe, c'est-à-dire une commande reçue par un client ou un proche qui accepte par écrit d'être filmé (ou qui filme lui-même et autorise la publication). D'ici là, ne pas publier ce script.
 
 ## Accroche (0 à 2 s)
 - **Image :** vue du dessus, une boîte vide sur une table crème.

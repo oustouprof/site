@@ -4,8 +4,8 @@
 - **Plateforme** : TikTok + Instagram Reels
 - **Durée visée** : 10 à 15 s (format court et bouclé)
 - **Produit mis en avant** : affiche portrait de l'animal 21 x 30 cm
-- **Matériel** : téléphone, la photo d'origine affichée sur un deuxième téléphone, l'affiche reçue, l'animal, idéalement le même endroit que la photo d'origine, de la pâte adhésive repositionnable ou un cadre déjà possédé
-- **Échantillon nécessaire** : OUI (affiche)
+- **Matériel** : téléphone, la photo d'origine affichée sur un deuxième téléphone, l'affiche réelle (reçue par un proche ou un client, qui donne son accord écrit), l'animal, idéalement le même endroit que la photo d'origine, de la pâte adhésive repositionnable ou un cadre déjà possédé
+- **Produit réel nécessaire** : OUI. **En attente** : à tourner seulement quand un vrai produit existe, c'est-à-dire une commande reçue par un client ou un proche qui accepte par écrit d'être filmé (ou qui filme lui-même et autorise la publication). D'ici là, ne pas publier ce script.
 
 ## Accroche des 2 premières secondes
 

@@ -4,8 +4,8 @@
 - **Plateforme :** TikTok + Instagram Reels (9:16)
 - **Durée visée :** 15 à 20 secondes
 - **Produit mis en avant :** affiche portrait de l'animal 21 x 30 cm
-- **Matériel nécessaire :** téléphone, animal (vidéos collectées sur plusieurs jours), **échantillon reçu obligatoire pour la 1re place** (affiche accrochée au mur, au-dessus d'un endroit où le chien dort vraiment)
-- **Échantillon nécessaire :** OUI
+- **Matériel nécessaire :** téléphone, animal (vidéos collectées sur plusieurs jours), **affiche réelle obligatoire pour la 1re place** (chez un proche ou un client qui accepte par écrit, accrochée au-dessus d'un endroit où le chien dort vraiment)
+- **Produit réel nécessaire :** OUI. **En attente** : à tourner seulement quand un vrai produit existe, c'est-à-dire une commande reçue par un client ou un proche qui accepte par écrit d'être filmé (ou qui filme lui-même et autorise la publication). D'ici là, ne pas publier ce script.
 
 ## Accroche (0 à 2 s)
 - **Image :** chien endormi dans une position absurde (pattes en l'air, à moitié hors de son panier).

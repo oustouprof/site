@@ -1,64 +1,76 @@
-# Bienvenue 3 : idées cadeaux et coffret
+# Bienvenue 3 : idées cadeaux (et comment offrir sans gâcher la surprise)
 
-> Séquence de bienvenue, e-mail 3 sur 3. Marketing.
+> Séquence de bienvenue, e-mail 3 sur 3. Marketing. **Version 2 du 21/12/2026.**
 
 | Élément | Valeur |
 |---|---|
-| Moment d'envoi | J+5 après l'e-mail 1 (J+3 après l'e-mail 2) |
-| Condition d'envoi | Abonné(e) toujours inscrit(e), aucune commande passée |
-| Condition de sortie | Fin de séquence après cet e-mail ; sortie anticipée si commande ou désinscription. Ensuite : newsletter normale |
-| Objectif | Montrer les occasions d'offrir et le coffret affiche + mug |
-| **Statut** | **Ne pas activer** tant que la remise BIENVENUE10 n'est pas créée dans Shopify (validée avec les coûts réels du 21/12/2026) : cet e-mail rappelle le code. Sinon, retirer la ligne de rappel du code avant activation. |
+| Moment d'envoi | 5 jours après l'e-mail 1 (3 jours après l'e-mail 2) |
+| Condition d'envoi | Toujours abonné(e), aucune commande passée |
+| Condition de sortie | Fin de la séquence ; ensuite, la newsletter normale |
+| Objectif | Montrer à qui et quand offrir, et la gamme complète |
 
 ## Objet (2 variantes)
 
 - A : Une idée cadeau qui a une truffe
-- B : Pour qui sera votre prochain Petite Truffe ?
+- B : Pour qui sera votre prochain portrait ?
 
 ## Pré-en-tête
 
-Anniversaire, adoption, Saint-Valentin… et notre coffret affiche + mug.
+Pour vous, pour un couple, pour une adoption… et comment offrir quand on n'a pas la photo.
 
 ## Corps
 
-Bonjour {{ customer.first_name | default: "" }},
+Bonjour {{ customer.first_name }},
 
-Un objet avec la bouille d'un animal aimé, c'est un cadeau qu'on garde. Quelques idées :
+Un objet avec la bouille d'un animal aimé, c'est un cadeau qu'on ne range pas au fond d'un placard. Quelques idées :
 
-**Pour l'anniversaire de votre animal** : son portrait en affiche, avec son prénom.
+**Pour vous, tout simplement**
+L'**affiche portrait** 21 × 30 cm (39,90 €) ou la **toile** 8 × 10 pouces, environ 20 × 25 cm (54,90 €), pour avoir sa bouille au mur.
 
-**Pour une adoption** : l'affiche portrait faite à partir de sa première photo à la maison.
+**Pour le café du matin**
+Le **mug « Maman de »** à son prénom (32,90 €) ou le **mug portrait** avec sa photo, noir ou blanc intérieur rose (34,90 €).
 
-**Pour la Saint-Valentin ou la Fête des mères** : le mug « Maman de [prénom] », au prénom de votre compagnon.
+**Pour un couple dont l'animal est « le bébé »**
+Le **duo de mugs « Maman de » et « Papa de »** (54,90 €). Fini les disputes pour savoir à qui est quel mug.
 
-**Pour un proche qui a perdu son compagnon** : l'affiche portrait, tout en douceur. [Ton à valider par le fondateur avant usage.]
+**Pour faire les choses en grand**
+Le **coffret affiche + mug** (70,90 €) ou le **coffret toile + mug** (82,90 €).
 
-**Le coffret affiche + mug : 70,90 €**
-L'affiche portrait de l'animal et le mug « Maman de [prénom] », pour offrir les deux. C'est 1,90 € de moins que les deux achetés séparément (39,90 € + 32,90 € = 72,80 €), livraison incluse.
-Bon à savoir : l'affiche et le mug sont produits à la demande et peuvent arriver dans deux colis séparés, sans emballage cadeau [À CONFIRMER : envoi groupé].
+**Pour une adoption**
+Un portrait fait à partir de ses premières photos à la maison : le plus beau des souvenirs de ses débuts.
 
-[AVIS CLIENT RÉEL À AJOUTER QUAND IL EXISTE, mot pour mot et avec l'accord écrit du client ; sinon, supprimer cette ligne avant activation]
+**Vous voulez offrir, mais vous n'avez pas sa photo ?**
+Vous pouvez commander dès maintenant : la photo peut arriver plus tard, on l'attend le temps qu'il faut, et rien n'est imprimé avant que l'aperçu soit validé. Une carte cadeau Petite Truffe est aussi en préparation : la personne qui la recevra choisira elle-même son objet et nous enverra sa photo.
 
-Pour offrir à temps, pensez au délai : environ 6 à 15 jours ouvrés après réception de la photo (ou après la commande pour le mug), un peu plus en période de fêtes [À CONFIRMER avant activation].
+**Pour garder le souvenir d'un compagnon disparu**
+Un portrait peut aussi être réalisé à partir d'une photo ancienne. Nous prenons le temps qu'il faut, et vous voyez l'aperçu avant toute impression.
 
-C'était le dernier e-mail de bienvenue. Ensuite, vous recevrez seulement nos nouveautés et nos idées de saison, [FRÉQUENCE À DÉFINIR, par exemple 2 fois par mois].
+Tous les prix comprennent la livraison en France métropolitaine. Comptez 2 à 5 jours ouvrés de fabrication après votre validation de l'aperçu, puis 4 à 10 jours ouvrés de livraison : pour un anniversaire ou une fête, prévoyez environ trois semaines.
+
+[Bloc de fin d'année : à garder du 10 au 31 décembre, à retirer ensuite]
+Une commande passée maintenant arrivera début janvier, pas avant Noël.
+
+C'était le dernier e-mail de bienvenue. Ensuite, nous vous écrirons seulement pour nos nouveautés et nos idées de saison, [FRÉQUENCE À DÉFINIR, par exemple deux fois par mois au maximum].
 
 Merci de faire partie de l'aventure,
-[NOM], pour Petite Truffe
+[PRÉNOM DU FONDATEUR], pour Petite Truffe
 
-<small>Votre code BIENVENUE10 : -10 %, une fois par client, sur la première commande (coffret compris), valable sans date de fin, non cumulable avec d'autres codes.</small>
+<small>Votre code BIENVENUE10 : −10 %, une fois par client, non cumulable, sans date de fin.</small>
 
 ## Bouton
 
-**Voir les idées cadeaux** → `[URL BOUTIQUE]/collections/idees-cadeaux` [HANDLE DE COLLECTION À VÉRIFIER] ; lien direct possible vers le coffret : `[URL BOUTIQUE]/products/coffret-affiche-mug`
+**Voir les idées cadeaux** → `https://atelierpetitetruffe.fr/collections/idees-cadeaux`
 
 ## Pied de page
 
-Petite Truffe · [ADRESSE] · contact@atelierpetitetruffe.fr
+Petite Truffe · [ADRESSE PUBLIQUE DE LA BOUTIQUE] · contact@atelierpetitetruffe.fr
 [Se désinscrire]
 
 ## Notes
 
-- La différence de 1,90 € est une remise réelle et permanente (prix du coffret fixé ainsi dès le départ) : ne pas l'afficher sous forme de prix barré.
-- Prix validés avec les coûts réels du 21/12/2026 (39,90 + 32,90 = 72,80 € contre 70,90 € pour le coffret). Si un prix change un jour, recalculer la phrase « 1,90 € de moins » (voir `lancement/produits/selection.md`).
-- Si Printful confirme un envoi groupé, remplacer la phrase sur les deux colis par l'information exacte.
+- Prix vérifiés dans la boutique le 21/12/2026 (7 produits actifs). Si un prix change, le changer ici aussi.
+- Pas de prix barré ni de « vous économisez » : les coffrets sont présentés à leur prix, sans prix de référence.
+- « Environ trois semaines » : 5 jours ouvrés + 10 jours ouvrés = 15 jours ouvrés au maximum, plus le temps de la photo et de l'aperçu. Ne jamais promettre une date.
+- Paragraphe « compagnon disparu » : sobre, sans humour, sans urgence. Le retirer si le fondateur préfère ne pas l'aborder dans un e-mail marketing.
+- Avis clients : aucun pour l'instant. N'en ajouter qu'un vrai, mot pour mot, avec l'accord écrit du client.
+- Carte cadeau : au futur tant qu'elle n'est pas en vente.

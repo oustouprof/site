@@ -1,53 +1,54 @@
-# Panier abandonné 2 : dernier rappel, tout en douceur
+# Panier abandonné 2 : un coup de main, puis on vous laisse tranquille
 
-> Relance de paiement abandonné, e-mail 2 sur 2 (le dernier : pas d'e-mail 3).
+> Relance de paiement abandonné, e-mail 2 sur 2 (le dernier). **Version 2 du 21/12/2026.**
 
 | Élément | Valeur |
 |---|---|
-| Moment d'envoi | 24 h après l'abandon (23 h après l'e-mail 1) |
-| Condition d'envoi | Commande toujours non passée ; abonné(e) marketing [À FAIRE RELIRE] |
-| Condition de sortie | Commande passée, désinscription. Fin de la relance après cet e-mail dans tous les cas |
-| Objectif | Proposer de l'aide (photo, choix du produit), puis laisser la personne tranquille |
+| Moment d'envoi | 24 heures après l'abandon (23 heures après l'e-mail 1) |
+| Condition d'envoi | Toujours pas de commande ; abonné(e) au marketing [à faire relire] |
+| Condition de sortie | Fin de la relance après cet e-mail, dans tous les cas |
+| Objectif | Proposer de l'aide (photo, choix de l'objet), puis s'arrêter |
 
 ## Objet (2 variantes)
 
-- A : On vous aide à choisir la photo ?
-- B : Besoin d'un coup de main pour votre création ?
+- A : On regarde votre photo avec vous ?
+- B : Besoin d'un coup de main pour choisir ?
 
 ## Pré-en-tête
 
-Notre service client regarde votre photo avec vous, si vous le souhaitez.
+Photo, choix de l'objet : on vous répond, sans engagement.
 
 ## Corps
 
-Bonjour {{ customer.first_name | default: "" }},
+Bonjour {{ customer.first_name }},
 
-Choisir la bonne photo, le bon produit : ce n'est pas toujours évident, surtout pour un cadeau.
+Choisir la bonne photo ou le bon objet, ce n'est pas toujours évident, surtout pour un cadeau. Si ça peut aider :
 
-Si cela peut aider :
+- **Envoyez-nous votre photo** en réponse à cet e-mail : on vous dit si elle donnera un beau portrait, et sur quel objet elle rendra le mieux.
+- **Vous hésitez entre l'affiche, la toile, un mug ou un coffret ?** Dites-nous à qui c'est destiné : on vous conseille, franchement.
+- **Pas encore la photo ?** Vous pouvez commander et nous l'envoyer plus tard : on l'attend, et rien n'est imprimé avant que vous ayez validé l'aperçu.
 
-- **Envoyez-nous votre photo** en réponse à cet e-mail : nous vous disons si elle est assez nette pour une affiche 21 x 30 cm.
-- **Hésitation entre l'affiche, le mug ou le coffret des deux ?** Dites-nous à qui c'est destiné, nous vous conseillons.
-- **Suivi et délais** : environ 6 à 15 jours ouvrés après réception de la photo (ou après la commande pour le mug) [À CONFIRMER avant activation], livraison incluse, numéro de suivi envoyé à l'expédition.
-
-Votre panier reste disponible :
+Votre panier est toujours là :
 
 [BLOC PANIER généré par Shopify]
 
-Ce sera notre dernier rappel pour ce panier. Merci d'avoir pensé à Petite Truffe.
+[Bloc de fin d'année : à garder du 10 au 31 décembre, à retirer ensuite]
+Une commande passée maintenant arrivera début janvier, pas avant Noël. Une carte cadeau Petite Truffe est en préparation : elle sera envoyée par e-mail, et la personne qui la recevra choisira elle-même son objet.
 
-[NOM], pour Petite Truffe
-Service client : contact@atelierpetitetruffe.fr · réponse sous [DÉLAI DE RÉPONSE À DÉFINIR, par exemple 48 h ouvrées]
+C'est notre dernier message à propos de ce panier. Merci d'avoir pensé à Petite Truffe.
+
+[PRÉNOM DU FONDATEUR], pour Petite Truffe
+contact@atelierpetitetruffe.fr · réponse sous 24 h
 
 ## Bouton
 
-**Revoir mon panier** → lien du panier Shopify [VARIABLE À VÉRIFIER]
+**Revoir mon panier** → lien du panier fourni par Shopify
 
 ## Pied de page
 
-Petite Truffe · [ADRESSE] · contact@atelierpetitetruffe.fr
+Petite Truffe · [ADRESSE PUBLIQUE DE LA BOUTIQUE] · contact@atelierpetitetruffe.fr
 [Se désinscrire]
 
-## Option (à décider par le fondateur, pas activée par défaut)
+## Option (décision du fondateur, désactivée par défaut)
 
-Si la personne est abonnée et n'a jamais commandé, on peut rappeler le code de bienvenue existant (« Pour rappel, votre code BIENVENUE10 reste valable une fois sur votre première commande »), **seulement une fois BIENVENUE10 activé** après la vérification des coûts réels. Ne pas créer de nouveau code « spécial panier », pour ne pas habituer les clients à abandonner leur panier.
+Pour une personne abonnée qui n'a jamais commandé, on peut ajouter une ligne : « Pour rappel, votre code BIENVENUE10 (−10 %, une fois par client) reste valable. » Pas de nouveau code « spécial panier ».
