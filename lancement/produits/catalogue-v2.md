@@ -18,7 +18,7 @@ Coûts vérifiés le 21/12/2026 dans le catalogue public Printful (API `api.prin
 | Mug « Maman de » (blanc 11 oz) | Actif | 32,90 € | 6,70 + port 5,95 = 12,65 € | 15,43 € (47 %) | 11,13 € (52 %) |
 | Coffret affiche + mug | Actif | 70,90 € | 28,23 € (2 ports pleins) | 32,56 € (46 %) | 24,53 € (51 %) |
 | Toile portrait 8×10 in, environ 20×25 cm (`toile-portrait-animal`) | Brouillon | 54,90 € | 17,45 + port 7,50 = 24,95 € | 22,07 € (40,2 %) | 21,23 € : c'était le prix de la toile 6×6, pas de la 8×10 |
-| Mug portrait noir ou à intérieur coloré (`mug-portrait-animal`) | Brouillon | 34,90 € | 8,95 + port 5,95 = 14,90 € | 14,90 € (43 %) | 13,78 € |
+| Mug portrait noir ou blanc à intérieur rose (`mug-portrait-animal`) | Brouillon | 34,90 € | 8,95 + port 5,95 = 14,90 € | 14,90 € (43 %) | 13,78 € |
 | Duo de mugs (`duo-mugs-maman-papa`) | Brouillon | 54,90 € | 2 × 6,70 + 5,95 + 2,26 (2e mug) = 21,61 € | 25,41 € (46 %) | 22,26 € |
 | Coffret toile + mug « Maman de » (`coffret-toile-mug`) | Brouillon | **82,90 €** (avant : 79,90 €) | 37,60 € (2 ports pleins) | 33,53 € (40,4 %) | 32,36 € |
 
