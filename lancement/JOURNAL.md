@@ -54,3 +54,7 @@
   - modèles Canva corrigés (ordre des étapes, mention « fabriqué en Europe » non vérifiée retirée).
 - Shopify : dernier essai de connexion vers 05h10, toujours refusé.
 - Rapport du matin écrit : `rapport/RAPPORT_MATIN.md`.
+
+## 21/12 10:40 Reconnexion de Shopify
+- Shopify a été reconnecté, mais à la boutique « Ma boutique » (3ma60i-76) : en essai, 0 produit, thème Horizon. Elle ne contient ni « Nid Rangé », ni le thème Stillwell House, ni les produits de rangement. Rien n'y a été modifié (lecture seulement).
+- Sur décision du propriétaire : cette boutique a été déconnectée de Claude pour se connecter à celle de « Nid Rangé ». J'attends la nouvelle autorisation pour appliquer `boutique/APPLIQUER-AVEC-CLAUDE.md`.
