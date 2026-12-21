@@ -8,9 +8,9 @@ Trois modèles originaux qui reprennent ceux de l'affiche (arche, médaillon, g�
 
 | Modèle | Dossier | Fond | Polices | Prénom « Biscuit » | Test « Princesse Caramel » (17 car.) | Longueur max. mesurée |
 |---|---|---|---|---|---|---|
-| 1 Arche | `modele-1-arche/` | crème, filet sauge | Fraunces Bold (prénom), Caveat Bold (sous-titre) | 380 unités | tient sur 1 ligne (203) | 18 caractères |
-| 2 Médaillon | `modele-2-medaillon/` | sauge | Fraunces Bold (prénom dans le ruban), Inter Bold (sous-titre en capitales) | 310 unités | tient sur 1 ligne (169) | 18 caractères |
-| 3 Géométrique | `modele-3-geometrique/` | crème | Inter Bold en capitales (prénom), Caveat Bold | 280 unités | tient sur 1 ligne (153) | 18 (mot seul), 19 (avec espace) |
+| 1 Arche | `modele-1-arche/` | blanc, filet rose poudré | Fraunces Bold (prénom), Caveat Bold (sous-titre) | 380 unités | tient sur 1 ligne (203) | 18 caractères |
+| 2 Médaillon | `modele-2-medaillon/` | bleu nuit | Fraunces Bold (prénom dans le ruban), Inter Bold (sous-titre en capitales) | 310 unités | tient sur 1 ligne (169) | 18 caractères |
+| 3 Géométrique | `modele-3-geometrique/` | blanc | Inter Bold en capitales (prénom), Caveat Bold | 280 unités | tient sur 1 ligne (153) | 18 (mot seul), 19 (avec espace) |
 
 Tailles en unités du SVG (1 unité = 3 px d'impression). La règle de la boutique (14 caractères dans le champ actuel, 17 au maximum prévu) convient donc aux 3 modèles du plaid.
 
@@ -44,5 +44,5 @@ Le script réutilise les fonctions de `petite_truffe_designs.py` (mêmes couleur
 
 ## 5. Avant d'utiliser ces fichiers
 - [ ] Gabarit Printful du Throw Blanket 50 x 60 po : pixels, orientation, fond perdu, marge de couture.
-- [ ] Échantillon : rendu des couleurs (terracotta et sauge sur polyester) et netteté d'une photo de téléphone à environ 90 dpi.
+- [ ] Échantillon : rendu des couleurs (bleu nuit et roses sur polyester) et netteté d'une photo de téléphone à environ 90 dpi.
 - [ ] Impression sur une face ou deux (fiche Printful).

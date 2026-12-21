@@ -6,8 +6,8 @@ courbes de Bézier) écrites à la main dans ce fichier, rendues avec cairosvg. 
 uniquement d'exemple dans les maquettes (« Exemple illustré ») à la place de la photo d'un
 client, tant que le fondateur n'a pas de vraies photos d'animaux avec accord écrit.
 
-  - chien « Biscuit » : chien couleur biscuit aux oreilles tombantes, collier terracotta ;
-  - chat « Simba » : chat roux tigré aux yeux verts.
+  - chien « Biscuit » : chien couleur biscuit aux oreilles tombantes, collier bleu nuit et médaille rose ;
+  - chat « Caramel » : chat roux tigré aux yeux verts.
 
 Usage : python3 illustrations_animaux.py   (écrit les deux PNG d'exemple dans le dossier courant,
 pour contrôle visuel). En module : chien_svg(), chat_svg(), png(), b64().
@@ -16,7 +16,11 @@ import base64, io, math
 import cairosvg
 from PIL import Image
 
-TERRA, SAUGE, CREME, ENCRE = "#C8623E", "#7C9A82", "#F7F1E8", "#2B2622"
+ENCRE = "#2B2622"   # traits du visage (inchangés)
+# Palette A (22/12/2026) pour le collier, la médaille et le fond (ancien : collier terracotta #C8623E,
+# médaille sauge #7C9A82, fonds crème/sauge). Le poil, les yeux et la truffe ne changent pas.
+NUIT, ROSE, BLANC = "#1B2A4A", "#E8A0B4", "#FFFFFF"
+FOND_ROSE = ("#FCEFF3", "#F6DDE5")
 
 # truffe de la marque (même forme que cartes_cadeaux.py), repère 400 x 400 centré sur (200, 175)
 TRUFFE_FORME = ("M200 112 C232 92 300 92 316 128 C330 162 300 206 256 230 C236 241 216 246 200 238 "
@@ -42,7 +46,7 @@ def _fond(fond, motif=True):
     return out
 
 
-def chien_svg(fond=("#E9D8C4", "#D9E2D9"), collier=True):
+def chien_svg(fond=FOND_ROSE, collier=True):
     """Chien « Biscuit » vu de face, tête et poitrail, dans un carré 1000 x 1000."""
     pelage, ombre, clair, oreille = "#D59A5F", "#B97C45", "#F4E6D2", "#9A5F33"
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">', _fond(fond)]
@@ -52,9 +56,9 @@ def chien_svg(fond=("#E9D8C4", "#D9E2D9"), collier=True):
     # cou
     s.append(f'<path d="M330 560 L670 560 L700 780 L300 780 Z" fill="{pelage}"/>')
     if collier:
-        s.append(f'<path d="M318 712 C380 770 620 770 682 712 L690 758 C620 820 380 820 310 758 Z" fill="{TERRA}"/>')
-        s.append(f'<circle cx="500" cy="828" r="34" fill="{SAUGE}"/><circle cx="500" cy="828" r="34" fill="none" stroke="{CREME}" stroke-width="5"/>')
-        s.append(f'<circle cx="500" cy="790" r="9" fill="{CREME}"/>')
+        s.append(f'<path d="M318 712 C380 770 620 770 682 712 L690 758 C620 820 380 820 310 758 Z" fill="{NUIT}"/>')
+        s.append(f'<circle cx="500" cy="828" r="34" fill="{ROSE}"/><circle cx="500" cy="828" r="34" fill="none" stroke="{BLANC}" stroke-width="5"/>')
+        s.append(f'<circle cx="500" cy="790" r="9" fill="{BLANC}"/>')
     # oreilles tombantes (derrière la tête)
     s.append(f'<path d="M318 300 C230 290 170 380 178 500 C184 600 230 650 280 640 C330 630 350 540 352 460 Z" fill="{oreille}"/>')
     s.append(f'<path d="M682 300 C770 290 830 380 822 500 C816 600 770 650 720 640 C670 630 650 540 648 460 Z" fill="{oreille}"/>')
@@ -88,8 +92,8 @@ def chien_svg(fond=("#E9D8C4", "#D9E2D9"), collier=True):
     return "".join(s)
 
 
-def chat_svg(fond=("#DDE6DE", "#EBDCCB")):
-    """Chat roux « Simba » vu de face, tête et poitrail, dans un carré 1000 x 1000."""
+def chat_svg(fond=FOND_ROSE):
+    """Chat roux « Caramel » vu de face, tête et poitrail, dans un carré 1000 x 1000."""
     roux, raye, clair, rose, oeil = "#E08A47", "#B9612C", "#F6E7D3", "#EFA3A0", "#8DB35A"
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">', _fond(fond)]
     # corps
@@ -148,5 +152,5 @@ def b64(svg, taille=1600):
 
 if __name__ == "__main__":
     png(chien_svg(), 800).save("exemple-chien-biscuit.png")
-    png(chat_svg(), 800).save("exemple-chat-simba.png")
-    print("écrit exemple-chien-biscuit.png et exemple-chat-simba.png (contrôle visuel)")
+    png(chat_svg(), 800).save("exemple-chat-caramel.png")
+    print("écrit exemple-chien-biscuit.png et exemple-chat-caramel.png (contrôle visuel)")

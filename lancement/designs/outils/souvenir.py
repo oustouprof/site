@@ -2,10 +2,10 @@
 """Petite Truffe : collection souvenir « Pour toujours dans nos cœurs » (prompt maître, partie 6.5).
 
 Deux modèles sobres pour l'affiche 21 x 30 cm et la toile 8 x 10 po, pour un animal disparu :
-  - modèle 1 « Étoiles » : photo en arche, fines étoiles au-dessus, fond crème ;
-  - modèle 2 « Arc discret » : photo en médaillon sous un arc-en-ciel très pâle, fond sable.
+  - modèle 1 « Étoiles » : photo en arche, fines étoiles rose poudré au-dessus, fond blanc ;
+  - modèle 2 « Arc discret » : photo en médaillon sous un arc-en-ciel très pâle (roses et bleus), fond rose très pâle.
 Prénom, dates facultatives (naissance – départ), phrase « Pour toujours dans nos cœurs ».
-Palette douce (crème, sauge, sable, encre), pas d'humour, pas de pattes ni d'os.
+Palette douce (blanc, rose très pâle, bleu nuit, gris ; palette A du 22/12/2026), pas d'humour, pas de pattes ni d'os.
 
 Les cadres photo ont la même taille que les modèles 1 (arche) et 2 (médaillon) de l'affiche :
 le contrôle de la photo de petite_truffe_designs.py s'applique donc tel quel.
@@ -14,7 +14,7 @@ Usage :
   python3 souvenir.py --exemples          # aperçus d'exemple dans ../souvenir/ (animal illustré)
   python3 souvenir.py --produit affiche --modele 1 --prenom "Biscuit" --naissance 2011 --depart 2025 \
       --photo photo.jpg --sortie souvenir-1001.png
-  python3 souvenir.py --produit toile --modele 2 --prenom "Simba" --photo photo.jpg --sortie souvenir-1002.png
+  python3 souvenir.py --produit toile --modele 2 --prenom "Caramel" --photo photo.jpg --sortie souvenir-1002.png
 Les dates sont du texte libre (« 2011 », « 12/03/2011 », « mars 2011 ») ; il faut les deux ou aucune.
 """
 import argparse, math, os, sys
@@ -23,7 +23,10 @@ import petite_truffe_designs as d
 
 OUT = os.path.join(d.ROOT, "souvenir")
 AW, AH = d.AW, d.AH
-SABLE, SABLE_FONCE, SAUGE_PALE, ROSE_PALE, BLEU_PALE = "#EFE4D6", "#B9A58C", "#C9D6CB", "#E9C9B8", "#C8D3DC"
+# Palette A (22/12/2026), sobre : blanc / rose très pâle, bleu nuit, gris, touches de rose poudré.
+# (ancien : SABLE #EFE4D6, SABLE_FONCE #B9A58C, SAUGE_PALE #C9D6CB, ROSE_PALE #E9C9B8, BLEU_PALE #C8D3DC)
+GRIS, GRIS_DOUX = "#5B6475", "#8A93A6"
+ARC_BANDES = ["#F4CAD6", "#F9E0E7", "#DCE3EE", "#C9D3E3"]   # rose, rose clair, bleu clair, bleu
 PHRASE = "Pour toujours dans nos cœurs"
 NOTE = "Souvenir, affiche 21 x 30 cm, 2480 x 3543 px à 300 dpi (calcul, à confirmer avec le gabarit Printful)."
 
@@ -48,52 +51,52 @@ def souvenir_etoiles(name, mode, photo_b64=None, naissance=None, depart=None):
     defs, pz = d.photo_zone("clip-souv-1", f'<path d="{arch}"/>', (x0, top, x1 - x0, bot - top), mode, photo_b64)
     o = 40
     arch2 = f"M{x0-o},{bot+o} L{x0-o},{top+r} A{r+o},{r+o} 0 0 1 {x1+o},{top+r} L{x1+o},{bot+o} Z"
-    body = [f'<rect width="{AW}" height="{AH}" fill="{d.CREME}"/>', pz,
-            f'<path d="{arch2}" fill="none" stroke="{d.SAUGE}" stroke-width="6"/>']
+    body = [f'<rect width="{AW}" height="{AH}" fill="{d.BLANC}"/>', pz,
+            f'<path d="{arch2}" fill="none" stroke="{d.NUIT}" stroke-width="6"/>']
     # étoiles fines au-dessus et autour de l'arche
     for (sx, sy, sr, op) in [(250, 260, 34, 0.9), (420, 150, 20, 0.7), (2230, 230, 40, 0.9), (2080, 120, 22, 0.7),
                              (1240, 110, 26, 0.8), (190, 760, 18, 0.6), (2300, 820, 20, 0.6), (760, 175, 14, 0.6),
                              (1720, 170, 16, 0.6)]:
-        body.append(etoile_fine(sx, sy, sr, d.SAUGE, op))
+        body.append(etoile_fine(sx, sy, sr, d.ROSE, op))
     dates = _dates(naissance, depart)
     lines, size, ok = d.fit_name(name, "Fraunces", "normal", 330, 170, 1900, allow_two_lines=False)
     y_nom = 2710
-    body.append(d.text_el(lines, AW / 2, y_nom, "Fraunces", "normal", size, d.ENCRE, el_id="prenom"))
+    body.append(d.text_el(lines, AW / 2, y_nom, "Fraunces", "normal", size, d.NUIT, el_id="prenom"))
     y = y_nom + 170
     if dates:
-        body.append(d.text_el([dates], AW / 2, y, "Inter", "normal", 78, SABLE_FONCE, ls_em=0.12, el_id="dates"))
+        body.append(d.text_el([dates], AW / 2, y, "Inter", "normal", 78, GRIS, ls_em=0.12, el_id="dates"))
         y += 150
     else:
         y += 40
-    body.append(f'<rect x="{AW/2-90}" y="{y-60}" width="180" height="4" rx="2" fill="{d.SAUGE}"/>')
-    body.append(d.text_el([PHRASE], AW / 2, y + 90, "Fraunces", "normal", 116, d.SAUGE, el_id="phrase"))
+    body.append(f'<rect x="{AW/2-90}" y="{y-60}" width="180" height="4" rx="2" fill="{d.ROSE}"/>')
+    body.append(d.text_el([PHRASE], AW / 2, y + 90, "Fraunces", "normal", 116, d.NUIT, el_id="phrase"))
     return d.svg_doc(AW, AH, defs, "\n".join(body), NOTE), ok, size, lines
 
 
 def souvenir_arc(name, mode, photo_b64=None, naissance=None, depart=None):
     cx, cy, r = AW / 2, 1450, 800                      # même cadre que le médaillon (1600 x 1600)
     defs, pz = d.photo_zone("clip-souv-2", f'<circle cx="{cx}" cy="{cy}" r="{r}"/>', (cx - r, cy - r, 2 * r, 2 * r), mode, photo_b64)
-    body = [f'<rect width="{AW}" height="{AH}" fill="{SABLE}"/>']
+    body = [f'<rect width="{AW}" height="{AH}" fill="{d.ROSE_PALE}"/>']
     # arc-en-ciel discret : 4 bandes pâles, derrière le médaillon
-    for k, col in enumerate([ROSE_PALE, "#F1DDBF", SAUGE_PALE, BLEU_PALE]):
+    for k, col in enumerate(ARC_BANDES):
         rr = r + 300 - k * 70
         body.append(f'<path d="M{cx-rr},{cy} A{rr},{rr} 0 0 1 {cx+rr},{cy}" fill="none" stroke="{col}" stroke-width="64"/>')
-    body.append(f'<circle cx="{cx}" cy="{cy}" r="{r+34}" fill="{d.CREME}"/>')
+    body.append(f'<circle cx="{cx}" cy="{cy}" r="{r+34}" fill="{d.BLANC}"/>')
     body.append(pz)
-    body.append(f'<circle cx="{cx}" cy="{cy}" r="{r+34}" fill="none" stroke="{SABLE_FONCE}" stroke-width="5"/>')
+    body.append(f'<circle cx="{cx}" cy="{cy}" r="{r+34}" fill="none" stroke="{GRIS_DOUX}" stroke-width="5"/>')
     for (sx, sy, sr) in [(300, 400, 26), (2180, 360, 30), (2300, 1180, 18), (190, 1250, 18)]:
-        body.append(etoile_fine(sx, sy, sr, SABLE_FONCE, 0.8))
+        body.append(etoile_fine(sx, sy, sr, GRIS_DOUX, 0.8))
     dates = _dates(naissance, depart)
     lines, size, ok = d.fit_name(name, "Fraunces", "normal", 320, 170, 1900, allow_two_lines=False)
     y_nom = 2690 if dates else 2740
-    body.append(d.text_el(lines, AW / 2, y_nom, "Fraunces", "normal", size, d.ENCRE, el_id="prenom"))
+    body.append(d.text_el(lines, AW / 2, y_nom, "Fraunces", "normal", size, d.NUIT, el_id="prenom"))
     y = y_nom + 170
     if dates:
-        body.append(d.text_el([dates], AW / 2, y, "Inter", "normal", 78, SABLE_FONCE, ls_em=0.12, el_id="dates"))
+        body.append(d.text_el([dates], AW / 2, y, "Inter", "normal", 78, GRIS, ls_em=0.12, el_id="dates"))
         y += 160
     else:
         y += 60
-    body.append(d.text_el([PHRASE], AW / 2, y + 40, "Caveat", "bold", 150, d.SAUGE, el_id="phrase"))
+    body.append(d.text_el([PHRASE], AW / 2, y + 40, "Caveat", "bold", 150, d.NUIT, el_id="phrase"))
     return d.svg_doc(AW, AH, defs, "\n".join(body), NOTE), ok, size, lines
 
 
@@ -121,21 +124,21 @@ MENTION = "Maquette : design souvenir Petite Truffe, animal illustré et prénom
 
 def apercu(img, titre, chemin, mention=MENTION):
     W = H = 1200
-    bg = Image.new("RGB", (W, H), "#EAE3D9")
+    bg = Image.new("RGB", (W, H), d.PRES_FOND)   # présentation : palette A (rose très pâle)
     dh = 930
     dimg = img.convert("RGB")
     dw = int(dimg.width * dh / dimg.height)
     dimg = dimg.resize((dw, dh), Image.LANCZOS)
     x, y = (W - dw) // 2, 60
     sh = Image.new("RGBA", (dw + 60, dh + 60), (0, 0, 0, 0))
-    ImageDraw.Draw(sh).rectangle([30, 30, dw + 30, dh + 30], fill=(43, 38, 34, 80))
+    ImageDraw.Draw(sh).rectangle([30, 30, dw + 30, dh + 30], fill=(27, 42, 74, 80))
     sh = sh.filter(ImageFilter.GaussianBlur(14))
     bg.paste(sh, (x - 18, y - 12), sh)
     bg.paste(dimg, (x, y))
     dr = ImageDraw.Draw(bg)
-    dr.text((W // 2, H - 110), titre, font=d.label_font(32, True), fill=d.ENCRE, anchor="mm")
-    dr.rectangle([0, H - 60, W, H], fill=d.ENCRE)
-    dr.text((W // 2, H - 30), mention, font=d.label_font(24), fill=d.CREME, anchor="mm")
+    dr.text((W // 2, H - 110), titre, font=d.label_font(32, True), fill=d.PRES_NUIT, anchor="mm")
+    dr.rectangle([0, H - 60, W, H], fill=d.PRES_NUIT)
+    dr.text((W // 2, H - 30), mention, font=d.label_font(24), fill=d.PRES_BLANC, anchor="mm")
     bg.save(chemin, optimize=True)
     print("écrit", os.path.relpath(chemin, d.ROOT))
 
@@ -144,7 +147,7 @@ def exemples(photos=None):
     import illustrations_animaux as ia
     os.makedirs(OUT, exist_ok=True)
     chien, chat = ia.b64(ia.chien_svg()), ia.b64(ia.chat_svg())
-    cas = [(1, "Biscuit", chien, "2011", "2025"), (2, "Simba", chat, None, None)]
+    cas = [(1, "Biscuit", chien, "2011", "2025"), (2, "Caramel", chat, None, None)]
     for modele, prenom, b64, n, dep in cas:
         slug, nom, _ = MODELES[modele]
         # modèle vierge modifiable (cadre « VOTRE PHOTO ICI »)

@@ -29,9 +29,13 @@ LANCEMENT = os.path.dirname(d.ROOT)
 FONTS = os.path.join(LANCEMENT, "boutique", "maquette", "fonts")
 S = 1600                      # côté des images
 MAX_OCTETS = 400 * 1024
-CREME_RGB = (247, 241, 232)
-CARTE_RGB = (253, 251, 247)   # fond des cartes blanches (les photos Printful y sont fondues)
-TERRA_FONCE = "#A84E2E"       # terracotta lisible pour les petits textes sur crème
+# Couleurs de PRÉSENTATION (palette A, 22/12/2026 ; l'ancienne crème/terracotta/sauge est abandonnée).
+# Elles ne s'appliquent qu'à la mise en page (fond, cartes, titres, pastilles, bandeau) : les designs
+# imprimés gardent leurs couleurs (petite_truffe_designs.py), l'image montre ce qui est livré.
+NUIT, ROSE, ROSE_PALE, BLANC, GRIS = mp.NUIT, mp.ROSE, mp.ROSE_PALE, mp.BLANC, mp.GRIS
+CREME_RGB = (255, 255, 255)   # fond des visuels (nom historique : c'était la crème)
+CARTE_RGB = (252, 239, 243)   # fond des cartes, rose très pâle #FCEFF3 (les photos Printful y sont fondues)
+TERRA_FONCE = GRIS            # petites notes : gris texte secondaire (5,96:1 sur blanc), jamais de rose
 BANDE = 64
 
 M_MAQ = "Maquette : photo du produit Printful + notre design (animal illustré, prénom d'exemple)"
@@ -59,7 +63,7 @@ def animal(nom):
     return _cache[nom]
 
 # modèle -> animal d'exemple (le chat montre qu'on fait aussi les chats)
-ANIMAL_MODELE = ["Biscuit", "Simba", "Biscuit"]
+ANIMAL_MODELE = ["Biscuit", "Caramel", "Biscuit"]
 
 
 def affiche(i, nom=None):
@@ -85,15 +89,15 @@ def mug_noir_honnete(photos, design_rgba, center_u=675):
 def toile_vierge(titre, sous_titre=None):
     img = Image.new("RGB", (S, S), CREME_RGB)
     dr = ImageDraw.Draw(img)
-    dr.text((S // 2, 92), titre, font=F_TITRE(62), fill=d.ENCRE, anchor="mm")
+    dr.text((S // 2, 92), titre, font=F_TITRE(62), fill=NUIT, anchor="mm")
     y = 150
     if sous_titre:
-        dr.text((S // 2, 158), sous_titre, font=F_TEXTE(32), fill=d.ENCRE, anchor="mm")
+        dr.text((S // 2, 158), sous_titre, font=F_TEXTE(32), fill=NUIT, anchor="mm")
         y = 200
     return img, dr, y
 
 
-def pastille(dr, cx, cy, texte, fond=d.SAUGE, couleur=d.CREME, f=None):
+def pastille(dr, cx, cy, texte, fond=NUIT, couleur=BLANC, f=None):
     f = f or F_GRAS(30)
     w = f.getlength(texte)
     dr.rounded_rectangle([cx - w / 2 - 28, cy - 30, cx + w / 2 + 28, cy + 30], 30, fill=fond)
@@ -102,11 +106,11 @@ def pastille(dr, cx, cy, texte, fond=d.SAUGE, couleur=d.CREME, f=None):
 
 def finir(img, mention, *chemin):
     dr = ImageDraw.Draw(img)
-    dr.rectangle([0, S - BANDE, S, S], fill=d.ENCRE)
+    dr.rectangle([0, S - BANDE, S, S], fill=NUIT)
     f = F_TEXTE(26)
     while f.getlength(mention) > S - 60:
         f = F_TEXTE(f.size - 1)
-    dr.text((S // 2, S - BANDE // 2), mention, font=f, fill=d.CREME, anchor="mm")
+    dr.text((S // 2, S - BANDE // 2), mention, font=f, fill=BLANC, anchor="mm")
     p = os.path.join(OUT, *chemin)
     os.makedirs(os.path.dirname(p), exist_ok=True)
     for q in (88, 84, 80, 76, 72, 68, 64, 60):
@@ -137,16 +141,35 @@ def coller(img, piece, box):
 
 
 def sur_creme(im, bg=CARTE_RGB):
-    return mp.white_to_bg(im.convert("RGB"), bg)
+    """Fond l'arrière-plan blanc de la photo Printful dans la couleur de la carte. Seul le blanc
+    relié au bord de l'image est teinté : le blanc du produit (affiche, mug, design à fond blanc)
+    reste blanc, pour montrer ce qui sera livré."""
+    prot = im.info.get("protege")
+    im = im.convert("RGB")
+    a = np.asarray(im).astype(np.float32)
+    clair = a.min(axis=2) > 235
+    if prot is not None and prot.shape == clair.shape:
+        clair &= ~prot
+    m = Image.fromarray((clair * 255).astype(np.uint8)).copy()   # copie : floodfill sur une image modifiable
+    w, h = m.size
+    for x, y in [(0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1), (w // 2, 0), (w // 2, h - 1), (0, h // 2), (w - 1, h // 2)]:
+        if m.getpixel((x, y)) == 255:
+            ImageDraw.floodfill(m, (x, y), 128)
+    fond = (np.asarray(m) == 128)
+    # bord adouci : on étend d'un pixel pour les pixels d'anticrénelage
+    fond = np.asarray(Image.fromarray((fond * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(3))) > 0
+    wgt = np.clip((a.min(axis=2, keepdims=True) - 235) / 20, 0, 1) * fond[..., None]
+    out = a * (1 - wgt) + np.array(bg, np.float32) * wgt
+    return Image.fromarray(out.astype(np.uint8))
 
 
 def legende(dr, cx, y, lignes, tailles=(34, 27)):
-    dr.text((cx, y), lignes[0], font=F_GRAS(tailles[0]), fill=d.ENCRE, anchor="mm")
+    dr.text((cx, y), lignes[0], font=F_GRAS(tailles[0]), fill=NUIT, anchor="mm")
     for k, l in enumerate(lignes[1:]):
-        dr.text((cx, y + 42 + k * 34), l, font=F_TEXTE(tailles[1]), fill=d.ENCRE, anchor="mm")
+        dr.text((cx, y + 42 + k * 34), l, font=F_TEXTE(tailles[1]), fill=NUIT, anchor="mm")
 
 
-def ecrire_paragraphe(dr, x, y, texte, f, largeur, couleur=d.ENCRE, interligne=1.3, centre=False):
+def ecrire_paragraphe(dr, x, y, texte, f, largeur, couleur=NUIT, interligne=1.3, centre=False):
     texte = texte.replace(" :", "\u00a0:").replace(" ?", "\u00a0?")  # pas de « : » seul en début de ligne
     mots, ligne, lignes = texte.split(" "), "", []
     for m in mots:
@@ -165,13 +188,26 @@ def ecrire_paragraphe(dr, x, y, texte, f, largeur, couleur=d.ENCRE, interligne=1
     return y + len(lignes) * f.size * interligne
 
 # ---------------------------------------------------------------------------- produits (rendus)
-def poster_m(photos, aff, serre=True):
-    im = mp.poster(photos, aff)                        # recadré : affiche et mains
-    return im.crop((105, 25, 465, 455)) if serre else im  # cadrage serré sur l'affiche
+def poster_m(photos, aff, serre=True, k=1):
+    """k > 1 : photo Printful agrandie k fois avant de poser le design (planches en grand format)."""
+    im = mp.poster(photos, aff, k)                     # recadré : affiche et mains
+    return im.crop(tuple(v * k for v in (105, 25, 465, 455))) if serre else im  # cadrage serré sur l'affiche
 
 
-def toile_m(photos, aff):
-    return mp.trim(mp.canvas(photos, aff))
+def toile_m(photos, aff, k=1):
+    """Toile recadrée. La face et la tranche (blanches sur les modèles à fond blanc) sont notées dans
+    info["protege"] pour que sur_creme ne les teinte pas comme le fond de la photo."""
+    im = mp.canvas(photos, aff, k)
+    g = mp.CANVAS
+    prot = np.zeros((im.height, im.width), bool)
+    prot[g["y0"] * k:g["y1"] * k, g["side"][0] * k:g["x1"] * k] = True
+    a = np.asarray(im.convert("L"))
+    ys, xs = np.where(a < 250)
+    pad = 30 * k
+    box = (max(xs.min() - pad, 0), max(ys.min() - pad, 0), min(xs.max() + pad, im.width), min(ys.max() + pad, im.height))
+    out = im.crop(box)
+    out.info["protege"] = prot[box[1]:box[3], box[0]:box[2]]
+    return out
 
 
 def mug_m(photos, kind, design, cu=675, honnete=True):
@@ -205,9 +241,69 @@ def planche(handle, titre, colonnes, mention, note=None):
         f = F_GRAS(34)
         while f.getlength(leg) > cw:
             f = F_GRAS(f.size - 1)
-        dr.text((x0 + cw // 2, top + ch + 44), leg, font=f, fill=d.ENCRE, anchor="mm")
+        dr.text((x0 + cw // 2, top + ch + 44), leg, font=f, fill=NUIT, anchor="mm")
     if note:
         dr.text((S // 2, top + ch + 104), note, font=F_TEXTE(27), fill=TERRA_FONCE, anchor="mm")
+    return finir(img, mention, handle, f"{handle}-planche-3-modeles.jpg")
+
+
+def legende_num(dr, cx, cy, leg, largeur):
+    """« 1 · Arche » : numéro dans une pastille rose poudré (chiffre bleu nuit), nom en bleu nuit."""
+    num, nom = leg.split(" · ", 1)
+    f = F_GRAS(38)
+    while f.getlength(nom) > largeur - 90 and f.size > 22:
+        f = F_GRAS(f.size - 1)
+    w = 60 + 16 + f.getlength(nom)
+    x = cx - w / 2
+    dr.ellipse([x, cy - 30, x + 60, cy + 30], fill=ROSE)
+    dr.text((x + 30, cy), num, font=F_TITRE(36), fill=NUIT, anchor="mm")
+    dr.text((x + 76, cy), nom, font=f, fill=NUIT, anchor="lm")
+
+
+def _carte(img, dr, piece, box, pad=14):
+    x0, y0, x1, y1 = (int(v) for v in box)
+    dr.rounded_rectangle([x0, y0, x1, y1], 24, fill=CARTE_RGB)
+    coller(img, sur_creme(piece), (x0 + pad, y0 + pad, x1 - pad, y1 - pad))
+
+
+def planche_vedette(handle, titre, items, mention, note=None):
+    """Produits portrait (affiche, toile) : modèle 1 en grand à gauche, modèles 2 et 3 empilés à
+    droite. Les produits occupent presque tout le carré (lisible en vignette mobile ~180 px)."""
+    img, dr, y0 = toile_vierge(titre, "Choisissez votre modèle : le prénom est celui de votre animal")
+    marge, gap, LEG, pad = 30, 22, 66, 14
+    top, bas = y0 + 6, S - BANDE - (58 if note else 14)
+    a = items[0][0].width / items[0][0].height            # rapport largeur / hauteur du produit
+    hs = (bas - top - gap - 2 * LEG) / 2                   # cartes de droite
+    ws = (hs - 2 * pad) * a + 2 * pad
+    xs = S - marge - ws
+    hero = (marge, top, xs - gap, bas - LEG)
+    boxes = [hero, (xs, top, S - marge, top + hs), (xs, top + hs + LEG + gap, S - marge, top + 2 * hs + LEG + gap)]
+    for (piece, leg), b in zip(items, boxes):
+        _carte(img, dr, piece, b, pad)
+        legende_num(dr, (b[0] + b[2]) / 2, b[3] + LEG / 2 + 2, leg, b[2] - b[0])
+    if note:
+        dr.text((S // 2, bas + 30), note, font=F_TEXTE(27), fill=TERRA_FONCE, anchor="mm")
+    return finir(img, mention, handle, f"{handle}-planche-3-modeles.jpg")
+
+
+def planche_1_2(handle, titre, items, mention, note=None):
+    """Produits plus larges que hauts (mugs) : 1 en haut, 2 en bas, trois cartes de même taille."""
+    img, dr, y0 = toile_vierge(titre, "Choisissez votre modèle : le prénom est celui de votre animal")
+    marge, gap, LEG, pad = 30, 22, 66, 14
+    top, bas = y0 + 6, S - BANDE - (58 if note else 14)
+    ch = (bas - top - gap - 2 * LEG) / 2
+    cw = (S - 2 * marge - gap) / 2
+    a = max(p.width / p.height for p, _ in items)
+    cw = min(cw, (ch - 2 * pad) * a + 2 * pad + 40)       # pas de carte plus large que le produit
+    y2 = top + ch + LEG + gap
+    boxes = [(S / 2 - cw / 2, top, S / 2 + cw / 2, top + ch),
+             (S / 2 - gap / 2 - cw, y2, S / 2 - gap / 2, y2 + ch),
+             (S / 2 + gap / 2, y2, S / 2 + gap / 2 + cw, y2 + ch)]
+    for (piece, leg), b in zip(items, boxes):
+        _carte(img, dr, piece, b, pad)
+        legende_num(dr, (b[0] + b[2]) / 2, b[3] + LEG / 2 + 2, leg, b[2] - b[0])
+    if note:
+        dr.text((S // 2, bas + 30), note, font=F_TEXTE(27), fill=TERRA_FONCE, anchor="mm")
     return finir(img, mention, handle, f"{handle}-planche-3-modeles.jpg")
 
 
@@ -228,12 +324,12 @@ def planche_lignes(handle, titre, lignes, mention, note=None):
             coller(img, sur_creme(p), (marge + pad + j * pw, y + pad, marge + pad + (j + 1) * pw, y + lh - pad))
         num, nom = leg.split(" · ", 1)
         cx = (marge + zone_w + S - marge) // 2
-        dr.ellipse([cx - 40, y + lh // 2 - 95, cx + 40, y + lh // 2 - 15], fill=d.TERRA)
-        dr.text((cx, y + lh // 2 - 55), num, font=F_TITRE(50), fill=d.CREME, anchor="mm")
+        dr.ellipse([cx - 40, y + lh // 2 - 95, cx + 40, y + lh // 2 - 15], fill=ROSE)
+        dr.text((cx, y + lh // 2 - 55), num, font=F_TITRE(50), fill=NUIT, anchor="mm")
         f = F_TITRE(46)
         while f.getlength(nom) > S - marge - zone_w - 60:
             f = F_TITRE(f.size - 1)
-        dr.text((cx, y + lh // 2 + 40), nom, font=f, fill=d.ENCRE, anchor="mm")
+        dr.text((cx, y + lh // 2 + 40), nom, font=f, fill=NUIT, anchor="mm")
     if note:
         dr.text((S // 2, bas + 45), note, font=F_TEXTE(27), fill=TERRA_FONCE, anchor="mm")
     return finir(img, mention, handle, f"{handle}-planche-3-modeles.jpg")
@@ -244,29 +340,32 @@ def planches(photos):
     note_illu = "Exemple illustré : sur votre commande, c'est la photo de votre animal."
     leg_aff = [f"{i+1} · {mp.NOMS_AFF[i]}" for i in range(3)]
     leg_mug = [f"{i+1} · {mp.NOMS_MUG[i]}" for i in range(3)]
-    planche("affiche-portrait-animal", "Affiche 21 × 30 cm : 3 modèles",
-            [([poster_m(photos, affs[i])], leg_aff[i]) for i in range(3)], M_MAQ, note_illu)
-    planche("toile-portrait-animal", "Toile 20 × 25 cm : 3 modèles",
-            [([toile_m(photos, affs[i])], leg_aff[i]) for i in range(3)], M_MAQ, note_illu)
-    planche_lignes("mug-portrait-animal", "Mug portrait : 3 modèles",
-            [([mug_m(photos, "rose", mp.portrait_mug_design(affs[i]), 2025)], leg_aff[i]) for i in range(3)], M_MAQ,
+    # planches agrandies (22/12/2026) : les produits remplissent le carré, photo Printful agrandie 3 fois
+    planche_vedette("affiche-portrait-animal", "Affiche 21 × 30 cm : 3 modèles",
+            [(poster_m(photos, affs[i], k=3), leg_aff[i]) for i in range(3)], M_MAQ, note_illu)
+    planche_vedette("toile-portrait-animal", "Toile 20 × 25 cm : 3 modèles",
+            [(toile_m(photos, affs[i], k=3), leg_aff[i]) for i in range(3)], M_MAQ, note_illu)
+    planche_1_2("mug-portrait-animal", "Mug portrait : 3 modèles",
+            [(mug_m(photos, "rose", mp.portrait_mug_design(affs[i]), 2025), leg_aff[i]) for i in range(3)], M_MAQ,
             "Exemple illustré, sur le mug blanc intérieur rose. Mug noir : voir la comparaison.")
     mugs_m = [mug_m(photos, "blanc", mug_txt(i, mp.MUG_FN[i][1]), mp.MUG_FN[i][3]) for i in range(3)]
     mugs_p = [mug_m(photos, "blanc", mug_txt(i, mp.MUG_FN[i][2]), mp.MUG_FN[i][3]) for i in range(3)]
-    planche_lignes("mug-maman-de", "Mug « Maman de » : 3 modèles",
-            [([mugs_m[i]], leg_mug[i]) for i in range(3)], M_MAQ_SIMPLE, "Prénom d'exemple : Biscuit. Aucune photo à envoyer.")
+    planche_1_2("mug-maman-de", "Mug « Maman de » : 3 modèles",
+            [(mugs_m[i], leg_mug[i]) for i in range(3)], M_MAQ_SIMPLE, "Prénom d'exemple : Biscuit. Aucune photo à envoyer.")
     planche_lignes("duo-mugs-maman-papa", "Duo de mugs : 3 modèles",
             [([mugs_m[i], mugs_p[i]], leg_mug[i]) for i in range(3)], M_MAQ_SIMPLE, "« Maman de » et « Papa de », prénom d'exemple : Biscuit.")
     leg_cof = [f"{i+1} · {mp.NOMS_AFF[i]} + {mp.NOMS_MUG[i]}" for i in range(3)]
+    # coffrets : le prénom du mug suit l'animal de l'affiche ou de la toile (Caramel pour le Médaillon)
+    mugs_c = [mug_m(photos, "blanc", mug_txt(i, mp.MUG_FN[i][1], ANIMAL_MODELE[i]), mp.MUG_FN[i][3]) for i in range(3)]
     planche("coffret-affiche-mug", "Coffret affiche + mug : 3 duos assortis",
-            [([poster_m(photos, affs[i]), mugs_m[i]], leg_cof[i]) for i in range(3)], M_MAQ, note_illu)
+            [([poster_m(photos, affs[i]), mugs_c[i]], leg_cof[i]) for i in range(3)], M_MAQ, note_illu)
     planche("coffret-toile-mug", "Coffret toile + mug : 3 duos assortis",
-            [([toile_m(photos, affs[i]), mugs_m[i]], leg_cof[i]) for i in range(3)], M_MAQ, note_illu)
+            [([toile_m(photos, affs[i]), mugs_c[i]], leg_cof[i]) for i in range(3)], M_MAQ, note_illu)
     return affs, mugs_m, mugs_p
 
 # ---------------------------------------------------------------------------- (b) comment ça marche
 def icone_svg(kind):
-    T, G, C, E = d.TERRA, d.SAUGE, d.CREME, d.ENCRE
+    T, G, C, E = ROSE, NUIT, BLANC, NUIT   # pictos : palette A
     trait = f'fill="none" stroke="{E}" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"'
     if kind == "modeles":
         b = (f'<path d="M14 176 L14 96 A34 34 0 0 1 82 96 L82 176 Z" fill="{T}"/>'
@@ -304,8 +403,8 @@ def icone(kind, taille):
 ETAPES_PHOTO = [
     ("modeles", "Choisissez le modèle", "Arche, Médaillon ou Géométrique : regardez la planche des 3 modèles."),
     ("prenom", "Tapez son prénom", "14 caractères maximum. Relisez-le bien : il est imprimé tel quel."),
-    ("photo", "Envoyez sa photo après la commande", "Répondez simplement à l'e-mail de confirmation avec votre plus belle photo."),
-    ("valider", "Validez l'aperçu, puis on imprime", "Vous recevez un aperçu. L'impression n'est lancée qu'après votre accord."),
+    ("photo", "Ajoutez sa photo", "Sur la fiche du produit, ou après la commande en répondant à l'e-mail de confirmation."),
+    ("valider", "Validez l'aperçu", "Vous recevez un aperçu par e-mail avant l'impression : dites-nous OK ou ce qu'il faut changer."),
 ]
 ETAPES_TEXTE = [
     ("modeles", "Choisissez le modèle", "Classique, Badge et pattes ou Étoiles : regardez la planche des 3 modèles."),
@@ -328,19 +427,17 @@ def comment_ca_marche(handle, produit, photo, choix=None):
         x = marge + (k % 2) * (cw + g)
         y = top + (k // 2) * (ch + g)
         dr.rounded_rectangle([x, y, x + cw, y + ch], 28, fill=CARTE_RGB)
-        dr.ellipse([x + 30, y + 30, x + 110, y + 110], fill=d.TERRA)
-        dr.text((x + 70, y + 70), str(k + 1), font=F_TITRE(52), fill=d.CREME, anchor="mm")
+        dr.ellipse([x + 30, y + 30, x + 110, y + 110], fill=ROSE)
+        dr.text((x + 70, y + 70), str(k + 1), font=F_TITRE(52), fill=NUIT, anchor="mm")
         ico = icone(ic, 170)
         img.paste(ico, (x + cw - 200, y + 24), ico)
         yy = ecrire_paragraphe(dr, x + 36, y + 215, titre, F_TITRE(44), cw - 72, interligne=1.15)
         ecrire_paragraphe(dr, x + 36, yy + 18, texte, F_TEXTE(31), cw - 72, interligne=1.35)
     yb = top + 2 * ch + g + 62
     if photo:
-        pastille(dr, S // 2, yb, "Aperçu envoyé avant impression", fond=d.SAUGE, f=F_GRAS(36))
-        delai = "Délais indicatifs : fabrication 2 à 5 jours ouvrés après votre accord, puis livraison 4 à 10 jours ouvrés."
-    else:
-        delai = "Délais indicatifs : fabrication 2 à 5 jours ouvrés après la commande, puis livraison 4 à 10 jours ouvrés."
-    dr.text((S // 2, yb + (68 if photo else 0)), delai, font=F_TEXTE(26), fill=d.ENCRE, anchor="mm")
+        pastille(dr, S // 2, yb, "Aperçu envoyé avant impression", fond=NUIT, f=F_GRAS(36))
+    delai = "Délais indicatifs : fabrication 2 à 5 jours ouvrés, puis livraison 4 à 10 jours ouvrés le plus souvent"
+    dr.text((S // 2, yb + (68 if photo else 0)), delai, font=F_TEXTE(26), fill=NUIT, anchor="mm")
     return finir(img, M_INFO, handle, f"{handle}-comment-ca-marche.jpg")
 
 
@@ -372,23 +469,23 @@ def fleche(dr, a, b, texte, f, k=1.0, vertical=False, pos="centre"):
     d'une cote verticale (pour ne pas masquer le produit)."""
     (x0, y0), (x1, y1) = a, b
     w = max(3, int(4 * k))
-    dr.line([a, b], fill=d.ENCRE, width=w)
+    dr.line([a, b], fill=NUIT, width=w)
     t = 14 * k
     if vertical:
-        dr.polygon([(x0, y0), (x0 - t * 0.6, y0 + t), (x0 + t * 0.6, y0 + t)], fill=d.ENCRE)
-        dr.polygon([(x1, y1), (x1 - t * 0.6, y1 - t), (x1 + t * 0.6, y1 - t)], fill=d.ENCRE)
+        dr.polygon([(x0, y0), (x0 - t * 0.6, y0 + t), (x0 + t * 0.6, y0 + t)], fill=NUIT)
+        dr.polygon([(x1, y1), (x1 - t * 0.6, y1 - t), (x1 + t * 0.6, y1 - t)], fill=NUIT)
     else:
-        dr.polygon([(x0, y0), (x0 + t, y0 - t * 0.6), (x0 + t, y0 + t * 0.6)], fill=d.ENCRE)
-        dr.polygon([(x1, y1), (x1 - t, y1 - t * 0.6), (x1 - t, y1 + t * 0.6)], fill=d.ENCRE)
+        dr.polygon([(x0, y0), (x0 + t, y0 - t * 0.6), (x0 + t, y0 + t * 0.6)], fill=NUIT)
+        dr.polygon([(x1, y1), (x1 - t, y1 - t * 0.6), (x1 - t, y1 + t * 0.6)], fill=NUIT)
     cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
     tw = f.getlength(texte)
     if vertical and pos == "droite":
         cx += tw / 2 + 26
     elif vertical and pos == "gauche":
         cx -= tw / 2 + 26
-    dr.rounded_rectangle([cx - tw / 2 - 14, cy - f.size * 0.75, cx + tw / 2 + 14, cy + f.size * 0.75], 12, fill=d.CREME,
-                         outline=d.ENCRE, width=2)
-    dr.text((cx, cy), texte, font=f, fill=d.ENCRE, anchor="mm")
+    dr.rounded_rectangle([cx - tw / 2 - 14, cy - f.size * 0.75, cx + tw / 2 + 14, cy + f.size * 0.75], 12, fill=BLANC,
+                         outline=NUIT, width=2)
+    dr.text((cx, cy), texte, font=f, fill=NUIT, anchor="mm")
 
 
 class Piece:
@@ -453,11 +550,11 @@ def carte(img, x, y, px_cm):
     """Carte bancaire dessinée à la même échelle que les produits (repère de taille)."""
     dr = ImageDraw.Draw(img)
     w, h = CARTE[0] * px_cm, CARTE[1] * px_cm
-    dr.rounded_rectangle([x, y, x + w, y + h], int(0.35 * px_cm), fill="#E3EBE4", outline=d.SAUGE, width=4)
+    dr.rounded_rectangle([x, y, x + w, y + h], int(0.35 * px_cm), fill=ROSE_PALE, outline=GRIS, width=4)
     dr.rounded_rectangle([x + 0.8 * px_cm, y + 1.6 * px_cm, x + 2.0 * px_cm, y + 2.5 * px_cm], 6, fill="#C9B88F")
     f = F_TEXTE(max(18, int(0.62 * px_cm)))
-    dr.text((x + w / 2, y + h + 14), "carte bancaire", font=f, fill=d.ENCRE, anchor="ma")
-    dr.text((x + w / 2, y + h + 14 + f.size * 1.2), "8,6 × 5,4 cm", font=f, fill=d.ENCRE, anchor="ma")
+    dr.text((x + w / 2, y + h + 14), "carte bancaire", font=f, fill=NUIT, anchor="ma")
+    dr.text((x + w / 2, y + h + 14 + f.size * 1.2), "8,6 × 5,4 cm", font=f, fill=NUIT, anchor="ma")
     return w, h
 
 
@@ -485,7 +582,7 @@ def dimensions(handle, titre, pieces, infos, mention=M_DIM):
     cw, ch = carte(img, x, base - CARTE[1] * c - 120, c)
     yy = base + 50
     for t in infos:
-        dr.text((S // 2, yy), t, font=F_TEXTE(32), fill=d.ENCRE, anchor="mm")
+        dr.text((S // 2, yy), t, font=F_TEXTE(32), fill=NUIT, anchor="mm")
         yy += 60
     return finir(img, mention, handle, f"{handle}-dimensions.jpg")
 
@@ -516,7 +613,7 @@ def toutes_dimensions(photos, affs):
 
 # ---------------------------------------------------------------------------- (d) mug noir / blanc
 def comparaison_mugs(photos):
-    aff = affiche(1, "Simba")
+    aff = affiche(1, "Caramel")
     pd = mp.portrait_mug_design(aff)
     noir = mp.trim(mug_noir_honnete(photos, pd, 675))
     rose = mp.trim(mp.mug(photos, "rose", pd, 2025))
@@ -530,19 +627,19 @@ def comparaison_mugs(photos):
         x = marge + k * (cw + g)
         dr.rounded_rectangle([x, y0 + 20, x + cw, bas + 300], 26, fill=CARTE_RGB)
         coller(img, sur_creme(m), (x + 20, y0 + 50, x + cw - 20, bas))
-        dr.text((x + cw // 2, bas + 60), titre, font=F_TITRE(48), fill=d.ENCRE, anchor="mm")
+        dr.text((x + cw // 2, bas + 60), titre, font=F_TITRE(48), fill=NUIT, anchor="mm")
         for j, l in enumerate(lignes):
-            dr.text((x + cw // 2, bas + 130 + j * 48), l, font=F_TEXTE(34), fill=d.ENCRE, anchor="mm")
+            dr.text((x + cw // 2, bas + 130 + j * 48), l, font=F_TEXTE(34), fill=NUIT, anchor="mm")
     dr.text((S // 2, bas + 360), "Rendu du mug noir estimé avec prudence : il sera confirmé sur une vraie commande.",
             font=F_TEXTE(28), fill=TERRA_FONCE, anchor="mm")
     dr.text((S // 2, bas + 410), "Exemple illustré : sur votre mug, c'est la photo de votre animal.",
-            font=F_TEXTE(28), fill=d.ENCRE, anchor="mm")
+            font=F_TEXTE(28), fill=NUIT, anchor="mm")
     return finir(img, M_COMP, "mug-portrait-animal", "mug-portrait-animal-noir-ou-blanc.jpg")
 
 # ---------------------------------------------------------------------------- (e) avant / après
 def avant_apres(handle, titre, apres, leg_apres, nom="Biscuit"):
     img, dr, y0 = toile_vierge(titre)
-    pastille(dr, S // 2, y0 + 10, "Exemple illustré", fond=d.TERRA, f=F_GRAS(34))
+    pastille(dr, S // 2, y0 + 10, "Exemple illustré", fond=ROSE, couleur=NUIT, f=F_GRAS(34))
     top = y0 + 80
     marge = 50
     gw, dw = 600, S - 2 * marge - 600 - 120
@@ -554,13 +651,13 @@ def avant_apres(handle, titre, apres, leg_apres, nom="Biscuit"):
     ImageDraw.Draw(msk).rounded_rectangle([0, 0, ill.width, ill.height], 24, fill=255)
     yi = top + (bas - top - ill.height) // 2 - 30
     img.paste(ill.convert("RGB"), (marge + 40, yi), msk)
-    dr.text((marge + gw // 2, yi + ill.height + 50), "Avant : la photo de votre animal", font=F_GRAS(30), fill=d.ENCRE, anchor="mm")
-    dr.text((marge + gw // 2, yi + ill.height + 92), "(ici, un dessin d'exemple)", font=F_TEXTE(28), fill=d.ENCRE, anchor="mm")
+    dr.text((marge + gw // 2, yi + ill.height + 50), "Avant : la photo de votre animal", font=F_GRAS(30), fill=NUIT, anchor="mm")
+    dr.text((marge + gw // 2, yi + ill.height + 92), "(ici, un dessin d'exemple)", font=F_TEXTE(28), fill=NUIT, anchor="mm")
     # flèche
     ax = marge + gw + 60
     ay = (top + bas) // 2
-    dr.line([(ax - 40, ay), (ax + 30, ay)], fill=d.TERRA, width=14)
-    dr.polygon([(ax + 50, ay), (ax + 18, ay - 30), (ax + 18, ay + 30)], fill=d.TERRA)
+    dr.line([(ax - 40, ay), (ax + 30, ay)], fill=ROSE, width=14)
+    dr.polygon([(ax + 50, ay), (ax + 18, ay - 30), (ax + 18, ay + 30)], fill=ROSE)
     # après : la maquette
     x2 = marge + gw + 120
     dr.rounded_rectangle([x2, top, x2 + dw, bas], 26, fill=CARTE_RGB)
@@ -573,7 +670,7 @@ def avant_apres(handle, titre, apres, leg_apres, nom="Biscuit"):
             y += h
     else:
         coller(img, sur_creme(apres), (x2 + 20, top + 20, x2 + dw - 20, bas - 120))
-    dr.text((x2 + dw // 2, bas - 62), leg_apres, font=F_GRAS(30), fill=d.ENCRE, anchor="mm")
+    dr.text((x2 + dw // 2, bas - 62), leg_apres, font=F_GRAS(30), fill=NUIT, anchor="mm")
     ecrire_paragraphe(dr, marge, bas + 40, "Avec votre vraie photo, le rendu dépend de sa qualité : on vous envoie un aperçu "
                       "avant impression, et on vous prévient si la photo ne convient pas.", F_TEXTE(30), S - 2 * marge,
                       centre=True)
@@ -584,9 +681,9 @@ def tous_avant_apres(photos, affs, mugs_m):
     a0 = affs[0]
     avant_apres("affiche-portrait-animal", "De la photo à l'affiche", poster_m(photos, a0), "Après : l'affiche (maquette)")
     avant_apres("toile-portrait-animal", "De la photo à la toile", toile_m(photos, a0), "Après : la toile (maquette)")
-    a1 = affiche(1, "Simba")
+    a1 = affiche(1, "Caramel")
     avant_apres("mug-portrait-animal", "De la photo au mug", mug_m(photos, "rose", mp.portrait_mug_design(a1), 2025),
-                "Après : le mug (maquette)", nom="Simba")
+                "Après : le mug (maquette)", nom="Caramel")
     avant_apres("coffret-affiche-mug", "De la photo au coffret", [poster_m(photos, a0), mugs_m[0]],
                 "Après : affiche + mug (maquette)")
     avant_apres("coffret-toile-mug", "De la photo au coffret", [toile_m(photos, a0), mugs_m[0]],

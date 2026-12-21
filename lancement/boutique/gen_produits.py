@@ -69,9 +69,9 @@ AFFICHE_HTML = (
     "</ul>\n"
     "<h3>Les 3 modèles</h3>\n"
     "<ul>\n"
-    "<li><strong>Modèle 1 : Arche</strong> : photo dans une arche, prénom en grandes lettres à empattements, petite phrase en lettres de style manuscrit (« notre petite truffe adorée »), fond crème.</li>\n"
-    "<li><strong>Modèle 2 : Médaillon</strong> : photo dans un médaillon rond, prénom sur un ruban crème et terracotta, petite phrase en capitales (« petit coeur à quatre pattes »), fond vert sauge.</li>\n"
-    "<li><strong>Modèle 3 : Géométrique</strong> : photo dans un cadre carré, prénom en capitales, formes vert sauge et terracotta, petits motifs et petite phrase en lettres de style manuscrit (« petit nom, grand coeur »), fond crème.</li>\n"
+    "<li><strong>Modèle 1 : Arche</strong> : photo dans une arche, prénom en grandes lettres à empattements, petite phrase en lettres de style manuscrit (« notre petite truffe adorée »), fond blanc.</li>\n"
+    "<li><strong>Modèle 2 : Médaillon</strong> : photo dans un médaillon rond, prénom sur un ruban blanc aux pointes rose poudré, petite phrase en capitales (« petit coeur à quatre pattes »), fond bleu nuit.</li>\n"
+    "<li><strong>Modèle 3 : Géométrique</strong> : photo dans un cadre carré, prénom en capitales, formes bleu nuit et rose poudré, petits motifs et petite phrase en lettres de style manuscrit (« petit nom, grand coeur »), fond blanc.</li>\n"
     "</ul>\n"
     + perso("Après la commande, envoyez-nous votre photo en répondant à l'e-mail que nous vous adressons.")
     + PHOTO_CONSEILS + DELAI +
@@ -89,9 +89,9 @@ MUG_HTML = (
     "</ul>\n"
     "<h3>Les 3 modèles</h3>\n"
     "<ul>\n"
-    "<li><strong>Modèle 1 : Classique</strong> : « Maman de » en lettres de style manuscrit terracotta, prénom en grandes lettres noires à empattements, petites pattes et un coeur.</li>\n"
-    "<li><strong>Modèle 2 : Badge et pattes</strong> : « MAMAN DE » et le prénom dans un grand badge rond terracotta, petites empreintes de pattes sur le reste du tour du mug.</li>\n"
-    "<li><strong>Modèle 3 : Étoiles</strong> : « MAMAN DE » en capitales noires, prénom en vert sauge, petites étoiles, coeurs, os et poissons.</li>\n"
+    "<li><strong>Modèle 1 : Classique</strong> : « Maman de » en lettres de style manuscrit rose soutenu, prénom en grandes lettres bleu nuit à empattements, petites pattes et un coeur.</li>\n"
+    "<li><strong>Modèle 2 : Badge et pattes</strong> : « MAMAN DE » et le prénom dans un grand badge rond bleu nuit, petites empreintes de pattes sur le reste du tour du mug.</li>\n"
+    "<li><strong>Modèle 3 : Étoiles</strong> : « MAMAN DE » en capitales et prénom en bleu nuit, petites étoiles, coeurs, os et poissons.</li>\n"
     "</ul>\n"
     "<p>Le mug porte uniquement du texte : aucune photo à envoyer. Modèles 1 et 3 : le motif est imprimé deux fois, de chaque côté du mug. Modèle 2 : un seul badge.</p>\n"
     + perso("Aucune photo à envoyer pour le mug : le prénom saisi sur cette page suffit.")

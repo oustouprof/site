@@ -7,15 +7,15 @@
 | `logo.png` | 2000 px de large, fond transparent, truffe rose poudré et texte bleu nuit, pour fonds clairs (blanc, rose pâle) |
 | `logo-fond-blanc.png` | 2000 px, sur fond blanc, prêt à l'emploi (e-mails, documents). Remplace `logo-creme.png` |
 | `logo-blanc.png` / `logo-blanc.svg` | Version entièrement blanche, fond transparent, pour fond bleu nuit ou photo sombre |
-| `icone.svg` / `icone-1080.png` | Truffe rose poudré sur carré bleu nuit : photo de profil TikTok, Instagram, Pinterest (le recadrage rond ne coupe pas le pictogramme) |
+| `icone.svg` / `icone-1080.png` | Disque rose avec truffe bleu nuit, sur carré bleu nuit : photo de profil TikTok, Instagram, Pinterest (le recadrage rond ne coupe pas le pictogramme) |
 | `favicon-32.png` / `favicon-180.png` | Favicon du site (32 px) et icône d'écran d'accueil iPhone (180 px), même rendu que l'icône |
 | `logo-creme-ancien.png` | Ancien logo sur fond crème (palette abandonnée), gardé pour l'historique : ne plus l'utiliser |
 | `gen_logo.py` | Script qui régénère tous les fichiers (Python, fontTools, HarfBuzz, CairoSVG) |
-| `palettes/truffes-variantes.png` | Planche des 3 variantes de truffe testées le 22/12/2026 (256 px et 32 px) ; script `palettes/planche_truffes.py` |
+| `palettes/truffes-variantes.png` | Ancienne planche (abandonnée) des 3 variantes de truffe testées le 22/12/2026 (256 px et 32 px) ; script `palettes/planche_truffes.py` |
 
-**Construction :** mot-symbole « Petite Truffe » en Fraunces SemiBold, couleur bleu nuit ; à gauche, une truffe (nez de chien ou de chat vu de face) en formes simples : contour large et arrondi, deux narines en virgule, sillon central qui entaille le bas (deux lobes). Couleur rose poudré. Les narines et le sillon sont des découpes : le fond apparaît à travers, sur n'importe quelle couleur. Variante retenue le 22/12/2026 parmi trois (voir la planche) : c'est celle qui reste lisible comme un nez à 32 px.
+**Construction :** mot-symbole « Petite Truffe » en Fraunces SemiBold, couleur bleu nuit ; à gauche, un disque rose poudré avec une truffe bleu nuit (reflet blanc) et un petit sourire. Le dessin marche pour un chien comme pour un chat et reste lisible à 16 px. Planche des essais : `palettes/museau-essais-2.png`, dessin 2.
 
-**Icône :** truffe rose poudré sur bleu nuit, plutôt que bleu nuit sur rose pâle : le contraste (6,85:1) est plus fort, et le carré foncé se détache mieux dans un fil d'abonnements à fond blanc.
+**Icône :** disque rose sur carré bleu nuit, qui se détache bien dans un fil à fond blanc.
 
 **Règles :**
 - Zone de protection autour du logo : au moins la hauteur du « e » minuscule de tous les côtés.

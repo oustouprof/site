@@ -12,7 +12,9 @@ RACINE = Path(__file__).resolve().parents[2]
 SORTIE = RACINE / "pubs" / "visuels-bienvenue10"
 POLICES = RACINE / "boutique" / "maquette" / "fonts"
 M = RACINE / "designs" / "maquettes-printful"
-CREME, ENCRE, TERRA, TERRA_F, SAUGE = "#F7F1E8", "#2B2622", "#C8623E", "#A84E2E", "#587360"
+# Palette A (22/12/2026) : fond blanc, bleu nuit (texte, bandeau), gris (texte secondaire).
+# Jamais de texte rose sur blanc. L'ancienne crème/terracotta/sauge est abandonnée.
+BLANC, NUIT, ROSE, ROSE_PALE, GRIS = "#FFFFFF", "#1B2A4A", "#E8A0B4", "#FCEFF3", "#5B6475"
 
 CREAS = [
     ("01-affiche-30x40", M / "v3/affiche-portrait-animal-30x40/affiche-30x40-modele-1-arche.jpg",
@@ -55,7 +57,7 @@ def coupe(d, texte, f, max_l):
     return lignes
 
 def visuel(nom, src, titre, sous_titre, L, H):
-    fond = Image.new("RGB", (L, H), CREME)
+    fond = Image.new("RGB", (L, H), BLANC)
     d = ImageDraw.Draw(fond)
     logo = Image.open(RACINE / "marque/logo.png").convert("RGBA")
     lw = 360
@@ -65,10 +67,10 @@ def visuel(nom, src, titre, sous_titre, L, H):
     y += logo.height + (30 if H < 1600 else 60)
     ft = police("Fraunces-600.ttf", 64 if H < 1600 else 78)
     for ligne in coupe(d, titre, ft, L - 120):
-        centre(d, y, ligne, ft, ENCRE, L); y += int(ft.size * 1.15)
+        centre(d, y, ligne, ft, NUIT, L); y += int(ft.size * 1.15)
     fs = police("Inter-Regular.otf", 32 if H < 1600 else 38)
     for ligne in coupe(d, sous_titre, fs, L - 140):
-        centre(d, y + 6, ligne, fs, SAUGE, L); y += int(fs.size * 1.3)
+        centre(d, y + 6, ligne, fs, GRIS, L); y += int(fs.size * 1.3)
     y += (22 if H < 1600 else 48)
     bas = 300 if H < 1600 else 520
     dispo = H - y - bas
@@ -81,16 +83,16 @@ def visuel(nom, src, titre, sous_titre, L, H):
     y += im.height + (26 if H < 1600 else 50)
     # bandeau du code
     bh = 150 if H < 1600 else 200
-    d.rounded_rectangle((60, y, L - 60, y + bh), 26, fill=TERRA_F)
+    d.rounded_rectangle((60, y, L - 60, y + bh), 26, fill=NUIT)
     f1 = police("Fraunces-600.ttf", 48 if H < 1600 else 60)
     f2 = police("Inter-SemiBold.otf", 30 if H < 1600 else 36)
-    centre(d, y + (22 if H < 1600 else 30), "−10 % sur votre 1re commande", f1, "#FFFFFF", L)
-    centre(d, y + (88 if H < 1600 else 120), "avec le code BIENVENUE10", f2, "#FFFFFF", L)
+    centre(d, y + (22 if H < 1600 else 30), "−10 % sur votre 1re commande", f1, BLANC, L)
+    centre(d, y + (88 if H < 1600 else 120), "avec le code BIENVENUE10", f2, BLANC, L)
     y += bh + (22 if H < 1600 else 40)
     fp = police("Inter-Regular.otf", 22 if H < 1600 else 26)
     for t in ("Une fois par client, non cumulable · Livraison incluse en France",
               "Maquette : produit Printful + notre design, animal illustré et prénom d’exemple"):
-        centre(d, y, t, fp, "#5a524c", L); y += fp.size + 10
+        centre(d, y, t, fp, GRIS, L); y += fp.size + 10
     SORTIE.mkdir(parents=True, exist_ok=True)
     chemin = SORTIE / f"{nom}-{L}x{H}.jpg"
     fond.save(chemin, quality=88, optimize=True)

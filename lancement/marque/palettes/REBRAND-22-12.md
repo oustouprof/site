@@ -42,6 +42,8 @@ Contrastes calculés (WCAG) : bleu nuit sur blanc 14,22:1 ; **rose soutenu `#B84
 
 **Planches agrandies** (`visuels_fiches_v2.py`) : affiche et toile = modèle 1 en grand à gauche, 2 et 3 empilés à droite (photo Printful agrandie 3 fois avant de poser le design, pour rester net) ; mug « Maman de » et mug portrait = 3 cartes de même taille, 1 en haut et 2 en bas ; duo et coffrets : mise en page inchangée. Maquettes v1 des coffrets, duos et mugs portrait (`maquettes_printful.py`) : les deux produits en diagonale au lieu de côte à côte. Tote v3 : cadrage resserré sur le sac. Le blanc des produits n'est plus teinté en rose : seul le fond de la photo prend la couleur de la carte.
 
+**Correctifs avant mise en ligne (22/12/2026) :** les maquettes v1 avec photo (affiche, toile, mug portrait, coffrets, 15 images) montrent l'animal illustré (chien Biscuit pour Arche et Géométrique, chat Caramel pour Médaillon ; le mug des coffrets porte le même prénom, aussi sur les planches v2 des coffrets), bandeau « Maquette : photo du produit Printful + notre design (animal illustré, prénom d'exemple) ». Schémas « Comment ça marche » : étape 3 « Ajoutez sa photo », étape 4 « Validez l'aperçu », délais « fabrication 2 à 5 jours ouvrés, puis livraison 4 à 10 jours ouvrés le plus souvent » sur les 7 schémas. **Les 71 textes alternatifs à jour, avec le chemin de chaque image : `marque/palettes/correspondance-images.json`** (aussi dans `v2/INDEX.md` et `v3/INDEX.md`).
+
 ## 1. Logo et icônes (`lancement/marque/`)
 
 | Fichier | Où le mettre |

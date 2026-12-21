@@ -22,6 +22,10 @@ import petite_truffe_designs as d
 OUT = os.path.join(d.ROOT, "maquettes-printful")
 SS = 3  # sur-échantillonnage pour la déformation du mug
 MENTION = "Maquette : photo du produit Printful + notre design (prénom d'exemple)"
+# Couleurs de PRÉSENTATION (palette A, 22/12/2026) : fond, titres, bandeau. Les designs imprimés
+# gardent leurs propres couleurs (petite_truffe_designs.py), car l'image doit montrer ce qui est livré.
+NUIT, ROSE, ROSE_PALE, BLANC, GRIS = "#1B2A4A", "#E8A0B4", "#FCEFF3", "#FFFFFF", "#5B6475"
+FOND_RGB = (255, 255, 255)
 
 # --------------------------------------------------------------------------------------------
 # Géométrie relevée sur les photos 700 x 1000 px de Printful (relevé à la grille, 21/12/2026)
@@ -105,10 +109,15 @@ def mug(photos, kind, design_rgba, center_u, ink_on_dark=False):
     return Image.fromarray(res.clip(0, 255).astype(np.uint8))
 
 
-def canvas(photos, design_rgb):
+def agrandir(img, k):
+    """Photo Printful (700 x 1000) agrandie k fois : le design posé dessus reste net en grand format."""
+    return img if k == 1 else img.resize((img.width * k, img.height * k), Image.LANCZOS)
+
+
+def canvas(photos, design_rgb, k=1):
     g = CANVAS
-    base = load(photos, g["photo"])
-    x0, x1, y0, y1 = g["x0"], g["x1"], g["y0"], g["y1"]
+    base = agrandir(load(photos, g["photo"]), k)
+    x0, x1, y0, y1 = (g[c] * k for c in ("x0", "x1", "y0", "y1"))
     w, h = x1 - x0, y1 - y0
     # le design de l'affiche (21x30) est posé sur une toile 8x10 : fond prolongé à gauche et à droite
     src = design_rgb
@@ -122,33 +131,33 @@ def canvas(photos, design_rgb):
     res = np.asarray(base).astype(np.float32).copy()
     res[y0:y1, x0:x1] = np.asarray(face).astype(np.float32) * shade
     # tranche gauche : bord du motif en miroir, assombri comme sur la photo
-    s0, s1 = g["side"]
+    s0, s1 = (v * k for v in g["side"])
     edge = np.asarray(face.crop((0, 0, s1 - s0, h)).transpose(Image.FLIP_LEFT_RIGHT)).astype(np.float32)
     sh = np.clip(L[y0:y1, s0:s1] / ref, 0, 1.0)[..., None]
     res[y0:y1, s0:s1] = edge * sh
     return Image.fromarray(res.clip(0, 255).astype(np.uint8))
 
 
-def poster(photos, design_rgb):
+def poster(photos, design_rgb, k=1):
     g = POSTER
-    base = load(photos, g["photo"])
-    x0, x1, y0, y1 = g["x0"], g["x1"], g["y0"], g["y1"]
+    base = agrandir(load(photos, g["photo"]), k)
+    x0, x1, y0, y1 = (g[c] * k for c in ("x0", "x1", "y0", "y1"))
     face = design_rgb.resize((x1 - x0, y1 - y0), Image.LANCZOS)
     L = lum(base)[y0:y1, x0:x1]
     ref = np.percentile(L, 90)
     paper = L > ref - 22  # les doigts (plus sombres) restent au premier plan
-    m = Image.fromarray((paper * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.8))
+    m = Image.fromarray((paper * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.8 * k))
     m = np.asarray(m).astype(np.float32)[..., None] / 255
     shade = np.clip(L / ref, 0, 1.0)[..., None]
     res = np.asarray(base).astype(np.float32).copy()
     reg = res[y0:y1, x0:x1]
     res[y0:y1, x0:x1] = reg * (1 - m) + np.asarray(face).astype(np.float32) * shade * m
     img = Image.fromarray(res.clip(0, 255).astype(np.uint8))
-    return img.crop(g["crop"])  # cadrage sur l'affiche et les mains, sans le visage
+    return img.crop(tuple(v * k for v in g["crop"]))  # cadrage sur l'affiche et les mains, sans le visage
 
 
 # --------------------------------------------------------------------------------------------
-def on_square(img, bg=(244, 244, 244), size=1200, mention=MENTION, title=None):
+def on_square(img, bg=FOND_RGB, size=1200, mention=MENTION, title=None):
     """Pose la photo sur un carré 1200 px avec un petit bandeau de mention."""
     sq = Image.new("RGB", (size, size), bg)
     band = 56
@@ -159,13 +168,13 @@ def on_square(img, bg=(244, 244, 244), size=1200, mention=MENTION, title=None):
     sq.paste(im, ((size - im.width) // 2, top + (avail_h - im.height) // 2))
     dr = ImageDraw.Draw(sq)
     if title:
-        dr.text((size // 2, 38), title, font=d.label_font(32, True), fill=d.ENCRE, anchor="mm")
-    dr.rectangle([0, size - band, size, size], fill=d.ENCRE)
-    dr.text((size // 2, size - band // 2), mention, font=d.label_font(26), fill=d.CREME, anchor="mm")
+        dr.text((size // 2, 38), title, font=d.label_font(32, True), fill=NUIT, anchor="mm")
+    dr.rectangle([0, size - band, size, size], fill=NUIT)
+    dr.text((size // 2, size - band // 2), mention, font=d.label_font(26), fill=BLANC, anchor="mm")
     return sq
 
 
-def white_to_bg(img, bg=(244, 244, 244)):
+def white_to_bg(img, bg=FOND_RGB):
     """Les photos Printful ont un fond blanc pur : on le teinte légèrement pour l'harmonie."""
     a = np.asarray(img).astype(np.float32)
     w = np.clip((a.min(axis=2, keepdims=True) - 235) / 20, 0, 1)
@@ -182,6 +191,40 @@ def side_by_side(imgs, gap=10):
     return out
 
 
+def en_diagonale(a, b, size=1200, title=True):
+    """Deux produits (fond blanc) posés en diagonale : a en haut à gauche, b en bas à droite, aussi
+    près que possible sans que les produits se touchent (seules les marges blanches se recouvrent,
+    fusion « darker »). Remplit bien mieux le carré que côte à côte (22/12/2026)."""
+    from PIL import ImageChops
+    q = 4                                                   # recherche à 1/4 de la résolution
+    def masque(im):
+        m = Image.fromarray(((np.asarray(im.convert("L").reduce(q)) < 240) * 255).astype(np.uint8))
+        return np.asarray(m.filter(ImageFilter.MaxFilter(5))) > 0
+    ma, mb = masque(a), masque(b)
+    ha, wa = ma.shape
+    hb, wb = mb.shape
+    avail_w, avail_h = size - 60, size - 56 - (60 if title else 20)
+    best = None
+    for dy in range(0, ha + 1, 2):
+        dx = 0
+        while dx <= wa:
+            # recouvrement des masques pour b placé en (dx, dy)
+            y0, y1 = dy, min(ha, dy + hb)
+            x0, x1 = dx, min(wa, dx + wb)
+            if y1 <= y0 or x1 <= x0 or not (ma[y0:y1, x0:x1] & mb[:y1 - y0, :x1 - x0]).any():
+                break
+            dx += 2
+        W, H = max(wa, dx + wb), max(ha, dy + hb)
+        r = min(avail_w / W, avail_h / H)
+        if best is None or r > best[0] + 1e-9:
+            best = (r, dx, dy, W, H)
+    _, dx, dy, W, H = best
+    out = Image.new("RGB", (W * q, H * q), (255, 255, 255))
+    la = Image.new("RGB", out.size, (255, 255, 255)); la.paste(a.convert("RGB"), (0, 0))
+    lb = Image.new("RGB", out.size, (255, 255, 255)); lb.paste(b.convert("RGB"), (dx * q, dy * q))
+    return ImageChops.darker(ImageChops.darker(out, la), lb)
+
+
 def trim(img, pad=30):
     a = np.asarray(img.convert("L"))
     ys, xs = np.where(a < 250)
@@ -196,14 +239,29 @@ MUG_FN = [(d.mug_classique, "Maman de", "Papa de", 675),
 AFF_FN = [d.aff_arche, d.aff_medaillon, d.aff_geometrique]
 
 
+# modèle -> animal illustré d'exemple (illustrations_animaux.py) : chien Biscuit, chat Caramel
+ANIMAL_MODELE = ["Biscuit", "Caramel", "Biscuit"]
+MENTION_ANIMAL = "Maquette : photo du produit Printful + notre design (animal illustré, prénom d'exemple)"
+_anim = {}
+
+
+def animal_b64(nom):
+    import illustrations_animaux as ia
+    if nom not in _anim:
+        _anim[nom] = ia.b64(ia.chien_svg() if nom == "Biscuit" else ia.chat_svg())
+    return _anim[nom]
+
+
 def affiche_design(i):
-    svg, *_ = AFF_FN[i]("Biscuit", "apercu")
+    """Affiche du modèle i avec l'animal illustré (même rendu que les visuels v2 / v3)."""
+    nom = ANIMAL_MODELE[i]
+    svg, *_ = AFF_FN[i](nom, "final", animal_b64(nom))
     return d.render_png(svg, d.AW, d.AH, 1240).convert("RGB")
 
 
-def mug_design(i, prefix):
+def mug_design(i, prefix, nom="Biscuit"):
     fn = MUG_FN[i][0]
-    svg, *_ = fn("Biscuit", "apercu", prefix=prefix)
+    svg, *_ = fn(nom, "apercu", prefix=prefix)
     return d.render_png(svg, d.MW, d.MH)
 
 
@@ -230,11 +288,11 @@ def main(photos, ink_on_dark):
         n = i + 1
         aff = affiche_design(i)
         # affiche 21x30
-        save(on_square(white_to_bg(poster(photos, aff)), title=f"Affiche 21 x 30 cm, modèle {n} : {NOMS_AFF[i]}"),
+        save(on_square(white_to_bg(poster(photos, aff)), title=f"Affiche 21 x 30 cm, modèle {n} : {NOMS_AFF[i]}", mention=MENTION_ANIMAL),
              "affiche-portrait-animal", f"affiche-modele-{n}.jpg")
         # toile 8x10
         cv = canvas(photos, aff)
-        save(on_square(white_to_bg(trim(cv)), title=f"Toile 8 x 10 po (20 x 25 cm), modèle {n} : {NOMS_AFF[i]}"),
+        save(on_square(white_to_bg(trim(cv)), title=f"Toile 8 x 10 po (20 x 25 cm), modèle {n} : {NOMS_AFF[i]}", mention=MENTION_ANIMAL),
              "toile-portrait-animal", f"toile-modele-{n}.jpg")
         # mug « Maman de » blanc
         fn, pm, pp, cu = MUG_FN[i]
@@ -245,18 +303,19 @@ def main(photos, ink_on_dark):
         # duo
         dp = mug_design(i, pp)
         mp = mug(photos, "blanc", dp, cu)
-        save(on_square(white_to_bg(side_by_side([trim(mm), trim(mp)])), title=f"Duo de mugs, modèle {n} : {NOMS_MUG[i]}"),
+        save(on_square(white_to_bg(trim(en_diagonale(trim(mm), trim(mp)))), title=f"Duo de mugs, modèle {n} : {NOMS_MUG[i]}"),
              "duo-mugs-maman-papa", f"duo-modele-{n}.jpg")
         # mug portrait : noir et blanc intérieur rose
         pd = portrait_mug_design(aff)
         mn = mug(photos, "noir", pd, 675, ink_on_dark)
         mr = mug(photos, "rose", pd, 2025)
-        save(on_square(white_to_bg(side_by_side([trim(mn), trim(mr)])), title=f"Mug portrait 11 oz, modèle {n} : {NOMS_AFF[i]} (noir brillant / blanc intérieur rose)"),
+        save(on_square(white_to_bg(trim(en_diagonale(trim(mn), trim(mr)))), title=f"Mug portrait 11 oz, modèle {n} : {NOMS_AFF[i]} (noir brillant / blanc intérieur rose)", mention=MENTION_ANIMAL),
              "mug-portrait-animal", f"mug-portrait-modele-{n}.jpg")
-        # coffrets
-        save(on_square(white_to_bg(side_by_side([trim(poster(photos, aff)), trim(mm)])), title=f"Coffret affiche {NOMS_AFF[i]} + mug {NOMS_MUG[i]}"),
+        # coffrets : le prénom du mug suit l'animal de l'affiche ou de la toile
+        mc = mug(photos, "blanc", mug_design(i, pm, ANIMAL_MODELE[i]), cu)
+        save(on_square(white_to_bg(trim(en_diagonale(trim(poster(photos, aff)), trim(mc)))), title=f"Coffret affiche {NOMS_AFF[i]} + mug {NOMS_MUG[i]}", mention=MENTION_ANIMAL),
              "coffret-affiche-mug", f"coffret-affiche-mug-modele-{n}.jpg")
-        save(on_square(white_to_bg(side_by_side([trim(cv), trim(mm)])), title=f"Coffret toile {NOMS_AFF[i]} + mug {NOMS_MUG[i]}"),
+        save(on_square(white_to_bg(trim(en_diagonale(trim(cv), trim(mc)))), title=f"Coffret toile {NOMS_AFF[i]} + mug {NOMS_MUG[i]}", mention=MENTION_ANIMAL),
              "coffret-toile-mug", f"coffret-toile-mug-modele-{n}.jpg")
 
 
