@@ -37,7 +37,7 @@
 | « Livraison incluse » affiché, mais un tarif à 7,99 € existe encore | À supprimer dans Paramètres > Expédition et livraison | **Fondateur** |
 | Peu d'accessoires pour l'animal | Bandana au prénom, puis médaille et collier | Bandana en vente. Médaille et collier : attendre les prix de Red Dingo |
 | Aucun avis client | On n'en invente pas. On les demande après les premières livraisons | Après les ventes |
-| Aucune photo réelle d'un produit livré | Dès la commande test reçue : photos et vidéo d'ouverture du colis | Après le test |
+| Aucune photo réelle d'un produit livré | Le fondateur ne veut pas acheter de produits : demander à un premier client satisfait des photos, avec son accord écrit | Après les premières ventes |
 
 ## 4. Ce que disent TikTok, Instagram et TikTok Shop
 
@@ -93,5 +93,5 @@ Formulaire : https://reddingo.com/become-a-tag-retailer/
 5. Printful : enregistrer une carte, garder seulement les ateliers européens.
 6. Coller l'e-mail de confirmation de commande (version 3).
 7. Activer le bandeau cookies.
-8. Passer une vraie commande test, avec une photo.
+8. Passer une commande test **gratuite** avec une photo (mode test de Shopify, `operations/commande-test.md`), puis désactiver le mode test.
 9. Retirer le mot de passe, **en dernier**.

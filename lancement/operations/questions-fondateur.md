@@ -26,7 +26,7 @@ Les questions 1 à 4 bloquent l'ouverture ; les autres peuvent attendre quelques
    - Option A : monter les prix de 3 €, soit 57,90 € et 85,90 €.
    - Option B : ne pas leur appliquer BIENVENUE10.
    - Recommandation : B pour l'instant. On décidera avec la vraie facture Printful.
-7. **Commande test** : on la garde comme premier échantillon pour faire de vraies photos, ou on la rembourse ?
+7. **Commande test** : réglé, elle est gratuite (mode test de Shopify), aucun produit acheté.
    - Le garder coûte environ 13 à 16 € pour un mug ou une affiche.
 8. **Photos d'animaux pour les exemples et les vidéos.** As-tu un animal, ou des proches qui acceptent par écrit de prêter la photo du leur ?
 9. **Ton temps.** Combien de temps par jour peux-tu donner aux commandes et aux vidéos ?
