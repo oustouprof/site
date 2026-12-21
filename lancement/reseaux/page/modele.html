@@ -47,7 +47,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{o
 .car{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px}
 .car img{flex:none;width:86%;scroll-snap-align:start;border-radius:14px;display:block}
 .pub .c{display:grid;gap:14px;justify-items:start}
-.pubs{display:grid;gap:44px}details .pubs{margin-top:28px}summary{font:600 21px Fraunces,Georgia,serif;cursor:pointer;padding:14px 0;border-top:2px solid var(--ink)}
+.pubs{display:grid;gap:44px}.copie summary{border:0;font:600 16px Inter,sans-serif;padding:8px 0}#msg{gap:8px}details .pubs{margin-top:28px}summary{font:600 21px Fraunces,Georgia,serif;cursor:pointer;padding:14px 0;border-top:2px solid var(--ink)}
 .nav{display:flex;gap:8px;margin-top:8px;align-items:center}.nav span{font-size:15px;color:var(--doux)}
 .qui{font-size:15px;color:var(--doux)}.att{font-weight:600;color:var(--fort)}
 .bt{display:flex;gap:8px;flex-wrap:wrap}.bt .s{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
@@ -63,7 +63,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{o
 <nav><a href="#demain">Demain</a><a href="#textes">Textes</a><a href="#publier">Publier</a><a href="#stories">Stories</a><a href="#ouvrir">Ouvrir</a></nav></div>
 <div class="tel" id="tel"></div></div></header>
 <main>
-<section id="demain"><div class="in"><h2>Demain matin, dans l’ordre</h2><ul class="etapes" id="e1"></ul></div></section>
+<section id="demain"><div class="in"><h2>Demain matin, dans l’ordre</h2><ul class="etapes" id="e1"></ul><h3>Les trois messages à envoyer</h3><div class="pubs" id="msg"></div></div></section>
 <section id="textes" class="pale"><div class="in"><h2>Les textes à copier</h2>
 <div class="seg" role="group" aria-label="État de la boutique"><button id="ferme" aria-pressed="true">Boutique fermée</button><button id="ouvert" aria-pressed="false">Boutique ouverte</button></div>
 <div class="deux"><div id="t1"></div><div id="t2"></div></div>
@@ -93,6 +93,7 @@ return v.length?`<video controls playsinline preload="none" poster="${h(p.couver
 const carte=p=>`<article class="pub"><div>${media(p)}</div><div class="c"><h3>${h(p.titre)}</h3><p class="qui">Jour ${p.jour}, ${h(p.quand)}, ${h(p.heure)} · ${h(p.reseau)}</p>${p.note?`<p class="att">${h(p.note)}</p>`:''}<p class="leg">${h(p.legende)}</p><div class="bt"><button data-c="${C(p.legende)}">Copier la légende</button>${p.fichiers.map((f,n)=>save(f,p.fichiers.length>1?(/mp4$/.test(f)?'Vidéo '+nom(f).replace('.mp4',''):'Image '+(n+1)):/mp4$/.test(f)?'Enregistrer la vidéo':'Enregistrer l’image')).join('')}${p.couverture?save(p.couverture,'Couverture'):''}</div></div></article>`;
 $('pubs').innerHTML=K.publications.filter(p=>p.jour<8).map(carte).join('');$('suite').innerHTML=K.publications.filter(p=>p.jour>7).map(carte).join('');
 $('sto').innerHTML=K.stories.map(s=>`<div><img loading="lazy" src="${h(s.fichier)}" alt=""><p>${h(s.quoi_faire)}</p><div class="bt">${save(s.fichier,'Enregistrer')}${s.lien?`<button data-c="${C(s.lien)}">Copier le lien</button>`:''}</div></div>`).join('');
+$('msg').innerHTML=K.messages.map(m=>`<div class="copie"><div class="l"><b>${h(m[0])}</b><button data-c="${C(m[2])}">Copier</button></div><p class="qui">${h(m[1])}</p><details><summary>Lire le message</summary><p class="leg">${h(m[2])}</p></details></div>`).join('');
 $('pp').innerHTML=`<img src="profil/photo-profil-tiktok.png" alt="Photo de profil Petite Truffe"><div class="bt">${save('profil/photo-profil-instagram.png','Photo Instagram')}${save('profil/photo-profil-tiktok.png','Photo TikTok')}${K.unes.map(u=>save(u[1],'Couverture '+u[0])).join('')}</div>`;
 for(const[i,l]of[['e1',K.demain],['e2',K.ouvrir]])$(i).innerHTML=l.map(([id,t,d])=>`<li><label><input type="checkbox" id="${id}" ${mem[id]?'checked':''}><span>${h(t)}${d?`<small>${h(d)}</small>`:''}</span></label></li>`).join('');
 function voir(){if(dl)document.querySelectorAll('[data-f]').forEach(b=>b.hidden=false)}

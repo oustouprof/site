@@ -62,3 +62,8 @@ Rien n'est créé ni publié sur les réseaux : le fondateur crée les comptes.
 - **Tant que le mot de passe est actif** : bios « ouverture bientôt », pas de lien, pas de code, pas de carrousel 02, pas de stories 01 et 05.
 - **Ouverture aux ventes** : pas possible le 22/12. Il manque le paiement (donc en pratique le SIRET), le médiateur, les pages légales complétées, le tarif « Standard » à supprimer et la commande test. La page d'attente recueille déjà les e-mails.
 - Visuels à ne plus utiliser : `pubs/visuels-bienvenue10/02-housse-*` et `03-plaid-*` (produits en brouillon).
+
+## 22/12/2026 : ouvrir avant le SIRET, à confirmer
+- L'aide de Shopify pour la France (extraits de recherche, page non ouverte) dit de choisir le type « Particulier » quand on n'a pas de SIRET. Le point est donc « à confirmer par écrit auprès du support », pas « impossible ».
+- Les trois messages à envoyer (Shopify, PayPal, médiateur CM2C) sont dans la page privée, avec un bouton Copier (`reseaux/page/construire.py`).
+- Rappel : le début d'activité et la mention provisoire à la place du SIRET sur les factures et les pages légales restent à faire confirmer.

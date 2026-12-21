@@ -25,6 +25,7 @@ d=dict(pseudo=k["pseudo"],nom=k["nom"],replis=k["replis"],bios=k["bios"],
  publications=pubs,stories=stories,
  unes=[["Mode d’emploi","profil/une-1-comment-ca-marche.png"],["Modèles","profil/une-2-modeles.png"],["Délais","profil/une-3-delais.png"],["Guide photo","profil/une-4-guide-photo.png"],["Questions","profil/une-5-questions.png"]],
  demain=[
+ ["d0","Envoie les trois messages ci-dessous","Shopify, PayPal et le médiateur. Leurs réponses diront si tu peux ouvrir avant de recevoir ton SIRET. Garde-les en capture d’écran."],
  ["d1","Vérifie que l’e-mail de la boutique reçoit bien","Envoie un message à contact@atelierpetitetruffe.fr. Les codes de confirmation arriveront là."],
  ["d2","Tape « petite truffe » sur data.inpi.fr, recherche de marques","Gratuit, 5 minutes. Si une marque proche existe pour des mugs, affiches ou accessoires d’animaux, arrête-toi et demande conseil."],
  ["d3","Essaie le pseudo sur les deux applications","atelierpetitetruffe. Pris sur l’une ? Prends le même repli sur les deux. Je ne peux pas savoir d’ici s’il est libre."],
@@ -35,8 +36,8 @@ d=dict(pseudo=k["pseudo"],nom=k["nom"],replis=k["replis"],bios=k["bios"],
  ["d8","Publie les stories du jour 1, puis crée les 5 « à la une »","Dans l’ordre de la page. Les couvertures sont dans la partie Textes."],
  ["d9","Publie la vidéo TikTok à 18 h 30 et le carrousel Instagram à 19 h","Réponds ensuite aux commentaires pendant 15 minutes."]],
  ouvrir=[
- ["o1","Obtenir ton numéro SIRET","Déclaration sur le guichet unique de l’INPI. Compte environ deux semaines."],
- ["o2","Brancher le paiement et le tester","Shopify Payments ou PayPal. Aujourd’hui, personne ne peut payer."],
+ ["o1","Recevoir ton numéro SIRET","Ta demande est en cours. Surveille ton espace sur le guichet unique, ta boîte mail et ton courrier."],
+ ["o2","Brancher le paiement","Shopify Payments ou PayPal. Avec l’accord écrit du support, peut-être possible avant le SIRET. N’invente jamais de numéro."],
  ["o3","Choisir un médiateur de la consommation","Obligatoire pour vendre à des particuliers, et payant. Le dossier du projet donne un exemple à 48 € pour 3 ans."],
  ["o4","Recoller les 5 pages légales sans crochets ni « Brouillon »","Mentions légales, coordonnées, conditions de vente, expédition, remboursement. Fais-les relire. Vide aussi « Conditions d’utilisation »."],
  ["o5","Supprimer le tarif de livraison « Standard » à 7,99 €","Paramètres, Expédition, zone France. Sinon il s’affiche alors que le site promet la livraison incluse."],
@@ -44,6 +45,10 @@ d=dict(pseudo=k["pseudo"],nom=k["nom"],replis=k["replis"],bios=k["bios"],
  ["o7","Compléter les coordonnées du fabricant et le bandeau cookies","Exigés pour vendre en Europe."],
  ["o8","Faire la commande test gratuite","Paiement « Bogus Gateway », numéro de carte « 1 ». Avec affiche, mug et BIENVENUE10, le total attendu est 58,32 €. Désactive ensuite ce paiement test."],
  ["o9","En tout dernier : retirer le mot de passe","Change alors les deux bios et ajoute le lien Instagram."]])
+d["messages"]=[
+ ["Au support Shopify","Dans l’administration Shopify : icône « ? », puis Contacter le support.","Bonjour,\n\nJ’ai déposé ma déclaration de micro-entreprise en France sur le guichet unique. J’ai le récépissé, mais pas encore le numéro SIRET.\n\nMa boutique est czitmg-q1.myshopify.com, domaine atelierpetitetruffe.fr, forfait Basic.\n\n1. Votre aide indique de choisir le type « Particulier » quand on n’a pas de SIRET. Est-ce la bonne option dans mon cas ?\n2. Pourrai-je passer à « Entreprise individuelle » dès que j’aurai le SIRET, sans bloquer mes virements ?\n3. Pourrai-je encaisser tout de suite, et y a-t-il un délai ou un plafond avant le premier virement ?\n\nMerci beaucoup."],
+ ["Au service client PayPal","Solution de secours. Sur paypal.com/fr : Aide, puis Nous contacter.","Bonjour,\n\nJ’ai déposé ma déclaration de micro-entreprise en France. J’ai le récépissé, mais pas encore le numéro SIRET. Je veux vendre en ligne des objets personnalisés, sur une boutique Shopify.\n\n1. Puis-je ouvrir un compte professionnel dès maintenant avec le récépissé ?\n2. Pourrai-je ajouter le SIRET plus tard sans bloquer le compte ?\n3. L’argent des premières ventes est-il retenu, et combien de temps ?\n\nMerci beaucoup."],
+ ["Au médiateur CM2C","Par le formulaire de contact de cm2c.net. Poser la question est gratuit.","Bonjour,\n\nJe crée une micro-entreprise de vente en ligne à des particuliers. J’ai le récépissé de ma déclaration, mais pas encore le numéro SIRET.\n\n1. Puis-je adhérer dès maintenant et vous envoyer le SIRET dès que je le reçois ?\n2. Quel est le tarif total pour 3 ans, et le coût d’un dossier ?\n3. Quand pourrai-je afficher vos coordonnées sur mon site ?\n\nMerci beaucoup."]]
 d["demain"]=[[a]+esp(b) for a,*b in d["demain"]]; d["ouvrir"]=[[a]+esp(b) for a,*b in d["ouvrir"]]
 s=(ici/"modele.html").read_text().replace("__DATA__",json.dumps(d,ensure_ascii=False).replace("<","\\u003c"))
 (ici/"index.html").write_text(s)
