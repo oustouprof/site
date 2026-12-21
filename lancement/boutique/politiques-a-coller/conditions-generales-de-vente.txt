@@ -1,9 +1,7 @@
-<!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><title>conditions generales de vente</title></head><body style="max-width:760px;margin:2em auto;font-family:sans-serif;line-height:1.5">
-<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
-<p><em>Dernière mise à jour : [DATE]</em></p>
+﻿<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
+<p><em>Dernière mise à jour : 21 décembre 2026</em></p>
 <h2>Article 1 - Qui sommes-nous ?</h2>
-<p>Les présentes conditions générales de vente (CGV) s'appliquent aux ventes conclues sur le site <strong>Petite Truffe</strong> ([ADRESSE DU SITE]) entre :</p>
+<p>Les présentes conditions générales de vente (CGV) s'appliquent aux ventes conclues sur le site <strong>Petite Truffe</strong> (https://atelierpetitetruffe.fr) entre :</p>
 <ul>
 <li><strong>[PRÉNOM NOM]</strong>, entrepreneur individuel (EI), nom commercial « Petite Truffe », [ADRESSE], SIRET [SIRET], e-mail [EMAIL], téléphone [TÉLÉPHONE] (ci-après « Petite Truffe » ou « nous ») ;</li>
 <li>et toute personne physique agissant en qualité de consommateur (ci-après « vous » ou « le client »).</li>
@@ -48,14 +46,14 @@
 <p>Les frais de livraison sont indiqués avant la validation de la commande et ajoutés au prix des produits. Le montant total est récapitulé avant le paiement.</p>
 <p>Nous pouvons modifier nos prix à tout moment ; le prix applicable est celui affiché au moment de votre commande.</p>
 <h2>Article 6 - Paiement</h2>
-<p>Le paiement s'effectue en ligne au moment de la commande, par les moyens proposés sur la page de paiement ([MOYENS DE PAIEMENT À CONFIRMER : carte bancaire via Shopify Payments, PayPal, etc.]). Les paiements sont traités par [PRESTATAIRE DE PAIEMENT] ; Petite Truffe n'a jamais accès à vos coordonnées bancaires complètes.</p>
+<p>Le paiement s'effectue en ligne au moment de la commande, par les moyens proposés sur la page de paiement ([MOYENS DE PAIEMENT À CONFIRMER : carte bancaire via Shopify Payments, PayPal, etc.]). Les paiements sont traités par Shopify Payments ; Petite Truffe n'a jamais accès à vos coordonnées bancaires complètes.</p>
 <p>La fabrication n'est lancée qu'après confirmation du paiement.</p>
 <h2>Article 7 - Fabrication et livraison</h2>
 <h3>7.1 Délais</h3>
-<p>Chaque produit est fabriqué à la demande et imprimé en Europe (Espagne ou Lettonie) [à vérifier dans Printful] par notre partenaire d'impression [NOM DU FOURNISSEUR]. <strong>Le délai de fabrication et le délai de livraison estimés sont indiqués sur chaque fiche produit et rappelés avant la validation de la commande.</strong> Le délai total s'entend à compter de la confirmation du paiement.</p>
+<p>Chaque produit est fabriqué à la demande et imprimé en Europe (Espagne ou Lettonie) [à vérifier dans Printful] par notre partenaire d'impression Printful. <strong>Le délai de fabrication et le délai de livraison estimés sont indiqués sur chaque fiche produit et rappelés avant la validation de la commande.</strong> Le délai total s'entend à compter de la confirmation du paiement.</p>
 <p>À défaut d'indication de délai, la livraison intervient au plus tard <strong>30 jours</strong> après la conclusion du contrat (art. L216-1 du Code de la consommation).</p>
 <h3>7.2 Zone de livraison</h3>
-<p>Nous livrons en [ZONES DE LIVRAISON À CONFIRMER : France métropolitaine, Belgique, etc.]. Les modalités détaillées figurent dans notre <a href="/policies/shipping-policy">Politique de livraison</a>.</p>
+<p>Nous livrons en France métropolitaine. Les modalités détaillées figurent dans notre <a href="/policies/shipping-policy">Politique de livraison</a>.</p>
 <h3>7.3 Retard de livraison</h3>
 <p>En cas de retard, contactez-nous à [EMAIL]. Si le produit n'est pas livré à la date ou dans le délai prévu, vous pouvez, après nous avoir enjoint par écrit d'effectuer la livraison dans un délai supplémentaire raisonnable et si nous ne nous sommes pas exécutés, résoudre le contrat par écrit (art. L216-6 du Code de la consommation). Vous êtes alors remboursé de toutes les sommes versées au plus tard dans les 14 jours.</p>
 <h3>7.4 Risques</h3>
@@ -63,13 +61,12 @@
 <h2>Article 8 - Droit de rétractation</h2>
 <h3>8.1 Produits personnalisés : exception possible</h3>
 <p>Conformément à l'article <strong>L221-28, 3°</strong> du Code de la consommation, le droit de rétractation ne peut pas être exercé pour la fourniture de biens <strong>« confectionnés selon les spécifications du consommateur ou nettement personnalisés »</strong>.</p>
-<p>Sont concernés, chez Petite Truffe, les produits <strong>fabriqués avec la photo et/ou le texte que vous avez fournis</strong> (par exemple : affiche portrait avec la photo et le prénom de votre animal, mug « Maman de [prénom] » avec le prénom de votre animal, coffret affiche + mug). Cette information est rappelée sur la fiche produit et avant la validation de la commande.</p>
+<p>Sont concernés, chez Petite Truffe, les produits <strong>fabriqués avec la photo et/ou le texte que vous avez fournis</strong> (par exemple : affiche portrait avec la photo et le prénom de votre animal, mug « Maman de » au prénom de votre animal avec le prénom de votre animal, coffret affiche + mug). Cette information est rappelée sur la fiche produit et avant la validation de la commande.</p>
 <p><strong>Ne sont pas concernés</strong> par cette exception, et restent donc soumis au droit de rétractation de 14 jours :</p>
 <ul>
 <li>les produits vendus sans photo ni texte fourni par vous (par exemple un design choisi dans notre catalogue sans personnalisation) ;</li>
 <li>les éléments non personnalisés d'un coffret, lorsqu'ils peuvent être distingués des éléments personnalisés.</li>
 </ul>
-<p><em>(Note pour relecture : la frontière entre « choix d'une option » et « personnalisation nette » s'interprète strictement. En cas de doute sur un produit, accorder le droit de rétractation.)</em></p>
 <p><strong>Important</strong> : l'exception porte uniquement sur le droit de changer d'avis. Elle ne vous prive <strong>jamais</strong> de vos garanties légales (article 9) : un produit personnalisé défectueux, abîmé ou non conforme à votre commande est réparé, remplacé ou remboursé.</p>
 <h3>8.2 Produits soumis au droit de rétractation</h3>
 <p>Pour les produits qui ne relèvent pas de l'exception, vous disposez de <strong>14 jours</strong> à compter de la réception du produit pour vous rétracter, sans avoir à justifier de motif.</p>
@@ -123,4 +120,3 @@
 <p>En cas de litige, une solution amiable sera recherchée en priorité (service client, puis médiateur). À défaut, le litige peut être porté devant la juridiction compétente selon les règles de droit commun ; en tant que consommateur, vous pouvez saisir notamment la juridiction du lieu où vous demeuriez au moment de la conclusion du contrat ou de la survenance du fait dommageable.</p>
 <hr />
 <p><em>[PRÉNOM NOM] EI - Petite Truffe - SIRET [SIRET] - TVA non applicable, art. 293 B du CGI</em></p>
-</body></html>

@@ -1,9 +1,7 @@
-<!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><title>politique d expedition</title></head><body style="max-width:760px;margin:2em auto;font-family:sans-serif;line-height:1.5">
-<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
-<p><em>Dernière mise à jour : [DATE]</em></p>
+﻿<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
+<p><em>Dernière mise à jour : 21 décembre 2026</em></p>
 <h2>1. Imprimé à la demande en Europe (Espagne ou Lettonie) [à vérifier dans Printful]</h2>
-<p>Chaque produit Petite Truffe est fabriqué <strong>uniquement après votre commande</strong>, à l'unité, avec la photo ou le prénom de votre animal. L'impression est assurée par notre partenaire d'impression <strong>[NOM DU FOURNISSEUR]</strong>, dans un de ses ateliers en Europe (Espagne ou Lettonie) [à vérifier dans Printful]. Le mug vierge est fabriqué en Chine et le papier de l'affiche au Japon [à vérifier dans Printful]. Le partenaire choisit l'atelier le plus adapté au produit et à l'adresse de livraison.</p>
+<p>Chaque produit Petite Truffe est fabriqué <strong>uniquement après votre commande</strong>, à l'unité, avec la photo ou le prénom de votre animal. L'impression est assurée par notre partenaire d'impression <strong>Printful</strong>, dans un de ses ateliers en Europe (Espagne ou Lettonie) [à vérifier dans Printful]. Le mug vierge est fabriqué en Chine et le papier de l'affiche au Japon [à vérifier dans Printful]. Le partenaire choisit l'atelier le plus adapté au produit et à l'adresse de livraison.</p>
 <p>Nous n'avons pas de stock : c'est ce qui nous permet de personnaliser chaque pièce.</p>
 <h2>2. Délais</h2>
 <p>Le délai total = <strong>délai de fabrication + délai de transport</strong>. Il court à partir de la confirmation de votre paiement ; pour un produit avec photo, la fabrication démarre à la réception de votre photo, que nous vous demandons par e-mail juste après la commande [À CONFIRMER : point de départ exact du délai, à faire relire].</p>
@@ -18,31 +16,30 @@
 <tbody>
 <tr>
 <td>Affiche portrait 21 x 30 cm</td>
-<td>[DÉLAI À CONFIRMER]</td>
-<td>[DÉLAI À CONFIRMER]</td>
+<td>2 à 5 jours ouvrés après réception de votre photo</td>
+<td>4 à 10 jours ouvrés</td>
 </tr>
 <tr>
-<td>Mug « Maman de [prénom] »</td>
-<td>[DÉLAI À CONFIRMER]</td>
-<td>[DÉLAI À CONFIRMER]</td>
+<td>Mug « Maman de » au prénom de votre animal</td>
+<td>2 à 5 jours ouvrés après la commande</td>
+<td>4 à 10 jours ouvrés</td>
 </tr>
 <tr>
 <td>Coffret affiche + mug</td>
-<td>[DÉLAI À CONFIRMER]</td>
-<td>[DÉLAI À CONFIRMER]</td>
+<td>2 à 5 jours ouvrés après réception de votre photo</td>
+<td>4 à 10 jours ouvrés</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Le délai qui fait foi est celui indiqué sur la fiche du produit et rappelé avant la validation de la commande.</strong> À défaut d'indication, la livraison intervient au plus tard 30 jours après la commande (art. L216-1 du Code de la consommation).</p>
+<p>Ces délais sont indicatifs (environ 6 à 15 jours ouvrés au total). <strong>Le délai qui fait foi est celui indiqué sur la fiche du produit et rappelé avant la validation de la commande.</strong> À défaut d'indication, la livraison intervient au plus tard 30 jours après la commande (art. L216-1 du Code de la consommation).</p>
 <p><strong>Commande de plusieurs produits</strong> : les produits peuvent être fabriqués dans des ateliers différents et arriver en <strong>plusieurs colis</strong>, à des dates différentes. [À CONFIRMER selon le fournisseur]</p>
 <p><strong>Périodes de forte demande</strong> (fêtes de fin d'année, Saint-Valentin, Fête des mères) : les délais peuvent être plus longs. Les dates limites de commande conseillées seront indiquées sur le site [DATES À CONFIRMER AVEC LE FOURNISSEUR]. Nous n'affichons pas de date que nous ne pouvons pas tenir.</p>
 <h2>3. Zones et frais de livraison</h2>
 <ul>
-<li><strong>Zones desservies</strong> : [ZONES À CONFIRMER : France métropolitaine ; Belgique, Luxembourg, Suisse, DOM-TOM ?]</li>
-<li><strong>Frais de livraison</strong> : [TARIFS À CONFIRMER], affichés avant le paiement.</li>
+<li><strong>Zones desservies</strong> : France métropolitaine</li>
+<li><strong>Frais de livraison</strong> : incluses dans le prix du produit : 0 € de frais de livraison au moment du paiement.</li>
 <li><strong>Transporteur</strong> : [TRANSPORTEUR(S) À CONFIRMER, selon le partenaire d'impression].</li>
 </ul>
-<p><em>Note : pour une livraison hors Union européenne (Suisse par exemple), des droits et taxes peuvent être demandés à la livraison. À vérifier avant d'ouvrir ces zones.</em></p>
 <h2>4. Suivi de commande</h2>
 <p>Dès l'expédition, vous recevez un e-mail avec un <strong>numéro de suivi</strong> et un lien vers le site du transporteur [À CONFIRMER : suivi disponible pour tous les produits ?]. Vous pouvez aussi nous écrire à [EMAIL] avec votre numéro de commande.</p>
 <h2>5. Adresse de livraison</h2>
@@ -57,4 +54,3 @@
 </ul>
 <h2>7. Contact</h2>
 <p>[EMAIL] - [TÉLÉPHONE] - voir aussi la page Contact.</p>
-</body></html>
