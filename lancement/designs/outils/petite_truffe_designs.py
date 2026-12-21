@@ -17,6 +17,16 @@ Usage :
   python3 petite_truffe_designs.py --produit coffret-toile-mug --modele 1 --prenom "Biscuit" \
       --photo photo.jpg --sortie coffret-1004.png   # écrit coffret-1004-toile.png et coffret-1004-mug.png
 
+  # catalogue v3 (tailles calculées, À VÉRIFIER dans l'éditeur Printful)
+  python3 petite_truffe_designs.py --produit affiche-portrait-animal-30x40 --modele 1 --prenom "Biscuit" --photo photo.jpg --sortie a40-1005.png
+  python3 petite_truffe_designs.py --produit housse-coussin-portrait-animal --modele 2 --prenom "Biscuit" --photo photo.jpg --sortie housse-1006.png
+      # écrit aussi housse-1006-verso.png (verso uni)
+  python3 petite_truffe_designs.py --produit tote-bag-brode-maman-de --modele 1 --prenom "Biscuit" --sortie tote-1007.png
+      # modèles 1 Chien, 2 Chat, 3 Pattes ; pas de photo ; prénom 14 caractères maximum
+  python3 petite_truffe_designs.py --produit plaid-portrait-animal --modele 2 --prenom "Biscuit" --photo photo.jpg --sortie plaid-1008.png
+  python3 petite_truffe_designs.py --produit affiche-souvenir-animal --modele 1 --taille 30x40 --prenom "Biscuit" \
+      --naissance 2011 --depart 2025 --photo photo.jpg --sortie souvenir-1009.png
+
   # contrôler seulement la photo du client (résolution, netteté, exposition)
   python3 petite_truffe_designs.py --controle-seul --produit toile-portrait-animal --modele 2 --photo photo.jpg
 
@@ -454,22 +464,34 @@ def nettete(im, taille=1000):
     tiles = [lap[i*hs:(i+1)*hs, j*ws:(j+1)*ws].var() for i in range(n) for j in range(n)]
     return float(np.percentile(tiles, 90))
 
-def cadre_photo_px(product, model):
+def cadre_photo_px(product, model, taille="21x30"):
     """Taille (l, h) du cadre photo dans le fichier d'impression du produit."""
-    fw, fh = CADRES_AFFICHE[model]
+    if product == "housse-coussin-portrait-animal":
+        return HOUSSE_CADRES[model]
+    if product == "plaid-portrait-animal":
+        bw, bh = PLAID_CADRES[model]
+        return round(bw * PLW / 2500), round(bh * PLW / 2500)
+    fw, fh = CADRES_AFFICHE[model]   # souvenir : cadres identiques aux modèles 1 et 2 de l'affiche
+    if product == "affiche-portrait-animal-30x40" or (product == "affiche-souvenir-animal" and taille == "30x40"):
+        return round(fw * A4H / AH), round(fh * A4H / AH)
+    if product == "affiche-souvenir-animal":
+        return fw, fh
     k = {"affiche-portrait-animal": 1.0, "toile-portrait-animal": TH / AH,
          "coffret-toile-mug": TH / AH, "mug-portrait-animal": MUG_PORTRAIT_H / AH}[product]
     return round(fw * k), round(fh * k)
 
-def controle_photo(im, product, model, label="photo", avant_generation=True):
+def controle_photo(im, product, model, label="photo", avant_generation=True, taille="21x30"):
     """Affiche le contrôle et renvoie l'indice du verdict (0 OK, 1 Limite, 2 Refus)."""
     import numpy as np
     pw, ph = im.size
-    fw, fh = cadre_photo_px(product, model)
-    dpi = 300 / max(fw / pw, fh / ph)  # la photo couvre le cadre (recadrage centré)
-    r_res = 2 if dpi < DPI_REFUS else (1 if dpi < DPI_OK else 0)
-    mini = (math.ceil(fw * DPI_REFUS / 300), math.ceil(fh * DPI_REFUS / 300))
-    conseil = (math.ceil(fw * DPI_OK / 300), math.ceil(fh * DPI_OK / 300))
+    fw, fh = cadre_photo_px(product, model, taille)
+    # textiles imprimés à 150 dpi (housse, plaid) : refus sous 100 dpi, OK dès 150 dpi
+    dpi_f = NOUVEAUX.get(product, {}).get("dpi", 300)
+    refus, okd = (100, 150) if dpi_f == 150 else (DPI_REFUS, DPI_OK)
+    dpi = dpi_f / max(fw / pw, fh / ph)  # la photo couvre le cadre (recadrage centré)
+    r_res = 2 if dpi < refus else (1 if dpi < okd else 0)
+    mini = (math.ceil(fw * refus / dpi_f), math.ceil(fh * refus / dpi_f))
+    conseil = (math.ceil(fw * okd / dpi_f), math.ceil(fh * okd / dpi_f))
     v = nettete(im, min(1000, max(fw, fh)))
     r_net = 2 if v < NET_REFUS else (1 if v < NET_OK else 0)
     m = float(np.asarray(im.convert("L"), dtype=np.float32).mean())
@@ -557,6 +579,250 @@ NOUVEAUX = {
     "coffret-toile-mug": {"photo": True},  # toile modèle N + mug « Maman de » modèle N
 }
 
+# =====================================================================
+# CATALOGUE v3 (21/12/2026) : affiche 30 x 40, housse de coussin 45 x 45, tote brodé « Maman de »,
+# plaid 76 x 102, affiche souvenir 21 x 30 / 30 x 40. Toutes les tailles en px sont des CALCULS
+# (dimension x résolution) : À VÉRIFIER dans l'éditeur Printful (les gabarits officiels demandent
+# une connexion). Détail : gabarits.json.
+# =====================================================================
+
+def etendre_svg(svg, W, H, note_old, note_new, w0=AW, h0=AH):
+    """Met un design d'affiche (w0 x h0 unités) au format W x H px sans rien étirer : le viewBox est
+    élargi (ou rehaussé) de façon symétrique et le rectangle de fond prolongé (comme toile_svg)."""
+    head_old = f'width="{w0}" height="{h0}" viewBox="0 0 {w0} {h0}"'
+    bg_old = f'<rect width="{w0}" height="{h0}" fill='
+    assert svg.count(head_old) == 1 and svg.count(bg_old) == 1, "gabarit inattendu"
+    if W / H >= w0 / h0:      # plus large : on prolonge à gauche et à droite
+        vw, vh = h0 * W / H, h0
+        x0, y0 = -(vw - w0) / 2, 0
+    else:                     # plus haut : on prolonge en haut et en bas
+        vw, vh = w0, w0 * H / W
+        x0, y0 = 0, -(vh - h0) / 2
+    svg = svg.replace(head_old, f'width="{W}" height="{H}" viewBox="{x0:.2f} {y0:.2f} {vw:.2f} {vh:.2f}"')
+    svg = svg.replace(bg_old, f'<rect x="{x0:.2f}" y="{y0:.2f}" width="{vw:.2f}" height="{vh:.2f}" fill=')
+    if note_old:
+        svg = svg.replace(note_old, note_new)
+    return svg
+
+# ---------- 1. Affiche 30 x 40 cm (Printful 268 / 8948) : 3543 x 4724 px à 300 dpi ----------
+A4W, A4H = 3543, 4724
+AFF40_NOTE = ("Affiche 30 x 40 cm (Printful 268 / 8948), 3543 x 4724 px à 300 dpi (calcul, À VÉRIFIER dans "
+              "l'éditeur Printful). Même design que l'affiche 21 x 30, fond prolongé à gauche et à droite.")
+
+def affiche40_svg(fn, name, mode, photo_b64=None):
+    svg, ok, size, lines = fn(name, mode, photo_b64)
+    return etendre_svg(svg, A4W, A4H, AFF_NOTE, AFF40_NOTE), ok, size, lines
+
+# ---------- 2. Housse de coussin 45 x 45 cm (Printful 89 / 4568) ----------
+# L'API donne « dimensions : 19x19 » pour ce produit : housse 18 x 18 po + couture. Fichier recto
+# 2850 x 2850 px (19 x 19 po à 150 dpi, calcul), dont 75 px (0,5 po) de couture sur chaque bord.
+# Visage et prénom à plus de 2,5 cm du bord fini : HSAFE = 75 + 148 ≈ 230 px du bord du fichier.
+HS, HDPI, HCOUTURE, HSAFE = 2850, 150, 75, 230
+HOUSSE_NOTE = ("Housse de coussin 45 x 45 cm (Printful 89 / 4568), recto 2850 x 2850 px à 150 dpi (19 x 19 po : "
+               "18 po + couture, calcul À VÉRIFIER dans l'éditeur Printful). Photo et prénom à plus de 230 px des "
+               "bords (2,5 cm du bord fini). Verso : fichier -verso, couleur unie.")
+
+def _hdoc(defs, body):
+    return svg_doc(HS, HS, defs, "\n".join(body), HOUSSE_NOTE)
+
+def housse_arche(name, mode, photo_b64=None, sub="notre petite truffe adorée"):
+    x0, x1, top, bot = 775, 2075, 300, 1830
+    r = (x1 - x0) / 2
+    arch = f'M{x0},{bot} L{x0},{top+r} A{r},{r} 0 0 1 {x1},{top+r} L{x1},{bot} Z'
+    defs, pz = photo_zone("clip-h-arche", f'<path d="{arch}"/>', (x0, top, x1 - x0, bot - top), mode, photo_b64)
+    o = 40
+    arch2 = f'M{x0-o},{bot+o} L{x0-o},{top+r} A{r+o},{r+o} 0 0 1 {x1+o},{top+r} L{x1+o},{bot+o} Z'
+    lines, size, ok = fit_name(name, "Fraunces", "bold", 360, 180, 2200, allow_two_lines=False)
+    body = [f'<rect width="{HS}" height="{HS}" fill="{CREME}"/>', pz,
+            f'<path d="{arch2}" fill="none" stroke="{TERRA}" stroke-width="14"/>',
+            text_el(lines, HS/2, 2240, "Fraunces", "bold", size, ENCRE, el_id="prenom"),
+            text_el([sub], HS/2, 2440, "Caveat", "bold", 140, TERRA, el_id="sous-titre")]
+    for i in range(5):
+        body.append(paw(HS/2 + (i - 2) * 160, 2575, 60, SAUGE, rot=(-12 if i % 2 else 12)))
+    return _hdoc(defs, body), ok, size, lines
+
+def housse_medaillon(name, mode, photo_b64=None, sub="PETIT COEUR À QUATRE PATTES"):
+    cx, cy, r = HS/2, 1110, 700
+    defs, pz = photo_zone("clip-h-med", f'<circle cx="{cx}" cy="{cy}" r="{r}"/>', (cx-r, cy-r, 2*r, 2*r), mode, photo_b64)
+    body = [f'<rect width="{HS}" height="{HS}" fill="{SAUGE}"/>',
+            f'<circle cx="{cx}" cy="{cy}" r="{r+40}" fill="{CREME}"/>', pz,
+            f'<circle cx="{cx}" cy="{cy}" r="{r+95}" fill="none" stroke="{CREME}" stroke-width="8" stroke-dasharray="4 30" stroke-linecap="round"/>']
+    for i in range(12):
+        a = math.radians(-90 + i * 30 + 15)
+        px, py = cx + (r + 185) * math.cos(a), cy + (r + 185) * math.sin(a)
+        if py > cy + r * 0.55:
+            continue
+        body.append(star(px, py, 64, CREME, rot=i*7) if i % 2 == 0 else heart(px, py, 50, TERRA))
+    by, bh, bx0, bx1 = 1990, 430, 560, 2290
+    body.append(f'<path d="M{bx0-110},{by+60} L{bx0},{by+60} L{bx0},{by+bh-60} L{bx0-110},{by+bh-60} L{bx0-45},{by+bh/2} Z" fill="{TERRA}"/>')
+    body.append(f'<path d="M{bx1+110},{by+60} L{bx1},{by+60} L{bx1},{by+bh-60} L{bx1+110},{by+bh-60} L{bx1+45},{by+bh/2} Z" fill="{TERRA}"/>')
+    body.append(f'<rect x="{bx0}" y="{by}" width="{bx1-bx0}" height="{bh}" rx="40" fill="{CREME}"/>')
+    lines, size, ok = fit_name(name, "Fraunces", "bold", 310, 160, 1550, allow_two_lines=False)
+    body.append(text_el(lines, HS/2, by + bh/2 + size*0.35, "Fraunces", "bold", size, TERRA, el_id="prenom"))
+    body.append(text_el([sub], HS/2, 2565, "Inter", "bold", 74, CREME, ls_em=0.18, el_id="sous-titre"))
+    return _hdoc(defs, body), ok, size, lines
+
+def housse_geometrique(name, mode, photo_b64=None, sub="petit nom, grand coeur"):
+    x, y, w, h = 675, 300, 1500, 1500
+    defs, pz = photo_zone("clip-h-geo", f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="90"/>', (x, y, w, h), mode, photo_b64)
+    body = [f'<rect width="{HS}" height="{HS}" fill="{CREME}"/>',
+            f'<circle cx="0" cy="0" r="1050" fill="{SAUGE}"/>',
+            f'<circle cx="{HS}" cy="{HS}" r="680" fill="{TERRA}"/>',
+            f'<rect x="{HS-600}" y="260" width="340" height="340" fill="none" stroke="{TERRA}" stroke-width="13" transform="rotate(12 {HS-430} 430)"/>']
+    for i in range(5):
+        for j in range(4):
+            body.append(f'<circle cx="{300+i*66}" cy="{2240+j*66}" r="10" fill="{ENCRE}" opacity="0.55"/>')
+    body.append(f'<rect x="{x+26}" y="{y+26}" width="{w}" height="{h}" rx="90" fill="{ENCRE}"/>')
+    body.append(pz)
+    lines, size, ok = fit_name(name.upper(), "Inter", "bold", 290, 140, 1950, ls_em=0.06, allow_two_lines=False)
+    body.append(text_el(lines, HS/2, 2120, "Inter", "bold", size, ENCRE, ls_em=0.06, el_id="prenom"))
+    xs = [HS/2 + (i - 2) * 220 for i in range(5)]
+    yy = 2350
+    body += [bone(xs[0], yy, 100, TERRA, -20), fish(xs[1], yy, 92, TERRA, CREME), heart(xs[2], yy, 78, TERRA),
+             star(xs[3], yy, 88, TERRA, 10), paw(xs[4], yy, 88, TERRA, 15)]
+    body.append(text_el([sub], HS/2, 2570, "Caveat", "bold", 125, ENCRE, el_id="sous-titre"))
+    return _hdoc(defs, body), ok, size, lines
+
+HOUSSE_MODELES = [("modele-1-arche", housse_arche), ("modele-2-medaillon", housse_medaillon),
+                  ("modele-3-geometrique", housse_geometrique)]
+HOUSSE_FOND = {1: CREME, 2: SAUGE, 3: CREME}  # couleur du verso uni
+HOUSSE_CADRES = {1: (1300, 1530), 2: (1400, 1400), 3: (1500, 1500)}
+
+# ---------- 3. Tote bag brodé « Maman de » (Printful 1553 / 49323, coton naturel) ----------
+# Placement API : « embroidery_apparel_front » (2,95 $ de plus d'après l'API). Zone de broderie
+# maximale non publiée : fichier carré 1200 x 1200 px à 300 dpi (≈ 10 x 10 cm), À VÉRIFIER.
+# Pas de photo : texte + petite silhouette, 2 couleurs de fil du nuancier Printful.
+BS, BDPI = 1200, 300
+TOTE_MAX = 14
+FILS = {"1800 Black": "#000000", "1672 Old Gold": "#A67843", "1987 Orange": "#E25C27"}
+TOTE_NOTE = ("Tote bag brodé (Printful 1553 / 49323), broderie avant « embroidery_apparel_front », fichier "
+             "1200 x 1200 px à 300 dpi (≈ 10 x 10 cm, zone maximale À VÉRIFIER dans l'éditeur Printful). "
+             "Fond transparent, aplats de 2 couleurs de fil du nuancier Printful, pas de dégradé.")
+
+def silhouette_chien(c, c2):
+    """Chien assis de profil (boîte 400 x 420), oreille, œil et truffe dans le 2e fil."""
+    return (f'<g fill="{c}"><path d="M58 118 C58 106 70 100 84 100 L112 98 C116 76 136 50 172 48 C206 46 226 70 228 100 '
+            'C232 130 236 150 250 170 C300 210 336 260 340 320 C344 360 330 388 300 392 L120 392 '
+            'C106 392 102 380 112 372 L128 362 L128 250 C124 220 116 194 114 172 C102 166 92 160 80 158 '
+            'C64 156 56 140 58 118 Z"/>'
+            f'<path d="M332 318 C378 306 390 262 372 222" fill="none" stroke="{c}" stroke-width="22" stroke-linecap="round"/></g>'
+            f'<g fill="{c2}"><path d="M170 62 C200 56 216 80 212 118 C210 146 196 160 184 152 C170 142 164 100 170 62 Z"/>'
+            '<circle cx="140" cy="92" r="12"/><ellipse cx="62" cy="112" rx="14" ry="12"/></g>')
+
+def silhouette_chat(c, c2=None):
+    """Chat assis vu de dos (boîte 400 x 420), un seul fil."""
+    return (f'<g fill="{c}"><path d="M200 170 C120 170 96 250 104 320 C110 370 140 392 200 392 C260 392 290 370 296 320 '
+            'C304 250 280 170 200 170 Z"/><circle cx="200" cy="128" r="66"/>'
+            '<path d="M140 104 L146 30 L194 74 Z"/><path d="M260 104 L254 30 L206 74 Z"/>'
+            f'<path d="M282 378 C352 392 384 340 352 292" fill="none" stroke="{c}" stroke-width="24" stroke-linecap="round"/></g>')
+
+def pattes_motif(c, c2=None):
+    """Trois empreintes en diagonale (boîte 400 x 420)."""
+    return paw(82, 330, 135, c, -20) + paw(200, 210, 135, c, -8) + paw(318, 92, 135, c, 8)
+
+TOTE_MODELES = {1: ("modele-1-chien", "Chien", silhouette_chien, "1672 Old Gold"),
+                2: ("modele-2-chat", "Chat", silhouette_chat, "1800 Black"),
+                3: ("modele-3-pattes", "Pattes", pattes_motif, "1987 Orange")}
+
+def tote_svg(model, name, prefix="Maman de"):
+    """Renvoie (svg, ok, taille, lignes, fils). ok = False si le prénom dépasse 14 caractères ou ne
+    tient pas à 130 px (hauteur des capitales ≈ 8 mm, minimum conseillé pour la broderie : 6 mm)."""
+    slug, nom, fn, fil1 = TOTE_MODELES[model]
+    fil_texte = "1800 Black" if model != 2 else "1987 Orange"
+    c1, c2 = FILS[fil1], FILS["1800 Black"]
+    sil_h, sil_y = 470, 70
+    k = sil_h / 420
+    body = [f'<g id="motif" transform="translate({BS/2 - 200*k:.1f},{sil_y}) scale({k:.4f})">{fn(c1, c2)}</g>']
+    # « Maman de » : même fil que le motif (chat : 2e fil orange, la silhouette étant noire)
+    c_pref = c1 if model != 2 else FILS["1987 Orange"]
+    body.append(text_el([prefix], BS/2, 770, "Caveat", "bold", 200, c_pref, el_id="prefixe"))
+    lines, size, ok = fit_name(name, "Fraunces", "bold", 280, 130, 1140, allow_two_lines=False)
+    if len(name.strip()) > TOTE_MAX:
+        ok = False
+    body.append(text_el(lines, BS/2, 1050, "Fraunces", "bold", size, c2, el_id="prenom"))
+    fils = sorted({fil1, "1800 Black"} | ({"1987 Orange"} if model == 2 else set()))
+    svg = (f'<?xml version="1.0" encoding="UTF-8"?>\n<!-- Petite Truffe - broderie tote « Maman de », modèle {model} '
+           f'{nom}. {TOTE_NOTE} Fils : {", ".join(fils)}. -->\n'
+           f'<svg xmlns="http://www.w3.org/2000/svg" width="{BS}" height="{BS}" viewBox="0 0 {BS} {BS}">\n'
+           + "\n".join(body) + "\n</svg>\n")
+    return svg, ok, size, lines, fils
+
+# ---------- 4. Plaid 76 x 102 cm (Printful 395 / 22609, « Throw blanket 30″×40″ ») ----------
+# 4500 x 6000 px à 150 dpi (30 x 40 po, calcul À VÉRIFIER). Les 3 modèles de plaid_designs.py
+# (viewBox 2500 x 3000, rapport 0,83) sont mis au rapport 0,75 en prolongeant le fond en haut et en bas.
+PLW, PLH, PLDPI = 4500, 6000, 150
+PLAID_NOTE = ("Plaid 76 x 102 cm (Printful 395 / 22609, 30 x 40 po), 4500 x 6000 px à 150 dpi, portrait (calcul "
+              "À VÉRIFIER dans l'éditeur Printful). viewBox 2500 x 3333 (1 unité = 1,8 px). Textes et photo à plus "
+              "de 150 unités (270 px, 4,6 cm) des bords.")
+PLAID_CADRES = {1: (1600, 1660), 2: (1520, 1520), 3: (1700, 1650)}  # unités du viewBox (plaid_designs)
+
+def plaid_svg(model, name, mode, photo_b64=None):
+    import plaid_designs as pl   # import ici : plaid_designs importe ce module
+    _, fn, _ = pl.MODELS[model - 1]
+    svg, ok, size, lines, bbox = fn(name, mode, photo_b64)
+    # l'en-tête de plaid_designs donne la taille du grand plaid (7500 x 9000 px) : on le ramène aux
+    # unités du viewBox avant de passer au format 30 x 40 po
+    head = f'width="{pl.PW}" height="{pl.PH}" viewBox="0 0 {pl.VW} {pl.VH}"'
+    assert svg.count(head) == 1, "gabarit de plaid inattendu"
+    svg = svg.replace(head, f'width="{pl.VW}" height="{pl.VH}" viewBox="0 0 {pl.VW} {pl.VH}"')
+    svg = etendre_svg(svg, PLW, PLH, pl.NOTE, PLAID_NOTE, w0=pl.VW, h0=pl.VH)
+    vh = pl.VW * PLH / PLW
+    y0 = -(vh - pl.VH) / 2
+    # cadre fin du modèle Arche : suit le nouveau format
+    svg = svg.replace(f'<rect x="80" y="80" width="{pl.VW-160}" height="{pl.VH-160}"',
+                      f'<rect x="80" y="{y0+80:.2f}" width="{pl.VW-160}" height="{vh-160:.2f}"')
+    return svg, ok, size, lines
+
+# ---------- 5. Affiche souvenir 21 x 30 / 30 x 40 (Printful 268 / 8947, 8948) ----------
+def souvenir_svg(model, name, mode, photo_b64=None, naissance=None, depart=None, taille="21x30"):
+    import souvenir as sv        # import ici : souvenir importe ce module
+    svg, ok, size, lines = sv._fn(model, naissance, depart)(name, mode, photo_b64)
+    if taille == "30x40":
+        svg = etendre_svg(svg, A4W, A4H, sv.NOTE, sv.NOTE.replace("21 x 30 cm, 2480 x 3543", "30 x 40 cm, 3543 x 4724"))
+    return svg, ok, size, lines
+
+V3 = {
+    "affiche-portrait-animal-30x40": {"size": (A4W, A4H), "photo": True, "dpi": 300, "modeles": 3},
+    "housse-coussin-portrait-animal": {"size": (HS, HS), "photo": True, "dpi": HDPI, "modeles": 3},
+    "tote-bag-brode-maman-de": {"size": (BS, BS), "photo": False, "dpi": BDPI, "modeles": 3},
+    "plaid-portrait-animal": {"size": (PLW, PLH), "photo": True, "dpi": PLDPI, "modeles": 3},
+    "affiche-souvenir-animal": {"photo": True, "dpi": 300, "modeles": 2},  # taille selon --taille
+}
+NOUVEAUX.update(V3)
+
+def _final_v3(product, model, name, b64, out, prefix=None, taille="21x30", naissance=None, depart=None):
+    mode = "final" if b64 else "template"
+    base = os.path.splitext(out)[0]
+    if product == "affiche-portrait-animal-30x40":
+        svg, ok, size, lines = affiche40_svg(AFF_MODELES[model - 1][1], name, mode, b64)
+        w, h, dpi, transp = A4W, A4H, 300, False
+    elif product == "housse-coussin-portrait-animal":
+        svg, ok, size, lines = HOUSSE_MODELES[model - 1][1](name, mode, b64)
+        w, h, dpi, transp = HS, HS, HDPI, False
+        verso = Image.new("RGB", (HS, HS), HOUSSE_FOND[model])
+        verso.save(f"{base}-verso.png", dpi=(HDPI, HDPI), optimize=True)
+        print(f"écrit {base}-verso.png ({HS}x{HS}px, verso uni {HOUSSE_FOND[model]})")
+    elif product == "tote-bag-brode-maman-de":
+        if len(name.strip()) > TOTE_MAX:
+            print(f"ATTENTION : « {name} » fait {len(name.strip())} caractères, maximum {TOTE_MAX} en broderie.", file=sys.stderr)
+        svg, ok, size, lines, fils = tote_svg(model, name, prefix or "Maman de")
+        w, h, dpi, transp = BS, BS, BDPI, True
+        print(f"Fils à choisir dans l'éditeur Printful : {', '.join(fils)}")
+    elif product == "plaid-portrait-animal":
+        svg, ok, size, lines = plaid_svg(model, name, mode, b64)
+        w, h, dpi, transp = PLW, PLH, PLDPI, False
+    else:  # affiche-souvenir-animal
+        svg, ok, size, lines = souvenir_svg(model, name, mode, b64, naissance, depart, taille)
+        w, h = (A4W, A4H) if taille == "30x40" else (AW, AH)
+        dpi, transp = 300, False
+    img = render_png(svg, w, h)
+    if not transp:
+        img = img.convert("RGB")
+    img.save(out, dpi=(dpi, dpi), optimize=True)
+    open(base + ".svg", "w", encoding="utf-8").write(svg)
+    print(f"ATTENTION {product} : taille {w}x{h}px à {dpi} dpi calculée, À VÉRIFIER dans l'éditeur Printful.", file=sys.stderr)
+    return _resultat(ok, out, w, h, size, lines, f", {dpi} dpi")
+
 def _resultat(ok, out, w, h, size, lines, extra=""):
     print(f"{'OK' if ok else 'À REFAIRE (prénom trop long)'} {out} ({w}x{h}px{extra}) taille prénom {size}px, lignes {lines}")
     if not ok:
@@ -594,12 +860,15 @@ def _final_mug_portrait(model, name, b64, out):
     print("Même fichier pour le mug noir (Printful 300 / 9323) et le mug blanc à intérieur rose (Printful 403 / 12578).")
     return _resultat(ok, out, MW, MH, round(size * MUG_PORTRAIT_H / AH, 1), lines, ", fond transparent")
 
-def build_final(product, model, name, photo, out, prefix=None, bord="aucun", marge=MARGE_MIROIR_PX):
+def build_final(product, model, name, photo, out, prefix=None, bord="aucun", marge=MARGE_MIROIR_PX,
+                taille="21x30", naissance=None, depart=None):
     a_photo = PRODUCTS[product]["photo"] if product in PRODUCTS else NOUVEAUX[product]["photo"]
+    if product in V3 and model > V3[product]["modeles"]:
+        sys.exit(f"{product} : modèle {model} inexistant (modèles 1 à {V3[product]['modeles']})")
     b64 = None
     if photo and a_photo:
         im, b64 = charger_photo(photo)
-        controle_photo(im, product, model)
+        controle_photo(im, product, model, taille=taille)
     elif photo:
         print(f"Remarque : {product} n'utilise pas de photo, elle est ignorée.", file=sys.stderr)
     elif a_photo:
@@ -608,6 +877,8 @@ def build_final(product, model, name, photo, out, prefix=None, bord="aucun", mar
         print(f"Remarque : --prefixe ne sert pas pour {product}, il est ignoré.", file=sys.stderr)
     if product in PRODUCTS:
         ok = _final_standard(product, model, name, b64, out, prefix)
+    elif product in V3:
+        ok = _final_v3(product, model, name, b64, out, prefix, taille, naissance, depart)
     elif product == "toile-portrait-animal":
         ok = _final_toile(model, name, b64, out, bord, marge)
     elif product == "mug-portrait-animal":
@@ -622,12 +893,19 @@ def build_final(product, model, name, photo, out, prefix=None, bord="aucun", mar
         sys.exit(2)
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(
+        description="Fichiers d'impression Petite Truffe. Produits v3 (tailles À VÉRIFIER dans l'éditeur Printful) : "
+                    "affiche-portrait-animal-30x40 (3543x4724 px), housse-coussin-portrait-animal (2850x2850 px + verso), "
+                    "tote-bag-brode-maman-de (broderie 1200x1200 px, modèles 1 Chien, 2 Chat, 3 Pattes, prénom 14 caractères max), "
+                    "plaid-portrait-animal (4500x6000 px), affiche-souvenir-animal (modèles 1 Étoiles, 2 Arc discret ; --taille 21x30 ou 30x40).")
     ap.add_argument("--tout", action="store_true")
     ap.add_argument("--produit", choices=list(PRODUCTS) + list(NOUVEAUX))
     ap.add_argument("--modele", type=int, choices=[1, 2, 3])
     ap.add_argument("--prenom")
-    ap.add_argument("--prefixe", help="mug « Maman de » et coffrets : texte avant le prénom (ex. « Papa de »)")
+    ap.add_argument("--prefixe", help="mug « Maman de », coffrets et tote brodé : texte avant le prénom (ex. « Papa de »)")
+    ap.add_argument("--taille", choices=["21x30", "30x40"], default="21x30", help="affiche-souvenir-animal : format de l'affiche")
+    ap.add_argument("--naissance", help="affiche-souvenir-animal : date de naissance (texte libre, avec --depart)")
+    ap.add_argument("--depart", help="affiche-souvenir-animal : date de départ (texte libre, avec --naissance)")
     ap.add_argument("--photo")
     ap.add_argument("--sortie")
     ap.add_argument("--bord-toile", choices=["aucun", "miroir"], default="aucun",
@@ -639,11 +917,15 @@ if __name__ == "__main__":
     if a.tout:
         build_all()
     elif a.controle_seul:
-        prods = ["affiche-portrait-animal"] + [p for p in NOUVEAUX]
+        prods = ["affiche-portrait-animal"] + [p for p in NOUVEAUX if NOUVEAUX[p]["photo"]]
         if a.produit not in prods or not a.modele or not a.photo:
             ap.error("--controle-seul demande --produit (avec photo), --modele et --photo")
-        sys.exit(3 if controle_photo(charger_photo(a.photo)[0], a.produit, a.modele, avant_generation=False) == 2 else 0)
+        sys.exit(3 if controle_photo(charger_photo(a.photo)[0], a.produit, a.modele, avant_generation=False,
+                                     taille=a.taille) == 2 else 0)
     elif a.produit and a.modele and a.prenom and a.sortie:
-        build_final(a.produit, a.modele, a.prenom, a.photo, a.sortie, a.prefixe, a.bord_toile, a.marge_toile)
+        if bool(a.naissance) != bool(a.depart):
+            ap.error("donner les deux dates (--naissance et --depart) ou aucune")
+        build_final(a.produit, a.modele, a.prenom, a.photo, a.sortie, a.prefixe, a.bord_toile, a.marge_toile,
+                    a.taille, a.naissance, a.depart)
     else:
         ap.print_help()
