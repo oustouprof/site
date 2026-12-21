@@ -37,7 +37,7 @@
 <h2>3. Zones et frais de livraison</h2>
 <ul>
 <li><strong>Zones desservies</strong> : France métropolitaine</li>
-<li><strong>Frais de livraison</strong> : incluses dans le prix du produit : 0 € de frais de livraison au moment du paiement.</li>
+<li><strong>Frais de livraison</strong> : inclus dans le prix du produit (0 € de frais de livraison au moment du paiement).</li>
 <li><strong>Transporteur</strong> : [TRANSPORTEUR(S) À CONFIRMER, selon le partenaire d'impression].</li>
 </ul>
 <h2>4. Suivi de commande</h2>

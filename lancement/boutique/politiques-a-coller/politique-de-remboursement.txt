@@ -34,8 +34,8 @@
 <p><strong>Modèle de formulaire de rétractation</strong></p>
 <p>(Veuillez compléter et renvoyer le présent formulaire uniquement si vous souhaitez vous rétracter du contrat.)</p>
 <p>A l'attention de [PRÉNOM NOM] EI - Petite Truffe, [ADRESSE], [EMAIL] :</p>
-<p>Je/nous (<em>) vous notifie/notifions (</em>) par la présente ma/notre (<em>) rétractation du contrat portant sur la vente du bien (</em>)/pour la prestation de services (*) ci-dessous :</p>
-<p>Commandé le (<em>)/reçu le (</em>) :</p>
+<p>Je/nous (*) vous notifie/notifions (*) par la présente ma/notre (*) rétractation du contrat portant sur la vente du bien (*)/pour la prestation de services (*) ci-dessous :</p>
+<p>Commandé le (*)/reçu le (*) :</p>
 <p>Nom du (des) consommateur(s) :</p>
 <p>Adresse du (des) consommateur(s) :</p>
 <p>Signature du (des) consommateur(s) (uniquement en cas de notification du présent formulaire sur papier) :</p>
