@@ -11,11 +11,11 @@
 | Toujours | Le ou les prénoms saisis (« Prénom de l'animal »), le délai honnête, le rappel sur les retours et les garanties légales, le lien « Renoncer au contrat » |
 | Commande avec au moins un produit **avec photo** (affiches, toile, mug portrait, housse, plaid, coffrets) **dont la photo n'a pas été ajoutée sur le site** | En plus : la demande de photo en réponse à l'e-mail, le guide photo en 5 points et l'annonce de l'aperçu envoyé avant impression ; le délai de fabrication démarre à la validation de l'aperçu |
 | Commande avec photo **déjà ajoutée sur le site** (propriété de ligne « Photo ») | « Bien reçu, merci pour la photo », puis l'annonce de l'aperçu ; pas de demande de photo |
-| Commande **sans photo** (mug « Maman de », duo de mugs, tote brodé) | Pas de demande de photo ; le délai démarre à la commande |
+| Commande **sans photo** (mug « Maman de », duo de mugs, tote brodé, bandana) | Pas de demande de photo ; le délai démarre à la commande |
 | Commande passée du 10 au 31 décembre | Une phrase honnête : pas de livraison avant Noël |
 
 Détection d'un produit avec photo, dans cet ordre :
-1. le tag produit `photo-par-email` (vérifié le 22/12/2026 : il est sur les 9 produits avec photo, et absent du mug « Maman de », du duo de mugs et du tote) ;
+1. le tag produit `photo-par-email` (vérifié le 22/12/2026 : il est sur les 9 produits avec photo, et absent du mug « Maman de », du duo de mugs, du tote et du bandana) ;
 2. à défaut, le handle du produit ;
 3. à défaut, l'identifiant du produit (section 10 du journal de bord).
 

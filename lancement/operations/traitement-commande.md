@@ -25,7 +25,7 @@ Si un doute existe sur le prénom (faute probable, emoji, caractère bizarre) : 
 
 ## Étape 3. Attendre la photo (temps d'attente, non compté)
 
-Produits **avec photo** : affiches (21×30, 30×40, souvenir), toile, mug portrait, housse de coussin, plaid, coffret affiche + mug, coffret toile + mug. Le mug « Maman de », le duo de mugs et le tote brodé n'en ont pas besoin.
+Produits **avec photo** : affiches (21×30, 30×40, souvenir), toile, mug portrait, housse de coussin, plaid, coffret affiche + mug, coffret toile + mug. Le mug « Maman de », le duo de mugs, le tote brodé et le bandana n'en ont pas besoin.
 
 **Depuis le 22/12 : le client peut ajouter sa photo sur la fiche produit** (champ facultatif « Choisir sa photo »). Ouvre la commande dans Shopify : si la ligne du produit affiche une propriété **« Photo »** avec un lien, la photo est déjà là. Clique sur le lien, télécharge le fichier original et passe directement à l'étape 4 (pas de relance). Sans propriété « Photo », la demande par e-mail ci-dessous s'applique. **À tester une fois** avant l'ouverture : commande test avec une photo, vérifier que le lien apparaît dans la commande et que le fichier téléchargé est en pleine résolution.
 
@@ -154,6 +154,7 @@ Dans le tableau de bord Printful : **Orders** > **New order** (commande manuelle
 | Grande affiche 30×40 (ajoutée le 22/12) | Affiche 30×40 cm | 268 | 8948 |
 | Housse de coussin 45×45 (ajoutée le 22/12) | All-Over Print Basic Pillow Case 18″×18″ | 89 | 4568 |
 | Tote bag brodé « Maman de » (ajouté le 22/12) | Westford Mill W101, naturel, **broderie** | 1553 | 49323 |
+| Bandana au prénom (ajouté le 22/12) | All-Over Print Bandana (Lettonie), prénom + modèle composés avec `designs/outils/bandana_designs.py` | 630 | S 16031, M 16032, L 16033 |
 | Plaid 76×102 (ajouté le 22/12) | Throw Blanket 30″×40″ | 395 | 22609 |
 | Affiche souvenir 21×30 / 30×40 (ajoutée le 22/12) | Affiche 21×30 ou 30×40 cm | 268 | 8947 / 8948 |
 

@@ -1,7 +1,7 @@
 <p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
 <p><em>Dernière mise à jour : 22 décembre 2026</em></p>
 <h2>1. Imprimé à la demande en Europe (Espagne ou Lettonie)</h2>
-<p>Chaque produit Petite Truffe est fabriqué <strong>uniquement après votre commande</strong>, à l'unité, avec la photo ou le prénom de votre animal. L'impression est assurée par notre partenaire d'impression <strong>Printful</strong>, dans un de ses ateliers en Europe (Espagne ou Lettonie ; la housse, le plaid et le tote sont faits en Lettonie). Les articles vierges viennent d'autres pays (par exemple : mug et plaid fabriqués en Chine, papier de l'affiche au Japon, tote au Pakistan) ; l'origine est indiquée sur chaque fiche produit. Le partenaire choisit l'atelier le plus adapté au produit et à l'adresse de livraison.</p>
+<p>Chaque produit Petite Truffe est fabriqué <strong>uniquement après votre commande</strong>, à l'unité, avec la photo ou le prénom de votre animal. L'impression est assurée par notre partenaire d'impression <strong>Printful</strong>, dans un de ses ateliers en Europe (Espagne ou Lettonie ; la housse, le plaid, le tote et le bandana sont faits en Lettonie). Les articles vierges viennent d'autres pays (par exemple : mug et plaid fabriqués en Chine, papier de l'affiche au Japon, tote au Pakistan) ; l'origine est indiquée sur chaque fiche produit. Le partenaire choisit l'atelier le plus adapté au produit et à l'adresse de livraison.</p>
 <p>Nous n'avons pas de stock : c'est ce qui nous permet de personnaliser chaque pièce.</p>
 <h2>2. Délais</h2>
 <p>Le délai total = <strong>délai de fabrication + délai de transport</strong>. Il court à partir de la confirmation de votre paiement ; pour un produit avec photo, la fabrication démarre quand vous avez validé l’aperçu que nous vous envoyons par e-mail (la photo vous est demandée juste après la commande ; voir l’article 4.4 des CGV) [À CONFIRMER : point de départ exact du délai, à faire relire].</p>
@@ -71,6 +71,11 @@
 </tr>
 <tr>
 <td>Tote bag brodé « Maman de »</td>
+<td>2 à 5 jours ouvrés après la commande</td>
+<td>4 à 10 jours ouvrés</td>
+</tr>
+<tr>
+<td>Bandana au prénom</td>
 <td>2 à 5 jours ouvrés après la commande</td>
 <td>4 à 10 jours ouvrés</td>
 </tr>
