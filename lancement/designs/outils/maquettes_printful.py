@@ -305,11 +305,11 @@ def main(photos, ink_on_dark):
         mp = mug(photos, "blanc", dp, cu)
         save(on_square(white_to_bg(trim(en_diagonale(trim(mm), trim(mp)))), title=f"Duo de mugs, modèle {n} : {NOMS_MUG[i]}"),
              "duo-mugs-maman-papa", f"duo-modele-{n}.jpg")
-        # mug portrait : noir et blanc intérieur rose
+        # mug portrait : version blanche intérieur rose (le mug noir a son image à part, « noir ou blanc »,
+        # car son rendu est bien plus sombre)
         pd = portrait_mug_design(aff)
-        mn = mug(photos, "noir", pd, 675, ink_on_dark)
         mr = mug(photos, "rose", pd, 2025)
-        save(on_square(white_to_bg(trim(en_diagonale(trim(mn), trim(mr)))), title=f"Mug portrait 11 oz, modèle {n} : {NOMS_AFF[i]} (noir brillant / blanc intérieur rose)", mention=MENTION_ANIMAL),
+        save(on_square(white_to_bg(trim(mr)), title=f"Mug portrait, modèle {n} : {NOMS_AFF[i]}", mention=MENTION_ANIMAL),
              "mug-portrait-animal", f"mug-portrait-modele-{n}.jpg")
         # coffrets : le prénom du mug suit l'animal de l'affiche ou de la toile
         mc = mug(photos, "blanc", mug_design(i, pm, ANIMAL_MODELE[i]), cu)
