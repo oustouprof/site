@@ -1,5 +1,8 @@
 # Plan de contenu sur 30 jours — Petite Truffe (TikTok + Instagram Reels)
 
+> ### PÉRIMÉ en partie (21/12/2026, soir)
+> Ce fichier suppose encore un **échantillon** reçu et filmé ; le fondateur a décidé de ne pas en commander. Ne tourner que des vidéos sans échantillon, avec les visuels présentés comme des **maquettes** ou des **aperçus**. Gamme à jour : 7 produits (affiche 39,90 €, mug « Maman de » 32,90 €, mug portrait 34,90 €, toile 59,90 €, duo de mugs 54,90 €, coffret affiche + mug 70,90 €, coffret toile + mug 87,90 €). Les commandes de fin d'année arrivent **en janvier**. Scripts à jour : `contenu/scripts/` (voir `MISES-A-JOUR-21-12.md`) ; plan d'acquisition : `croissance/plan-acquisition.md`. Rien n'a été supprimé de ce fichier.
+
 Version du 21/12/2026, mise à jour après l'adaptation des 30 scripts à la gamme retenue. Période : **mardi 22 décembre 2026 (J1) → mercredi 20 janvier 2027 (J30)**. Les dates et les jours de la semaine ont été vérifiés par script Python.
 Rien n'est programmé ni publié : ce plan est un guide de travail à suivre et à ajuster.
 

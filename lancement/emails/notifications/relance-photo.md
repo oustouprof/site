@@ -1,13 +1,13 @@
 # Relances « photo pas encore reçue » (envoi manuel)
 
-> **Préparation, version 1 du 21/12/2026.** Deux e-mails à envoyer **à la main** pour l'instant, depuis la boîte contact@atelierpetitetruffe.fr, quand la photo d'une commande avec photo (affiche, toile, mug portrait, coffrets) n'est pas arrivée.
+> **Préparation, version 2 du 21/12/2026 (soir) : ajout de l’aperçu avant impression.** Deux e-mails à envoyer **à la main** pour l'instant, depuis la boîte contact@atelierpetitetruffe.fr, quand la photo d'une commande avec photo (affiche, toile, mug portrait, coffrets) n'est pas arrivée.
 > Ton : vouvoiement (règle de la marque : vouvoiement sur le site et dans les e-mails). Chaleureux, aucune pression, aucune fausse urgence, aucun émoji. Remplacer les `[crochets]` avant l'envoi.
 
 ## Le suivi, en 1 minute par jour
 
 1. Chaque matin, dans Shopify : **Commandes**, repérer les nouvelles commandes avec photo (affiche, toile, mug portrait, coffrets).
 2. Leur ajouter l'étiquette (tag) de commande `photo-attendue`.
-3. Quand la photo arrive : retirer `photo-attendue`, ajouter `photo-recue`, préparer le fichier d'impression.
+3. Quand la photo arrive : retirer `photo-attendue`, ajouter `photo-recue`, préparer le fichier d’impression puis **envoyer l’aperçu** (e-mails dans `emails/bat-apercu.md`, étiquette `apercu-envoye`). La fabrication ne part qu’après la validation de l’aperçu.
 4. Filtrer les commandes par l'étiquette `photo-attendue` et regarder la date :
    - **48 h** après la commande, sans photo : envoyer la **relance 1**, ajouter l'étiquette `relance-1` ;
    - **5 jours** après la commande, toujours rien : envoyer la **relance 2**, ajouter l'étiquette `relance-2`.
@@ -39,9 +39,9 @@ Le guide photo, en 5 points :
 4. La photo originale, sans filtre ni capture d'écran, d'au moins 1 500 px.
 5. Un fond simple, si possible.
 
-Pas sûr de votre photo ? Envoyez-la quand même : on regarde, et on vous dit si elle convient avant de lancer l'impression.
+Pas sûr de votre photo ? Envoyez-la quand même : on regarde, et on vous dit si elle convient.
 
-La fabrication (2 à 5 jours ouvrés) démarre dès qu'on la reçoit, puis la livraison prend 4 à 10 jours ouvrés.
+Dès réception, on vous envoie un aperçu par e-mail. La fabrication (2 à 5 jours ouvrés) démarre quand vous l’avez validé, puis la livraison prend 4 à 10 jours ouvrés environ.
 
 À très vite,
 [prénom du fondateur], pour Petite Truffe
@@ -66,7 +66,7 @@ Quelques pistes, si ça coince :
 - **C'est une surprise et vous n'avez pas encore la photo ?** Dites-le-nous, on attend. Vous pouvez aussi nous envoyer plusieurs photos : on vous aide à choisir la meilleure.
 - **Vous n'êtes plus sûr de vouloir la commande ?** Répondez-nous, on en parle. [À DÉCIDER par le fondateur : proposer l'annulation et le remboursement complet tant que rien n'a été fabriqué ; si oui, écrire ici : « Tant que rien n'est fabriqué, on peut annuler et vous rembourser entièrement. »]
 
-[À garder seulement pour une commande passée en décembre :] Pour un cadeau de Noël : avec ces délais, ne comptez pas sur une livraison avant Noël. Pour une commande de fin décembre, l'arrivée se fait début janvier. On préfère vous le redire.
+[À garder seulement pour une commande passée en décembre :] Pour un cadeau : avec ces délais, une commande de fin décembre arrive en janvier. On préfère vous le redire.
 
 Pour l'envoyer : répondez à cet e-mail avec la photo en pièce jointe (lumière du jour, yeux nets, tête entière, photo originale d'au moins 1 500 px).
 

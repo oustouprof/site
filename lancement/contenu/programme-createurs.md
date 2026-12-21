@@ -1,5 +1,8 @@
 # Programme créateurs — Petite Truffe
 
+> ### PÉRIMÉ en partie (21/12/2026, soir)
+> Ce fichier suppose encore un **échantillon** reçu et filmé ; le fondateur a décidé de ne pas en commander. Ne tourner que des vidéos sans échantillon, avec les visuels présentés comme des **maquettes** ou des **aperçus**. Gamme à jour : 7 produits (affiche 39,90 €, mug « Maman de » 32,90 €, mug portrait 34,90 €, toile 59,90 €, duo de mugs 54,90 €, coffret affiche + mug 70,90 €, coffret toile + mug 87,90 €). Les commandes de fin d'année arrivent **en janvier**. Scripts à jour : `contenu/scripts/` (voir `MISES-A-JOUR-21-12.md`) ; plan d'acquisition : `croissance/plan-acquisition.md`. Rien n'a été supprimé de ce fichier.
+
 **Statut : préparation uniquement.** Aucun compte n'a été recherché nommément, aucun créateur n'a été contacté, aucun message n'a été envoyé. Le tableau de suivi est vide. Tout envoi se fait à la main, par le fondateur, après relecture.
 
 Partie juridique (section 6) : **Brouillon, à faire relire.**

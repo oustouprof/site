@@ -1,5 +1,8 @@
 # Saisonnalité 2027 — Petite Truffe
 
+> ### PÉRIMÉ en partie (21/12/2026, soir)
+> Ce fichier suppose encore un **échantillon** reçu et filmé ; le fondateur a décidé de ne pas en commander. Ne tourner que des vidéos sans échantillon, avec les visuels présentés comme des **maquettes** ou des **aperçus**. Gamme à jour : 7 produits (affiche 39,90 €, mug « Maman de » 32,90 €, mug portrait 34,90 €, toile 59,90 €, duo de mugs 54,90 €, coffret affiche + mug 70,90 €, coffret toile + mug 87,90 €). Les commandes de fin d'année arrivent **en janvier**. Scripts à jour : `contenu/scripts/` (voir `MISES-A-JOUR-21-12.md`) ; plan d'acquisition : `croissance/plan-acquisition.md`. Rien n'a été supprimé de ce fichier.
+
 Marché : France. Deux temps forts au premier semestre 2027 : **Saint-Valentin (« Valentin à quatre pattes »)** et **Fête des mères**. Gamme retenue par le tableau des marges (`lancement/produits/selection.md`) : **affiche portrait de l'animal 21 x 30 cm** (39,90 €, produit d'appel), **mug « Maman de [prénom] » 11 oz** (32,90 €) et **coffret affiche + mug** (70,90 €), livraison incluse en France métropolitaine. Prix à recontrôler après vérification des coûts réels. Fournisseur retenu : **Printful**. Toutes les dates limites ci-dessous sont des **exemples de calcul** à refaire avec les vrais délais relevés dans le tableau de bord Printful avant toute publication.
 
 ## 0. Noël 2026 : ne rien promettre

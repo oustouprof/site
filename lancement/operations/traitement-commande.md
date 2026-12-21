@@ -57,7 +57,7 @@ cd lancement/designs/outils
 ```bash
 python3 petite_truffe_designs.py --help
 ```
-Le 21/12/2026 en fin d'après-midi, l'aide propose `--produit` avec `affiche-portrait-animal`, `mug-maman-de`, `toile-portrait-animal`, `mug-portrait-animal` et `coffret-toile-mug` (les trois derniers viennent d'être ajoutés, encore en cours de finition), ainsi que `--modele 1|2|3`, `--prenom`, `--prefixe` (texte avant le prénom), `--photo`, `--sortie`, et pour la toile `--bord-toile aucun|miroir` et `--marge-toile` (réglages à confirmer chez Printful). L'option `--controle-seul` contrôle la photo sans fabriquer de fichier : pratique à l'étape 4.
+Le 21/12/2026 au soir, l’aide propose `--produit` avec `affiche-portrait-animal`, `mug-maman-de`, `toile-portrait-animal`, `mug-portrait-animal` et `coffret-toile-mug` (les 5 codes sont en place ; le coffret affiche + mug et le duo se font avec deux fichiers, voir plus bas), ainsi que `--modele 1|2|3`, `--prenom`, `--prefixe` (texte avant le prénom), `--photo`, `--sortie`, et pour la toile `--bord-toile aucun|miroir` et `--marge-toile` (réglages à confirmer chez Printful). L'option `--controle-seul` contrôle la photo sans fabriquer de fichier : pratique à l'étape 4.
 
 ### Produits déjà gérés par le script
 
@@ -89,9 +89,9 @@ python3 petite_truffe_designs.py --produit mug-maman-de --modele 1 --prefixe "Pa
     --prenom "Câline" --sortie commandes/1003/mug-papa-1003.png
 ```
 
-### Produits en cours d'ajout dans le script (à vérifier avec `--help`)
+### Toile, mug portrait, coffret toile + mug
 
-Un autre agent ajoute en ce moment les gabarits de la toile, du mug portrait et du coffret toile + mug. Les commandes ci-dessous **supposent** que leurs codes produits seront `toile-portrait-animal`, `mug-portrait-animal` et `coffret-toile-mug`. **Avant de les utiliser, lance `--help`** : si le code n'apparaît pas dans la liste `--produit`, ou si les options sont différentes (par exemple pas de `--modele`), suis ce que dit l'aide, pas ce document.
+Ces trois codes sont dans l’aide depuis le 21/12 au soir. Si un jour l’aide affiche autre chose que ce document, suis l’aide.
 
 Toile 8×10 po (avec photo) :
 ```bash
@@ -118,9 +118,20 @@ Vérifie avec `--help` si ce code produit fabrique **deux fichiers** (toile + mu
 - Si le prénom est trop long, il affiche **« À REFAIRE (prénom trop long) »** et s'arrête. Propose alors au client un autre modèle (le modèle 2 du mug est le plus étroit) ou un prénom plus court. N'abrège jamais toi-même.
 - **Ouvre le PNG** et vérifie : prénom lettre par lettre (accents compris), photo nette et bien cadrée, rien de coupé.
 
-### Aperçu au client (bon à tirer)
+### Aperçu au client (bon à tirer), obligatoire pour les produits avec photo
 
-Envoie au client une image d'aperçu (le PNG, ou une capture) : « Voici l'aperçu de votre [produit]. Si tout vous convient, répondez simplement OK et nous lançons la fabrication. » Coche « aperçu envoyé », puis « aperçu validé » à sa réponse. Attendre sa réponse n'est pas compté dans les 15 minutes.
+La fabrication ne commence qu’**après la validation de l’aperçu** : c’est ce que disent les fiches produits (« 2 à 5 jours ouvrés de fabrication à partir de votre validation de l’aperçu »). Les e-mails prêts à l’emploi sont dans `emails/bat-apercu.md`.
+
+1. **E-mail 1** : envoie l’aperçu (le PNG, ou une capture) et demande un « OK ». Coche « aperçu envoyé ».
+2. **E-mail 2, 48 h après** sans réponse : relance douce.
+3. **E-mail 3, 3 jours ouvrés après la relance** sans réponse : message final le matin, impression le soir.
+4. Réponse « OK » à n’importe quel moment : coche « aperçu validé » et passe à l’étape 6.
+
+**Attention** : la règle « sans réponse, on imprime » (points 3 et 4) n’est valable qu’une fois la clause ajoutée aux CGV en ligne (proposition de clause en bas de `emails/bat-apercu.md`, à faire relire). Tant qu’elle n’y est pas, **pas d’impression sans « OK » écrit**. Commande « souvenir » (animal disparu) : jamais d’impression sans accord écrit.
+
+Mug « Maman de » et duo de mugs (sans photo) : pas d’aperçu obligatoire, la fabrication part à la commande, sauf doute sur le prénom (étape 2).
+
+Attendre la réponse du client n’est pas compté dans les 15 minutes.
 
 ## Étape 6. Créer la commande dans Printful (4 min)
 
@@ -138,6 +149,13 @@ Dans le tableau de bord Printful : **Orders** > **New order** (commande manuelle
 | Coffret affiche + mug | Affiche + mug blanc | 268 + 19 | 8947 + 1320 |
 | Duo de mugs | 2 mugs blancs 11 oz | 19 (×2) | 1320 (×2) |
 | Coffret toile + mug | Toile + mug blanc « Maman de » | 3 + 19 | 19293 + 1320 (mug à vérifier) |
+| Grande affiche 30×40 (ajoutée le 22/12) | Affiche 30×40 cm | 268 | 8948 |
+| Housse de coussin 45×45 (ajoutée le 22/12) | All-Over Print Basic Pillow Case 18″×18″ | 89 | 4568 |
+| Tote bag brodé « Maman de » (ajouté le 22/12) | Westford Mill W101, naturel, **broderie** | 1553 | 49323 |
+| Plaid 76×102 (ajouté le 22/12) | Throw Blanket 30″×40″ | 395 | 22609 |
+| Affiche souvenir 21×30 / 30×40 (ajoutée le 22/12) | Affiche 21×30 ou 30×40 cm | 268 | 8947 / 8948 |
+
+Pour les 5 produits du 22/12 : codes du script et tailles de fichier dans `designs/outils/LISEZ-MOI.md` (gabarits **à vérifier dans l'éditeur Printful** avant la première commande). Le tote est **brodé** : pas de photo, seulement « Maman de » + prénom + motif ; vérifie dans l'éditeur Printful que le prénom tient et que le prix de l'emplacement avant est bien compris. Affiche souvenir : propriété « Dates (facultatif) » dans la commande ; **jamais d'impression sans accord écrit** sur l'aperçu.
 
 2. **Bon fichier** : téléverse le PNG de **cette** commande (vérifie le numéro dans le nom du fichier). Pour le mug, vérifie l'aperçu Printful : le motif doit être placé sur toute la largeur, l'anse sur les bords.
 3. **Adresse du client** : copie-la depuis Shopify, champ par champ. Mets son e-mail seulement si Printful en a besoin pour le transporteur.
@@ -161,7 +179,7 @@ Sur l'écran de confirmation ou la facture Printful, note dans le suivi :
 - n° de commande Printful et date ;
 - **coût réel** = produits + port + TVA, en précisant la **devise** (EUR ou USD) ;
 - **frais de paiement** de la commande (affichés par Shopify Payments ou PayPal) ;
-- **marge réelle** = prix payé − coût réel − frais de paiement − 12,4 % du prix payé (cotisations URSSAF).
+- **marge réelle** = prix payé − coût réel − frais de paiement − 12,3 % du prix payé (cotisations URSSAF ; taux 2026 trouvé dans des extraits de recherche, à vérifier sur autoentrepreneur.urssaf.fr).
 
 Si la marge réelle est très différente du journal de bord (plus de 1 € d'écart), préviens Claude.
 
@@ -177,7 +195,7 @@ Comme la commande Printful est créée à la main, le numéro de suivi **ne remo
 
 ## Étape 10. Suivre la livraison, puis demander un avis
 
-- Regarde le suivi du colis une fois tous les 2 ou 3 jours. Délai habituel : **2 à 5 jours ouvrés** de fabrication, puis **4 à 10 jours ouvrés** de livraison (à confirmer avec les premières commandes).
+- Regarde le suivi du colis une fois tous les 2 ou 3 jours. Délai habituel : **2 à 5 jours ouvrés** de fabrication après la validation de l’aperçu, puis **4 à 10 jours ouvrés** de livraison. Printful annonce lui-même 5 à 20 jours ouvrés d’expédition en Europe : compte large et note les délais réels des premières commandes.
 - Colis bloqué ou retour à l'expéditeur : contacte le support Printful avec le n° de commande Printful, et préviens le client.
 - **Livré** : coche « livré » dans le suivi.
 - **3 à 5 jours après la livraison**, envoie la demande d'avis (`emails/apres-achat.md`) :

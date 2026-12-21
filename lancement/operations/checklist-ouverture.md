@@ -53,7 +53,7 @@ Le GPSR est le règlement européen sur la sécurité des produits (UE 2023/988)
 ## 5. Fiches produits, images et prix
 
 - [x] Exactement **7 produits actifs** (les 7 Printful) ; les 6 produits Bien-être restent en brouillon ; la gamelle reste archivée. **API** *(vérifié par Claude via l'API le 21/12/2026)*
-- [x] Les prix sont : affiche 39,90 €, mug « Maman de » 32,90 €, coffret affiche + mug 70,90 €, toile 54,90 €, mug portrait 34,90 €, duo de mugs 54,90 €, coffret toile + mug 82,90 €. **API** *(vérifié par Claude via l'API le 21/12/2026)*
+- [x] Les prix sont : affiche 39,90 €, mug « Maman de » 32,90 €, coffret affiche + mug 70,90 €, toile 59,90 €, mug portrait 34,90 €, duo de mugs 54,90 €, coffret toile + mug 87,90 € (toile et coffret toile augmentés le 21/12 au soir pour garder 40 % de marge). **API** *(vérifié par Claude via l'API le 21/12/2026)*
 - [x] Aucun prix barré, aucun faux stock, aucune fausse urgence (compte à rebours, « plus que 2 »…). **API** *(vérifié par Claude via l'API le 21/12/2026)*
 - [ ] Aucun crochet « [À COMPLÉTER] » ou « [À VÉRIFIER] » visible sur les 7 fiches, l'accueil et les collections. **API**
 - [x] Chaque fiche a ses 3 photos (maquettes Printful) avec la mention « Maquette : photo du produit Printful + notre design (prénom d'exemple) ». **API** *(vérifié par Claude via l'API le 21/12/2026)*

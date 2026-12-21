@@ -1,6 +1,6 @@
 # Journal de bord : Petite Truffe
 
-> **Dernière mise à jour : 21/12/2026, fin de soirée (après le « prompt maître »).** Ce journal est mis à jour après chaque grosse action.
+> **Dernière mise à jour : 22/12/2026, nuit (livrables 17.1 et 17.2, 5 nouveaux produits).** Ce journal est mis à jour après chaque grosse action.
 > Il est fait pour être lu seul, sans la conversation qui l'a produit. Il peut être transmis tel quel à une autre conversation Claude.
 > **Source qui fait foi :** ce fichier, et la boutique Shopify en direct. Certains anciens fichiers du dépôt sont périmés (voir section 8).
 
@@ -119,9 +119,21 @@ Un prompt écrit par une autre conversation Claude a été reçu. Il fixe la pri
   - frais Shopify Payments 1,5 % + 0,25 € ; PayPal 2,90 % + 0,35 €, plus 2 % prélevés par Shopify quand Shopify Payments n'est pas utilisé. Avec PayPal seul, la toile, le mug portrait et le coffret toile + mug passent **sous 40 % de marge** ;
   - médiateurs : CM2C 48 € pour 3 ans + 36 € par litige (SIRET sans doute exigé), NotreAccord 120 € HT, Médiation Solution 177 € HT.
 
+### Nuit du 21 au 22/12 : livrables 17.2, nouveaux produits
+- **Prix** : toile 54,90 → **59,90 €**, coffret toile + mug 82,90 → **87,90 €** (40 % de marge même avec PayPal seul ; le coffret reste 4,90 € moins cher que la toile et le mug achetés séparément). Réversible, à valider par le fondateur.
+- **Aperçu avant impression (BAT)** pour tous les produits avec photo : écrit sur les 7 fiches, l'accueil, la FAQ, les e-mails (`emails/bat-apercu.md`) et la procédure (`operations/traitement-commande.md`). Règle « sans réponse 3 jours ouvrés après la relance, on imprime » : décision du fondateur, **à inscrire dans les CGV** (article 4.4 ajouté au brouillon `boutique/politiques-a-coller/conditions-generales-de-vente.txt`, à faire relire et à recoller).
+- **« Livrées en janvier »** partout (au lieu de « début janvier ») : Printful annonce 5 à 20 jours ouvrés de transport en Europe.
+- **Accueil refait** (titre, 4 étapes dont « Validez l'aperçu », « Nos coups de cœur », bloc « Pour qui ? ») ; **aperçu en direct du prénom** sur les fiches.
+- **Collections** : « À offrir à moins de 40 € », « Pour les amoureux », « Pour la maison », « Pour toujours dans nos cœurs » (souvenir) ; textes d'introduction et SEO sur toutes. Pages **FAQ** et **Guide photo** publiées.
+- **27 nouveaux visuels** mis en ligne sur les 7 fiches (planches, avant/après illustrés, « comment ça marche », dimensions), dans l'ordre conseillé, avec textes alternatifs.
+- **5 nouveaux produits Printful créés en brouillon** (imprimés en Europe, marge ≥ 42 %) : grande affiche 30×40 (49,90 €), housse de coussin 45×45 (49,90 €), tote bag brodé « Maman de » (39,90 €), plaid 76×102 (82,90 €), affiche souvenir (39,90 / 49,90 €, avec champ « Ses années (facultatif) »). Ils passent en actif dès que leurs maquettes sont en ligne.
+- **Colliers, laisses, bandanas, pulls, tapis de repas pour animaux : écartés.** Chez Printful ils sont fabriqués en Chine ou aux États-Unis seulement (vérifié dans l'API le 22/12), il faudrait les vendre autour de 60 € et 3 à 5 semaines de délai, et un collier est un produit de sécurité. Piste : un second fournisseur européen (colliers, médailles gravées), compte à ouvrir par le fondateur.
+- **Livrables écrits** : `produits/marges-reelles.md`, `produits/nouveaux-produits-etude.md`, `finances/` (livre des recettes, tableau de bord), `croissance/` (psychologie client, 48 premières heures, Pinterest, acquisition, calendrier 2027), `service-client/` (27 réponses types, défauts Printful), `photos/` (guide de prise de vue, licences), 30 scripts vidéo mis à jour. Fichiers périmés marqués « PÉRIMÉ en partie » : `pubs/plan-pub.md`, `contenu/plan-30-jours.md`, `saisonnalite.md`, `accroches-ab.md`, `programme-createurs.md`.
+- **Politiques à recoller** : CGV (article 4.4 aperçu, liste des produits), politique d'expédition (7 produits, délai à partir de la validation de l'aperçu), politique de remboursement (liste des produits).
+
 ---
 
-## 3. Catalogue en vente (7 produits, tous Printful, tous ACTIFS)
+## 3. Catalogue (7 produits actifs + 5 en brouillon depuis le 22/12, tous Printful)
 
 Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 %), avec le port Europe. Marge nette = prix − coût livré − frais de paiement (1,5 % + 0,25 €) − 12,4 % de cotisations URSSAF.
 
@@ -130,15 +142,21 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 | Affiche portrait 21×30 (`affiche-portrait-animal`) | 39,90 € | 15,58 € | 18,52 € (46 %) | 15,09 € (42 %) |
 | Mug « Maman de » (`mug-maman-de`) | 32,90 € | 12,65 € | 15,43 € (47 %) | 12,59 € (42,5 %) |
 | Coffret affiche + mug (`coffret-affiche-mug`) | 70,90 € | 28,23 € | 32,56 € (46 %) | 26,46 € (41,5 %) |
-| Toile 8×10 po (`toile-portrait-animal`) | 54,90 € | 24,95 € | 22,07 € (40,2 %, limite) | 17,34 € (35,1 %) |
+| Toile 8×10 po (`toile-portrait-animal`) | **59,90 €** (54,90 € avant le 21/12 au soir) | 24,95 € | 26,37 € (44,0 %) | 21,22 € (39,4 %) |
 | Mug portrait, noir ou blanc intérieur rose (`mug-portrait-animal`) | 34,90 € | 14,90 € | 14,90 € (43 %) | 11,89 € (37,9 %) |
 | Duo de mugs Maman/Papa (`duo-mugs-maman-papa`) | 54,90 € | 21,61 € | 25,41 € (46 %) | 20,68 € (41,9 %) |
-| Coffret toile + mug (`coffret-toile-mug`) | 82,90 € | 37,60 € | 33,53 € (40,4 %, limite) | 26,39 € (35,4 %) |
+| Coffret toile + mug (`coffret-toile-mug`) | **87,90 €** (82,90 € avant le 21/12 au soir) | 37,60 € | 37,83 € (43,0 %) | 30,26 € (38,3 %) |
+| Grande affiche 30×40 (`affiche-portrait-animal-30x40`, **brouillon**) | 49,90 € | 19,02 € | 23,69 € (47,5 %) | 19,40 € (43,2 %) |
+| Housse de coussin 45×45 (`housse-coussin-portrait-animal`, **brouillon**) | 49,90 € | 21,53 € | 21,19 € (42,5 %) | 16,89 € (37,6 %) |
+| Tote bag brodé « Maman de » (`tote-bag-brode-maman-de`, **brouillon**) | 39,90 € | 16,75 € | 17,36 € (43,5 %) | 13,92 € (38,8 %) |
+| Plaid 76×102 (`plaid-portrait-animal`, **brouillon**) | 82,90 € | 35,23 € | 35,90 € (43,3 %) | 28,76 € (38,5 %) |
+| Affiche souvenir 21×30 / 30×40 (`affiche-souvenir-animal`, **brouillon**) | 39,90 € / 49,90 € | comme l'affiche | comme l'affiche | comme l'affiche |
 
 **À savoir sur les marges :**
 - Elles n'ont **jamais été vérifiées sur une vraie facture Printful** (TVA réellement facturée, devise, frais de change).
 - Le calcul ne compte pas l'abonnement Shopify, ni les frais plus élevés de PayPal si PayPal sert de solution de repli.
-- La toile et le coffret toile + mug sont à la limite des 40 %.
+- La toile et le coffret toile + mug ont été augmentés de 5 € le 21/12 au soir (59,90 € et 87,90 €) pour rester au-dessus de 40 %, même avec PayPal seul. Décision réversible, **à valider par le fondateur**.
+- Les 5 produits du 22/12 sont en **brouillon** tant que leurs maquettes ne sont pas en ligne ; marges tirées de `produits/nouveaux-produits-etude.md` (prix Printful revérifiés le 21/12 au soir). Le tote suppose que la broderie avant est comprise dans le prix Printful : **à vérifier** dans l'éditeur.
 
 **Produits Bien-être (6, en BROUILLON) :** tapis de fouille 22,90 €, kit occupation chien 34,90 €, kit chat curieux 24,90 €, lit donut 60 cm 44,90 €, gants de toilettage 19,90 €, kit brossage 34,90 €.
 - Aucun fournisseur n'est branché et leurs coûts sont inconnus.
@@ -159,14 +177,15 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 
 - **Thème :** publié, en français. Accueil, fiches, champ prénom obligatoire, aucun crochet visible sur les 7 produits en vente.
 - **Domaine et marché :** domaine et SSL OK. Marché France actif, les autres marchés en brouillon. Devise EUR.
-- **Navigation :** collections Personnalisé, Pour mon chien, Pour mon chat, Idées cadeaux. Menu principal : Personnalisé, Pour mon chien, Pour mon chat, Idées cadeaux, Contact.
-- **Fiches :** photos réelles (maquettes Printful) sur les 7 produits.
+- **Navigation :** collections Personnalisé, Pour mon chien, Pour mon chat, Idées cadeaux, À offrir à moins de 40 €, Pour les amoureux, Pour la maison, Pour toujours dans nos cœurs. Menu principal : Personnalisé, Pour mon chien, Pour mon chat, Idées cadeaux (avec 3 sous-menus), Questions fréquentes, Contact. Pied de page : pages légales, FAQ, guide photo, collection souvenir.
+- **Pages :** FAQ (`/pages/faq`) et guide photo (`/pages/guide-photo`).
+- **Fiches :** 6 à 8 images par produit : maquettes Printful (modèles 1 à 3), planche des modèles, avant/après illustré, « comment ça marche », dimensions, comparaison noir/blanc pour le mug portrait. Textes alternatifs sur toutes les images. Aperçu en direct du prénom sous le champ de personnalisation.
 - **Code promo :** BIENVENUE10 actif.
 - **Pages :** page Contact propre ; politique de confidentialité propre (0 crochet).
 - **Printful :** app installée, confirmation manuelle.
 - **Rétractation :** page « Renoncer au contrat » publiée, lien dans le pied de page, phrase sous le champ prénom.
 - **Paiement rapide :** Shop Pay et autres boutons masqués sur les fiches (pas de commande sans prénom).
-- **Délais :** bandeau honnête « Commandes de fin d'année livrées début janvier ».
+- **Délais :** bandeau honnête « Commandes de fin d'année livrées en janvier ».
 - **Exploitation :** procédures prêtes dans `operations/`, gabarits d'impression pour les 7 produits, e-mails de notification à coller, cartes A5 imprimables.
 
 ---
@@ -185,6 +204,7 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 | 5.9 | **Notifications** | Fondateur | Coller les blocs de `emails/notifications/` dans Paramètres > Notifications (confirmation de commande et d'expédition). Sans eux, le client n'est pas invité à envoyer sa photo. |
 | 5.10 | **Cartes cadeaux** (facultatif) | Fondateur, puis Claude | Activer les cartes cadeaux dans Shopify (`operations/carte-cadeau.md`) ; Claude crée ensuite le produit. |
 | 5.8 | **Printful prêt à produire** | Fondateur | Enregistrer une carte dans Printful (Billing). Désinscrire les ateliers de secours hors UE (Settings > Orders > Order fulfillment centers), sinon « imprimé en Europe » n'est pas garanti. Vérifier que les produits ou modèles Printful correspondent aux 7 fiches. Aucune variante n'est rattachée au lieu Printful : chaque commande se crée **à la main** dans Printful (c'est normal ici, à cause de la photo et du prénom). |
+| 5.11 | **Recoller 3 politiques mises à jour** | Fondateur | CGV (article 4.4 « Aperçu avant impression », liste des produits), Expédition (tableau des 7 produits, délai à partir de la validation de l'aperçu, « livrées en janvier »), Remboursement (liste des produits). Fichiers : `boutique/politiques-a-coller/`. Toujours des brouillons à faire relire. |
 
 ---
 
@@ -304,3 +324,4 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 
 - **21/12/2026, soir :** création du journal de bord après l'audit complet (boutique en direct, dépôt, obligations légales, contre-vérification). Produits Bien-être en brouillon, menu, taille de la toile et description Google du coffret toile + mug corrigés.
 - **21/12/2026, fin de soirée :** livrables du « prompt maître » : page de rétractation, pied de page, Shop Pay masqué, bandeau délais, encart toile, documents `operations/`, gabarits d'impression, e-mails de notification (vouvoiement), cartes A5, ajout confidentialité, 21 points de la checklist vérifiés. Carte cadeau bloquée (activation par le fondateur).
+- **22/12/2026, nuit :** prix toile et coffret toile, aperçu avant impression partout, accueil refait, 4 collections, FAQ et guide photo, 27 visuels v2 en ligne, 5 nouveaux produits Printful en brouillon, colliers et laisses écartés (fabriqués hors UE), CGV/expédition/remboursement à recoller.
