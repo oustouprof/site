@@ -1,0 +1,30 @@
+# Note de passage entre les deux conversations
+
+Deux conversations Claude travaillent sur Petite Truffe. Ce fichier dit ce que la **deuxième** (branche `claude/practical-ritchie-3l620e`) a fait, pour que la première puisse le reprendre. `JOURNAL-DE-BORD.md` reste tenu par la première.
+
+**Partage :** la première garde le thème, le logo, les couleurs, les images, les fiches en ligne et le journal. La deuxième s'occupe de l'outil de commande, des prix du marché, du test de demande et du calendrier.
+
+**Règle du fondateur (21/12/2026) :** aucune dépense pour acheter des produits. Ni échantillon, ni commande test payée : mode test de Shopify, sans confirmer dans Printful.
+
+## 21/12/2026, soir : outil de commande
+- Nouveau : `designs/outils/preparer_commande.py`, `rendu_svg.py`, `requirements.txt`, `test_preparer_commande.py`.
+- Corrigé dans `petite_truffe_designs.py` et `plaid_designs.py` :
+  - les polices étaient cherchées dans un dossier temporaire de l'autre session, et cairosvg pouvait imprimer le prénom dans une mauvaise police en affichant « OK ». Le rendu passe maintenant par resvg avec les polices du dépôt. **À installer : `pip install -r designs/outils/requirements.txt`** ;
+  - « COEUR » et « coeur » deviennent « CŒUR » et « cœur » sur les designs imprimés ;
+  - photos HEIC, couleurs iPhone converties, images transparentes sur fond blanc.
+
+## À reprendre par la première conversation
+- **Images des fiches :** les modèles 2 et 3 (affiches, toile, mug portrait, housse, plaid, coffrets) montrent encore « COEUR » / « coeur ». Les régénérer pour qu'elles correspondent à ce qui est imprimé.
+- **Politique en ligne « Conditions de service »** (modèle Shopify, vue le 21/12) : générique, elle peut faire doublon avec les CGV ou les contredire. À comparer, puis au fondateur de décider.
+- **Commande test :** l'étape 5.7 du journal demande de payer avec sa propre carte. À remplacer par la version gratuite ci-dessous.
+
+## Commande test sans rien payer (vérifié dans les pages d'aide le 21/12/2026)
+1. Shopify > Paramètres > Paiements : activer la passerelle de paiement test (« Bogus Gateway »). Elle demande un forfait payant et qu'aucun autre fournisseur de paiement par carte ne soit actif. Boutique fermée par mot de passe pendant le test.
+2. Passer la commande sur la boutique avec BIENVENUE10 et une photo. Numéro de carte : 1 (paiement accepté), 2 (refusé), 3 (panne). Rien n'est débité.
+3. Dans la commande : vérifier le prénom, le lien « Photo », la livraison à 0 €, la remise et l'e-mail.
+4. Lancer `preparer_commande.py`, puis créer la commande dans Printful et cliquer sur **Save** (elle reste « On hold »), **jamais sur Submit order**. Printful ne débite que les commandes envoyées en production. Vérifier la taille du fichier et, s'il s'affiche, le coût. Annuler ensuite.
+5. **Désactiver la passerelle test** avant d'ouvrir.
+
+Limite : ce test ne prouve ni que le vrai paiement marche, ni la qualité d'impression. Personne n'aura vu le produit avant le premier client.
+
+Sources : https://help.shopify.com/en/manual/checkout-settings/test-orders · https://support.printful.com/hc/en-us/articles/41396588859281 · https://support.printful.com/hc/en-us/articles/41396667239057

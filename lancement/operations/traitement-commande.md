@@ -48,6 +48,8 @@ Produits **avec photo** : affiches (21×30, 30×40, souvenir), toile, mug portra
 
 ## Étape 5. Préparer le fichier d'impression avec le script (3 min)
 
+> **Méthode conseillée depuis le 21/12 au soir : `preparer_commande.py`.** Une seule commande fabrique le fichier d'impression, l'aperçu « APERÇU » à envoyer au client et la fiche à relire, pour tous les produits. Il range tout hors du dépôt. Mode d'emploi : début de `designs/outils/LISEZ-MOI.md`. La suite de cette étape décrit l'ancienne méthode, qui marche toujours.
+
 Le script est `lancement/designs/outils/petite_truffe_designs.py`. Il a besoin de Python 3, de Pillow et de cairosvg. Sur Windows, remplace `python3` par `py`, et écris chaque commande **sur une seule ligne** (sans le `\` de fin de ligne).
 
 Va dans le dossier du script :

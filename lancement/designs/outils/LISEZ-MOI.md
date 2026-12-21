@@ -1,3 +1,17 @@
+# Le plus simple : une seule commande (`preparer_commande.py`)
+**Installation, une seule fois**, dans ce dossier : `python3 -m pip install -r requirements.txt` (Windows : `py -m pip install -r requirements.txt`, puis `py` à la place de `python3`). Les polices sont lues dans le dépôt, il n'y a rien d'autre à installer.
+
+`python3 preparer_commande.py --commande 1001 --produit affiche-portrait-animal --modele 1 --prenom "Câline" --photo photo.heic --centre 50,35`
+
+- Crée dans `PetiteTruffe-commandes/1001/` (dossier de l'utilisateur, **hors du dépôt**) : les fichiers `IMPRESSION.png` pour Printful, `APERCU-CLIENT.jpg` avec le filigrane « APERÇU » à envoyer au client, et `fiche.txt` à relire.
+- Marche pour les 13 produits : coffrets et duo de mugs (deux fichiers), souvenir (`--taille 21x30` ou `30x40`, `--naissance`, `--depart`), bandana (`--taille S`, `M` ou `L` ; modèle 1 Pattes, 2 Rayures, 3 Étoiles). Mug portrait noir : ajouter `--couleur noir`.
+- **`--centre x,y` : toujours regarder où est la tête.** Position de la tête dans la photo, en % (0,0 en haut à gauche, 50,50 au milieu). Sans ce réglage, l'arche ou le médaillon peut couper le museau. `--zoom 1.4` resserre.
+- Accepte les photos d'iPhone (HEIC), les remet à l'endroit et convertit leurs couleurs. S'arrête si la photo est trop petite ou floue, si le prénom est trop long ou contient un emoji.
+- Vérifier l'outil après une modification : `python3 test_preparer_commande.py` (environ 30 secondes).
+- Les tailles en pixels restent **à vérifier dans l'éditeur Printful**.
+
+Le détail produit par produit, avec l'ancien script, est ci-dessous.
+
 # Préparer les fichiers d'une commande
 1. Ouvrir un terminal dans ce dossier (`lancement/designs/outils`). Garder la photo du client et noter le prénom et le numéro du modèle (1, 2 ou 3).
 2. Vérifier d'abord la photo : `python3 petite_truffe_designs.py --controle-seul --produit toile-portrait-animal --modele 2 --photo photo.jpg`. Si « Refus », demander une autre photo. Si « Limite », prévenir le client.

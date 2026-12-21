@@ -19,7 +19,7 @@ Le SVG utilise un viewBox de 2500 x 3000 unités, rendu à 7500 x 9000 px (1 uni
 """
 import argparse, base64, io, math, os, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
-import cairosvg
+from rendu_svg import svg2png
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -61,7 +61,7 @@ def plaid_arche(name, mode, photo_b64=None, sub="notre petite truffe adorée"):
         body.append(paw(VW/2 + (i - 2) * 160, 2780, 66, SAUGE, rot=(-12 if i % 2 else 12)))
     return svg_doc(d, "\n".join(body)), ok, size, lines, bbox
 
-def plaid_medaillon(name, mode, photo_b64=None, sub="PETIT COEUR À QUATRE PATTES"):
+def plaid_medaillon(name, mode, photo_b64=None, sub="PETIT CŒUR À QUATRE PATTES"):
     cx, cy, r = VW/2, 1130, 760
     bbox = (cx - r, cy - r, 2 * r, 2 * r)
     d, pz = photo_zone("clip-medaillon", f'<circle cx="{cx}" cy="{cy}" r="{r}"/>', bbox, mode, photo_b64)
@@ -87,7 +87,7 @@ def plaid_medaillon(name, mode, photo_b64=None, sub="PETIT COEUR À QUATRE PATTE
     body.append(text_el([sub], VW/2, 2780, "Inter", "bold", 80, CREME, ls_em=0.18, el_id="sous-titre"))
     return svg_doc(d, "\n".join(body)), ok, size, lines, bbox
 
-def plaid_geometrique(name, mode, photo_b64=None, sub="petit nom, grand coeur"):
+def plaid_geometrique(name, mode, photo_b64=None, sub="petit nom, grand cœur"):
     x, y, w, h = 400, 300, 1700, 1650
     bbox = (x, y, w, h)
     d, pz = photo_zone("clip-geo", f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="90"/>', bbox, mode, photo_b64)
@@ -115,7 +115,7 @@ MODELS = [("modele-1-arche", plaid_arche, "arche"),
 
 def render(svg, out_w=PW):
     out_h = int(PH * out_w / PW)
-    return Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg.encode("utf-8"),
+    return Image.open(io.BytesIO(svg2png(bytestring=svg.encode("utf-8"),
                                                   output_width=out_w, output_height=out_h))).convert("RGB")
 
 def apercu(title, design_img, path):
