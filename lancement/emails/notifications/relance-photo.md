@@ -5,7 +5,7 @@
 
 ## Le suivi, en 1 minute par jour
 
-1. Chaque matin, dans Shopify : **Commandes**, repérer les nouvelles commandes avec photo (affiche, toile, mug portrait, coffrets).
+1. Chaque matin, dans Shopify : **Commandes**, repérer les nouvelles commandes avec photo (affiches, toile, mug portrait, housse, plaid, coffrets). **Si la ligne du produit affiche déjà une propriété « Photo » (le client l'a ajoutée sur le site), pas de relance** : passer directement à l'aperçu.
 2. Leur ajouter l'étiquette (tag) de commande `photo-attendue`.
 3. Quand la photo arrive : retirer `photo-attendue`, ajouter `photo-recue`, préparer le fichier d’impression puis **envoyer l’aperçu** (e-mails dans `emails/bat-apercu.md`, étiquette `apercu-envoye`). La fabrication ne part qu’après la validation de l’aperçu.
 4. Filtrer les commandes par l'étiquette `photo-attendue` et regarder la date :

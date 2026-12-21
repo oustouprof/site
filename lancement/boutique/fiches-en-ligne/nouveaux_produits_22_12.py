@@ -136,7 +136,7 @@ P.append(dict(
         "broderie.</p>\n"
         + RETOURS.format(photo="") +
         GPSR.format(lieu="Lieu de broderie : Europe (Lettonie). Sac vierge fabriqué au Pakistan.")),
-    variants=variants("PT-TOTE", "39.90", ["Modèle 1", "Modèle 2", "Modèle 3"]),
+    variants=variants("PT-TOTE", "49.90", ["Modèle 1", "Modèle 2", "Modèle 3"]),
 ))
 
 # 4. Plaid ------------------------------------------------------------------------------------

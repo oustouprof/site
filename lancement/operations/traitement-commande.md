@@ -25,7 +25,9 @@ Si un doute existe sur le prénom (faute probable, emoji, caractère bizarre) : 
 
 ## Étape 3. Attendre la photo (temps d'attente, non compté)
 
-Produits **avec photo** : affiche, toile, mug portrait, coffret affiche + mug, coffret toile + mug. Le mug « Maman de » et le duo de mugs n'en ont pas besoin.
+Produits **avec photo** : affiches (21×30, 30×40, souvenir), toile, mug portrait, housse de coussin, plaid, coffret affiche + mug, coffret toile + mug. Le mug « Maman de », le duo de mugs et le tote brodé n'en ont pas besoin.
+
+**Depuis le 22/12 : le client peut ajouter sa photo sur la fiche produit** (champ facultatif « Choisir sa photo »). Ouvre la commande dans Shopify : si la ligne du produit affiche une propriété **« Photo »** avec un lien, la photo est déjà là. Clique sur le lien, télécharge le fichier original et passe directement à l'étape 4 (pas de relance). Sans propriété « Photo », la demande par e-mail ci-dessous s'applique. **À tester une fois** avant l'ouverture : commande test avec une photo, vérifier que le lien apparaît dans la commande et que le fichier téléchargé est en pleine résolution.
 
 - **À la commande** : la demande de photo part avec l'e-mail de confirmation (voir `emails/photo-personnalisation.md`).
 - **Relance 1, à 48 h** sans photo : réponds au fil de l'e-mail du client :

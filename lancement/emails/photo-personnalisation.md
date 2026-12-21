@@ -1,6 +1,6 @@
 # Envoi de la photo de personnalisation
 
-> E-mail transactionnel (lié à la commande, pas de marketing). Il n'y a pas de téléversement de photo sur le site : cet e-mail part **après chaque commande contenant un produit avec photo**, c'est-à-dire l'affiche portrait (`affiche-portrait-animal`) et le coffret affiche + mug (`coffret-affiche-mug`). Une commande qui ne contient qu'un mug « Maman de [prénom] » (`mug-maman-de`) n'en a pas besoin : le prénom est saisi sur la fiche produit.
+> E-mail transactionnel (lié à la commande, pas de marketing). **Mise à jour du 22/12/2026 : le client peut maintenant ajouter sa photo sur la fiche produit (facultatif) ; ce fichier reste valable pour ceux qui ne l'ont pas fait, et le bloc de `notifications/confirmation-commande.md` (version 3) ne redemande pas la photo si elle est déjà là. Liste des produits avec photo à jour : voir ce bloc.** À l'origine, cet e-mail part **après chaque commande contenant un produit avec photo**, c'est-à-dire l'affiche portrait (`affiche-portrait-animal`) et le coffret affiche + mug (`coffret-affiche-mug`). Une commande qui ne contient qu'un mug « Maman de [prénom] » (`mug-maman-de`) n'en a pas besoin : le prénom est saisi sur la fiche produit.
 
 | Élément | Valeur |
 |---|---|

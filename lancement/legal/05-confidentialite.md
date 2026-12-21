@@ -34,7 +34,7 @@ Nous ne vendons pas vos données. Nous ne prenons aucune décision automatisée 
 
 Vos données sont accessibles uniquement à Petite Truffe et aux prestataires strictement nécessaires, qui agissent sur nos instructions (sous-traitants au sens du RGPD) :
 
-- **Shopify** (hébergement du site, gestion des commandes, e-mails transactionnels) : Shopify International Limited, Dublin, Irlande. Shopify peut faire appel à ses propres sous-traitants, dont certains hors de l'Union européenne (notamment Canada et États-Unis) : liste et garanties sur https://help.shopify.com/manual/your-account/privacy/GDPR/subprocessors [À VÉRIFIER].
+- **Shopify** (hébergement du site, gestion des commandes, e-mails transactionnels, et stockage de la **photo que vous ajoutez sur la fiche produit**, accessible par un lien non public joint à votre commande [À VÉRIFIER : durée de conservation de ces fichiers chez Shopify]) : Shopify International Limited, Dublin, Irlande. Shopify peut faire appel à ses propres sous-traitants, dont certains hors de l'Union européenne (notamment Canada et États-Unis) : liste et garanties sur https://help.shopify.com/manual/your-account/privacy/GDPR/subprocessors [À VÉRIFIER].
 - **[NOM DU FOURNISSEUR]** (fabrication et expédition des produits) : reçoit votre nom, adresse de livraison, téléphone éventuel, photo et texte de personnalisation. [SIÈGE ET PAYS DE TRAITEMENT À CONFIRMER, accord de traitement des données (DPA) à accepter dans le compte fournisseur].
 - **[PRESTATAIRE DE PAIEMENT]** (Shopify Payments, PayPal...) : traite vos données de paiement.
 - **Transporteurs** ([TRANSPORTEUR(S) À CONFIRMER]) : nom, adresse, téléphone éventuel pour la livraison.
