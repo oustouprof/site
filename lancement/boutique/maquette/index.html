@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Petite Truffe : accueil (maquette de travail)</title>
+<link rel="icon" href="img/favicon-32.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bandeau-maquette" role="note">Maquette de travail, pas le thème réel</div>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="index.html"><img src="img/logo.png" alt="Petite Truffe" width="190" height="33"></a>
+    <nav aria-label="Menu principal">
+      <a href="#nos-creations">Nos créations</a>
+      <a href="#comment-ca-marche">Comment ça marche</a>
+      <a href="#vos-questions">Vos questions</a>
+    </nav>
+    <a class="panier" href="#" aria-label="Panier">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- 1. Haut de page -->
+<section class="hero" aria-labelledby="titre-hero">
+  <div class="conteneur">
+    <div>
+      <h1 id="titre-hero">Son prénom, sa photo, son style</h1>
+      <p class="sous-titre">Une affiche portrait et un mug à son prénom, fabriqués à la demande pour votre chien ou votre chat. Livraison incluse en France métropolitaine.</p>
+      <div class="boutons">
+        <a class="bouton" href="produit.html">Créer son affiche</a>
+        <a class="bouton bouton--secondaire" href="#nos-creations">Idées cadeaux</a>
+      </div>
+    </div>
+    <div class="visuel">
+      <span class="etiquette-design">Visuel de design</span>
+      <img src="img/affiche-modele-1-arche.png" alt="Visuel de design de l'affiche portrait, modèle Arche, avec le prénom Biscuit" width="1200" height="1200">
+    </div>
+  </div>
+</section>
+
+<!-- 2. Bandeau de confiance -->
+<section class="confiance" aria-label="Nos engagements">
+  <div class="conteneur">
+    <ul>
+      <li>
+        <span class="picto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M6 20V9l6-4 6 4v11"/><path d="M10 20v-5h4v5"/></svg></span>
+        <div>
+          <strong>Fabriqué à la demande</strong>
+          <p>Chaque pièce est imprimée après votre commande, rien que pour vous.</p>
+        </div>
+      </li>
+      <li>
+        <span class="picto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></span>
+        <div>
+          <strong>Livraison suivie, incluse</strong>
+          <p>Livraison incluse en France métropolitaine, avec un numéro de suivi par colis.</p>
+        </div>
+      </li>
+      <li>
+        <span class="picto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+        <div>
+          <strong>Paiement sécurisé</strong>
+          <p>Carte bancaire et moyens de paiement gérés par Shopify Payments.</p>
+        </div>
+      </li>
+      <li>
+        <span class="picto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z"/></svg></span>
+        <div>
+          <strong>Service client en français</strong>
+          <p>Une question avant ou après la commande ? Écrivez-nous : <span class="a-remplir">[EMAIL]</span>.</p>
+        </div>
+      </li>
+    </ul>
+    <p class="note-maquette">Bloc 1 : version d'attente. « Fabriqué à la demande en Europe » seulement après vérification du lieu de fabrication (à confirmer dans Printful, champ « Fulfilled in »).</p>
+  </div>
+</section>
+
+<!-- 3. Nos créations -->
+<section id="nos-creations" aria-labelledby="titre-creations">
+  <div class="conteneur">
+    <h2 class="titre-section" id="titre-creations">Nos créations</h2>
+    <p class="sous-titre-section">Choisissez un modèle, donnez-nous son prénom : on s'occupe du reste.</p>
+    <div class="grille-produits">
+      <a class="carte-produit" href="produit.html">
+        <div class="image">
+          <span class="etiquette-design">Visuel de design</span>
+          <img src="img/affiche-modele-1-arche.png" alt="Visuel de design de l'affiche portrait, modèle Arche" width="1200" height="1200">
+        </div>
+        <div class="infos">
+          <h3>Affiche portrait de votre animal 21 x 30 cm</h3>
+          <p class="prix">39,90 €</p>
+          <p class="livraison">Livraison incluse</p>
+        </div>
+      </a>
+      <a class="carte-produit" href="#">
+        <div class="image">
+          <span class="etiquette-design">Visuel de design</span>
+          <img src="img/mug-modele-1-classique.png" alt="Visuel de design du mug « Maman de Biscuit », modèle Classique" width="1200" height="1200">
+        </div>
+        <div class="infos">
+          <h3>Mug « Maman de [prénom] » 11 oz</h3>
+          <p class="prix">32,90 €</p>
+          <p class="livraison">Livraison incluse</p>
+        </div>
+      </a>
+      <a class="carte-produit" href="#">
+        <div class="image">
+          <span class="etiquette-design">Visuel de design</span>
+          <img src="img/coffret-affiche-mug.png" alt="Visuel de design du coffret : affiche modèle 1 et mug modèle 1 au prénom Biscuit" width="1200" height="1200">
+        </div>
+        <div class="infos">
+          <h3>Coffret cadeau affiche portrait + mug « Maman de [prénom] »</h3>
+          <p class="prix">70,90 €</p>
+          <p class="livraison">Livraison incluse</p>
+        </div>
+      </a>
+    </div>
+    <p class="tout-voir"><a class="bouton bouton--secondaire" href="#">Voir toutes les idées cadeaux</a></p>
+    <p class="note-maquette">Titre « Nos créations » et non « Best-sellers » : aucune vente à ce jour (voir page-accueil.md). Le coffret n'a pas de design propre : sa carte montre un montage des visuels de l'affiche et du mug (modèle 1). Images à remplacer par les photos des échantillons dès réception.</p>
+  </div>
+</section>
+
+<!-- 4. Comment ça marche -->
+<section class="etapes" id="comment-ca-marche" aria-labelledby="titre-etapes">
+  <div class="conteneur">
+    <h2 class="titre-section" id="titre-etapes">Comment ça marche</h2>
+    <ol>
+      <li>
+        <h3>Choisissez</h3>
+        <p>L'affiche, le mug ou le coffret, puis l'un des 3 modèles.</p>
+      </li>
+      <li>
+        <h3>Personnalisez</h3>
+        <p>Indiquez le prénom de votre animal. Pour l'affiche et le coffret, vous nous envoyez sa photo par <span class="nw">e-mail</span> juste après la commande (le mug n'en demande pas) : nous préparons le fichier et nous vous prévenons si la photo risque de donner un résultat flou.</p>
+      </li>
+      <li>
+        <h3>Recevez</h3>
+        <p>Votre objet est fabriqué à la demande, puis livré chez vous : environ 6 à 15 jours ouvrés après réception de la photo (ou après la commande pour le mug).</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 5. FAQ -->
+<section class="faq" id="vos-questions" aria-labelledby="titre-faq">
+  <div class="conteneur">
+    <h2 class="titre-section" id="titre-faq">Vos questions</h2>
+    <div class="liste">
+      <details open>
+        <summary>Quel est le délai de livraison ?</summary>
+        <div class="reponse"><p>Chaque objet est fabriqué à la demande, après réception de votre photo (ou dès la commande pour le mug, qui n'en demande pas) : comptez 2 à 5 jours ouvrés de fabrication, puis 4 à 10 jours ouvrés de livraison, soit environ 6 à 15 jours ouvrés. Les délais peuvent être plus longs en période de fêtes. Si vous commandez plusieurs objets, ils peuvent arriver en plusieurs colis.</p></div>
+      </details>
+      <details>
+        <summary>Comment se passe la personnalisation ?</summary>
+        <div class="reponse"><p>Sur la fiche du produit, vous choisissez le modèle et vous indiquez le prénom de votre animal (14 caractères maximum). Juste après la commande, nous vous écrivons pour vous demander sa photo : il suffit de répondre à l'<span class="nw">e-mail</span>. Nous préparons le fichier d'impression ; si la photo risque de donner un résultat flou, nous vous prévenons avant d'imprimer.</p></div>
+      </details>
+      <details>
+        <summary>Puis-je retourner un produit personnalisé ?</summary>
+        <div class="reponse"><p>Nos produits sont fabriqués spécialement pour vous, avec le prénom et, selon le modèle, la photo que vous nous donnez. Le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). En revanche, vous gardez toujours vos garanties légales : si votre produit arrive abîmé, défectueux ou différent de ce que vous avez commandé, écrivez-nous dans les meilleurs délais avec une photo, et nous le remplaçons ou, à défaut, nous vous remboursons. Les détails sont dans notre <a href="#">politique de retours</a>.</p></div>
+      </details>
+      <details>
+        <summary>Comment entretenir mon affiche et mon mug ?</summary>
+        <div class="reponse"><p>L'affiche se conserve à l'abri de l'humidité et de la lumière directe du soleil. Pour le mug : <span class="a-remplir">[À CONFIRMER avec la fiche Printful : lave-vaisselle et micro-ondes]</span>.</p></div>
+      </details>
+      <details>
+        <summary>Quelle photo choisir ?</summary>
+        <div class="reponse"><p>Une photo prise à la lumière du jour, sans flash, nette, avec la mise au point sur les yeux. L'idéal est l'original de votre téléphone, d'au moins 1 500 pixels de côté. Évitez les captures d'écran et les photos reçues par messagerie, souvent compressées. Votre animal doit être bien cadré, sans oreilles coupées.</p></div>
+      </details>
+      <details>
+        <summary>Je veux offrir le cadeau en surprise. Comment faire pour la photo ?</summary>
+        <div class="reponse"><p>Vous pouvez nous envoyer vous-même une photo de l'animal : une photo que vous avez déjà prise, ou une photo demandée discrètement à un proche. Le coffret et les objets sont expédiés dans les emballages d'envoi du fabricant, sans boîte cadeau.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Newsletter (version A : tant que le code BIENVENUE10 n'existe pas) -->
+<section class="newsletter" aria-labelledby="titre-newsletter">
+  <div class="conteneur">
+    <div class="boite">
+      <h2 class="titre-section" id="titre-newsletter">Des nouvelles de Petite Truffe</h2>
+      <p>Nouveaux modèles, idées cadeaux et dates conseillées pour commander avant les fêtes. Un <span class="nw">e-mail</span> de temps en temps, pas plus.</p>
+      <form action="#" onsubmit="return false;">
+        <label class="cache" for="email-newsletter">Adresse <span class="nw">e-mail</span></label>
+        <input id="email-newsletter" type="email" placeholder="Adresse e-mail" autocomplete="email">
+        <button class="bouton" type="submit">Je m'inscris</button>
+      </form>
+      <p class="mention">En vous inscrivant, vous acceptez de recevoir nos <span class="nw">e-mails</span>. Désinscription en un clic à tout moment. <a href="#">Politique de confidentialité</a></p>
+      <p class="note-maquette" style="text-align:left">Version A. La version B (« -10 % sur votre première commande ») ne s'affiche que le jour où le code BIENVENUE10 existe dans Remises.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pied">
+  <div class="conteneur">
+    <span class="logo-texte">Petite Truffe</span>
+    <span>Maquette de travail : liens et formulaire inactifs.</span>
+  </div>
+</footer>
+
+</body>
+</html>

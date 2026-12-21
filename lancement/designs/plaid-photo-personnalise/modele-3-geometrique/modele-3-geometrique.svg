@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Petite Truffe - plaid photo personnalisé (OPTIONNEL). Plaid Throw Blanket 50 x 60 po (127 x 153 cm), 7500 x 9000 px à 150 dpi, portrait : calcul À CONFIRMER avec le gabarit Printful (pixels et orientation). viewBox 2500 x 3000 (1 unité = 3 px). Marge de sécurité : textes et photo à plus de 150 unités (450 px) des bords ; seuls les décors vont jusqu'au bord.
+     Prénom : élément id="prenom" (texte réel, police nommée). Photo : groupe id="zone-photo".
+     Pour un fichier final, préférer outils/plaid_designs.py (ajuste la taille du prénom). -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="7500" height="9000" viewBox="0 0 2500 3000">
+<defs><clipPath id="clip-geo"><rect x="400" y="300" width="1700" height="1650" rx="90"/></clipPath></defs>
+<rect width="2500" height="3000" fill="#F7F1E8"/>
+<circle cx="0" cy="0" r="1000" fill="#7C9A82"/>
+<circle cx="2500" cy="3000" r="700" fill="#C8623E"/>
+<rect x="1940" y="170" width="360" height="360" fill="none" stroke="#C8623E" stroke-width="13" transform="rotate(12 2120 350)"/>
+<circle cx="170" cy="2580" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="170" cy="2646" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="170" cy="2712" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="170" cy="2778" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="236" cy="2580" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="236" cy="2646" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="236" cy="2712" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="236" cy="2778" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="302" cy="2580" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="302" cy="2646" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="302" cy="2712" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="302" cy="2778" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="368" cy="2580" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="368" cy="2646" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="368" cy="2712" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="368" cy="2778" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="434" cy="2580" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="434" cy="2646" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="434" cy="2712" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="434" cy="2778" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="500" cy="2580" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="500" cy="2646" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="500" cy="2712" r="10" fill="#2B2622" opacity="0.55"/>
+<circle cx="500" cy="2778" r="10" fill="#2B2622" opacity="0.55"/>
+<rect x="426" y="326" width="1700" height="1650" rx="90" fill="#2B2622"/>
+<g id="zone-photo" clip-path="url(#clip-geo)"><rect x="400" y="300" width="1700" height="1650" fill="#E6DCCD"/><g stroke="#D4C6B2" stroke-width="22.3"><line x1="400.0" y1="300" x2="-1250.0" y2="1950"/><line x1="521.4" y1="300" x2="-1128.6" y2="1950"/><line x1="642.9" y1="300" x2="-1007.1" y2="1950"/><line x1="764.3" y1="300" x2="-885.7" y2="1950"/><line x1="885.7" y1="300" x2="-764.3" y2="1950"/><line x1="1007.1" y1="300" x2="-642.9" y2="1950"/><line x1="1128.6" y1="300" x2="-521.4" y2="1950"/><line x1="1250.0" y1="300" x2="-400.0" y2="1950"/><line x1="1371.4" y1="300" x2="-278.6" y2="1950"/><line x1="1492.9" y1="300" x2="-157.1" y2="1950"/><line x1="1614.3" y1="300" x2="-35.7" y2="1950"/><line x1="1735.7" y1="300" x2="85.7" y2="1950"/><line x1="1857.1" y1="300" x2="207.1" y2="1950"/><line x1="1978.6" y1="300" x2="328.6" y2="1950"/><line x1="2100.0" y1="300" x2="450.0" y2="1950"/><line x1="2221.4" y1="300" x2="571.4" y2="1950"/><line x1="2342.9" y1="300" x2="692.9" y2="1950"/><line x1="2464.3" y1="300" x2="814.3" y2="1950"/><line x1="2585.7" y1="300" x2="935.7" y2="1950"/><line x1="2707.1" y1="300" x2="1057.1" y2="1950"/><line x1="2828.6" y1="300" x2="1178.6" y2="1950"/><line x1="2950.0" y1="300" x2="1300.0" y2="1950"/><line x1="3071.4" y1="300" x2="1421.4" y2="1950"/><line x1="3192.9" y1="300" x2="1542.9" y2="1950"/><line x1="3314.3" y1="300" x2="1664.3" y2="1950"/><line x1="3435.7" y1="300" x2="1785.7" y2="1950"/><line x1="3557.1" y1="300" x2="1907.1" y2="1950"/><line x1="3678.6" y1="300" x2="2028.6" y2="1950"/><line x1="3800.0" y1="300" x2="2150.0" y2="1950"/></g><text x="1250.0" y="1125.0" font-family="Inter" font-weight="bold" font-size="124" fill="#2B2622" text-anchor="middle">VOTRE PHOTO ICI</text><text x="1250.0" y="1261" font-family="Inter" font-weight="normal" font-size="45" fill="#2B2622" text-anchor="middle">(photo de l’animal, recadrée dans ce cadre)</text></g>
+<text id="prenom" x="1250.0" font-family="Inter" font-weight="bold" font-size="280" fill="#2B2622" text-anchor="middle" letter-spacing="16.8"><tspan x="1250.0" y="2330.0">BISCUIT</tspan></text>
+<g transform="translate(810.0,2560.0) rotate(-20) scale(1.0500)" fill="#C8623E"><rect x="-34" y="-9" width="68" height="18" rx="4"/><circle cx="-36" cy="-11" r="13"/><circle cx="-36" cy="11" r="13"/><circle cx="36" cy="-11" r="13"/><circle cx="36" cy="11" r="13"/></g>
+<g transform="translate(1030.0,2560.0) rotate(0) scale(0.9500)"><ellipse cx="-8" cy="0" rx="34" ry="20" fill="#C8623E"/><path d="M20,0 L46,-20 L46,20 Z" fill="#C8623E"/><circle cx="-26" cy="-5" r="4.5" fill="#F7F1E8"/></g>
+<g transform="translate(1250.0,2560.0) rotate(0) scale(0.8000)"><path fill="#C8623E" d="M0,-18 C-10,-42 -48,-38 -48,-8 C-48,16 -18,30 0,46 C18,30 48,16 48,-8 C48,-38 10,-42 0,-18 Z"/></g>
+<g transform="translate(1470.0,2560.0) rotate(10) scale(0.9000)"><polygon fill="#C8623E" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(1690.0,2560.0) rotate(15) scale(0.9000)" fill="#C8623E"><ellipse cx="0" cy="18" rx="30" ry="25"/><ellipse cx="-34" cy="-14" rx="12" ry="16" transform="rotate(-20 -34 -14)"/><ellipse cx="-12" cy="-34" rx="12" ry="17" transform="rotate(-6 -12 -34)"/><ellipse cx="12" cy="-34" rx="12" ry="17" transform="rotate(6 12 -34)"/><ellipse cx="34" cy="-14" rx="12" ry="16" transform="rotate(20 34 -14)"/></g>
+<text id="sous-titre" x="1250.0" font-family="Caveat" font-weight="bold" font-size="130" fill="#2B2622" text-anchor="middle"><tspan x="1250.0" y="2780.0">petit nom, grand coeur</tspan></text>
+</svg>

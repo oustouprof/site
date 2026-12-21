@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Affiche portrait personnalisée de votre chien ou chat | Petite Truffe (maquette de travail)</title>
+<link rel="icon" href="img/favicon-32.png">
+<link rel="stylesheet" href="styles.css">
+<style>
+  @media (min-width: 901px) { .galerie { position: sticky; top: 24px; } }
+</style>
+</head>
+<body>
+
+<div class="bandeau-maquette" role="note">Maquette de travail, pas le thème réel</div>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="index.html"><img src="img/logo.png" alt="Petite Truffe" width="190" height="33"></a>
+    <nav aria-label="Menu principal">
+      <a href="index.html#nos-creations">Nos créations</a>
+      <a href="index.html#comment-ca-marche">Comment ça marche</a>
+      <a href="index.html#vos-questions">Vos questions</a>
+    </nav>
+    <a class="panier" href="#" aria-label="Panier">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+    </a>
+  </div>
+</header>
+
+<main class="fiche">
+  <div class="conteneur">
+    <p class="fil"><a href="index.html">Accueil</a> / <a href="index.html#nos-creations">Nos créations</a></p>
+
+    <div class="grille">
+
+      <!-- Galerie -->
+      <div class="galerie">
+        <div class="principale">
+          <span class="etiquette-design">Visuel de design</span>
+          <img id="image-principale" src="img/affiche-modele-1-arche.png" alt="Visuel de design de l'affiche portrait, modèle 1 (Arche), avec le prénom Biscuit" width="1200" height="1200">
+        </div>
+        <div class="vignettes" aria-label="Visuels des modèles">
+          <button type="button" data-modele="1" aria-current="true"><img src="img/affiche-modele-1-arche.png" alt="Modèle 1" width="1200" height="1200"></button>
+          <button type="button" data-modele="2" aria-current="false"><img src="img/affiche-modele-2-medaillon.png" alt="Modèle 2" width="1200" height="1200"></button>
+          <button type="button" data-modele="3" aria-current="false"><img src="img/affiche-modele-3-geometrique.png" alt="Modèle 3" width="1200" height="1200"></button>
+        </div>
+        <p class="legende">Visuels de design, ce ne sont pas des photos du produit. À remplacer par les photos des échantillons.</p>
+      </div>
+
+      <!-- Informations produit -->
+      <div class="infos-produit">
+        <h1>Affiche portrait de votre animal 21 x 30 cm</h1>
+        <p class="prix">39,90 €</p>
+        <p class="livraison-incluse">Livraison incluse en France métropolitaine</p>
+
+        <form action="#" onsubmit="return false;">
+          <fieldset class="choix-modele" aria-describedby="valeur-modele">
+            <legend class="option-titre">Modèle : <span id="valeur-modele">Modèle 1</span></legend>
+            <button type="button" data-modele="1" aria-pressed="true">Modèle 1</button>
+            <button type="button" data-modele="2" aria-pressed="false">Modèle 2</button>
+            <button type="button" data-modele="3" aria-pressed="false">Modèle 3</button>
+          </fieldset>
+
+          <div class="pt-personnalisation">
+            <label class="pt-personnalisation__label" for="pt-prenom-produit">Prénom de votre animal<span class="pt-personnalisation__requis" aria-hidden="true"> *</span></label>
+            <input class="pt-personnalisation__champ" type="text" id="pt-prenom-produit" name="properties[Prénom de l'animal]" required aria-required="true" maxlength="14" autocomplete="off" spellcheck="false" aria-describedby="pt-prenom-aide-produit pt-prenom-photo-produit">
+            <p class="pt-personnalisation__aide" id="pt-prenom-aide-produit">14 caractères maximum, espaces compris. Vérifiez l'orthographe : nous imprimons le prénom tel que vous l'écrivez.</p>
+            <p class="pt-personnalisation__aide" id="pt-prenom-photo-produit">Votre photo : nous vous la demandons par <span class="nw">e-mail</span> juste après la commande.</p>
+          </div>
+
+          <button class="bouton bouton--large" type="submit">Ajouter au panier</button>
+        </form>
+
+        <ul class="arguments">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>Livraison incluse en France métropolitaine</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M6 20V9l6-4 6 4v11"/><path d="M10 20v-5h4v5"/></svg>Fabriqué à la demande, rien que pour vous</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4l6 6-9 9H5v-6l9-9z"/><path d="M12 6l6 6"/></svg>Fichier mis en page par nos soins, avec votre photo</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Paiement sécurisé</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z"/></svg><span>Une question ? Réponse en français, par <span class="nw">e-mail</span> : <span class="a-remplir">[EMAIL]</span></span></li>
+        </ul>
+        <p class="note-maquette">Ligne « Fabriqué à la demande en Europe » : à confirmer (lieu de fabrication à vérifier dans Printful). En attendant, la ligne « Fabriqué à la demande, rien que pour vous ».</p>
+
+        <p class="delai"><strong>Fabriqué à la demande.</strong> Environ 6 à 15 jours ouvrés entre la réception de votre photo et la livraison. Plus long en période de fêtes.</p>
+
+        <div class="coffret">
+          <img class="vignette-coffret" src="img/coffret-affiche-mug.png" alt="" width="1200" height="1200">
+          <p><strong>Pour offrir : le coffret affiche + mug</strong>, même prénom, modèles assortis. 70,90 € au lieu de 72,80 € achetés séparément. <a href="#">Voir le coffret</a></p>
+        </div>
+
+        <!-- Description (HTML identique au CSV) -->
+        <div class="description">
+          <p><strong>Votre chien ou votre chat, en portrait, au mur.</strong> Vous choisissez le modèle, vous nous donnez son prénom et votre photo préférée : nous composons l'affiche, puis elle est imprimée à la demande, rien que pour vous.</p>
+          <h3>Ce que vous recevez</h3>
+          <ul>
+            <li>Une affiche 21 x 30 cm sur papier mat.</li>
+            <li>La photo de votre animal et son prénom, dans le modèle choisi.</li>
+            <li>Livrée sans cadre.</li>
+          </ul>
+          <h3>Les 3 modèles</h3>
+          <ul>
+            <li><strong>Modèle 1 : Arche</strong> : photo dans une arche, prénom en grandes lettres à empattements, petite phrase en lettres de style manuscrit (« notre petite truffe adorée »), fond crème.</li>
+            <li><strong>Modèle 2 : Médaillon</strong> : photo dans un médaillon rond, prénom sur un ruban crème et terracotta, petite phrase en capitales (« petit coeur à quatre pattes »), fond vert sauge.</li>
+            <li><strong>Modèle 3 : Géométrique</strong> : photo dans un cadre carré, prénom en capitales, formes vert sauge et terracotta, petits motifs et petite phrase en lettres de style manuscrit (« petit nom, grand coeur »), fond crème.</li>
+          </ul>
+          <h3>Comment se passe la personnalisation</h3>
+          <ol>
+            <li>Choisissez le modèle et indiquez le prénom de votre animal (14 caractères maximum, espaces compris).</li>
+            <li>Après la commande, envoyez-nous votre photo en répondant à l'<span class="nw">e-mail</span> que nous vous adressons.</li>
+            <li>Nous préparons le fichier d'impression. Si la photo risque de donner un résultat flou, nous vous prévenons avant impression.</li>
+          </ol>
+          <h3>Conseils pour la photo</h3>
+          <ul>
+            <li>Lumière du jour, sans flash.</li>
+            <li>Photo nette, mise au point sur les yeux.</li>
+            <li>Au moins 1 500 pixels de côté : l'original de votre téléphone est idéal (évitez les captures d'écran et les photos reçues par messagerie, souvent compressées).</li>
+            <li>Votre animal bien cadré, sans oreilles coupées.</li>
+          </ul>
+          <h3>Délais</h3>
+          <p>Fabrication à la demande : comptez 2 à 5 jours ouvrés de fabrication à partir de la réception de votre photo (ou de la commande pour un modèle sans photo), puis 4 à 10 jours ouvrés de livraison, soit environ 6 à 15 jours ouvrés au total <span class="a-remplir">[À CONFIRMER avant publication]</span>. Les délais peuvent être plus longs en période de fêtes.</p>
+          <h3>Entretien</h3>
+          <p>À conserver à l'abri de l'humidité et de la lumière directe du soleil. <span class="a-remplir">[À CONFIRMER avec la fiche Printful]</span></p>
+          <h3>Livraison et retours</h3>
+          <p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom et, selon le modèle, la photo que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href="#">Voir la politique de retours</a>.</p>
+
+          <div class="gpsr">
+            <h3>Informations sur la sécurité du produit</h3>
+            <p>Fabricant : <span class="a-remplir">[À COMPLÉTER depuis l'app Printful : réglages GPSR de la boutique]</span><br>
+            Personne responsable dans l'UE : Petite Truffe, <span class="a-remplir">[NOM]</span>, <span class="a-remplir">[ADRESSE]</span>, <span class="a-remplir">[EMAIL]</span><br>
+            Lieu de fabrication : <span class="a-remplir">[À COMPLÉTER : champ « Fulfilled in » du catalogue Printful]</span></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="pied">
+  <div class="conteneur">
+    <span class="logo-texte">Petite Truffe</span>
+    <span>Maquette de travail : liens et formulaire inactifs.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var images = {
+    "1": ["img/affiche-modele-1-arche.png", "modèle 1 (Arche)"],
+    "2": ["img/affiche-modele-2-medaillon.png", "modèle 2 (Médaillon)"],
+    "3": ["img/affiche-modele-3-geometrique.png", "modèle 3 (Géométrique)"]
+  };
+  var principale = document.getElementById("image-principale");
+  var valeur = document.getElementById("valeur-modele");
+  function choisir(n) {
+    principale.src = images[n][0];
+    principale.alt = "Visuel de design de l'affiche portrait, " + images[n][1] + ", avec le prénom Biscuit";
+    valeur.textContent = "Modèle " + n;
+    document.querySelectorAll(".choix-modele button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.modele === n ? "true" : "false"); });
+    document.querySelectorAll(".vignettes button").forEach(function (b) { b.setAttribute("aria-current", b.dataset.modele === n ? "true" : "false"); });
+  }
+  document.querySelectorAll("[data-modele]").forEach(function (b) {
+    b.addEventListener("click", function () { choisir(b.dataset.modele); });
+  });
+})();
+</script>
+</body>
+</html>

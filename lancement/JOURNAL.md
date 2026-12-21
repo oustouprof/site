@@ -1,0 +1,56 @@
+# Journal de la nuit (heure de Paris)
+
+## 04:24 Phase 0 : état des lieux
+- Dossier de travail : `lancement/`, dans le dépôt `oustouprof/site` (privé), sur la branche `claude/sleepy-johnson-154vq8`, pas sur `main`. Le site Cloudflare ne publie que `public/`, donc `lancement/` n'est jamais mis en ligne.
+- **Shopify : inaccessible.** Le connecteur Shopify demande une nouvelle connexion (OAuth) que je ne peux pas faire à ta place. Décision : tout est préparé en fichiers (CSV d'import produits, textes des sections, traductions, guide pas à pas), plus une consigne prête à coller dans une session Claude une fois Shopify reconnecté. Aucun produit de rangement n'a été modifié.
+- Canva : connecté, mais aucun kit de marque.
+- vidIQ (génération vidéo / voix off) : pas utilisé, parce que ces outils consomment des crédits.
+- Gmail : pas utilisé (règle : ne contacter personne).
+- Local : Python, Pillow, openpyxl, cairosvg (installé), ImageMagick, polices Inter / DejaVu / Liberation.
+- Il est 04:24 : il reste environ 2 h avant le rapport (6h30). Décision : faire travailler des agents en parallèle (recherche fournisseurs, concurrents, juridique, marque, contenus, e-mails), puis une 2e vague (marges, designs, boutique, pubs, plan 30 jours), puis un contrôle qualité.
+
+## 04:30 Décisions de cadrage (réversibles)
+- Nom de marque retenu : **Petite Truffe** (la « truffe » désigne le nez du chien comme celui du chat). Les autres propositions sont dans `marque/noms.md`. Disponibilité **non vérifiée** (INPI, domaine, réseaux).
+- Palette : terracotta `#C8623E`, vert sauge `#7C9A82`, crème `#F7F1E8`, encre `#2B2622`.
+- Piliers de contenu : P1 Transformation (photo → produit), P2 Vie d'animal et humour, P3 Coulisses et personnalisation, P4 Idées cadeaux et moments.
+
+## 04:40 Lancement du travail en parallèle
+- Message reçu : accord pour toutes les actions réversibles, sans confirmation. Les règles absolues restent valables.
+- Shopify : nouvel essai de connexion à 04:38, refusé (il faut se reconnecter). Je réessaierai avant le rapport.
+- Polices libres (licence OFL) téléchargées depuis npm : Fraunces (titres) et Caveat (manuscrite). Inter est déjà installée.
+- Vague 1 lancée (8 agents) : Gelato, Printful, concurrents, juridique, marque, scripts 01-15, scripts 16-30 avec profils, créateurs et saisonnalité, e-mails.
+- Vague 2 prévue après les relevés fournisseurs : marges et sélection, puis designs, boutique, pubs, Canva, plan 30 jours.
+- Contrôle qualité en 2 passes (chiffres, puis conformité et langue).
+
+## 04:40 Phases 1 et 2 : produits, marges et marque terminés
+- **Blocage réseau** : les réglages réseau de cette session refusent gelato.com, printful.com, apps.shopify.com et shopify.com (refus du proxy, pas un CAPTCHA). Les relevés viennent donc des extraits de pages officielles donnés par le moteur de recherche, et ils sont marqués « à vérifier ». Beaucoup de prix Printful n'existent qu'en USD : ils sont comptés à parité (1 USD = 1 €) par prudence.
+- **Décision (réversible)** : fournisseur unique **Printful** au lancement. C'est le seul dont toute la gamme visée est confirmée, l'app est sans abonnement et les colis peuvent être groupés. Gelato reste l'option de repli pour le mug et l'affiche (moins chers, avec un outil de personnalisation par photo).
+- **Décision (réversible)** : avec les règles de marge (≥ 40 % et ≥ 10 €), TVA non récupérable et livraison incluse, **seuls passent** l'affiche portrait 21 x 30 (39,90 €), le mug « Maman de [prénom] » (32,90 €) et le coffret affiche + mug (70,90 €). Plaid, coussin, bandana, gamelle et tote bag sont écartés **provisoirement** : leurs coûts sont estimés et le classeur recalcule tout dès qu'on y saisit les vrais prix. Le plaid redevient viable à 59,90 € si son coût livré TTC est ≤ 27,06 €.
+- Conséquence : l'affiche remplace le plaid comme produit d'appel. Un nouvel agent adapte les 30 scripts, les accroches, la saisonnalité et les e-mails à cette gamme.
+- BIENVENUE10 : la marge reste ≥ 30 % après remise sur les 3 produits. Le code n'est pas créé (Shopify n'est pas connecté) ; à activer après la vérification des coûts réels.
+- Marque : Petite Truffe ; logo, icône et favicons générés et contrôlés à l'œil. Profil de marque, noms et kit de marque rédigés.
+- Concurrents (5), juridique (6 pages + vérifications), e-mails (8 fichiers), 30 scripts, accroches A/B, profils, programme créateurs et saisonnalité : rédigés.
+- Vague 2 en cours : designs, boutique, pubs, Canva, plan 30 jours.
+
+## 04:47 Phases 3, 4, 6 et 8 : designs, boutique, contenus et pubs livrés
+- Designs : 3 modèles pour l'affiche (arche, médaillon, géométrique) et 3 pour le mug (classique, badge et pattes, étoiles), en SVG modifiable, PNG d'impression (affiche 2480 x 3543 px, mug 2700 x 1050 px) et aperçus marqués « Visuel de design ». Contrôle à l'œil fait : rien ne déborde.
+- Personnalisation : Printful ne gère sur Shopify ni la photo du client ni la saisie du prénom. Décision : champ « Prénom de l'animal » sur la fiche produit (snippet Liquid fourni) et photo envoyée par e-mail après la commande. Une app payante pourra automatiser plus tard (non installée : elle coûte de l'argent).
+- Boutique : CSV d'import (3 produits en brouillon, sans prix barré), fiches, collections, page d'accueil section par section, traductions, guide d'import, consigne à coller dans une session Claude une fois Shopify reconnecté.
+- Canva : 3 modèles en brouillon (couverture vidéo, « Comment ça marche », bannière). Le texte « fabriqué en Europe » y est à confirmer.
+- Pubs : plan préparé, rien n'a été lancé.
+- Extras lancés : une maquette HTML de l'accueil et de la fiche produit, avec captures mobile et ordinateur (le vrai thème ne peut pas être capturé cette nuit), et un kit plaid optionnel, à activer seulement si son coût réel le permet.
+- Contrôle qualité n°1 (chiffres) en cours.
+
+## 05:10 Phases 5, 7 et 9 : juridique, e-mails et contrôle qualité
+- Juridique (phase 5) : 6 pages en brouillon, plus un fichier de vérifications sourcées. Points importants trouvés : l'exception de rétractation (L221-28 3°) s'interprète strictement ; un **lien « Renoncer au contrat ici » est obligatoire depuis le 19/06/2026** ; un **médiateur de la consommation** est obligatoire (adhésion payante, non souscrite) ; la franchise de TVA est à 85 000 € pour la vente de biens (la réforme à 25 000 € a été abandonnée). Le texte officiel exact est à recopier depuis Légifrance (le site était bloqué cette nuit).
+- E-mails (phase 7) : bienvenue (3), panier abandonné (2), après achat (1), demande de photo (1), plus le README de configuration. BIENVENUE10 n'est **pas créé** (Shopify n'est pas connecté) ; la règle des 30 % après remise est respectée sur les 3 produits.
+- Contrôle qualité (phase 9) en 3 passes :
+  1. **Chiffres** : 5 incohérences corrigées. Exemples : le coffret passe sous les 40 % avec des frais de paiement à 2,9 %, et le budget des créateurs n'était pas compté hors des 150 €.
+  2. **Conformité et langue** : 9 règles sur 10 respectées, la 10e (les chiffres) est à surveiller.
+  3. **Vérification finale** : descriptions des modèles alignées sur les vrais designs, prénom limité à 14 caractères partout, plan 30 jours recalé sur les scripts adaptés, légendes du mug corrigées (le mug n'a pas de photo).
+- Corrections faites ensuite par moi :
+  - phrase « 70,90 € toute l'année » retirée (elle aurait empêché une offre saisonnière ou un changement de prix) ;
+  - captures de la maquette régénérées ;
+  - modèles Canva corrigés (ordre des étapes, mention « fabriqué en Europe » non vérifiée retirée).
+- Shopify : dernier essai de connexion vers 05h10, toujours refusé.
+- Rapport du matin écrit : `rapport/RAPPORT_MATIN.md`.
