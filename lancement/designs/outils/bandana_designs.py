@@ -278,7 +278,7 @@ def m_modele(modele, n, sous, alt):
     dr.text((960, 1010), "Plié en triangle, pointe en bas", font=police("Inter-SemiBold.otf", 34), fill=NUIT, anchor="mm")
     dr.line([(860, 1055), (1060, 1055)], fill=ROSE, width=4)
     for i, l in enumerate(["3 tailles : 44, 54 ou 64 cm de côté", "Imprimé d'un côté, envers blanc",
-                           "Fabriqué à la demande en Lettonie", "Prénom de 14 caractères au plus"]):
+                           "Imprimé à la demande en Lettonie", "Prénom de 14 caractères au plus"]):
         dr.text((960, 1115 + 56 * i), l, font=police("Inter-Regular.otf", 32), fill=NUIT, anchor="mm")
     finir(img, M_MAQ, f"bandana-{n}-modele-{modele}.jpg", alt)
 
