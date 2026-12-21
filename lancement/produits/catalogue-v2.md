@@ -85,9 +85,9 @@ Le détail est dans `recherche-catalogue-v2.json` > `plan.rejected`.
 ## 4. À faire par le fondateur (comptes à son nom : je ne peux pas les créer)
 
 **Printful** (gratuit) :
-1. Région France, EUR : relever le prix et le port France de la toile 8x10 et 12x16, du mug noir brillant et du mug à intérieur coloré.
-2. Commande brouillon de 2 mugs, puis « Calculate shipping » : relever le port du 2e mug. Faire de même pour toile + mug.
-3. Settings > Fulfillment : **limiter le routage aux sites UE**. Sans cela, la mention « Imprimé à la demande en Europe », déjà présente sur les fiches, n'est pas garantie.
+1. Application Printful installée sur Shopify le 21/12 (fait). Prix et barème vérifiés le 21/12 (section 1) : il reste à confirmer le port France exact dans le calculateur, lors de la commande d'échantillons.
+2. Settings > Stores > Petite Truffe > Orders : **validation manuelle des commandes** (les produits sont personnalisés, rien ne doit partir en impression automatiquement).
+3. Settings > Store settings > Orders > Order fulfillment centers : **décocher les ateliers de secours**. Sans cela, la mention « Imprimé à la demande en Europe », déjà présente sur les fiches, n'est pas garantie.
 4. Demander par écrit la déclaration de conformité contact alimentaire des mugs et les coordonnées GPSR.
 5. Synchroniser les 4 nouveaux brouillons (toile, mug portrait, duo, coffret toile + mug) avec leurs fichiers, puis commander les échantillons (environ 35 €).
 
