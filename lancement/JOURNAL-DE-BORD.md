@@ -1,6 +1,6 @@
 # Journal de bord : Petite Truffe
 
-> **Dernière mise à jour : 21/12/2026, soir.** Ce journal est mis à jour après chaque grosse action.
+> **Dernière mise à jour : 21/12/2026, fin de soirée (après le « prompt maître »).** Ce journal est mis à jour après chaque grosse action.
 > Il est fait pour être lu seul, sans la conversation qui l'a produit. Il peut être transmis tel quel à une autre conversation Claude.
 > **Source qui fait foi :** ce fichier, et la boutique Shopify en direct. Certains anciens fichiers du dépôt sont périmés (voir section 8).
 
@@ -89,6 +89,36 @@ Si l'une des deux manque, il vaut mieux garder le mot de passe, tout préparer l
   - la description Google du coffret toile + mug disait 79,90 € : **corrigée en 82,90 €**.
 - **Tentative échouée :** désactiver le tarif de livraison « Standard » à 7,99 €. L'API Shopify le refuse (tarif à conditions multiples). C'est au fondateur de le faire (voir 5.4).
 
+### 21/12, fin de soirée : « prompt maître » (livrables 17.1)
+Un prompt écrit par une autre conversation Claude a été reçu. Il fixe la priorité suivante : la boutique en direct fait foi, puis ce journal, puis le prompt. Fait dans la foulée :
+- **10 questions au fondateur** envoyées : `operations/questions-fondateur.md`. Les réponses aux questions 1, 3 et 4 (valeurs légales publiques, médiateur, données GPSR) débloquent les politiques et les fiches.
+- **Page « Renoncer au contrat »** créée et publiée (derrière le mot de passe) : `/pages/renoncer-au-contrat`. Formulaire en deux étapes : saisie, récapitulatif, puis « Confirmer la rétractation ». Le message arrive sur la boîte contact. Modèle de thème `page.renoncer`. Procédure et accusé de réception : `operations/retractation.md`.
+- **Pied de page** : nouveau menu « Infos pratiques » (Contact, Mentions légales, CGV, Livraison, Retours et remboursements, Renoncer au contrat, Politique de confidentialité, Rechercher).
+- **Fiches produits** :
+  - sous le champ prénom, une phrase indique que le produit fabriqué sur mesure n'est ni repris ni échangé, sauf défaut, et que les garanties légales restent entières ;
+  - une autre phrase précise que les photos sont des maquettes Printful avec un prénom d'exemple.
+- **Shop Pay et paiements rapides masqués** sur les fiches : ils pouvaient permettre de commander sans prénom.
+- **Bandeau du haut** : « Livraison incluse en France · Commandes de fin d'année livrées début janvier ».
+- **Fiche toile** : l'encart « Pour offrir » propose maintenant le coffret toile + mug (82,90 €), grâce au modèle de thème `product.toile`.
+- **Carte cadeau : bloquée.** Shopify refuse de la créer tant que les cartes cadeaux ne sont pas activées (le fondateur doit le faire). Marche à suivre : `operations/carte-cadeau.md`.
+- **Documents d'exploitation** (`operations/`) :
+  - `paiement-checklist.md` : Shopify Payments, message au support, PayPal en repli ;
+  - `mediateur.md` : comparatif de 3 médiateurs ;
+  - `commande-test.md` : 35 points à vérifier ;
+  - `traitement-commande.md` et `suivi-commandes.csv` : procédure pour chaque commande ;
+  - `checklist-ouverture.md` : 65 points. **21 ont été vérifiés et cochés par l'API.**
+- **Gabarits d'impression** : le script gère maintenant la toile (2400 × 3000 px, bords en miroir ou marge), le mug portrait et le coffret toile + mug. Il contrôle aussi la photo du client (netteté, taille, exposition), y compris seul avec `--controle-seul`. Voir `designs/outils/LISEZ-MOI.md` et `gabarits.json`. Les tailles en pixels restent **à vérifier dans l'éditeur Printful**.
+- **E-mails de notification** (`emails/notifications/`) au vouvoiement, à coller dans Paramètres > Notifications :
+  - confirmation de commande : demande de photo uniquement pour les produits avec photo (tag `photo-par-email`), délais honnêtes, mention « après Noël », lien de rétractation ;
+  - expédition ;
+  - carte cadeau ;
+  - deux relances pour la photo (48 h et 5 jours).
+- **Cartes imprimables A5** (`designs/cartes/`) : « Un bon pour un portrait » (pour la carte cadeau) et « Votre cadeau est en préparation… il arrive début janvier », à glisser sous le sapin. Script : `designs/outils/cartes_cadeaux.py`.
+- **Ajout à la politique de confidentialité** sur les photos des clients (usage, Printful, durée) : `boutique/politiques-pretes/confidentialite-ajout-photos.md`, à coller par le fondateur. À faire relire.
+- **Repérages (chiffres à vérifier)** :
+  - frais Shopify Payments 1,5 % + 0,25 € ; PayPal 2,90 % + 0,35 €, plus 2 % prélevés par Shopify quand Shopify Payments n'est pas utilisé. Avec PayPal seul, la toile, le mug portrait et le coffret toile + mug passent **sous 40 % de marge** ;
+  - médiateurs : CM2C 48 € pour 3 ans + 36 € par litige (SIRET sans doute exigé), NotreAccord 120 € HT, Médiation Solution 177 € HT.
+
 ---
 
 ## 3. Catalogue en vente (7 produits, tous Printful, tous ACTIFS)
@@ -134,6 +164,10 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - **Code promo :** BIENVENUE10 actif.
 - **Pages :** page Contact propre ; politique de confidentialité propre (0 crochet).
 - **Printful :** app installée, confirmation manuelle.
+- **Rétractation :** page « Renoncer au contrat » publiée, lien dans le pied de page, phrase sous le champ prénom.
+- **Paiement rapide :** Shop Pay et autres boutons masqués sur les fiches (pas de commande sans prénom).
+- **Délais :** bandeau honnête « Commandes de fin d'année livrées début janvier ».
+- **Exploitation :** procédures prêtes dans `operations/`, gabarits d'impression pour les 7 produits, e-mails de notification à coller, cartes A5 imprimables.
 
 ---
 
@@ -146,8 +180,10 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 | 5.3 | **Médiateur de la consommation** | Fondateur | Obligatoire dès la première vente (art. L612-1). Choisir un médiateur référencé par la CECMC (liste sur economie.gouv.fr/mediation-conso). Environ 25 à 85 € HT pour 3 ans selon l'organisme : c'est une dépense. Demander s'il accepte le récépissé sans SIRET. Donner ensuite à Claude le nom, l'adresse et le site. Le lien vers la plateforme européenne RLL/ODR ne doit plus être mis (règlement abrogé en 2025). |
 | 5.4 | **Livraison** | Fondateur | La zone France a 3 tarifs actifs, dont « Standard » à 7,99 € et « Standard » gratuit dès 65 €, alors que le site annonce « livraison incluse ». Dans Paramètres > Expédition et livraison > Profil général > France : supprimer ou désactiver les tarifs « Standard ». Garder seulement « Livraison standard (incluse) » à 0 €. L'API refuse de le faire. |
 | 5.5 | **Sécurité produit (GPSR, règlement UE 2023/988)** | Fondateur, puis Claude | Les 7 fiches disent « coordonnées du fabricant … sur simple demande », ce qui ne suffit pas. Il faut afficher le fabricant et la personne responsable dans l'UE (nom, adresse postale, e-mail) et les avertissements. Printful indique dans son aide une personne responsable UE (Sinden Ventures Limited, Chypre) et des données de sécurité. Le fondateur les relève dans l'app Printful (réglages GPSR), Claude les reporte sur les fiches. À faire relire : la boutique peut être elle-même considérée comme « fabricant ». |
-| 5.6 | **« Renoncer au contrat ici »** | Claude, puis feu vert | Obligatoire depuis le 19/06/2026. Les CGV en parlent, mais la page n'existe pas. Claude prépare une page avec un formulaire et la met dans le pied de page et dans l'e-mail de confirmation. |
+| 5.6 | ~~« Renoncer au contrat ici »~~ **FAIT** | Claude | Page publiée et lien dans le pied de page (21/12). Reste au fondateur : coller le bloc de l'e-mail de confirmation (`emails/notifications/confirmation-commande.md`), qui contient le lien, puis faire relire. |
 | 5.7 | **Commande test réelle** | Fondateur | Aucune commande n'a jamais été passée. Commander un mug et une affiche avec sa propre carte et BIENVENUE10. Vérifier : le prénom dans la commande, l'e-mail de demande de photo, la livraison à 0 €, l'absence de TVA, la remise. Créer la commande dans Printful pour lire le vrai coût, puis rembourser. |
+| 5.9 | **Notifications** | Fondateur | Coller les blocs de `emails/notifications/` dans Paramètres > Notifications (confirmation de commande et d'expédition). Sans eux, le client n'est pas invité à envoyer sa photo. |
+| 5.10 | **Cartes cadeaux** (facultatif) | Fondateur, puis Claude | Activer les cartes cadeaux dans Shopify (`operations/carte-cadeau.md`) ; Claude crée ensuite le produit. |
 | 5.8 | **Printful prêt à produire** | Fondateur | Enregistrer une carte dans Printful (Billing). Désinscrire les ateliers de secours hors UE (Settings > Orders > Order fulfillment centers), sinon « imprimé en Europe » n'est pas garanti. Vérifier que les produits ou modèles Printful correspondent aux 7 fiches. Aucune variante n'est rattachée au lieu Printful : chaque commande se crée **à la main** dans Printful (c'est normal ici, à cause de la photo et du prénom). |
 
 ---
@@ -156,12 +192,12 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 
 | Heure | Fondateur | Claude |
 |---|---|---|
-| 08h-09h | Télécharger le récépissé de dépôt (guichet unique). Paramètres > Paiements : tenter Shopify Payments, contacter le support si le SIRET bloque, ouvrir PayPal Pro en repli. **Décision 1 : paiement OK ?** | Préparer les 5 politiques sans crochets avec les valeurs reçues. Préparer la page « Renoncer au contrat ici ». |
-| 09h-10h30 | Choisir et souscrire le médiateur. Envoyer à Claude : nom + « EI », adresse publique, téléphone, coordonnées du médiateur. **Décision 2 : médiateur OK ?** | Terminer les politiques. Préparer le menu de pied de page : Mentions légales, CGV, Livraison, Retours, Renoncer au contrat, Contact, Gérer mes cookies. |
+| 08h-09h | Télécharger le récépissé de dépôt (guichet unique). Paramètres > Paiements : tenter Shopify Payments, contacter le support si le SIRET bloque, ouvrir PayPal Pro en repli. **Décision 1 : paiement OK ?** | Préparer les 5 politiques sans crochets avec les valeurs reçues (`boutique/politiques-pretes/A-COLLER.md`). |
+| 09h-10h30 | Choisir et souscrire le médiateur. Envoyer à Claude : nom + « EI », adresse publique, téléphone, coordonnées du médiateur. **Décision 2 : médiateur OK ?** | Terminer les politiques. Ajouter « Gérer mes cookies » au pied de page une fois la bannière activée. |
 | 10h30-11h | Coller les 5 politiques. Supprimer les tarifs « Standard ». Taxes : aucune TVA collectée (franchise art. 293 B). Activer la bannière cookies (Paramètres > Confidentialité des clients) avec « Tout refuser ». Vérifier l'adresse de la boutique (Paramètres > Général), qui apparaît dans les e-mails. | Relecture des politiques en ligne. |
-| 11h-12h | Printful : carte, ateliers de secours, informations GPSR à relever. | Reporter les informations GPSR sur les 7 fiches. Créer les gabarits d'impression manquants (toile, mug portrait, coffret toile + mug). Écrire la procédure de traitement d'une commande. |
-| 12h-13h | | Adapter la notification « Confirmation de commande » (demande de photo, lien de rétractation). Vérifier que Shop Pay ne permet pas de commander sans prénom, sinon masquer les boutons de paiement accéléré. Ajouter un bandeau honnête sur les délais (« livraison en janvier »). |
-| 13h-14h30 | Commande test réelle, création dans Printful, remboursement. | Recalcul de la marge réelle à partir de la facture Printful. |
+| 11h-12h | Printful : carte, ateliers de secours, informations GPSR à relever. | Reporter les informations GPSR sur les 7 fiches. |
+| 12h-13h | Coller les notifications (`emails/notifications/`) et l'ajout photos à la politique de confidentialité. Activer les cartes cadeaux si souhaité. | Créer la carte cadeau. Relecture des notifications. |
+| 13h-14h30 | Commande test réelle en suivant `operations/commande-test.md`, création dans Printful, remboursement. | Recalcul de la marge réelle à partir de la facture Printful. |
 | 14h30-15h30 | | Relecture complète, ordinateur et mobile : aucun crochet, prix justes, liens légaux valides, aucune promesse pour Noël. |
 | 15h30-16h | **Retirer le mot de passe EN DERNIER**, si les décisions 1 et 2 sont OK et le test réussi. | Mise à jour de ce journal. |
 | Soir | Créer les comptes TikTok et Instagram, publier les scripts 01 à 03 (`contenu/scripts/`). | |
@@ -175,7 +211,6 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - **Délais :** les confirmer sur les premières commandes.
 - **E-mails automatiques :** bienvenue et panier abandonné à configurer. Authentifier le domaine d'envoi des e-mails. Vérifier que la boîte contact@ reçoit bien les pièces jointes (les photos des clients).
 - **Duo de mugs :** vérifier comment le client saisit les deux textes (Maman de / Papa de).
-- **Fiche toile :** l'encart « Pour offrir » propose le coffret affiche + mug au lieu du coffret toile + mug.
 - **Formalités :**
   - vérifier le nom « Petite Truffe » à l'INPI (classes 16 et 21) ;
   - compte bancaire séparé (recommandé, pas obligatoire au début) ;
@@ -196,6 +231,9 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - `legal/00-verifications.md` (vérifications juridiques sourcées) ;
 - `designs/outils/` (scripts d'impression et de maquettes) ;
 - `designs/maquettes-printful/` (photos des fiches) ;
+- `operations/` (procédures, checklist d'ouverture, questions au fondateur) ;
+- `emails/notifications/` (blocs à coller dans Shopify) et `designs/cartes/` (cartes A5) ;
+- `boutique/politiques-pretes/` (textes prêts à coller ; `A-COLLER.md` viendra avec les valeurs du fondateur) ;
 - `contenu/`, `emails/`, `marque/`.
 
 **Périmés, à ne pas suivre sans recouper :**
@@ -230,7 +268,7 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 
 ## 10. Repères techniques
 
-- **Thème publié :** `gid://shopify/OnlineStoreTheme/215160553811`. Modèles `product`, `product.coffret`, `product.bien-etre`.
+- **Thème publié :** `gid://shopify/OnlineStoreTheme/215160553811`. Modèles `product`, `product.coffret`, `product.toile`, `product.bien-etre`, `page.renoncer`. Bloc du champ prénom : `blocks/personnalisation.liquid`.
 - **Menu principal :** `gid://shopify/Menu/353627046227`. Publication « Boutique en ligne » : `gid://shopify/Publication/393297592659`.
 - **Produits :**
 
@@ -247,6 +285,7 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 | Gamelle (archivée) | 15664489202003 |
 
 - **Collections :** Personnalisé 713958097235, Bien-être 713958130003.
+- **Pages :** Contact `gid://shopify/Page/189479878995`, Renoncer au contrat `gid://shopify/Page/189512679763`. Menu pied de page `gid://shopify/Menu/353627078995`.
 - **Variantes Printful :**
 
 | Produit Printful | Produit | Variante(s) |
@@ -264,3 +303,4 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 ## 11. Historique de ce journal
 
 - **21/12/2026, soir :** création du journal de bord après l'audit complet (boutique en direct, dépôt, obligations légales, contre-vérification). Produits Bien-être en brouillon, menu, taille de la toile et description Google du coffret toile + mug corrigés.
+- **21/12/2026, fin de soirée :** livrables du « prompt maître » : page de rétractation, pied de page, Shop Pay masqué, bandeau délais, encart toile, documents `operations/`, gabarits d'impression, e-mails de notification (vouvoiement), cartes A5, ajout confidentialité, 21 points de la checklist vérifiés. Carte cadeau bloquée (activation par le fondateur).

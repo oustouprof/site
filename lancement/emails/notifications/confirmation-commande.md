@@ -1,0 +1,144 @@
+# Notification « Confirmation de commande » : bloc Petite Truffe
+
+> **Préparation, version 1 du 21/12/2026.** À coller dans Shopify par le fondateur, puis à tester avec une vraie commande test (journal de bord, point 5.7).
+> Textes juridiques : **brouillon, à faire relire.**
+> Ton : vouvoiement (règle de la marque : vouvoiement sur le site et dans les e-mails). Aucun émoji, aucune promotion : c'est un e-mail transactionnel.
+
+## Ce que fait le bloc
+
+| Cas | Ce qui s'affiche |
+|---|---|
+| Toujours | Le ou les prénoms saisis (« Prénom de l'animal »), le délai honnête, le rappel sur les retours et les garanties légales, le lien « Renoncer au contrat » |
+| Commande avec au moins un produit **avec photo** (affiche, toile, mug portrait, coffret affiche + mug, coffret toile + mug) | En plus : la demande de photo en réponse à l'e-mail et le guide photo en 5 points |
+| Commande **sans photo** (mug « Maman de », duo de mugs) | Pas de demande de photo ; le délai démarre à la commande |
+| Commande passée du 10 au 31 décembre | Une phrase honnête : pas de livraison avant Noël |
+
+Détection d'un produit avec photo, dans cet ordre :
+1. le tag produit `photo-par-email` (vérifié le 21/12/2026 : il est sur les 5 bons produits, et absent du mug « Maman de » et du duo de mugs) ;
+2. à défaut, le handle du produit ;
+3. à défaut, l'identifiant du produit (section 10 du journal de bord).
+
+## Le bloc à coller (version par défaut)
+
+```liquid
+{%- comment -%}
+  PETITE TRUFFE : bloc prénom + photo + délais + retours. Version 1 (21/12/2026).
+  À coller juste après la ligne <p>{{ email_body }}</p>. Voir la procédure dans confirmation-commande.md.
+{%- endcomment -%}
+{%- assign pt_handles_photo = "affiche-portrait-animal,toile-portrait-animal,mug-portrait-animal,coffret-affiche-mug,coffret-toile-mug" | split: "," -%}
+{%- assign pt_ids_photo = "15663690842451,15664476094803,15664478650707,15663692415315,15664483762515" | split: "," -%}
+{%- assign pt_photo = false -%}
+{%- assign pt_noms_photo = "" -%}
+{%- assign pt_noms_tous = "" -%}
+{%- for line in line_items -%}
+  {%- assign pt_ligne_photo = false -%}
+  {%- assign pt_pid = line.product_id | append: "" -%}
+  {%- if line.product.tags contains "photo-par-email" -%}
+    {%- assign pt_ligne_photo = true -%}
+  {%- elsif line.product.handle and pt_handles_photo contains line.product.handle -%}
+    {%- assign pt_ligne_photo = true -%}
+  {%- elsif pt_ids_photo contains pt_pid -%}
+    {%- assign pt_ligne_photo = true -%}
+  {%- endif -%}
+  {%- if pt_ligne_photo -%}{%- assign pt_photo = true -%}{%- endif -%}
+  {%- for p in line.properties -%}
+    {%- assign pt_cle = p.first | downcase -%}
+    {%- assign pt_val = p.last | strip | escape -%}
+    {%- if pt_cle contains "nom de l" and pt_val != blank -%}
+      {%- assign pt_noms_tous = pt_noms_tous | append: pt_val | append: "|" -%}
+      {%- if pt_ligne_photo -%}{%- assign pt_noms_photo = pt_noms_photo | append: pt_val | append: "|" -%}{%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- assign pt_liste_tous = pt_noms_tous | split: "|" | uniq -%}
+{%- assign pt_liste_photo = pt_noms_photo | split: "|" | uniq -%}
+{%- capture pt_tous -%}{%- for n in pt_liste_tous -%}{%- if forloop.last and forloop.length > 1 %} et {% elsif forloop.index > 1 %}, {% endif -%}<strong>{{ n }}</strong>{%- endfor -%}{%- endcapture -%}
+{%- capture pt_avec_photo -%}{%- for n in pt_liste_photo -%}{%- if forloop.last and forloop.length > 1 %} et {% elsif forloop.index > 1 %}, {% endif -%}<strong>{{ n }}</strong>{%- endfor -%}{%- endcapture -%}
+{%- assign pt_date = created_at | default: "now" -%}
+{%- assign pt_mmjj = pt_date | date: "%m%d" | plus: 0 -%}
+
+<div style="margin: 24px 0; line-height: 1.55;">
+
+{%- if pt_liste_tous.size > 0 %}
+  <p>On a bien noté {% if pt_liste_tous.size > 1 %}les prénoms{% else %}le prénom{% endif %} : {{ pt_tous }}. Une faute de frappe ? Répondez vite à cet e-mail, avant la fabrication, et on corrige.</p>
+{%- endif %}
+
+{%- if pt_photo %}
+  <h3 style="margin: 24px 0 8px;">Il nous manque une chose : la photo</h3>
+{%- if pt_liste_photo.size > 1 %}
+  <p>Pour préparer les portraits de {{ pt_avec_photo }}, <strong>répondez simplement à cet e-mail avec leurs plus belles photos en pièce jointe</strong>, et dites-nous quelle photo va avec quel prénom.</p>
+{%- else %}
+  <p>Pour préparer le portrait de {% if pt_liste_photo.size > 0 %}{{ pt_avec_photo }}{% else %}votre compagnon{% endif %}, <strong>répondez simplement à cet e-mail avec sa plus belle photo en pièce jointe</strong>. Si vous avez commandé plusieurs portraits, dites-nous quelle photo va avec quel prénom.</p>
+{%- endif %}
+  <p><strong>Le guide photo, en 5 points :</strong></p>
+  <ol style="padding-left: 20px; margin: 0 0 16px;">
+    <li>Lumière du jour, sans flash.</li>
+    <li>Les yeux bien nets.</li>
+    <li>La tête entière, oreilles comprises.</li>
+    <li>La photo originale, sans filtre ni capture d'écran, d'au moins 1 500 px.</li>
+    <li>Un fond simple, si possible.</li>
+  </ol>
+  <p>Pas sûr de votre photo ? Envoyez-la quand même : si elle ne convient pas pour l'impression, on vous le dit avant de lancer quoi que ce soit.</p>
+{%- endif %}
+
+  <h3 style="margin: 24px 0 8px;">Les délais, honnêtement</h3>
+  <p>Fabrication : 2 à 5 jours ouvrés {% if pt_photo %}à partir de la réception de votre photo{% else %}à partir de votre commande{% endif %}. Livraison : 4 à 10 jours ouvrés ensuite, incluse en France métropolitaine. Ces délais sont indicatifs ; vous recevez un e-mail avec le suivi dès l'expédition.</p>
+{%- if pt_mmjj >= 1218 and pt_mmjj <= 1231 %}
+  <p><strong>Votre commande arrivera après Noël : comptez plutôt sur début janvier.</strong> On préfère vous le dire tout de suite.</p>
+{%- elsif pt_mmjj >= 1210 and pt_mmjj <= 1217 %}
+  <p><strong>Avec ces délais, on ne peut pas vous promettre une livraison avant Noël : ne comptez pas dessus.</strong> On préfère vous le dire tout de suite.</p>
+{%- endif %}
+
+  <h3 style="margin: 24px 0 8px;">Retours et garanties</h3>
+  <p>Vos objets sont fabriqués rien que pour vous, avec {% if pt_photo %}votre photo et {% endif %}le prénom que vous avez choisi. C'est pour cela que les produits personnalisés ne sont ni repris ni échangés, sauf défaut. Les garanties légales s'appliquent toujours (garantie légale de conformité et garantie des vices cachés) : un défaut d'impression, un objet abîmé ou une erreur de notre part ? Répondez à cet e-mail avec une photo du problème, on s'en occupe.</p>
+  <p>Pour exercer votre droit de rétractation, lorsqu'il s'applique : <a href="{{ shop.url }}/pages/renoncer-au-contrat" style="color: #A84E2E; text-decoration: underline;">Renoncer au contrat</a>.</p>
+
+  <p>Une question ? Répondez à cet e-mail ou écrivez à <a href="mailto:contact@atelierpetitetruffe.fr" style="color: #A84E2E;">contact@atelierpetitetruffe.fr</a>. C'est une vraie personne qui lit.</p>
+  <p>À très vite,<br>Petite Truffe</p>
+</div>
+```
+
+## Paragraphe FACULTATIF A : aperçu à valider avant impression
+
+> **FACULTATIF, pas dans le bloc par défaut.** À ajouter seulement si le fondateur décide d'envoyer un aperçu à chaque client avant impression (étape manuelle de plus pour lui, à chaque commande). Il se colle dans le bloc ci-dessus, juste avant la ligne `{%- endif %}` qui suit « Pas sûr de votre photo ? ». Si on l'ajoute, mettre aussi à jour le texte des délais (« à partir de votre validation de l'aperçu ») et les relances.
+
+```liquid
+  <p><strong>Avant l'impression, on vous envoie un aperçu par e-mail.</strong> Vous regardez le cadrage et l'orthographe du prénom, puis vous répondez « C'est parfait » ou vous nous dites ce qu'il faut changer. On ne lance l'impression qu'après votre accord ; le délai de fabrication démarre à ce moment-là.</p>
+```
+
+## Paragraphe FACULTATIF B : carte « Votre cadeau est en préparation »
+
+> **FACULTATIF, pas dans le bloc par défaut.** À n'ajouter qu'après avoir mis `designs/cartes/cadeau-annonce-a5.pdf` dans **Contenu > Fichiers** de Shopify, et seulement en décembre (la carte dit « Il arrive début janvier »). Remplacer `A_REMPLACER` par le lien du fichier. Se colle juste avant « Une question ? ».
+
+```liquid
+{%- assign URL_PDF_ANNONCE = "A_REMPLACER" -%}
+{%- if pt_mmjj >= 1210 and pt_mmjj <= 1231 and URL_PDF_ANNONCE != "A_REMPLACER" %}
+  <p>C'est un cadeau ? Pour ne pas arriver les mains vides le jour J, vous pouvez imprimer notre petite carte « Votre cadeau est en préparation » et la glisser sous le sapin : <a href="{{ URL_PDF_ANNONCE }}" style="color: #A84E2E; text-decoration: underline;">télécharger la carte (PDF, A5)</a>.</p>
+{%- endif %}
+```
+
+## Procédure pour le coller (10 minutes)
+
+**Avant de coller :**
+- la page `/pages/renoncer-au-contrat` existe et est publiée depuis le 21/12/2026 (formulaire en deux étapes) : le lien fonctionne ;
+- garder une copie du code d'origine : tout sélectionner (Ctrl+A), copier (Ctrl+C), coller dans un fichier texte sur l'ordinateur.
+
+**Étapes :**
+1. Shopify : **Paramètres** (en bas à gauche) **> Notifications > Notifications client**.
+2. Cliquer sur **Confirmation de commande**.
+3. Cliquer sur **Modifier le code**.
+4. Dans le code, chercher (Ctrl+F) : `email_body`. Le mot apparaît plusieurs fois. Aller à l'occurrence qui ressemble à `<p>{{ email_body }}</p>` (dans la partie HTML, sous `<h2>{{ email_title }}</h2>`).
+5. **Insérer le bloc juste après cette ligne** `<p>{{ email_body }}</p>`, avant le bouton « Voir votre commande » (`order_status_url`). Coller tout le contenu du bloc par défaut ci-dessus, sans les lignes ```` ```liquid ```` et ```` ``` ````.
+6. Facultatif, pour un ton cohérent : tout en haut du code, entre `{% capture email_title %}` et `{% endcapture %}`, remplacer le texte par `Merci pour votre commande !`. Ne pas toucher au reste des `capture` s'ils contiennent des conditions (`{% if %}`).
+7. Cliquer sur **Enregistrer**.
+8. **Aperçu :** l'aperçu de Shopify utilise une commande d'exemple, sans nos tags ni « Prénom de l'animal » : le bloc photo n'y apparaîtra pas. Pour le voir, ajouter **temporairement** la ligne `{%- assign pt_photo = true -%}` juste avant `<div style="margin: 24px 0;`, prévisualiser, puis **retirer la ligne** et enregistrer.
+9. **Vrai test :** passer la commande test du point 5.7 (une affiche + un mug « Maman de »). Vérifier dans l'e-mail reçu : le prénom, la demande de photo, le guide en 5 points, le lien « Renoncer au contrat ». Puis une commande avec seulement un mug « Maman de » : il ne doit **pas** y avoir de demande de photo.
+10. En cas de problème : recoller le code d'origine gardé avant de commencer, et enregistrer.
+
+## Points à vérifier [À VÉRIFIER]
+
+- `line.product.tags`, `line.product.handle` et `line.product_id` sont des variables des notifications Shopify ; si l'une ne répond pas, les deux autres prennent le relais. Le test réel le confirmera.
+- `shop.url` doit donner `https://atelierpetitetruffe.fr`. Sinon, écrire le lien en dur : `https://atelierpetitetruffe.fr/pages/renoncer-au-contrat`.
+- La boîte contact@atelierpetitetruffe.fr doit bien recevoir les réponses et les pièces jointes (adresse de réponse des notifications : **Paramètres > Notifications > Expéditeur**, intitulé à vérifier).
+- Si un ID produit change (produit recréé), mettre à jour la liste `pt_ids_photo`.
+- Juridique, brouillon à faire relire : les produits personnalisés sont exclus du droit de rétractation (art. L221-28, 3° du Code de la consommation) ; le lien « Renoncer au contrat » reste proposé pour les cas où la rétractation s'applique. Les garanties légales (conformité, vices cachés) ne peuvent jamais être exclues.

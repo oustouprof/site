@@ -5,7 +5,7 @@ PRÉPARATION : ces cartes ne sont pas encore en vente ni proposées aux clients.
 
 Écrit dans ../cartes/ :
   - carte-cadeau-a5.pdf   + carte-cadeau-a5-apercu.png    « Un bon pour un portrait »
-  - cadeau-annonce-a5.pdf + cadeau-annonce-a5-apercu.png  « Ton cadeau est en préparation »
+  - cadeau-annonce-a5.pdf + cadeau-annonce-a5-apercu.png  « Votre cadeau est en préparation »
 
 Tout est dessiné en code : texte avec Pillow (polices libres OFL de la marque),
 logo officiel (marque/logo.svg) et illustrations en formes vectorielles (SVG rendu
@@ -234,8 +234,8 @@ def carte_cadeau():
     y += 105
 
     y = p.paragraphe(
-        "Bon pour un portrait de ton compagnon, sur l’objet de ton choix. "
-        "Envoie-nous sa plus belle photo et on s’occupe du reste.",
+        "Bon pour un portrait de votre compagnon, sur l’objet de votre choix. "
+        "Envoyez-nous sa plus belle photo et nous nous occupons du reste.",
         F_TEXTE(50), y, x1 - x0 + 40)
 
     y += 100
@@ -266,7 +266,7 @@ def cadeau_annonce(arrivee):
     y = p.coller(svg_vers_image(svg_paquet(), 540), W / 2, y + 60)
 
     y += 50
-    p.texte("Ton cadeau est", F_TITRE(140), y)
+    p.texte("Votre cadeau est", F_TITRE(140), y)
     y += 160
     p.texte("en préparation" + NBSP + "!", F_TITRE(140), y, couleur=TERRA)
     y += 270
@@ -275,7 +275,7 @@ def cadeau_annonce(arrivee):
     y += 165
     p.pointilles(x0 + 120, x1 - 120, y)       # espace pour écrire le prénom à la main
     y += 55
-    y = p.paragraphe("est en train d’être imprimé rien que pour toi.", F_TEXTE(56), y, x1 - x0)
+    y = p.paragraphe("est en train d’être imprimé rien que pour vous.", F_TEXTE(56), y, x1 - x0)
     y += 60
     p.texte("Il arrive " + arrivee + ".", F_TITRE(84), y, couleur=TERRA_FONCE)
     y += 175
