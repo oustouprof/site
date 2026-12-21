@@ -1,0 +1,266 @@
+# Journal de bord : Petite Truffe
+
+> **Dernière mise à jour : 21/12/2026, soir.** Ce journal est mis à jour après chaque grosse action.
+> Il est fait pour être lu seul, sans la conversation qui l'a produit. Il peut être transmis tel quel à une autre conversation Claude.
+> **Source qui fait foi :** ce fichier, et la boutique Shopify en direct. Certains anciens fichiers du dépôt sont périmés (voir section 8).
+
+---
+
+## 0. À l'attention d'une autre conversation Claude
+
+- **Qui écrit :** Claude Code. Il travaille dans le dépôt `oustouprof/site`, dossier `lancement/`, branche `claude/sleepy-johnson-154vq8`. Il a accès en écriture à la boutique Shopify (via l'API Admin GraphQL) et en lecture au catalogue public Printful.
+- **Le fondateur** est seul, débutant et sans budget d'avance. Il veut **ouvrir la boutique le 22/12/2026** et faire ses **premières ventes le 23/12/2026**.
+- **Ce qu'on attend de toi :** un prompt pour Claude Code qui fasse avancer le projet le plus loin possible, le plus vite possible. Le prompt doit tenir compte des limites de la section 9 : certaines actions ne peuvent être faites que par le fondateur.
+- **Limites techniques connues de Claude Code :**
+  - il ne peut pas modifier les politiques légales Shopify (droit `write_legal_policies` absent) ;
+  - il ne peut pas lire l'état de Shopify Payments ;
+  - il ne peut pas piloter l'app Printful ;
+  - il ne peut pas modifier un tarif de livraison à conditions multiples ;
+  - il ne peut pas retirer le mot de passe de la boutique.
+
+---
+
+## 1. En bref
+
+| | |
+|---|---|
+| Marque | **Petite Truffe** : accessoires personnalisés pour chiens et chats (photo et prénom de l'animal) |
+| Boutique | Shopify, forfait Basic, `czitmg-q1.myshopify.com`, domaine **atelierpetitetruffe.fr** (SSL actif) |
+| Marché | France métropolitaine uniquement, en français, en EUR |
+| Fournisseur | **Printful** (impression à la demande en Europe). App installée, commandes en confirmation manuelle |
+| Statut juridique | Micro-entreprise **déclarée le 21/12/2026** sur le guichet unique : vente à distance, début d'activité le 21/12/2026, nom commercial « Petite Truffe ». **SIRET en attente** (1 à 4 semaines) |
+| Modèle économique | Le client paie d'abord. Ensuite, le fondateur crée la commande dans Printful, qui débite sa carte. Pas de stock, pas d'échantillons (décision du fondateur) |
+| Boutique en ligne ? | **Non : protégée par mot de passe.** 7 produits actifs, derrière le mot de passe |
+| Commandes reçues | 0 (aucune commande test non plus) |
+
+**Verdict honnête pour le 22/12.** Ouvrir demain n'est possible que si **deux conditions** sont remplies :
+1. **Un moyen de paiement fonctionne vraiment.** Shopify Payments demande en principe le SIRET (voir 5.1).
+2. **Les mentions légales sont complètes**, médiateur de la consommation compris (voir 5.2 et 5.3).
+
+Si l'une des deux manque, il vaut mieux garder le mot de passe, tout préparer le 22, et ouvrir dès que c'est réglé.
+
+**Attention Noël.** Une commande passée le 23/12 ne sera **pas livrée avant Noël** : 2 à 5 jours ouvrés de fabrication, puis 4 à 10 jours ouvrés de livraison. Rien sur le site, dans les pubs ou dans les vidéos ne doit laisser croire le contraire.
+
+---
+
+## 2. Ce qui a été fait (chronologie)
+
+### Nuit du 20 au 21/12 (préparation, sans accès à Shopify)
+- **Marque :** nom, palette (terracotta `#C8623E`, sauge `#7C9A82`, crème `#F7F1E8`, encre `#2B2622`), logo, icône, favicons, profil et kit de marque (`marque/`).
+- **Fournisseur :** Printful retenu, Gelato en repli. Règle de prix : marge ≥ 40 % et ≥ 10 € par produit, livraison incluse.
+- **Designs :** 3 modèles d'affiche (Arche, Médaillon, Géométrique) et 3 de mug (Classique, Badge et pattes, Étoiles), en SVG et en PNG d'impression (`designs/`). Script qui prépare les fichiers d'impression à partir de la photo et du prénom du client (`designs/outils/petite_truffe_designs.py`).
+- **Contenus :** 30 scripts vidéo, plan sur 30 jours, accroches, bios, programme créateurs, saisonnalité (`contenu/`). Rien n'a été publié.
+- **E-mails :** bienvenue (3), panier abandonné (2), après achat, demande de photo (`emails/`). Pas encore configurés dans Shopify.
+- **Pubs :** plan préparé (`pubs/plan-pub.md`). Rien n'a été lancé.
+- **Juridique :** 6 brouillons et un fichier de vérifications sourcées (`legal/`), à faire relire.
+
+### 21/12, matin et après-midi : mise en place sur Shopify
+- Connexion par erreur à une autre boutique d'essai (3ma60i-76) : 3 brouillons y ont été créés. Rien n'a été supprimé ; à archiver à la main si elle ne sert pas.
+- Sur czitmg-q1 : produits, collections (pour-mon-chien, pour-mon-chat, idees-cadeaux), menus, logo et favicon.
+- Thème Horizon traduit et personnalisé. Il comprend un **champ « Prénom de l'animal » obligatoire** (14 caractères maximum). Le thème est publié, derrière le mot de passe.
+- Page Contact rédigée. Code **BIENVENUE10** créé : -10 %, une fois par client, non cumulable.
+- « Fabriqué en Europe » remplacé partout par « imprimé en Europe ».
+- **Fait par le fondateur :**
+  - test du panier OK (le prénom apparaît) ;
+  - format des prix « 32,90 € » ;
+  - boutique renommée « Petite Truffe » ;
+  - e-mail public contact@atelierpetitetruffe.fr ;
+  - domaine atelierpetitetruffe.fr acheté chez IONOS, DNS vérifié et correct.
+- Premières versions des politiques légales collées par le fondateur. Ce sont **encore des brouillons avec des crochets** (voir 5.2).
+- **Micro-entreprise :** déclaration remplie et signée par le fondateur lui-même ; Claude a seulement expliqué les champs. Les données personnelles ne figurent pas dans le dépôt.
+
+### 21/12, après-midi et soir : catalogue v2, prix, photos
+- **Catalogue v2 :** 4 nouveaux produits Printful (toile, mug portrait, duo de mugs, coffret toile + mug) et 7 produits « Bien-être ». Collections « Personnalisé » et « Bien-être ».
+- **Prix Printful revérifiés** dans le catalogue public et le barème d'expédition Europe. Le coffret toile + mug passe à 82,90 € pour rester à 40 % de marge. La gamelle surélevée est **archivée** (prix du marché trop bas).
+- Printful réglé en **confirmation manuelle** des commandes.
+- **Photos réelles des 7 produits Printful.** Ce sont les photos officielles Printful des produits vierges, avec notre design incrusté : 21 maquettes, 3 par produit.
+  - Chaque image porte la mention « Maquette : photo du produit Printful + notre design (prénom d'exemple) ».
+  - Chaque modèle est relié à sa photo.
+  - Les anciens visuels de design sont détachés des fiches mais gardés dans Fichiers.
+  - Outil : `designs/outils/maquettes_printful.py`.
+- **Mug portrait :** la version blanche est maintenant « Blanc, intérieur rose ». La fiche précise honnêtement que le mug noir est imprimé sans encre blanche : la zone imprimée a un noir un peu différent et les couleurs sont plus sombres.
+
+### 21/12, soir : audit complet et corrections
+- Audit en direct de la boutique, de tout le dépôt et des obligations légales, avec contre-vérification. Les résultats sont dans les sections 5 à 8.
+- **Corrections faites juste après l'audit :**
+  - les **6 produits Bien-être repassent en BROUILLON** : ils n'ont pas de fournisseur, contiennent des crochets « [À COMPLÉTER] » visibles et n'ont pas d'informations de sécurité. Ils ne sont pas supprimés ;
+  - « Bien-être » est **retiré du menu principal** ;
+  - la **taille de la toile** est ajoutée : 8 x 10 pouces, environ 20 x 25 cm (fiche toile et coffret toile + mug) ;
+  - la description Google du coffret toile + mug disait 79,90 € : **corrigée en 82,90 €**.
+- **Tentative échouée :** désactiver le tarif de livraison « Standard » à 7,99 €. L'API Shopify le refuse (tarif à conditions multiples). C'est au fondateur de le faire (voir 5.4).
+
+---
+
+## 3. Catalogue en vente (7 produits, tous Printful, tous ACTIFS)
+
+Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 %), avec le port Europe. Marge nette = prix − coût livré − frais de paiement (1,5 % + 0,25 €) − 12,4 % de cotisations URSSAF.
+
+| Produit (handle) | Prix | Coût livré | Marge nette | Après BIENVENUE10 |
+|---|---|---|---|---|
+| Affiche portrait 21×30 (`affiche-portrait-animal`) | 39,90 € | 15,58 € | 18,52 € (46 %) | 15,09 € (42 %) |
+| Mug « Maman de » (`mug-maman-de`) | 32,90 € | 12,65 € | 15,43 € (47 %) | 12,59 € (42,5 %) |
+| Coffret affiche + mug (`coffret-affiche-mug`) | 70,90 € | 28,23 € | 32,56 € (46 %) | 26,46 € (41,5 %) |
+| Toile 8×10 po (`toile-portrait-animal`) | 54,90 € | 24,95 € | 22,07 € (40,2 %, limite) | 17,34 € (35,1 %) |
+| Mug portrait, noir ou blanc intérieur rose (`mug-portrait-animal`) | 34,90 € | 14,90 € | 14,90 € (43 %) | 11,89 € (37,9 %) |
+| Duo de mugs Maman/Papa (`duo-mugs-maman-papa`) | 54,90 € | 21,61 € | 25,41 € (46 %) | 20,68 € (41,9 %) |
+| Coffret toile + mug (`coffret-toile-mug`) | 82,90 € | 37,60 € | 33,53 € (40,4 %, limite) | 26,39 € (35,4 %) |
+
+**À savoir sur les marges :**
+- Elles n'ont **jamais été vérifiées sur une vraie facture Printful** (TVA réellement facturée, devise, frais de change).
+- Le calcul ne compte pas l'abonnement Shopify, ni les frais plus élevés de PayPal si PayPal sert de solution de repli.
+- La toile et le coffret toile + mug sont à la limite des 40 %.
+
+**Produits Bien-être (6, en BROUILLON) :** tapis de fouille 22,90 €, kit occupation chien 34,90 €, kit chat curieux 24,90 €, lit donut 60 cm 44,90 €, gants de toilettage 19,90 €, kit brossage 34,90 €.
+- Aucun fournisseur n'est branché et leurs coûts sont inconnus.
+- Coûts livrés maximum (plafonds) : voir `produits/catalogue-v2.md`.
+- Pour les remettre en vente, il faut un compte CJ ou Syncee (entrepôt UE), créé par le fondateur, puis les vrais coûts, les photos du fournisseur, les délais et les informations de sécurité.
+
+**Comment se passe une commande :**
+1. Le client choisit le modèle et tape le prénom de son animal.
+2. Il paie.
+3. Il envoie sa photo en répondant à l'e-mail (toile, affiche, mug portrait et coffrets).
+4. Le fondateur prépare le fichier d'impression avec le script.
+5. Il crée la commande à la main dans Printful et la confirme. Printful débite sa carte.
+6. Printful imprime et expédie.
+
+---
+
+## 4. Ce qui est prêt
+
+- **Thème :** publié, en français. Accueil, fiches, champ prénom obligatoire, aucun crochet visible sur les 7 produits en vente.
+- **Domaine et marché :** domaine et SSL OK. Marché France actif, les autres marchés en brouillon. Devise EUR.
+- **Navigation :** collections Personnalisé, Pour mon chien, Pour mon chat, Idées cadeaux. Menu principal : Personnalisé, Pour mon chien, Pour mon chat, Idées cadeaux, Contact.
+- **Fiches :** photos réelles (maquettes Printful) sur les 7 produits.
+- **Code promo :** BIENVENUE10 actif.
+- **Pages :** page Contact propre ; politique de confidentialité propre (0 crochet).
+- **Printful :** app installée, confirmation manuelle.
+
+---
+
+## 5. Ce qui bloque l'ouverture (à régler le 22/12)
+
+| # | Point | Qui | Action |
+|---|---|---|---|
+| 5.1 | **Moyen de paiement** | Fondateur | Le bouton Shop Pay visible ne prouve pas que les paiements marchent. Shopify Payments, pour un micro-entrepreneur, demande : statut « Entreprise individuelle », SIRET à 14 chiffres, numéro fiscal, IBAN au même nom. Sans SIRET, demander par écrit au support Shopify si l'activation est possible avec le récépissé de dépôt. En parallèle, ouvrir PayPal Professionnel en solution de repli (demander à PayPal si une EI sans SIRET est acceptée). **Sans paiement, pas d'ouverture.** |
+| 5.2 | **Politiques légales** | Fondateur et Claude | Les 5 politiques en ligne (Mentions légales, CGV, Remboursement, Expédition, Coordonnées) commencent par « Brouillon » et contiennent au total environ 96 crochets. Remboursement et Expédition contiennent en plus du HTML parasite. Les versions du dépôt (`boutique/politiques-a-coller/`) en ont encore 58. Le fondateur donne ses valeurs publiques (nom + « EI », adresse publique, téléphone, formule pour le SIRET) ; Claude remplit les textes ; **le fondateur les colle** (Claude n'a pas le droit). Formule provisoire possible, à faire relire : « Immatriculation au RNE en cours (déclaration déposée le 21/12/2026), SIRET communiqué dès réception ». |
+| 5.3 | **Médiateur de la consommation** | Fondateur | Obligatoire dès la première vente (art. L612-1). Choisir un médiateur référencé par la CECMC (liste sur economie.gouv.fr/mediation-conso). Environ 25 à 85 € HT pour 3 ans selon l'organisme : c'est une dépense. Demander s'il accepte le récépissé sans SIRET. Donner ensuite à Claude le nom, l'adresse et le site. Le lien vers la plateforme européenne RLL/ODR ne doit plus être mis (règlement abrogé en 2025). |
+| 5.4 | **Livraison** | Fondateur | La zone France a 3 tarifs actifs, dont « Standard » à 7,99 € et « Standard » gratuit dès 65 €, alors que le site annonce « livraison incluse ». Dans Paramètres > Expédition et livraison > Profil général > France : supprimer ou désactiver les tarifs « Standard ». Garder seulement « Livraison standard (incluse) » à 0 €. L'API refuse de le faire. |
+| 5.5 | **Sécurité produit (GPSR, règlement UE 2023/988)** | Fondateur, puis Claude | Les 7 fiches disent « coordonnées du fabricant … sur simple demande », ce qui ne suffit pas. Il faut afficher le fabricant et la personne responsable dans l'UE (nom, adresse postale, e-mail) et les avertissements. Printful indique dans son aide une personne responsable UE (Sinden Ventures Limited, Chypre) et des données de sécurité. Le fondateur les relève dans l'app Printful (réglages GPSR), Claude les reporte sur les fiches. À faire relire : la boutique peut être elle-même considérée comme « fabricant ». |
+| 5.6 | **« Renoncer au contrat ici »** | Claude, puis feu vert | Obligatoire depuis le 19/06/2026. Les CGV en parlent, mais la page n'existe pas. Claude prépare une page avec un formulaire et la met dans le pied de page et dans l'e-mail de confirmation. |
+| 5.7 | **Commande test réelle** | Fondateur | Aucune commande n'a jamais été passée. Commander un mug et une affiche avec sa propre carte et BIENVENUE10. Vérifier : le prénom dans la commande, l'e-mail de demande de photo, la livraison à 0 €, l'absence de TVA, la remise. Créer la commande dans Printful pour lire le vrai coût, puis rembourser. |
+| 5.8 | **Printful prêt à produire** | Fondateur | Enregistrer une carte dans Printful (Billing). Désinscrire les ateliers de secours hors UE (Settings > Orders > Order fulfillment centers), sinon « imprimé en Europe » n'est pas garanti. Vérifier que les produits ou modèles Printful correspondent aux 7 fiches. Aucune variante n'est rattachée au lieu Printful : chaque commande se crée **à la main** dans Printful (c'est normal ici, à cause de la photo et du prénom). |
+
+---
+
+## 6. Plan proposé pour le 22/12
+
+| Heure | Fondateur | Claude |
+|---|---|---|
+| 08h-09h | Télécharger le récépissé de dépôt (guichet unique). Paramètres > Paiements : tenter Shopify Payments, contacter le support si le SIRET bloque, ouvrir PayPal Pro en repli. **Décision 1 : paiement OK ?** | Préparer les 5 politiques sans crochets avec les valeurs reçues. Préparer la page « Renoncer au contrat ici ». |
+| 09h-10h30 | Choisir et souscrire le médiateur. Envoyer à Claude : nom + « EI », adresse publique, téléphone, coordonnées du médiateur. **Décision 2 : médiateur OK ?** | Terminer les politiques. Préparer le menu de pied de page : Mentions légales, CGV, Livraison, Retours, Renoncer au contrat, Contact, Gérer mes cookies. |
+| 10h30-11h | Coller les 5 politiques. Supprimer les tarifs « Standard ». Taxes : aucune TVA collectée (franchise art. 293 B). Activer la bannière cookies (Paramètres > Confidentialité des clients) avec « Tout refuser ». Vérifier l'adresse de la boutique (Paramètres > Général), qui apparaît dans les e-mails. | Relecture des politiques en ligne. |
+| 11h-12h | Printful : carte, ateliers de secours, informations GPSR à relever. | Reporter les informations GPSR sur les 7 fiches. Créer les gabarits d'impression manquants (toile, mug portrait, coffret toile + mug). Écrire la procédure de traitement d'une commande. |
+| 12h-13h | | Adapter la notification « Confirmation de commande » (demande de photo, lien de rétractation). Vérifier que Shop Pay ne permet pas de commander sans prénom, sinon masquer les boutons de paiement accéléré. Ajouter un bandeau honnête sur les délais (« livraison en janvier »). |
+| 13h-14h30 | Commande test réelle, création dans Printful, remboursement. | Recalcul de la marge réelle à partir de la facture Printful. |
+| 14h30-15h30 | | Relecture complète, ordinateur et mobile : aucun crochet, prix justes, liens légaux valides, aucune promesse pour Noël. |
+| 15h30-16h | **Retirer le mot de passe EN DERNIER**, si les décisions 1 et 2 sont OK et le test réussi. | Mise à jour de ce journal. |
+| Soir | Créer les comptes TikTok et Instagram, publier les scripts 01 à 03 (`contenu/scripts/`). | |
+
+---
+
+## 7. Points secondaires (après l'ouverture)
+
+- **Factures :** facture conforme obligatoire en vente à distance (nom + EI, adresse, SIREN, numéro chronologique, mention 293 B). Shopify ne la produit pas nativement : prévoir une app ou un modèle. Tenir un livre des recettes dès la première vente.
+- **Mugs :** demander à Printful la déclaration de conformité contact alimentaire (CE 1935/2004). En attendant, aucune affirmation sur le lave-vaisselle ou le micro-ondes.
+- **Délais :** les confirmer sur les premières commandes.
+- **E-mails automatiques :** bienvenue et panier abandonné à configurer. Authentifier le domaine d'envoi des e-mails. Vérifier que la boîte contact@ reçoit bien les pièces jointes (les photos des clients).
+- **Duo de mugs :** vérifier comment le client saisit les deux textes (Maman de / Papa de).
+- **Fiche toile :** l'encart « Pour offrir » propose le coffret affiche + mug au lieu du coffret toile + mug.
+- **Formalités :**
+  - vérifier le nom « Petite Truffe » à l'INPI (classes 16 et 21) ;
+  - compte bancaire séparé (recommandé, pas obligatoire au début) ;
+  - première déclaration URSSAF probablement fin avril 2027 (à confirmer dans l'espace URSSAF).
+- **Autres :**
+  - produits Bien-être : fournisseur à choisir (CJ ou Syncee, compte à créer par le fondateur) ;
+  - BIENVENUE10 n'est pas réservé aux nouveaux clients (limite de Shopify) ;
+  - archiver la boutique d'essai 3ma60i-76.
+
+---
+
+## 8. Fichiers du dépôt (`lancement/`)
+
+**Font foi :**
+- `JOURNAL-DE-BORD.md` (ce fichier) ;
+- `produits/catalogue-v2.md` (prix et coûts ; ses statuts « Brouillon » sont anciens) ;
+- `boutique/politiques-a-coller/` (textes de base des politiques, encore avec crochets) ;
+- `legal/00-verifications.md` (vérifications juridiques sourcées) ;
+- `designs/outils/` (scripts d'impression et de maquettes) ;
+- `designs/maquettes-printful/` (photos des fiches) ;
+- `contenu/`, `emails/`, `marque/`.
+
+**Périmés, à ne pas suivre sans recouper :**
+- `rapport/RAPPORT_MATIN.md` et `rapport/crochets-restants.md` (écrits avant le catalogue v2) ;
+- `produits/marges.xlsx` (anciennes marges de 51 à 53 %, sans les 4 nouveaux produits) ;
+- `pubs/plan-pub.md` (seuils de pub calculés sur les anciennes marges, échantillon prévu) ;
+- les mentions d'échantillons dans le plan 30 jours et dans plusieurs scripts (le fondateur a décidé de ne pas en commander) ;
+- `JOURNAL.md` (journal détaillé heure par heure, utile pour l'historique ; ce fichier-ci le résume et le corrige).
+
+---
+
+## 9. Règles de travail (toujours valables)
+
+**Claude ne fait jamais :**
+- payer quoi que ce soit ;
+- saisir un mot de passe ou des données bancaires ;
+- créer un compte au nom du fondateur ;
+- publier en son nom sur les réseaux, ou lancer une publicité ;
+- supprimer : il archive ou passe en brouillon ;
+- retirer le mot de passe de la boutique : c'est le fondateur, en dernier ;
+- publier un faux avis, un faux stock, un faux prix barré ou une fausse urgence ;
+- utiliser une photo IA qui montre un autre produit que celui livré ;
+- affirmer quelque chose de non vérifié sur la santé ou la sécurité des animaux ;
+- reproduire une marque, un personnage ou une œuvre protégée.
+
+**Pour le reste :**
+- Tout texte juridique est un brouillon « à faire relire ».
+- Aucune donnée personnelle du fondateur (pièce d'identité, famille, adresse personnelle) dans le dépôt ni dans ce journal.
+- Le fondateur a donné son accord pour toutes les actions réversibles sur la boutique et les fichiers.
+
+---
+
+## 10. Repères techniques
+
+- **Thème publié :** `gid://shopify/OnlineStoreTheme/215160553811`. Modèles `product`, `product.coffret`, `product.bien-etre`.
+- **Menu principal :** `gid://shopify/Menu/353627046227`. Publication « Boutique en ligne » : `gid://shopify/Publication/393297592659`.
+- **Produits :**
+
+| Produit | ID |
+|---|---|
+| Affiche | 15663690842451 |
+| Mug « Maman de » | 15663691727187 |
+| Coffret affiche + mug | 15663692415315 |
+| Toile | 15664476094803 |
+| Mug portrait | 15664478650707 |
+| Duo de mugs | 15664481141075 |
+| Coffret toile + mug | 15664483762515 |
+| Bien-être, en brouillon | 15664485957971, 15664486023507, 15664486121811, 15664488874323, 15664489005395, 15664489103699 |
+| Gamelle (archivée) | 15664489202003 |
+
+- **Collections :** Personnalisé 713958097235, Bien-être 713958130003.
+- **Variantes Printful :**
+
+| Produit Printful | Produit | Variante(s) |
+|---|---|---|
+| Affiche 21×30 | 268 | 8947 |
+| Mug blanc 11 oz | 19 | 1320 |
+| Mug noir | 300 | 9323 |
+| Mug intérieur rose | 403 | 12578 |
+| Toile 8×10 | 3 | 19293 |
+
+- **Livraison :** profil général `gid://shopify/DeliveryProfile/232525758803`, zone France `gid://shopify/DeliveryZone/749427032403`.
+
+---
+
+## 11. Historique de ce journal
+
+- **21/12/2026, soir :** création du journal de bord après l'audit complet (boutique en direct, dépôt, obligations légales, contre-vérification). Produits Bien-être en brouillon, menu, taille de la toile et description Google du coffret toile + mug corrigés.
