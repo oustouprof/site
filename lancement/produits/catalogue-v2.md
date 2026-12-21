@@ -41,7 +41,7 @@ Le duo n'affiche aucun « au lieu de » : un mug « Papa de » n'est pas vendu s
 
 ## 2. Collection « Bien-être » (fournisseur : à choisir, Syncee ou CJ, entrepôt UE)
 
-Règle : produits tagués `bien-etre`. Elle compte 7 produits, tous en brouillon, avec les tags `a-verifier` et `fournisseur-a-choisir`. Ils ont un modèle de fiche dédié (`product.bien-etre`) : pas de délai d'impression, pas d'offre de coffret, et un renvoi vers le vétérinaire.
+Règle : produits tagués `bien-etre`. Elle comptait 7 produits, tous en brouillon (6 depuis l'archivage de la gamelle), avec les tags `a-verifier` et `fournisseur-a-choisir`. Ils ont un modèle de fiche dédié (`product.bien-etre`) : pas de délai d'impression, pas d'offre de coffret, et un renvoi vers le vétérinaire.
 **Aucun coût réel n'a été relevé** : les prix d'achat ne s'affichent qu'une fois connecté. Le plafond ci-dessous est le coût livré maximal qui respecte la règle 40 % / 10 €.
 
 | Produit | Prix de vente | Plafond de coût livré |
@@ -52,7 +52,7 @@ Règle : produits tagués `bien-etre`. Elle compte 7 produits, tous en brouillon
 | Lit rond à bords relevés, Ø 60 cm env. (`lit-donut-60`) | 44,90 € | 20,44 € |
 | Gants de toilettage en silicone (`gants-toilettage-silicone`) | 19,90 € | 6,88 € |
 | Kit brossage de saison (`kit-brossage-saison`) | 34,90 € | 15,83 € |
-| Gamelle surélevée chat (`gamelle-surelevee-chat`) | 29,90 € | 13,53 € |
+| ~~Gamelle surélevée chat (`gamelle-surelevee-chat`)~~ : **archivée le 21/12** (tag `ecarte-prix-marche`), récupérable à tout moment | 29,90 € | 13,53 € |
 
 Vérification du 21/12/2026 :
 - **Coûts fournisseurs :** aucun coût livré en France depuis un entrepôt UE n'est visible sans compte, ni chez CJ, ni chez Syncee, ni chez BigBuy. Les seuls coûts publics viennent de CJ, en USD hors taxes, sans entrepôt confirmé : lick mat 5,42 à 8,76 $, gamelle anti-glouton 1,29 à 2,11 $, brosse autonettoyante 6,42 $ (depuis la Chine), gant 0,66 à 6,96 $ (lots de 1 à 6), lit rond en peluche 10,91 à 34,77 $. Ces prix sont compatibles avec les plafonds avant port, mais le port depuis l'UE reste à relever une fois connecté.
