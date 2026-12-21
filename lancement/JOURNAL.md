@@ -65,3 +65,14 @@
 - Créé sur « Ma boutique » : 3 produits en BROUILLON (affiche 16391874052430, mug 16391873888590, coffret 16391874216270 ; prix 39,90 / 32,90 / 70,90, sans prix barré, stock non suivi, catégories affiche et mug renseignées) ; 3 collections intelligentes (pour-mon-chien, pour-mon-chat, idees-cadeaux) publiées sur la boutique en ligne (boutique sous mot de passe) ; copie de thème non publiée « Petite Truffe - travail 21/12/2026 » (213123989838) avec modifications EN ATTENTE, non enregistrées.
 - Puis demande : « fait tout sur la boutique czitmg-q1.myshopify.com ». Connexion Shopify basculée : il faut autoriser czitmg-q1. Rien n'a été supprimé sur « Ma boutique » (à archiver à la main si inutile).
 - Adaptation Horizon enregistrée dans boutique/horizon/.
+
+## 21/12/2026, suite : application sur czitmg-q1.myshopify.com
+- Boutique connectée : czitmg-q1 (« Ma boutique », Basic, EUR, français, protégée par mot de passe, thème Horizon en ligne).
+- **Produits en BROUILLON** (non visibles en boutique) : affiche-portrait-animal (15663690842451, 39,90 €), mug-maman-de (15663691727187, 32,90 €), coffret-affiche-mug (15663692415315, 70,90 €, modèle « coffret »). Pas de prix barré, stock non suivi, livraison requise.
+- **Collections** intelligentes par étiquette, publiées : pour-mon-chien, pour-mon-chat, idees-cadeaux (ordre manuel : coffret, affiche, mug).
+- **Fichiers** : petite-truffe-logo.png et petite-truffe-favicon.png.
+- **Menus** : principal = Pour mon chien, Pour mon chat, Idées cadeaux, Contact ; pied de page = Contact, Politique de confidentialité, Rechercher.
+- **Copie de thème NON publiée** « Petite Truffe - travail 21/12/2026 » (215160553811) : logo, favicon, couleurs, police Fraunces, nom affiché « Petite Truffe » (réglage du thème, car le nom de la boutique ne se change pas par l'API), bandeau d'annonce, accueil (bannière sans illustration, 4 engagements, nos créations, comment ça marche, FAQ), pied de page et newsletter en français, fiche produit avec bloc « Prénom de l'animal » obligatoire (14 caractères max), engagements, délai, lien vers le coffret ; pages 404, panier, collections, contact et mot de passe traduites.
+- **Pages légales : NON importées.** La connexion Shopify n'a pas le droit `write_legal_policies` : l'appel a été refusé, rien n'a été écrit. La politique de confidentialité générée par Shopify est conservée telle quelle. Les textes HTML prêts à coller sont dans `boutique/politiques-html/`.
+- Contrôles : captures ordinateur et mobile de l'accueil correctes ; la fiche produit renvoie « page introuvable » tant que les produits sont en brouillon (normal) ; le test du panier avec « Zoé » sera à faire après activation.
+- Rien n'a été supprimé, aucun produit activé, aucun thème publié.

@@ -8,7 +8,7 @@
 
 1. **La marque est prête** : Petite Truffe (logo, icône, palette, ton). Le nom reste à vérifier.
 2. **La gamme est validée par le calcul des marges** : affiche portrait 39,90 €, mug « Maman de [prénom] » 32,90 €, coffret 70,90 €, livraison incluse. Les coûts sont **estimés** : les sites des fournisseurs étaient bloqués cette nuit.
-3. **La boutique est prête à importer, pas importée** : Shopify demandait une reconnexion que je ne pouvais pas faire. CSV en brouillon, textes, page d'accueil, snippet « Prénom de l'animal », guide de 25 min, maquette avec captures mobile et ordinateur.
+3. **La boutique est appliquée sur Shopify (czitmg-q1), sans rien mettre en ligne** : 3 produits en brouillon, collections, menus, copie de thème non publiée avec le champ « Prénom de l'animal ». Restent à faire à la main : pages légales, livraison, paiements, nom, activation.
 4. **Le marketing est prêt, rien n'est publié** : 30 scripts sans visage, plan sur 30 jours (à partir du 22/12), 10 accroches A/B, bios, programme créateurs, Saint-Valentin et Fête des mères, 7 e-mails, plan pub avec règles d'arrêt chiffrées.
 5. **Les pages légales sont en brouillon** (mentions, CGV, retours, livraison, confidentialité, contact), **à faire relire**.
 
@@ -34,22 +34,30 @@ Décisions détaillées et horodatées : `JOURNAL.md`.
 
 ## 3. Checklist humaine, dans l'ordre
 
-Dans les liens Shopify, remplace `TA-BOUTIQUE` par l'identifiant de ta boutique (visible dans l'adresse de l'admin).
+Les liens Shopify pointent vers ta boutique czitmg-q1.
 
 | # | Action | Temps | Lien |
 |---|---|---|---|
-| 1 | Vérifier que la boutique « Nid Rangé » est bien sur ton compte Shopify, et **reconnecter Shopify à Claude** (commande `/mcp` dans Claude Code) si tu veux qu'une session applique tout pour toi | 5 min | https://admin.shopify.com |
+| 1 | **Renommer la boutique** « Ma boutique » en « Petite Truffe » (l'API ne le permet pas ; le thème affiche déjà « Petite Truffe ») | 2 min | https://admin.shopify.com/store/czitmg-q1/settings/general |
 | 2 | **Relever les vrais coûts Printful** (région France, EUR) : affiche 21 x 30, mug 11 oz, plaid ; prix TTC, port 1er article et article suivant, champ « Fulfilled in » (lieu de fabrication). Les saisir dans `produits/marges.xlsx` et regarder la colonne Statut | 20 min | https://www.printful.com (compte gratuit) |
 | 3 | Créer la micro-entreprise sur le guichet unique (activité : vente de marchandises en ligne), puis remplacer les `[SIRET]` | 30 min | https://formalites.entreprises.gouv.fr |
-| 4 | Importer la boutique : suivre `boutique/GUIDE-IMPORT.md` (copie du thème, 4 produits de rangement en brouillon, import CSV, collections, page d'accueil, nom). **Ou** coller `boutique/APPLIQUER-AVEC-CLAUDE.md` dans une session avec Shopify reconnecté | 25 min | https://admin.shopify.com/store/TA-BOUTIQUE/products |
-| 5 | Activer Shopify Payments (identité, IBAN) ; noter les vrais frais de paiement dans le classeur | 15 min | https://admin.shopify.com/store/TA-BOUTIQUE/settings/payments |
+| 4 | **Déjà fait par Claude sur czitmg-q1** (voir l'encadré ci-dessous). À faire : coller les 4 pages légales de `boutique/politiques-html/` (Paramètres > Politiques), compléter les `[…]`, régler la livraison France à 0 € | 25 min | https://admin.shopify.com/store/czitmg-q1/settings/legal |
+| 5 | Activer Shopify Payments (identité, IBAN) ; noter les vrais frais de paiement dans le classeur | 15 min | https://admin.shopify.com/store/czitmg-q1/settings/payments |
 | 6 | Installer l'app Printful, lier les 3 produits, générer les maquettes officielles (mockups) et remplacer les visuels de design par ces maquettes | 30 min | https://apps.shopify.com/search?q=Printful |
 | 7 | Commander **1 échantillon de l'affiche** avec la photo de ton animal (≈ 17 € estimés, déduits des 150 €) ; le mug en option (≈ 15 €) | 10 min | Tableau de bord Printful > Échantillons |
-| 8 | Vérifier le nom à l'INPI (classes 16, 21, 24 et celles de `marque/noms.md`), puis acheter le domaine | 20 min | https://data.inpi.fr puis https://admin.shopify.com/store/TA-BOUTIQUE/settings/domains |
+| 8 | Vérifier le nom à l'INPI (classes 16, 21, 24 et celles de `marque/noms.md`), puis acheter le domaine | 20 min | https://data.inpi.fr puis https://admin.shopify.com/store/czitmg-q1/settings/domains |
 | 9 | Créer les comptes TikTok et Instagram **professionnels** avec les bios de `contenu/bios-et-lien.md` et `marque/icone-1080.png` | 15 min | Dans les apps (Paramètres > Compte > Passer à un compte professionnel) |
 | 10 | Tourner et publier les **scripts 01 à 03** (faisables sans échantillon), le 22, le 23 et le 24/12 | 1 h | `contenu/scripts/` |
 | 11 | Faire relire les pages légales ; **choisir et payer un médiateur de la consommation** (obligatoire) ; prévoir le lien « Renoncer au contrat ici » (obligation en vigueur depuis le 19/06/2026, voir `legal/00-verifications.md`) | 1 à 2 h | https://www.economie.gouv.fr/mediation-conso |
-| 12 | Quand tout est validé (coûts, lieu de fabrication, légal, échantillon reçu) : enlever tous les `[À CONFIRMER]`, passer les produits en Actif, créer BIENVENUE10, retirer le mot de passe | 15 min | https://admin.shopify.com/store/TA-BOUTIQUE/online_store/preferences |
+| 12 | Quand tout est validé (coûts, lieu de fabrication, légal, échantillon reçu) : enlever tous les `[À CONFIRMER]`, passer les 3 produits en Actif, **tester le panier avec le prénom « Zoé »** sur la copie de thème, **publier la copie « Petite Truffe - travail 21/12/2026 »** (Boutique en ligne > Thèmes > Publier), créer BIENVENUE10, retirer le mot de passe | 20 min | https://admin.shopify.com/store/czitmg-q1/themes |
+| 13 | Si elles ne servent pas : archiver les 3 produits et le thème de travail créés par erreur sur l'autre boutique « Ma boutique » (3ma60i-76) | 5 min | https://admin.shopify.com/store/3ma60i-76/products |
+
+### Ce qui est déjà sur Shopify (czitmg-q1), appliqué le 21/12/2026
+
+- 3 produits **en brouillon** : affiche (39,90 €), mug (32,90 €), coffret (70,90 €). Pas de prix barré, stock non suivi.
+- 3 collections : Pour mon chien, Pour mon chat, Idées cadeaux. Menu principal et menu de pied de page en français. Logo et favicon importés.
+- Copie de thème **non publiée** « Petite Truffe - travail 21/12/2026 » : marque, accueil, fiche produit avec champ « Prénom de l'animal » obligatoire, textes en français. Le thème en ligne n'a pas changé.
+- **Non fait** : pages légales (la connexion n'a pas le droit d'écrire les politiques, à coller à la main), livraison, paiements, nom de la boutique, BIENVENUE10, activation des produits, publication du thème.
 
 **Ne rien publier tant qu'un crochet `[…]` reste visible** sur une fiche ou une page.
 
