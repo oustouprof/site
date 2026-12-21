@@ -5,9 +5,9 @@
 
 *Dernière mise à jour : [DATE]*
 
-## 1. Fabriqué à la demande, en Europe [À CONFIRMER produit par produit]
+## 1. Imprimé à la demande en Europe (Espagne ou Lettonie) [à vérifier dans Printful]
 
-Chaque produit Petite Truffe est fabriqué **uniquement après votre commande**, à l'unité, avec la photo ou le prénom de votre animal. La fabrication est assurée par notre partenaire d'impression **[NOM DU FOURNISSEUR]**, dans un de ses ateliers situés dans l'Union européenne ([PAYS DE PRODUCTION À CONFIRMER]). Le partenaire choisit l'atelier le plus adapté au produit et à l'adresse de livraison.
+Chaque produit Petite Truffe est fabriqué **uniquement après votre commande**, à l'unité, avec la photo ou le prénom de votre animal. L'impression est assurée par notre partenaire d'impression **[NOM DU FOURNISSEUR]**, dans un de ses ateliers en Europe (Espagne ou Lettonie) [à vérifier dans Printful]. Le mug vierge est fabriqué en Chine et le papier de l'affiche au Japon [à vérifier dans Printful]. Le partenaire choisit l'atelier le plus adapté au produit et à l'adresse de livraison.
 
 Nous n'avons pas de stock : c'est ce qui nous permet de personnaliser chaque pièce.
 

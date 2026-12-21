@@ -1,7 +1,7 @@
 # Fournisseur Printful : relevé produits, prix, livraison, GPSR
 
 **Date du relevé : 21/12/2026 (vers 04h40-05h00, heure de Paris)**
-**Statut : relevé partiel, tous les chiffres sont à vérifier dans le tableau de bord Printful avant de fixer les prix de vente.**
+**Statut : relevé partiel de la nuit.** **Mise à jour du 21/12/2026 : coûts réels relevés sur printful.com (TTC, livraison Europe) pour les 2 produits vendus** : affiche Enhanced Matte Paper Poster 21 x 30 cm 8,41 € + livraison 4,99 € ; mug White Glossy 11 oz 6,64 € + livraison 4,49 € ; coffret (les deux) 15,05 € + livraison estimée à 7,98 € (4,99 € + environ 3 € pour le 2e article, **à vérifier**). Ils sont reportés dans `marges.xlsx`. Les autres chiffres ci-dessous restent ceux de la nuit, à vérifier.
 
 ## 0. À lire d'abord : ce qui a bloqué
 
@@ -42,10 +42,10 @@ Légende : TTC = TVA incluse ; « USD » = prix de la zone Amérique du Nord, **
 | **Gamelle « Pet Bowl »** | 18 oz et 32 oz (environ 0,53 L et 0,95 L, conversion de ma part) | 21,92 USD (HT). Un extrait indiquait **27,77 EUR TTC** avec une estimation de livraison aux Pays-Bas, mais une seconde recherche ne l'a pas retrouvé : **à vérifier** | « à partir de 10,89 USD » (zone non précisée) ; tarifs différents pour 18 oz et 32 oz : à vérifier | **à vérifier** : la page dit « disponible seulement dans certains pays » ; une source tierce (podvector.ai) dit qu'il est stocké en UE, non confirmé par Printful | Inox double paroi, base antidérapante en caoutchouc, passe au lave-vaisselle une fois la base retirée. | à vérifier |
 | **Tapis de gamelle « Pet Feeding Mat »** | forme d'os 19″ × 14″ et 30″ × 18″ (env. 48 × 36 et 76 × 46 cm) | à vérifier | à vérifier | à vérifier | à vérifier | à vérifier |
 | **Collier « Pet Collar » et laisse « Pet Leash »** | à vérifier | à vérifier | à vérifier | à vérifier | Collier : lavage à la main, savon doux, ou machine en filet, cycle délicat ; séchage à l'air. | à vérifier |
-| **Mug blanc brillant 11 oz** (pour le propriétaire) | 11 oz (env. 33 cl) | 6,07 USD (HT). EUR : **à vérifier** | un tableau Europe indiquait **6,09 USD** pour un mug 11 oz + **2,05 USD** par article supplémentaire (date de la page inconnue) | à vérifier | céramique, détails à vérifier | un fichier par taille de mug ; gabarit dans « File guidelines » ; pixels à vérifier |
+| **Mug blanc brillant 11 oz** (pour le propriétaire) | 11 oz (env. 33 cl) | 6,07 USD (HT). EUR : **à vérifier** | un tableau Europe indiquait **6,09 USD** pour un mug 11 oz + **2,05 USD** par article supplémentaire (date de la page inconnue) | impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine (information du propriétaire, 21/12/2026, à vérifier dans Printful) | céramique, détails à vérifier | un fichier par taille de mug ; gabarit dans « File guidelines » ; pixels à vérifier |
 | **Mug noir brillant 11 oz** | 11 oz | 8,11 USD (HT) | voir ci-dessus | à vérifier | à vérifier | à vérifier |
 | **Tote bag « Eco Tote Bag – Econscious EC8000 »** | taille unique | **15,47 EUR TTC**, une face imprimée (15,01 EUR TTC en quantité, -3 %) ; impression recto-verso : +5,25 EUR | « à partir de 4,49 EUR » (estimation de livraison affichée pour l'Allemagne) | probable (prix fixe en EUR et livraison Allemagne), **lieu exact à vérifier** | coton bio selon la gamme « Econscious », détails à vérifier | à vérifier |
-| **Poster « Enhanced Matte Paper Poster »** | 21 × 30 cm et formats en pouces | 5,50 USD (petit format, HT) ; 21 × 30 cm « à partir de 8,32 » (devise non précisée) | à vérifier | à vérifier | papier mat | 150 dpi min. ; exemple officiel : poster 10 × 10″ = 1 500 × 1 500 px |
+| **Poster « Enhanced Matte Paper Poster »** | 21 × 30 cm et formats en pouces | 5,50 USD (petit format, HT) ; 21 × 30 cm « à partir de 8,32 » (devise non précisée) | à vérifier | impression en Espagne ou en Lettonie ; papier fabriqué au Japon (information du propriétaire, 21/12/2026, à vérifier dans Printful) | papier mat | 150 dpi min. ; exemple officiel : poster 10 × 10″ = 1 500 × 1 500 px |
 | **Lit pour animal** | — | aucun résultat trouvé | — | — | — | — |
 
 ### Remarques importantes sur les produits pour animaux
@@ -73,6 +73,7 @@ Légende : TTC = TVA incluse ; « USD » = prix de la zone Amérique du Nord, **
 
 - Printful annonce des sites en propre en **Lettonie (Riga)** et en **Espagne**, plus le **Royaume-Uni** (hors UE : à éviter pour la France à cause des formalités douanières). Les produits « all-over print » (bandana, coussins, plaids) sont surtout fabriqués à Tijuana (Mexique) et Riga (Lettonie), plus des partenaires.
 - Le centre d'aide indique l'arrêt du **stockage** (warehousing) en Lettonie, Espagne, Royaume-Uni et Canada, avec transfert vers l'Allemagne. Cela concerne le stockage de produits du marchand, pas forcément l'impression à la demande : **à vérifier**.
+- **Mise à jour du 21/12/2026 (information du propriétaire)** : l'affiche et le mug sont imprimés en Espagne ou en Lettonie ; le mug vierge vient de Chine et le papier du Japon (à vérifier dans Printful, champ « Fulfilled in »). Sur la boutique, écrire « imprimé en Europe », jamais « fabriqué en Europe ».
 - Sources : printful.com/print-on-demand-europe ; help.printful.com, « What do I need to know about product storage changes in the EU, UK, and Canada facilities? » ; printful.com/blog/printfuls-next-chapter-were-expanding-to-europe
 
 ## 6. GPSR (sécurité des produits, UE)
@@ -160,3 +161,5 @@ Légende : TTC = TVA incluse ; « USD » = prix de la zone Amérique du Nord, **
 - Printful est solide pour le **tote bag** (prix EUR TTC trouvé) et probablement le **mug** et le **bandana** (version UE mentionnée).
 - Points faibles pour notre concept : pas de plaid polaire clair, gamelle et produits pour animaux en partie **sous-traités** (fabrication UE non garantie), et **pas de personnalisation par photo native** dans l'app Shopify.
 - Ne pas trancher avant d'avoir les prix EUR TTC réels du tableau de bord.
+- **Mise à jour du 21/12/2026** : coûts réels de l'affiche et du mug relevés (voir l'en-tête) ; avec eux, l'affiche, le mug et le coffret dépassent 51 % de marge nette avant publicité (`selection.md`).
+- **Origine (21/12/2026, information du propriétaire)** : impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon (à vérifier dans Printful). Formule à utiliser : « imprimé en Europe ».

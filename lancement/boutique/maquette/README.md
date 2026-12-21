@@ -31,7 +31,7 @@ Les textes sont **repris tels quels** de `page-accueil.md`, `fiche-produit-eleme
 - **Longueur du prénom** : réglé, 14 caractères partout (snippet, fiches, FAQ, `designs/README.md`, maquette). Les affiches tiennent jusqu'à 17-18 ; 14 est gardé par prudence pour le mug (voir `designs/README.md`).
 - **Doublon description / accordéons** : réglé. « Livraison et retours » et le bloc sécurité restent dans la description ; les accordéons proposés ont été retirés de la maquette et de `fiche-produit-elements.md`.
 - **« Nos créations » et non « Best-sellers »** : la boutique n'a aucune vente, le titre « Best-sellers » serait faux (`page-accueil.md`).
-- **« Fabriqué à la demande en Europe »** : la maquette affiche la version d'attente (« Fabriqué à la demande… ») tant que le lieu de fabrication n'est pas vérifié (à confirmer dans Printful, champ « Fulfilled in »).
+- **« Imprimé à la demande en Europe »** : la maquette affiche cette ligne et, dans le bloc sécurité, « Origine : imprimée en Europe (Espagne ou Lettonie), papier fabriqué au Japon » (impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon ; à vérifier dans Printful, champ « Fulfilled in »). Jamais « fabriqué en Europe ».
 - **Newsletter** : version A (sans code). La version B (-10 %) ne s'affiche que le jour où BIENVENUE10 existe dans Remises.
 
 ## Fichiers

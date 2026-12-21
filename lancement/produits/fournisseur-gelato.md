@@ -49,7 +49,7 @@ Formule Gelato : port total = port du 1er article + port de l'article suppl. x (
 - Gelato annonce un réseau de production locale (selon les pages : « 250+ partenaires dans 32 pays », « 130+ » ou « 140+ » partenaires : chiffres contradictoires) et dit produire **environ 95 % des commandes près du client**.
 - La page « Print On Demand in France » annonce une impression locale en France, **sans dire quels produits** y sont fabriqués.
 - Gelato précise qu'une commande peut parfois être envoyée à un producteur d'un autre pays (stock, capacité).
-- Conclusion : la production dans l'UE pour la France est **probable mais pas garantie produit par produit**. À vérifier dans le catalogue (filtre région de livraison « Europe » / « France ») et, si besoin, par écrit auprès du support Gelato avant d'écrire « fabriqué en Europe » sur la boutique.
+- Conclusion : la production dans l'UE pour la France est **probable mais pas garantie produit par produit**. À vérifier dans le catalogue (filtre région de livraison « Europe » / « France ») et, si besoin, par écrit auprès du support Gelato avant d'écrire « imprimé en Europe » sur la boutique. Ne jamais écrire « fabriqué en Europe » : les supports vierges peuvent venir d'ailleurs (chez Printful, fournisseur retenu au lancement, le mug vierge vient de Chine et le papier du Japon ; à vérifier dans Printful).
 
 ## 3. TVA
 

@@ -1,3 +1,5 @@
+> **21/12/2026 : la version en ligne fait foi.** Les fiches publiées dans Shopify (sans crochet) sont copiées dans `boutique/fiches-en-ligne/`. Ce fichier garde les notes de travail entre crochets.
+
 # Fiches produits : Petite Truffe
 
 *Généré le 21/12/2026 à partir du même script que `produits-import.csv` : le HTML ci-dessous est identique, caractère pour caractère, à la colonne « Body (HTML) » du CSV.*
@@ -32,7 +34,7 @@ Réglages communs aux 3 produits : statut Brouillon ; non publié ; aucun prix b
 
 - Fabricant : [À COMPLÉTER depuis l'app Printful], réglages GPSR de la boutique (Printful indique qu'un vendeur établi dans l'UE utilise ses propres coordonnées comme personne responsable).
 - Personne responsable dans l'UE : Petite Truffe, [NOM], [ADRESSE], [EMAIL].
-- Lieu de fabrication : [À COMPLÉTER : champ « Fulfilled in »]. N'écrire « fabriqué en Europe » qu'une fois ce champ vérifié.
+- Origine : imprimée en Europe (Espagne ou Lettonie), papier fabriqué au Japon (à vérifier dans Printful, champ « Fulfilled in »). Écrire « imprimé en Europe », jamais « fabriqué en Europe ».
 - Source : https://support.printful.com/hc/en-us/articles/41396590225297-How-do-I-make-my-products-compliant-with-the-GPSR-requirements (non consultable cette nuit, réseau bloqué ; repris de `produits/fournisseur-printful.md`).
 
 ### Description (HTML, identique au CSV)
@@ -73,7 +75,7 @@ Réglages communs aux 3 produits : statut Brouillon ; non publié ; aucun prix b
 <h3>Informations sur la sécurité du produit</h3>
 <p>Fabricant : [À COMPLÉTER depuis l'app Printful : réglages GPSR de la boutique]<br>
 Personne responsable dans l'UE : Petite Truffe, [NOM], [ADRESSE], [EMAIL]<br>
-Lieu de fabrication : [À COMPLÉTER : champ « Fulfilled in » du catalogue Printful]</p>
+Origine : imprimée en Europe (Espagne ou Lettonie), papier fabriqué au Japon</p>
 ```
 
 ---
@@ -100,7 +102,7 @@ Lieu de fabrication : [À COMPLÉTER : champ « Fulfilled in » du catalogue Pri
 
 - Fabricant : [À COMPLÉTER depuis l'app Printful], réglages GPSR de la boutique (Printful indique qu'un vendeur établi dans l'UE utilise ses propres coordonnées comme personne responsable).
 - Personne responsable dans l'UE : Petite Truffe, [NOM], [ADRESSE], [EMAIL].
-- Lieu de fabrication : [À COMPLÉTER : champ « Fulfilled in »]. N'écrire « fabriqué en Europe » qu'une fois ce champ vérifié.
+- Origine : imprimé en Europe (Espagne ou Lettonie), mug vierge fabriqué en Chine (à vérifier dans Printful, champ « Fulfilled in »). Écrire « imprimé en Europe », jamais « fabriqué en Europe ».
 - Source : https://support.printful.com/hc/en-us/articles/41396590225297-How-do-I-make-my-products-compliant-with-the-GPSR-requirements (non consultable cette nuit, réseau bloqué ; repris de `produits/fournisseur-printful.md`).
 
 ### Description (HTML, identique au CSV)
@@ -134,7 +136,7 @@ Lieu de fabrication : [À COMPLÉTER : champ « Fulfilled in » du catalogue Pri
 <h3>Informations sur la sécurité du produit</h3>
 <p>Fabricant : [À COMPLÉTER depuis l'app Printful : réglages GPSR de la boutique]<br>
 Personne responsable dans l'UE : Petite Truffe, [NOM], [ADRESSE], [EMAIL]<br>
-Lieu de fabrication : [À COMPLÉTER : champ « Fulfilled in » du catalogue Printful]<br>
+Origine : imprimé en Europe (Espagne ou Lettonie), mug vierge fabriqué en Chine<br>
 Matériau au contact des aliments : céramique. Conformité : [À VÉRIFIER auprès de Printful]</p>
 ```
 
@@ -162,7 +164,7 @@ Matériau au contact des aliments : céramique. Conformité : [À VÉRIFIER aupr
 
 - Fabricant : [À COMPLÉTER depuis l'app Printful], réglages GPSR de la boutique (Printful indique qu'un vendeur établi dans l'UE utilise ses propres coordonnées comme personne responsable).
 - Personne responsable dans l'UE : Petite Truffe, [NOM], [ADRESSE], [EMAIL].
-- Lieu de fabrication : [À COMPLÉTER : champ « Fulfilled in »]. N'écrire « fabriqué en Europe » qu'une fois ce champ vérifié.
+- Origine : affiche et mug imprimés en Europe (Espagne ou Lettonie) ; papier de l'affiche fabriqué au Japon, mug vierge fabriqué en Chine (à vérifier dans Printful, champ « Fulfilled in »). Écrire « imprimé en Europe », jamais « fabriqué en Europe ».
 - Source : https://support.printful.com/hc/en-us/articles/41396590225297-How-do-I-make-my-products-compliant-with-the-GPSR-requirements (non consultable cette nuit, réseau bloqué ; repris de `produits/fournisseur-printful.md`).
 
 ### Description (HTML, identique au CSV)
@@ -204,7 +206,7 @@ Matériau au contact des aliments : céramique. Conformité : [À VÉRIFIER aupr
 <h3>Informations sur la sécurité du produit</h3>
 <p>Fabricant : [À COMPLÉTER depuis l'app Printful : réglages GPSR de la boutique]<br>
 Personne responsable dans l'UE : Petite Truffe, [NOM], [ADRESSE], [EMAIL]<br>
-Lieu de fabrication : [À COMPLÉTER : champ « Fulfilled in » du catalogue Printful]<br>
+Origine : affiche et mug imprimés en Europe (Espagne ou Lettonie) ; papier de l'affiche fabriqué au Japon, mug vierge fabriqué en Chine<br>
 Mug, matériau au contact des aliments : céramique. Conformité : [À VÉRIFIER auprès de Printful]</p>
 ```
 

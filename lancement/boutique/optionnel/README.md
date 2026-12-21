@@ -1,6 +1,6 @@
 # Kit optionnel : plaid photo personnalisé
 
-*Préparé dans la nuit du 21/12/2026.* **NE PAS IMPORTER `plaid-import.csv` tant que la condition ci-dessous n'est pas vérifiée.** Le plaid était le produit d'appel prévu, mais il est **écarté provisoirement** : avec les coûts estimés cette nuit (prix US en USD, port tiré d'un ancien tableau), son coût livré TTC serait de 45,37 €, pour une marge nette de 5,65 € (9 %) à 59,90 € (`produits/selection.md`, section 3). Ce kit permet de l'activer en 15 minutes si les vrais coûts le permettent.
+*Préparé dans la nuit du 21/12/2026.* **NE PAS IMPORTER `plaid-import.csv` tant que la condition ci-dessous n'est pas vérifiée.** Le plaid était le produit d'appel prévu, mais il est **écarté provisoirement** : avec les coûts estimés cette nuit (prix US en USD, port tiré d'un ancien tableau), son coût livré TTC serait de 45,37 €, pour une marge nette de 5,95 € (9,9 %) à 59,90 €, avec les frais de paiement réels (1,5 % + 0,25 €) (`produits/selection.md`, section 3). Ce kit permet de l'activer en 15 minutes si les vrais coûts le permettent.
 
 ## Contenu
 
@@ -12,7 +12,7 @@
 
 ## Condition d'activation (les deux doivent être vraies)
 
-1. **Coût livré TTC réel ≤ 27,06 €** pour un prix de 59,90 € (produit + port France, TVA comprise, dans le tableau de bord Printful, région France, devise EUR).
+1. **Coût livré TTC réel ≤ 27,36 €** pour un prix de 59,90 € (produit + port France, TVA comprise, dans le tableau de bord Printful, région France, devise EUR).
    **Ou**, si le coût est plus haut, un **nouveau prix** calculé par le classeur `produits/marges.xlsx` (onglet « Marges », ligne 2, colonne Z « Prix minimum pour passer la règle »), à condition que ce prix reste crédible face au marché (repère : 46,70 à 99 €).
 2. Statut **« OK »** dans le classeur (colonne V, ligne 2) : marge nette ≥ 40 % et ≥ 10 € par commande.
 
@@ -31,7 +31,7 @@ Si la condition n'est pas remplie : ne rien importer, laisser le kit de côté.
 5. **Compléter les emplacements** de la description du CSV avant import (ou dans la fiche après import) :
    - délai total : `[À CONFIRMER avant publication]` (production du plaid + livraison France, relevés dans Printful) ;
    - « Impression sur une face » et « Composition : 100 % polyester » : à confirmer avec la fiche Printful ;
-   - bloc « Informations sur la sécurité du produit » (GPSR) : fabricant (réglages GPSR de l'app Printful), personne responsable dans l'UE (nom, adresse, e-mail), lieu de fabrication (champ « Fulfilled in »). N'écrire « fabriqué en Europe » qu'une fois ce champ vérifié ;
+   - bloc « Informations sur la sécurité du produit » (GPSR) : fabricant (réglages GPSR de l'app Printful), personne responsable dans l'UE (nom, adresse, e-mail), lieu de fabrication (champ « Fulfilled in » ; l'origine connue, impression en Espagne ou en Lettonie, concerne l'affiche et le mug, pas encore le plaid). Écrire au plus « imprimé en Europe » une fois ce champ vérifié, jamais « fabriqué en Europe » ;
    - entretien : repris du relevé Printful (laver une fois avant usage, 30 °C maximum, sans eau de Javel, séchage à l'air ou au sèche-linge doux, pas de nettoyage à sec) ; vérifier qu'il n'a pas changé.
 6. **Importer le CSV** : Produits > Importer > `plaid-import.csv`, sans cocher « Remplacer les produits existants ». Résultat attendu : 1 produit, 3 variantes, statut Brouillon. Si « Product Category » est refusée, vider la colonne et choisir la catégorie dans la fiche (« Couvertures » / « Blankets »).
 7. **Images** : ajouter à chaque variante son `apercu.png` (`designs/plaid-photo-personnalise/modele-N-.../apercu.png`) et un texte alternatif (par exemple « Plaid modèle 1 arche : visuel de design avec prénom Biscuit »). Remplacer par de vraies photos dès qu'un échantillon est reçu.
@@ -48,4 +48,4 @@ Si la condition n'est pas remplie : ne rien importer, laisser le kit de côté.
 - Aucun prix barré, aucune promotion, aucun avis, aucun compteur, aucune urgence.
 - Aucune allégation de santé ou de bien-être animal.
 - Le mot « polaire » n'apparaît pas : le Throw Blanket de Printful est un plaid imprimé en polyester doux, pas un plaid polaire.
-- « Fabriqué en Europe » n'apparaît pas : le lieu de fabrication reste à vérifier.
+- « Fabriqué en Europe » n'apparaît pas : le lieu de fabrication du plaid reste à vérifier dans Printful (au mieux, on écrira « imprimé en Europe »).

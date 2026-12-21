@@ -22,7 +22,7 @@ Date limite de commande = Date de réception souhaitée
 - **Date de réception souhaitée :** le vendredi avant l'événement (la livraison le samedi n'est pas garantie selon les transporteurs, à vérifier).
 - **Réception de la photo et préparation du fichier :** la photo est envoyée par e-mail après la commande, puis le fichier est préparé à la main avant de valider la commande dans Printful. Compter au moins 1 jour ouvré (hypothèse).
 - **Délai de production :** 2 à 5 jours ouvrés (estimation relevée pour Printful, **à confirmer** par produit dans le tableau de bord).
-- **Délai de livraison :** 4 à 10 jours ouvrés (estimation, **à confirmer**), selon le site de production et le mode d'envoi. Lieu de production [À CONFIRMER : champ « Fulfilled in » du tableau de bord Printful].
+- **Délai de livraison :** 4 à 10 jours ouvrés (estimation, **à confirmer**), selon le site de production et le mode d'envoi. Lieu de production : imprimé en Europe (Espagne ou Lettonie) ; mug vierge fabriqué en Chine, papier fabriqué au Japon (à vérifier dans Printful, champ « Fulfilled in »).
 - **Total fournisseur estimé :** environ **6 à 15 jours ouvrés**, plus long en période de fêtes.
 - **Marge de sécurité :** recommandée, par exemple 3 jours ouvrés, car les périodes de fêtes chargent les ateliers et les transporteurs.
 - Prendre **le produit le plus lent** de la gamme pour fixer une date limite unique (plus simple à communiquer). Pour le coffret, l'affiche et le mug peuvent partir de deux sites différents : c'est le colis le plus lent qui compte.
@@ -109,7 +109,7 @@ Mêmes règles que pour la Saint-Valentin : offre réelle, dates annoncées à l
 
 ## 5. Points à confirmer le matin
 1. Délais réels de production et de livraison de l'affiche et du mug (tableau de bord Printful, livraison France) → recalculer les deux dates limites et décaler les calendriers.
-2. Lieu de production de chaque produit pour une livraison en France (champ « Fulfilled in ») : ne rien écrire sur l'Europe avant cette vérification.
+2. Lieu de production de chaque produit pour une livraison en France (champ « Fulfilled in ») : confirmer l'impression en Espagne ou en Lettonie. Écrire « imprimé en Europe », jamais « fabriqué en Europe ».
 3. Envoi groupé possible ou non pour le coffret (un ou deux colis).
 4. Disponibilité éventuelle d'une carte cadeau dans la boutique.
 5. Marge restante pour une éventuelle remise datée (la livraison est déjà incluse). Si un produit écarté revient dans la gamme après vérification de ses coûts réels (voir `produits/selection.md`), mettre ce fichier à jour.

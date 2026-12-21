@@ -8,7 +8,7 @@
 | Condition d'envoi | Abonné(e) toujours inscrit(e), aucune commande passée |
 | Condition de sortie | Fin de séquence après cet e-mail ; sortie anticipée si commande ou désinscription. Ensuite : newsletter normale |
 | Objectif | Montrer les occasions d'offrir et le coffret affiche + mug |
-| **Statut** | **Ne pas activer** tant que la remise BIENVENUE10 n'est pas créée dans Shopify (après vérification des coûts réels) : cet e-mail rappelle le code. Sinon, retirer la ligne de rappel du code avant activation. |
+| **Statut** | **Ne pas activer** tant que la remise BIENVENUE10 n'est pas créée dans Shopify (validée avec les coûts réels du 21/12/2026) : cet e-mail rappelle le code. Sinon, retirer la ligne de rappel du code avant activation. |
 
 ## Objet (2 variantes)
 
@@ -60,5 +60,5 @@ Petite Truffe · [ADRESSE] · [EMAIL]
 ## Notes
 
 - La différence de 1,90 € est une remise réelle et permanente (prix du coffret fixé ainsi dès le départ) : ne pas l'afficher sous forme de prix barré.
-- Prix à recontrôler après la vérification des coûts réels ; si le mug passe à 33,90 €, recalculer le coffret et la phrase « 1,90 € de moins » (voir `lancement/produits/selection.md`).
+- Prix validés avec les coûts réels du 21/12/2026 (39,90 + 32,90 = 72,80 € contre 70,90 € pour le coffret). Si un prix change un jour, recalculer la phrase « 1,90 € de moins » (voir `lancement/produits/selection.md`).
 - Si Printful confirme un envoi groupé, remplacer la phrase sur les deux colis par l'information exacte.

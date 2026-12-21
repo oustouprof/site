@@ -36,11 +36,16 @@ DELAI = (
     "Les délais peuvent être plus longs en période de fêtes.</p>\n")
 
 
-def gpsr(extra=""):
+ORIGINE_AFFICHE = "imprimée en Europe (Espagne ou Lettonie), papier fabriqué au Japon"
+ORIGINE_MUG = "imprimé en Europe (Espagne ou Lettonie), mug vierge fabriqué en Chine"
+ORIGINE_COFFRET = "affiche et mug imprimés en Europe (Espagne ou Lettonie) ; papier de l'affiche fabriqué au Japon, mug vierge fabriqué en Chine"
+
+
+def gpsr(origine, extra=""):
     return ("<h3>Informations sur la sécurité du produit</h3>\n"
             "<p>Fabricant : [À COMPLÉTER depuis l'app Printful : réglages GPSR de la boutique]<br>\n"
             "Personne responsable dans l'UE : Petite Truffe, [NOM], [ADRESSE], [EMAIL]<br>\n"
-            "Lieu de fabrication : [À COMPLÉTER : champ « Fulfilled in » du catalogue Printful]"
+            "Origine : " + origine
             + extra + "</p>\n")
 
 
@@ -72,7 +77,7 @@ AFFICHE_HTML = (
     + PHOTO_CONSEILS + DELAI +
     "<h3>Entretien</h3>\n"
     "<p>À conserver à l'abri de l'humidité et de la lumière directe du soleil. [À CONFIRMER avec la fiche Printful]</p>\n"
-    + RETOURS + gpsr())
+    + RETOURS + gpsr(ORIGINE_AFFICHE))
 
 MUG_HTML = (
     "<p><strong>Pour le café du matin, avec le prénom de celui qui vous réveille.</strong> Un mug « Maman de [prénom] » "
@@ -93,7 +98,7 @@ MUG_HTML = (
     + DELAI +
     "<h3>Entretien</h3>\n"
     "<p>[À CONFIRMER avec la fiche Printful : passage au lave-vaisselle et au micro-ondes]</p>\n"
-    + RETOURS + gpsr("<br>\nMatériau au contact des aliments : céramique. Conformité : [À VÉRIFIER auprès de Printful]"))
+    + RETOURS + gpsr(ORIGINE_MUG, "<br>\nMatériau au contact des aliments : céramique. Conformité : [À VÉRIFIER auprès de Printful]"))
 
 COFFRET_HTML = (
     "<p><strong>Le cadeau complet pour quelqu'un qui aime son animal plus que tout.</strong> L'affiche portrait de son chien "
@@ -116,11 +121,11 @@ COFFRET_HTML = (
     + PHOTO_CONSEILS + DELAI +
     "<h3>Entretien</h3>\n"
     "<p>Affiche : à l'abri de l'humidité et de la lumière directe du soleil. Mug : [À CONFIRMER avec la fiche Printful : lave-vaisselle et micro-ondes]</p>\n"
-    + RETOURS + gpsr("<br>\nMug, matériau au contact des aliments : céramique. Conformité : [À VÉRIFIER auprès de Printful]"))
+    + RETOURS + gpsr(ORIGINE_COFFRET, "<br>\nMug, matériau au contact des aliments : céramique. Conformité : [À VÉRIFIER auprès de Printful]"))
 
 PRODUCTS = [
     dict(handle="affiche-portrait-animal", title="Affiche portrait de votre animal 21 x 30 cm",
-         body=AFFICHE_HTML, category="Home & Garden > Decor > Artwork > Posters, Prints, & Visual Artwork",
+         body=AFFICHE_HTML, origine=ORIGINE_AFFICHE, category="Home & Garden > Decor > Artwork > Posters, Prints, & Visual Artwork",
          type="Affiche", tags="chien, chat, cadeau, affiche, portrait, personnalisable, accueil, photo-par-email",
          price="39.90", sku="PT-AFF-2130",
          seo_title="Affiche portrait personnalisée de votre chien ou chat | Petite Truffe",
@@ -130,7 +135,7 @@ PRODUCTS = [
          entretien="Conseil générique (à l'abri de l'humidité et du soleil direct) ; consignes officielles Printful à vérifier.",
          specs="PNG/JPEG sRGB, 150 dpi minimum ; 2480 x 3543 px à 300 dpi (calculé, à confirmer avec le gabarit « File guidelines »)."),
     dict(handle="mug-maman-de", title="Mug « Maman de [prénom] » 11 oz",
-         body=MUG_HTML, category="Home & Garden > Kitchen & Dining > Tableware > Drinkware > Mugs",
+         body=MUG_HTML, origine=ORIGINE_MUG, category="Home & Garden > Kitchen & Dining > Tableware > Drinkware > Mugs",
          type="Mug", tags="chien, chat, cadeau, mug, maman-de, personnalisable, accueil",
          price="32.90", sku="PT-MUG-11",
          seo_title="Mug « Maman de » au prénom de votre chien ou chat | Petite Truffe",
@@ -140,7 +145,7 @@ PRODUCTS = [
          entretien="À vérifier (lave-vaisselle, micro-ondes) dans la fiche Printful avant publication.",
          specs="Un fichier par taille de mug, gabarit « File guidelines » ; dimensions en pixels à vérifier."),
     dict(handle="coffret-affiche-mug", title="Coffret cadeau affiche portrait + mug « Maman de [prénom] »",
-         body=COFFRET_HTML, category="",
+         body=COFFRET_HTML, origine=ORIGINE_COFFRET, category="",
          type="Coffret cadeau", tags="chien, chat, cadeau, coffret, personnalisable, accueil, photo-par-email",
          price="70.90", sku="PT-COF-AFFMUG",
          seo_title="Coffret affiche + mug personnalisés chien ou chat | Petite Truffe",
@@ -216,7 +221,7 @@ for n, p in enumerate(PRODUCTS, start=1):
     md.write("### Bloc GPSR (à compléter)\n\n")
     md.write("- Fabricant : [À COMPLÉTER depuis l'app Printful], réglages GPSR de la boutique (Printful indique qu'un vendeur établi dans l'UE utilise ses propres coordonnées comme personne responsable).\n")
     md.write("- Personne responsable dans l'UE : Petite Truffe, [NOM], [ADRESSE], [EMAIL].\n")
-    md.write("- Lieu de fabrication : [À COMPLÉTER : champ « Fulfilled in »]. N'écrire « fabriqué en Europe » qu'une fois ce champ vérifié.\n")
+    md.write(f"- Origine : {p['origine']} (à vérifier dans Printful, champ « Fulfilled in »). Écrire « imprimé en Europe », jamais « fabriqué en Europe ».\n")
     md.write("- Source : https://support.printful.com/hc/en-us/articles/41396590225297-How-do-I-make-my-products-compliant-with-the-GPSR-requirements (non consultable cette nuit, réseau bloqué ; repris de `produits/fournisseur-printful.md`).\n\n")
     md.write("### Description (HTML, identique au CSV)\n\n```html\n" + p["body"] + "```\n\n")
 md.write("---\n\nSources des données produit : `/home/user/site/lancement/produits/fournisseur-printful.md` (centre d'aide Printful : délais « How long does fulfillment take? », livraison UE « What are the delivery details on my Etsy store? », entretien https://help.printful.com/hc/en-us/articles/360014066579-Care-Instructions) et `/home/user/site/lancement/produits/selection.md` (prix). Retours : `/home/user/site/lancement/legal/03-retours-retractation.md` (*Brouillon, à faire relire*).\n")

@@ -36,4 +36,4 @@ Identifie la personne qui a plus de photos de son chien que de photos de sa fami
 « Le cadeau pour celle qui dit “mon bébé” en parlant de son chien. »
 
 ## Note d'honnêteté
-Le chiffre de photos doit être le vrai (ou rester vague). Ne pas dire « le cadeau préféré des mamans » ni citer de clientes : aucun avis tant qu'il n'y a pas de vraies clientes. La maquette est un aperçu préparé à la main (il n'y a pas d'aperçu automatique sur le site) : l'indiquer à l'écran (« aperçu, maquette »). Pas de mention « fabriqué en Europe » [À CONFIRMER : lieu de fabrication].
+Le chiffre de photos doit être le vrai (ou rester vague). Ne pas dire « le cadeau préféré des mamans » ni citer de clientes : aucun avis tant qu'il n'y a pas de vraies clientes. La maquette est un aperçu préparé à la main (il n'y a pas d'aperçu automatique sur le site) : l'indiquer à l'écran (« aperçu, maquette »). Pas de mention « fabriqué en Europe » : si l'on parle du lieu, dire « imprimé en Europe » (impression en Espagne ou en Lettonie, mug vierge fabriqué en Chine ; à vérifier dans Printful).

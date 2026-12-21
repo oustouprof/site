@@ -8,7 +8,7 @@
 | Moment d'envoi | Immédiatement après l'inscription (ou après confirmation si double opt-in activé) |
 | Condition de sortie | Fin de séquence si la personne passe une commande, se désinscrit ou se plaint de spam |
 | Objectif | Remercier, présenter la marque et la gamme en quelques lignes, donner le code BIENVENUE10 |
-| **Statut** | **Ne pas activer** tant que les coûts réels ne sont pas vérifiés et que la remise BIENVENUE10 n'est pas créée (voir Notes de configuration) |
+| **Statut** | **Ne pas activer** tant que la remise BIENVENUE10 n'est pas créée (voir Notes de configuration) |
 
 ## Objet (2 variantes)
 
@@ -31,7 +31,7 @@ Merci de nous avoir rejoints ! Chez Petite Truffe, la photo de votre chien ou de
 
 Livraison incluse en France métropolitaine.
 
-Chaque pièce est **personnalisée pour vous** (le prénom se saisit sur la fiche produit, la photo s'envoie par e-mail juste après la commande), puis produite à la demande par notre partenaire d'impression, en Europe pour les commandes françaises [À CONFIRMER avant activation : lieu de fabrication].
+Chaque pièce est **personnalisée pour vous** (le prénom se saisit sur la fiche produit, la photo s'envoie par e-mail juste après la commande), puis imprimée à la demande en Europe par notre partenaire d'impression.
 
 Pour vous souhaiter la bienvenue, voici votre code :
 
@@ -59,8 +59,8 @@ Vous recevez cet e-mail car vous vous êtes inscrit(e) à notre lettre d'informa
 
 ## Notes de configuration
 
-- **BIENVENUE10 est validé par le tableau des marges** (marge après remise : affiche 36,8 %, mug 35,5 %, coffret 35,2 %, toutes au-dessus du seuil de 30 %), **mais à activer seulement après la vérification des coûts réels** dans le tableau de bord Printful (prix et port France) et des frais Shopify Payments. Le mug est juste au seuil : si les frais de paiement réels sont de 2,9 % au lieu de 2 %, il faut d'abord le passer à 33,90 € et le coffret à 71,90 € (voir `lancement/produits/selection.md`, section 6).
-- Prix à recontrôler dans ce texte après la vérification des coûts (ils doivent être identiques à ceux des fiches produit).
+- **BIENVENUE10 est validé par le tableau des marges** avec les coûts réels relevés sur printful.com le 21/12/2026 et les frais Shopify Payments (1,5 % + 0,25 €) : marge après remise affiche 48,1 %, mug 47,7 %, coffret 49,6 %, toutes au-dessus du seuil de 30 % (voir `lancement/produits/selection.md`, section 6). La livraison du coffret reste une estimation, à vérifier.
+- Les prix de ce texte doivent rester identiques à ceux des fiches produit (39,90 €, 32,90 €, 70,90 €).
 - Créer ensuite la remise dans **Remises > Créer une remise > Montant de la commande** : code `BIENVENUE10`, 10 %, « Limiter à une utilisation par client », éligibilité « Clients sans commande » si l'option est disponible [À VÉRIFIER], non cumulable, **sans date de fin** (pas de date limite artificielle, décision de `produits/selection.md`).
 - Ne pas afficher de compte à rebours ni de « dernières heures » : aucune fausse urgence n'est autorisée.
-- Supprimer la mention [À CONFIRMER : lieu de fabrication] avant activation : soit en la remplaçant par le lieu vérifié (champ « Fulfilled in » de Printful), soit en retirant « en Europe pour les commandes françaises » si ce n'est pas vrai pour les deux produits.
+- Origine : le texte dit « imprimée à la demande en Europe » (impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon (à vérifier dans Printful, champ « Fulfilled in », avant activation)). Si la vérification contredit ce point, retirer « en Europe ». Ne jamais écrire « fabriqué en Europe ».

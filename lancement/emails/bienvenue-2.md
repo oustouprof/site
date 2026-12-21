@@ -8,7 +8,7 @@
 | Condition d'envoi | Abonné(e) toujours inscrit(e), aucune commande passée depuis l'inscription |
 | Condition de sortie | Commande passée, désinscription |
 | Objectif | Lever les doutes : comment on personnalise, qui fabrique, quelle photo envoyer |
-| **Statut** | **Ne pas activer** tant que la remise BIENVENUE10 n'est pas créée dans Shopify (après vérification des coûts réels) : cet e-mail rappelle le code. Sinon, retirer la ligne de rappel du code avant activation. |
+| **Statut** | **Ne pas activer** tant que la remise BIENVENUE10 n'est pas créée dans Shopify (validée avec les coûts réels du 21/12/2026) : cet e-mail rappelle le code. Sinon, retirer la ligne de rappel du code avant activation. |
 
 ## Objet (2 variantes)
 
@@ -32,7 +32,7 @@ Vous vous demandez peut-être comment la photo de votre compagnon devient une af
 Délai indicatif : environ 6 à 15 jours ouvrés après réception de la photo, ou après la commande pour le mug (production puis livraison), un peu plus en période de fêtes [À CONFIRMER avant activation].
 
 **Fabriqué à la demande**
-Rien n'est produit à l'avance : chaque objet est imprimé pour vous, après votre commande, par notre partenaire d'impression, en Europe pour les commandes françaises [À CONFIRMER avant activation : lieu de fabrication]. Pas de stock inutile.
+Rien n'est produit à l'avance : chaque objet est imprimé pour vous, après votre commande, par notre partenaire d'impression, en Europe. Pas de stock inutile.
 
 **5 conseils pour une photo réussie**
 - **Lumière du jour**, près d'une fenêtre, sans flash.
@@ -61,4 +61,5 @@ Petite Truffe · [ADRESSE] · [EMAIL]
 
 - Seuil de définition : Printful demande 150 dpi minimum pour l'affiche, soit environ 1 772 px pour 30 cm (calcul : 30 / 2,54 x 150). Le conseil « 1 800 px » arrondit ce calcul ; à recontrôler avec le gabarit Printful.
 - Pas d'aperçu automatique sur le site : ne pas promettre d'aperçu à valider avant impression, sauf si cette étape manuelle est décidée [À DÉCIDER].
-- Prix et délai à recontrôler après la vérification des coûts réels ; retirer les marqueurs [À CONFIRMER] avant activation.
+- Prix validés avec les coûts réels du 21/12/2026 (39,90 €, 32,90 €, 70,90 €) ; délai à recontrôler ; retirer les marqueurs [À CONFIRMER] avant activation.
+- Origine : le texte dit « imprimé pour vous [...] en Europe » (impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon (à vérifier dans Printful, champ « Fulfilled in », avant activation)). Ne jamais écrire « fabriqué en Europe ».

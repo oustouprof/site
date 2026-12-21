@@ -24,7 +24,7 @@ Règles absolues :
 8. Thème (copie uniquement) :
    a. Crée snippets/personnalisation.liquid avec le contenu de personnalisation-snippet.liquid, et ajoute le render dans la section produit juste avant le bouton d'achat (avec la bonne variable d'id de formulaire). Si le thème le permet, fais-en un bloc de section déplaçable, conformément à AGENTS.md.
    b. Ajoute les clés de langue de fiche-produit-elements.md dans le fichier de langue français ET dans le fichier de langue par défaut s'il est différent (pas de « translation missing »).
-   c. Applique page-accueil.md : textes des sections existantes, dans l'ordre demandé, newsletter en version A (le code BIENVENUE10 n'existe pas encore). « Fabriqué en Europe » : utilise la version d'attente (« Fabriqué à la demande ») tant que je n'ai pas confirmé le champ Fulfilled in.
+   c. Applique page-accueil.md : textes des sections existantes, dans l'ordre demandé, newsletter en version A (le code BIENVENUE10 n'existe pas encore). Origine : écris « Imprimé à la demande en Europe », jamais « fabriqué en Europe » (impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon ; à vérifier dans Printful, champ Fulfilled in).
    d. Fiche produit : arguments de confiance, délai et proposition du coffret (fiche-produit-elements.md).
    e. storefront_name = « Petite Truffe ». Retire toute trace visible de « Nid Rangé ».
    f. Valide le thème (fichiers JSON valides, Liquid sans erreur) et enregistre sur la copie. N'appelle jamais la publication du thème.

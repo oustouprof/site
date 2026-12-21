@@ -36,7 +36,7 @@ Section existante « bandeau de confiance » (souvent « Multicolonne » ou « I
 
 | Bloc | Titre | Texte court | Condition avant publication |
 |---|---|---|---|
-| 1 | Fabriqué à la demande en Europe | Chaque pièce est imprimée après votre commande, par notre partenaire dans l'Union européenne. | **À CONFIRMER** : n'afficher « en Europe » qu'après vérification du champ « Fulfilled in » de chaque produit dans Printful. En attendant : titre « Fabriqué à la demande », texte « Chaque pièce est imprimée après votre commande, rien que pour vous. » |
+| 1 | Imprimé à la demande en Europe | Chaque pièce est imprimée après votre commande, par notre partenaire d'impression en Europe. | Origine (impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon ; à vérifier dans Printful, champ « Fulfilled in »). Ne jamais écrire « fabriqué en Europe ». |
 | 2 | Livraison suivie, incluse | Livraison incluse en France métropolitaine, avec un numéro de suivi par colis. | **À CONFIRMER** : suivi fourni par Printful pour chaque envoi vers la France (à vérifier sur la commande échantillon). |
 | 3 | Paiement sécurisé | Carte bancaire et moyens de paiement gérés par Shopify Payments. | Shopify Payments activé (Paramètres > Paiements). |
 | 4 | Service client en français | Une question avant ou après la commande ? Écrivez-nous : [EMAIL]. | Adresse e-mail réelle et délai de réponse réaliste (pas de « réponse en 1 h »). |
@@ -113,7 +113,7 @@ Où : Éditeur > section FAQ > un bloc par question (« Titre » = question, « 
 
 Section newsletter existante. **Deux versions** selon la décision BIENVENUE10 :
 
-Le code BIENVENUE10 est validé sur le papier (marge ≥ 30 % après remise sur les 3 produits), mais il **n'est pas encore créé** et doit être activé **après vérification des coûts réels** (le mug est juste au seuil). Donc :
+Le code BIENVENUE10 est validé avec les coûts réels du 21/12/2026 (marge après remise : affiche 48,1 %, mug 47,7 %, coffret 49,6 %, seuil 30 %), mais il **n'est pas encore créé** dans Remises. Donc :
 
 **Version A, à publier tant que le code n'existe pas dans Remises :**
 

@@ -57,7 +57,7 @@ Le traitement de vos données personnelles et l'utilisation de cookies sont déc
 
 - **Fabricant / responsable de la mise sur le marché** : [PRÉNOM NOM] EI, « Petite Truffe », [ADRESSE], [EMAIL]
   *(À faire confirmer : la boutique, qui vend sous sa marque des produits fabriqués à sa demande, peut être considérée comme « fabricant » au sens du règlement. Voir 00-verifications.md, section 8.)*
-- **Fabrication** : produit fabriqué à la demande par notre partenaire d'impression [NOM DU FOURNISSEUR], dans un de ses ateliers situés dans l'Union européenne ([PAYS DE PRODUCTION À CONFIRMER]).
+- **Fabrication et origine** : produit imprimé à la demande par notre partenaire d'impression [NOM DU FOURNISSEUR], dans un de ses ateliers en Europe (Espagne ou Lettonie) ; mug vierge fabriqué en Chine, papier de l'affiche fabriqué au Japon [à vérifier dans Printful].
 - **Identification du produit** : photo, nom du produit, référence [RÉFÉRENCE PRODUIT], matière [MATIÈRE].
 - **Avertissements et consignes** : [AVERTISSEMENTS ET CONSIGNES D'ENTRETIEN FOURNIS PAR LE FABRICANT, EN FRANÇAIS]
 

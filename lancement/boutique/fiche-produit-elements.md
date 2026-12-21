@@ -63,7 +63,7 @@ Bloc conseillé : « Icône avec texte » / « Liste » de la section produit, s
 | Cadenas | Paiement sécurisé | `products.product.trust.payment` | Shopify Payments activé |
 | Bulle | Une question ? Réponse en français, par e-mail : [EMAIL] | `products.product.trust.support` | Adresse e-mail réelle renseignée |
 
-Ligne « Fabriqué à la demande en Europe » : **à n'ajouter qu'après vérification** du champ « Fulfilled in » de chaque produit dans Printful. En attendant : « Fabriqué à la demande, rien que pour vous » (clé `products.product.trust.made_to_order`).
+Ligne « Imprimé à la demande en Europe » (clé `products.product.trust.made_to_order`) : impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon ; à vérifier dans Printful, champ « Fulfilled in ». Ne jamais écrire « fabriqué en Europe ».
 
 Interdits sur ce bloc : « Stock limité », compteur de visiteurs, « X personnes regardent ce produit », avis ou étoiles tant qu'il n'existe aucun avis réel, « Satisfait ou remboursé » (faux pour un produit personnalisé : la rétractation ne s'applique pas).
 
@@ -99,7 +99,7 @@ Sur les fiches **affiche** et **mug** seulement, sous le délai (bloc « Texte �
 ```json
 "trust": {
   "shipping": "Livraison incluse en France métropolitaine",
-  "made_to_order": "Fabriqué à la demande, rien que pour vous",
+  "made_to_order": "Imprimé à la demande en Europe",
   "handmade_file": "Fichier mis en page par nos soins, avec votre photo",
   "payment": "Paiement sécurisé",
   "support": "Une question ? Réponse en français par e-mail"

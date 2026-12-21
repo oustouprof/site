@@ -15,9 +15,9 @@ D'après le tableau des marges (`lancement/produits/selection.md`), livraison in
 | `coffret-affiche-mug` | Coffret affiche portrait + mug « Maman de [prénom] » | 70,90 € (1,90 € de moins que séparément, remise permanente, sans prix barré) | Prénom sur la fiche + photo par e-mail |
 
 - Délai indicatif repris dans les e-mails : production 2 à 5 jours ouvrés + livraison 4 à 10 jours ouvrés, soit **environ 6 à 15 jours ouvrés après réception de la photo, à confirmer** dans le tableau de bord Printful.
-- Lieu de fabrication : **non vérifié**. Les e-mails disent « produit à la demande par notre partenaire d'impression, en Europe pour les commandes françaises » suivi du marqueur [À CONFIRMER : lieu de fabrication]. Avant activation, remplacer ou retirer selon le champ « Fulfilled in » de Printful.
+- Origine : les e-mails disent « imprimé(e) à la demande en Europe par notre partenaire d'impression » (impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon (à vérifier dans Printful, champ « Fulfilled in », avant activation)). Ne jamais écrire « fabriqué en Europe » : seule l'impression y est faite.
 - Coffret : deux colis possibles, sans emballage cadeau [À CONFIRMER : envoi groupé].
-- Prix à recontrôler dans tous les e-mails après la vérification des coûts réels (le mug pourrait passer à 33,90 €).
+- Prix définitifs : 39,90 €, 32,90 € et 70,90 €, validés avec les coûts réels relevés sur printful.com le 21/12/2026 (TTC, livraison Europe ; livraison du coffret estimée, à vérifier). Aucun prix de repli n'est prévu.
 - Aucun autre produit n'est cité dans les e-mails.
 
 ## Vue d'ensemble
@@ -32,11 +32,11 @@ D'après le tableau des marges (`lancement/produits/selection.md`), livraison in
 | photo-personnalisation.md | Transactionnel | Juste après chaque commande contenant une affiche ou un coffret | Paramètres > Notifications > Notifications client > « Confirmation de commande » (bloc conditionnel) + Shopify Flow (étiquette) | Photo reçue |
 | apres-achat.md | Relation client | Livraison + 5 jours | Application d'avis (ex. Judge.me, à vérifier) ou Marketing > Automatisations (abonnés seulement) | Avis ou photo reçus |
 
-Ordre de mise en place conseillé : 0) vérifier les coûts réels (Printful, frais Shopify Payments) et recontrôler les prix ; 1) remise BIENVENUE10 dans **Remises** (validée par le tableau des marges, **à activer seulement après cette vérification**) ; 2) case newsletter ; 3) séquence de bienvenue ; 4) bloc « envoyez-nous la photo » dans la confirmation de commande ; 5) relance panier ; 6) après-achat une fois l'application d'avis choisie.
+Ordre de mise en place conseillé : 1) remise BIENVENUE10 dans **Remises** (validée par le tableau des marges avec les coûts réels du 21/12/2026) ; 2) case newsletter ; 3) séquence de bienvenue ; 4) bloc « envoyez-nous la photo » dans la confirmation de commande ; 5) relance panier ; 6) après-achat une fois l'application d'avis choisie.
 
 ## 1. Séquence de bienvenue (bienvenue-1 à 3)
 
-1. **Remises > Créer une remise** : code `BIENVENUE10`, 10 % sur la commande, « une utilisation par client », clients sans commande si possible, non cumulable, **sans date de fin** (pas de date limite artificielle). Marges après remise d'après le tableau : affiche 36,8 %, mug 35,5 %, coffret 35,2 % (seuil 30 %). **Ne créer et n'activer le code qu'après la vérification des coûts réels** : le mug est juste au seuil (voir `selection.md`, section 6).
+1. **Remises > Créer une remise** : code `BIENVENUE10`, 10 % sur la commande, « une utilisation par client », clients sans commande si possible, non cumulable, **sans date de fin** (pas de date limite artificielle). Marges après remise d'après le tableau, avec les coûts réels du 21/12/2026 : affiche 48,1 %, mug 47,7 %, coffret 49,6 % (seuil 30 % ; voir `selection.md`, section 6).
 2. **Marketing > Automatisations > Créer une automatisation** > modèle d'accueil des nouveaux abonnés (Shopify Email). Déclencheur : « Client abonné au marketing par e-mail ».
 3. Coller les textes, régler les attentes (0, 2 j, 3 j), ajouter avant les e-mails 2 et 3 une condition « Nombre de commandes = 0 ».
 4. Vérifier que le lien de désinscription est bien présent dans le pied de page (Shopify Email l'ajoute ; ne pas le supprimer).
@@ -96,7 +96,7 @@ Dans les deux cas, ajouter une étiquette `photo-recue` quand la photo arrive, p
 - Pas de fausse urgence, faux stock, faux prix barré. BIENVENUE10 : « code valable une fois par client, sur la première commande », non cumulable, sans date de fin.
 - Aucune affirmation de santé ou de bien-être animal.
 - Délais de fabrication et livraison : environ 6 à 15 jours ouvrés après réception de la photo, **à vérifier** dans le tableau de bord Printful avant activation.
-- Lieu de fabrication : jamais présenté comme un fait tant qu'il n'est pas vérifié (marqueur [À CONFIRMER : lieu de fabrication]).
+- Origine : « imprimé en Europe » seulement, jamais « fabriqué en Europe » (impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon (à vérifier dans Printful, champ « Fulfilled in », avant activation)).
 
 ## Mesures à suivre (après lancement)
 

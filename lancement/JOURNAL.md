@@ -76,3 +76,46 @@
 - **Pages légales : NON importées.** La connexion Shopify n'a pas le droit `write_legal_policies` : l'appel a été refusé, rien n'a été écrit. La politique de confidentialité générée par Shopify est conservée telle quelle. Les textes HTML prêts à coller sont dans `boutique/politiques-html/`.
 - Contrôles : captures ordinateur et mobile de l'accueil correctes ; la fiche produit renvoie « page introuvable » tant que les produits sont en brouillon (normal) ; le test du panier avec « Zoé » sera à faire après activation.
 - Rien n'a été supprimé, aucun produit activé, aucun thème publié.
+
+## 21/12/2026, après-midi : vrais coûts, origine, mise en ligne derrière le mot de passe
+
+**Résumé**
+- **Vrais coûts Printful** (relevés le 21/12, TTC, livraison Europe) saisis dans `produits/marges.xlsx`, avec Shopify Payments à 1,5 % + 0,25 €. Recalcul vérifié deux fois (LibreOffice + calcul indépendant). Les 3 produits passent largement les règles :
+
+  | | Affiche 39,90 € | Mug 32,90 € | Coffret 70,90 € |
+  |---|---|---|---|
+  | Coût livré TTC | 13,40 € | 11,13 € | 23,03 € (port 7,98 € **estimé**) |
+  | Marge nette | 20,70 € (51,9 %) | 16,95 € (51,5 %) | 37,76 € (53,3 %) |
+  | CPA max | 20,70 € | 16,95 € | 37,76 € |
+  | Coupure pub sans vente (1,5x) | 31,06 € | 25,42 € | 56,65 € |
+  | Marge après BIENVENUE10 | 17,27 € (48,1 %) | 14,11 € (47,7 %) | 31,66 € (49,6 %) |
+
+  Répercuté dans `produits/selection.md`, `pubs/plan-pub.md`, les e-mails, le guide d'import, le programme créateurs et le plan 30 jours. Prix de repli 33,90 € et 71,90 € supprimés partout (hors historique). BIENVENUE10 reste **non créé**.
+- **Origine** : « fabriqué en Europe » remplacé par « imprimé en Europe » dans tous les fichiers de travail (avec la réserve « à vérifier dans Printful » dans les notes internes et les brouillons juridiques), sur Shopify (fiches, thème) et dans 2 modèles Canva (étape 3 « Nous l'imprimons à la demande, en Europe », surtitre « … · IMPRIMÉS EN EUROPE ») ; le 3e modèle n'avait pas de mention d'origine. Mug vierge : Chine ; papier : Japon ; impression : Espagne ou Lettonie.
+- **Contrôle croisé** : 5 corrections en plus (classeur sans valeurs calculées, port des produits écartés, « marge la plus forte » attribuée à tort à l'affiche, annonce Meta qui disait que le prénom s'envoie après la commande, phrase ambiguë sur Canva).
+
+**Shopify (czitmg-q1)**
+- Fiches : tous les crochets retirés. Délais présentés comme **indicatifs** ; entretien de l'affiche gardé (conseil général) ; mug : « nous conseillons le lavage à la main » (aucune affirmation lave-vaisselle / micro-ondes) ; mention de conformité alimentaire retirée ; bloc sécurité : lieu d'impression et origine, coordonnées du fabricant et de la personne responsable UE « sur simple demande via la page Contact » (**provisoire**, voir à faire). Titres sans « [prénom] », avec espaces insécables dans les guillemets.
+- Images : les 6 aperçus de design (marqués « Visuel de design, ce n'est pas une photo du produit », prénom d'exemple Biscuit) ajoutés aux fiches et liés à chaque modèle (le coffret montre les 6).
+- Les 3 produits passés en **ACTIF** et publiés sur la boutique en ligne.
+- Thème « Petite Truffe - travail 21/12/2026 » (215160553811) : textes « Imprimé à la demande en Europe » (bandeau, engagements, accueil, étapes, FAQ, fiches), puis **publié comme thème principal**. L'ancien thème Horizon reste dans la boutique, non publié.
+- **Mot de passe de la boutique : toujours actif** (vérifié).
+- Captures ordinateur et mobile faites : accueil, affiche, mug, coffret. Rien d'anglais, aucun crochet.
+- **Test du panier avec « Zoé » : pas faisable d'ici.** L'outil de capture n'ajoute pas au panier, et la boutique est derrière le mot de passe, que je ne saisis pas (et l'adresse de la boutique est bloquée par le réseau de la session). Vérifié dans le code à la place : le champ `properties[Prénom de l'animal]` est obligatoire, limité à 14 caractères et rattaché au formulaire « Ajouter au panier » de la même façon que le bloc natif du thème ; le panier (`snippets/cart-products.liquid`) affiche les propriétés de chaque article. À tester à la main (voir ci-dessous).
+- Copie des fiches en ligne : `boutique/fiches-en-ligne/`.
+
+**Crochets restants** : aucun sur Shopify. Dans les fichiers de travail : liste complète, fichier par fichier, dans `rapport/crochets-restants.md`. Principaux : SIRET, nom, adresse, e-mail, téléphone, médiateur (pages légales, e-mails, mentions GPSR), « Fulfilled in » à vérifier, délais à vérifier, port du coffret, réglages GPSR de Printful.
+
+**À faire à la main, dans l'ordre**
+1. **Tester le panier** (2 min) : ouvrir la boutique avec le mot de passe, fiche affiche, Modèle 1, prénom « Zoé », Ajouter au panier ; vérifier « Prénom de l'animal : Zoé » dans le panier. Essayer aussi sans prénom : l'ajout doit être bloqué.
+2. **Renommer la boutique** « Ma boutique » en « Petite Truffe » (Paramètres > Détails de la boutique).
+3. **Format des prix** : la boutique affiche « €39,90 ». Paramètres > Général > Devise de la boutique > Modifier la mise en forme : `{{amount_with_comma_separator}} €`.
+4. **Pages légales** : coller les 4 textes de `boutique/politiques-html/` (Paramètres > Politiques), remplir les crochets, faire relire ; médiateur de la consommation.
+5. **GPSR** : remplacer sur les 3 fiches « coordonnées … sur simple demande » par le fabricant (réglages GPSR de l'app Printful) et la personne responsable UE (nom, adresse, e-mail). Obligatoire avant d'ouvrir.
+6. **Vérifier dans Printful** : champ « Fulfilled in » (Espagne / Lettonie), délais (2-5 j + 4-10 j), port réel du coffret (7,98 € estimé), entretien du mug si tu veux parler du lave-vaisselle.
+7. Micro-entreprise et SIRET, Shopify Payments, livraison France à 0 €.
+8. App Printful : lier les 3 produits, remplacer les visuels de design par les maquettes officielles, commander l'échantillon (affiche 13,40 € livré).
+9. Créer BIENVENUE10 (validé par les marges, pas créé).
+10. Retirer le mot de passe seulement quand 1 à 9 sont faits.
+11. Optionnel : archiver les objets créés par erreur sur l'autre boutique (3ma60i-76).
+- Rien n'a été payé, aucun compte créé, rien supprimé.

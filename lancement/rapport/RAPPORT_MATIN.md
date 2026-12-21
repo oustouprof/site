@@ -7,8 +7,8 @@
 ## 1. En 5 lignes
 
 1. **La marque est prête** : Petite Truffe (logo, icône, palette, ton). Le nom reste à vérifier.
-2. **La gamme est validée par le calcul des marges** : affiche portrait 39,90 €, mug « Maman de [prénom] » 32,90 €, coffret 70,90 €, livraison incluse. Les coûts sont **estimés** : les sites des fournisseurs étaient bloqués cette nuit.
-3. **La boutique est appliquée sur Shopify (czitmg-q1), sans rien mettre en ligne** : 3 produits en brouillon, collections, menus, copie de thème non publiée avec le champ « Prénom de l'animal ». Restent à faire à la main : pages légales, livraison, paiements, nom, activation.
+2. **La gamme est validée avec les vrais coûts Printful (21/12)** : affiche 39,90 € (marge 51,9 %), mug 32,90 € (51,5 %), coffret 70,90 € (53,3 %, port du coffret estimé). Détail : `produits/marges.xlsx`.
+3. **La boutique est en ligne derrière le mot de passe (czitmg-q1)** : 3 produits actifs avec visuels de design, thème Petite Truffe publié, aucun crochet visible. Restent à faire à la main : test du panier, pages légales, GPSR, paiements, SIRET, nom (voir `JOURNAL.md`, dernière entrée).
 4. **Le marketing est prêt, rien n'est publié** : 30 scripts sans visage, plan sur 30 jours (à partir du 22/12), 10 accroches A/B, bios, programme créateurs, Saint-Valentin et Fête des mères, 7 e-mails, plan pub avec règles d'arrêt chiffrées.
 5. **Les pages légales sont en brouillon** (mentions, CGV, retours, livraison, confidentialité, contact), **à faire relire**.
 
@@ -52,12 +52,12 @@ Les liens Shopify pointent vers ta boutique czitmg-q1.
 | 12 | Quand tout est validé (coûts, lieu de fabrication, légal, échantillon reçu) : enlever tous les `[À CONFIRMER]`, passer les 3 produits en Actif, **tester le panier avec le prénom « Zoé »** sur la copie de thème, **publier la copie « Petite Truffe - travail 21/12/2026 »** (Boutique en ligne > Thèmes > Publier), créer BIENVENUE10, retirer le mot de passe | 20 min | https://admin.shopify.com/store/czitmg-q1/themes |
 | 13 | Si elles ne servent pas : archiver les 3 produits et le thème de travail créés par erreur sur l'autre boutique « Ma boutique » (3ma60i-76) | 5 min | https://admin.shopify.com/store/3ma60i-76/products |
 
-### Ce qui est déjà sur Shopify (czitmg-q1), appliqué le 21/12/2026
+### Ce qui est déjà sur Shopify (czitmg-q1), à jour du 21/12/2026 après-midi
 
-- 3 produits **en brouillon** : affiche (39,90 €), mug (32,90 €), coffret (70,90 €). Pas de prix barré, stock non suivi.
-- 3 collections : Pour mon chien, Pour mon chat, Idées cadeaux. Menu principal et menu de pied de page en français. Logo et favicon importés.
-- Copie de thème **non publiée** « Petite Truffe - travail 21/12/2026 » : marque, accueil, fiche produit avec champ « Prénom de l'animal » obligatoire, textes en français. Le thème en ligne n'a pas changé.
-- **Non fait** : pages légales (la connexion n'a pas le droit d'écrire les politiques, à coller à la main), livraison, paiements, nom de la boutique, BIENVENUE10, activation des produits, publication du thème.
+- 3 produits **actifs** et publiés (affiche 39,90 €, mug 32,90 €, coffret 70,90 €), avec les visuels de design marqués comme tels. Pas de prix barré, stock non suivi.
+- Thème « Petite Truffe - travail 21/12/2026 » **publié**. **La boutique reste protégée par mot de passe.**
+- **Non fait** : test du panier « Zoé » (à faire à la main), pages légales, GPSR (fabricant, personne responsable UE), livraison, paiements, nom de la boutique, format des prix, BIENVENUE10.
+- Liste de tout ce qui reste, dans l'ordre : dernière entrée de `JOURNAL.md`. Crochets restants dans les fichiers : `rapport/crochets-restants.md`.
 
 **Ne rien publier tant qu'un crochet `[…]` reste visible** sur une fiche ou une page.
 

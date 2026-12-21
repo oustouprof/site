@@ -36,4 +36,4 @@ Les souris en peluche finissent sous le canapé au bout de 2 jours. Voilà 3 id�
 « Tu ne sais pas quoi offrir à quelqu'un qui a un chat ? Moi si. »
 
 ## Note d'honnêteté
-Le contenu exact du coffret (affiche portrait + mug « Maman de [prénom] ») et son prix doivent correspondre à la fiche produit validée par le tableau des marges (produits/selection.md). Ne pas annoncer le prix dans la vidéo tant que les coûts réels n'ont pas été vérifiés. Ne pas dire « le cadeau le plus offert » ou « best-seller » sans données réelles. Le coffret peut arriver en deux colis : ne pas parler d'« un seul paquet » ni d'emballage cadeau inclus [À CONFIRMER : envoi groupé].
+Le contenu exact du coffret (affiche portrait + mug « Maman de [prénom] ») et son prix doivent correspondre à la fiche produit validée par le tableau des marges (produits/selection.md). Prix validé avec les coûts réels du 21/12/2026 : 70,90 €, livraison incluse. Ne pas dire « le cadeau le plus offert » ou « best-seller » sans données réelles. Le coffret peut arriver en deux colis : ne pas parler d'« un seul paquet » ni d'emballage cadeau inclus [À CONFIRMER : envoi groupé].

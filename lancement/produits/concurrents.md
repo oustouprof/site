@@ -162,7 +162,7 @@ Fourchettes **conseillées**, à confirmer avec le tableau des marges (ce sont d
 ### 5 angles différenciants
 
 1. **« Pour les chiens ET pour les chats », en vrai français.** Des modèles pensés aussi pour les chats, des textes en français (« Maman de Biscuit », « Le canapé de Pixel »), là où Zazzle et Cuddle Clones restent en partie en anglais et très centrés sur le chien.
-2. **Fabriqué en Europe, délai affiché par produit, en euros.** Une date d'arrivée estimée lisible sur chaque fiche, sans douane et sans conversion en dollars (lieu de fabrication et délais exacts à confirmer selon Gelato ou Printful pour chaque produit).
+2. **Imprimé en Europe, délai affiché par produit, en euros.** Une date d'arrivée estimée lisible sur chaque fiche, sans douane et sans conversion en dollars (impression en Espagne ou en Lettonie, mug vierge fabriqué en Chine, papier fabriqué au Japon : à vérifier dans Printful ; délais exacts à confirmer pour chaque produit).
 3. **Un univers complet animal + humain.** Le même design décliné sur le plaid, le bandana, la gamelle et le mug du propriétaire, et un coffret de 2 produits : aucun concurrent relevé ne réunit les deux.
 4. **Des prix honnêtes, sans faux prix barré ni faux compte à rebours.** Le dire clairement sur le site (par exemple « Pas de faux prix barré chez nous »), là où les concurrents utilisent prix barrés et urgence.
 5. **Montrer la transformation en vidéo (piliers P1 et P3).** La photo envoyée, l'aperçu du design, l'objet reçu, les coulisses de la personnalisation : aucun des concurrents relevés n'a montré de vidéo de ce type dans les extraits (**à vérifier à la main** sur leurs comptes Instagram et TikTok).

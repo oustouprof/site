@@ -42,7 +42,7 @@ Proportions conseillées sur un visuel : 60 % crème, 25 % encre (texte, photo),
 ## Exemples d'usage
 - **Bannière du site :** fond crème, titre Fraunces encre « Son prénom, sa photo, son style » (texte retenu dans `boutique/page-accueil.md`), photo réelle de l'affiche portrait une fois l'échantillon reçu (le plaid est écarté par le tableau des marges), bouton terracotta foncé « Créer son affiche » (libellé de `page-accueil.md`) en Inter SemiBold blanc.
 - **Visuel TikTok/Instagram (9:16) :** fond crème ou photo ; accroche Fraunces encre en haut (zone sûre), prénom de l'animal en Caveat terracotta, petit logo blanc ou encre en bas à droite.
-- **Fiche produit :** nom du produit en Fraunces, description et prix en Inter encre, pastille sauge « Fabriqué à la demande en Europe » avec texte encre (4,85:1) [texte à n'utiliser qu'après vérification du lieu de fabrication de chaque produit ; en attendant : « Fabriqué à la demande, rien que pour vous »].
+- **Fiche produit :** nom du produit en Fraunces, description et prix en Inter encre, pastille sauge « Imprimé à la demande en Europe » avec texte encre (4,85:1) (impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon ; à vérifier dans Printful). Ne jamais écrire « fabriqué en Europe ».
 - **E-mail :** en-tête `logo-creme.png` (largeur 200 px), texte Inter encre sur blanc, bouton terracotta foncé.
 - **Étiquette ou carte du coffret :** fond crème, icône terracotta, message en Caveat encre, « Petite Truffe » en Fraunces.
 

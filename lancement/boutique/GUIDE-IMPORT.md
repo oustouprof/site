@@ -77,9 +77,10 @@ Pas à l'aise avec le code ? Saute cette étape et laisse Claude la faire (étap
 
 ## Avant de publier quoi que ce soit (plus tard, pas ce matin)
 
-- [ ] Coûts réels Printful relevés dans `produits/marges.xlsx` ; prix confirmés (si les frais de paiement sont de 2,9 % : le mug passe à 33,90 € et le coffret à 71,90 €, voir `produits/selection.md`).
+- [x] Coûts réels Printful de l'affiche et du mug relevés le 21/12/2026 et reportés dans `produits/marges.xlsx` ; prix confirmés à 39,90 €, 32,90 € et 70,90 € (voir `produits/selection.md`).
+- [ ] Livraison du coffret vérifiée dans Printful (estimation actuelle : 7,98 €).
 - [ ] Dans chaque fiche produit, plus aucun marqueur `[À CONFIRMER]`, `[À COMPLÉTER]`, `[À VÉRIFIER]`, `[NOM]`, `[ADRESSE]`, `[EMAIL]` (Ctrl+F sur `[À`).
-- [ ] Champ « Fulfilled in » vérifié : alors seulement, « Fabriqué en Europe » sur l'accueil.
+- [ ] Champ « Fulfilled in » vérifié dans Printful : impression en Espagne ou en Lettonie (mug vierge fabriqué en Chine, papier fabriqué au Japon). L'accueil et les fiches disent « imprimé en Europe », jamais « fabriqué en Europe ».
 - [ ] Bloc GPSR rempli (Printful > Store settings > GPSR).
 - [ ] Échantillons reçus et **photos réelles** ajoutées (avec texte alternatif) ; la colonne Image du CSV est vide volontairement.
 - [ ] Produits connectés à Printful (app Printful > Stores > synchroniser les produits existants, choisir le produit Printful et le fichier par modèle). Le CSV met le traitement en « manual » : l'app Printful le reprend lors de la synchronisation.

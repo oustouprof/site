@@ -31,7 +31,7 @@ Si vous hésitiez, voici ce qu'on nous demande souvent :
 
 **Comment envoyer la photo ?** Après la commande, nous vous écrivons pour vous la demander : vous répondez simplement avec la photo en pièce jointe. Vous préférez être sûr(e) avant ? Envoyez-la dès maintenant en réponse à cet e-mail : nous vous disons si elle est assez nette pour l'impression.
 
-**Quand vais-je le recevoir ?** Comptez environ 6 à 15 jours ouvrés après réception de la photo, ou après la commande pour le mug [À CONFIRMER avant activation]. Chaque objet est produit à la demande par notre partenaire d'impression, en Europe pour les commandes françaises [À CONFIRMER : lieu de fabrication]. La livraison est incluse dans le prix, en France métropolitaine.
+**Quand vais-je le recevoir ?** Comptez environ 6 à 15 jours ouvrés après réception de la photo, ou après la commande pour le mug [À CONFIRMER avant activation]. Chaque objet est imprimé à la demande en Europe par notre partenaire d'impression. La livraison est incluse dans le prix, en France métropolitaine.
 
 **Et s'il y a un problème ?** Un objet abîmé ou mal imprimé est remplacé ou remboursé. Les détails sont dans notre [politique de retour]. [CONDITIONS À VÉRIFIER, Brouillon, à faire relire]
 
@@ -50,4 +50,4 @@ Petite Truffe · [ADRESSE] · [EMAIL]
 
 ## À ne pas faire
 
-Pas de « dernières pièces », « stock limité », « votre panier expire » ni de code promo automatique dans cet e-mail : les produits sont fabriqués à la demande, il n'y a pas de rupture. Ne pas parler d'aperçu sur la page produit : il n'y a pas d'outil de personnalisation photo en direct sur le site.
+Pas de « dernières pièces », « stock limité », « votre panier expire » ni de code promo automatique dans cet e-mail : les produits sont fabriqués à la demande, il n'y a pas de rupture. Ne pas parler d'aperçu sur la page produit : il n'y a pas d'outil de personnalisation photo en direct sur le site. Pour l'origine, écrire « imprimé en Europe », jamais « fabriqué en Europe » (impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon (à vérifier dans Printful, champ « Fulfilled in », avant activation)).

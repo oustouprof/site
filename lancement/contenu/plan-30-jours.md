@@ -6,7 +6,7 @@ Rien n'est programmé ni publié : ce plan est un guide de travail à suivre et 
 ## 0. À lire avant de commencer
 
 ### Gamme retenue : les scripts sont déjà adaptés
-Le tableau des marges (`produits/selection.md`) ne garde au lancement que **l'affiche portrait 21 x 30 cm**, le **mug « Maman de [prénom] »** et le **coffret affiche + mug**. Le plaid, le coussin, le bandana, la gamelle et le tote bag sont **écartés pour l'instant** (le plaid peut revenir si son coût livré réel est ≤ 27,06 € ; kit prêt dans `boutique/optionnel/`, à ne pas montrer tant qu'il n'est pas en vente).
+Le tableau des marges (`produits/selection.md`) ne garde au lancement que **l'affiche portrait 21 x 30 cm**, le **mug « Maman de [prénom] »** et le **coffret affiche + mug**. Le plaid, le coussin, le bandana, la gamelle et le tote bag sont **écartés pour l'instant** (le plaid peut revenir si son coût livré réel est ≤ 27,36 € ; kit prêt dans `boutique/optionnel/`, à ne pas montrer tant qu'il n'est pas en vente).
 Les 30 fichiers `scripts/script-NN.md` ont été réécrits pour cette gamme : ce sont eux qui font foi pour les textes à l'écran, et la colonne « Produit montré » ci-dessous reprend leur en-tête. Il n'y a plus de correspondance à faire.
 
 **Scripts en réserve (hors de ce plan)** :
@@ -56,7 +56,7 @@ Légende : TT = TikTok ; IG = Instagram Reels ; « essai » = Reel d'essai Insta
 | 6 | dimanche 27/12/2026 | TT + IG | **R1** : 01 avec l'accroche B (« Il dort. Il ne sait pas qu'il vient de devenir le patron d'une boutique. ») | P3 | aucun | 11h00 | Réutilisation, comparer les accroches | Remonter les 2 premières secondes de 01 (plan de l'animal qui dort) ; relever les chiffres de la semaine |
 | 7 | lundi 28/12/2026 | TT seul (IG en essai J14-J15) ; + IG essai | 07 Aide-moi à choisir la police du prénom ; **essai IG : 03 version A** | P3 ; essai P2 | prénom sous le portrait de l'affiche, 3 aperçus | 19h00 ; essai 12h30 | Interaction (commentaires A, B ou C) ; test n°3 | 3 aperçus de la même affiche (Fraunces, Caveat, Inter) ; exporter 03-A et 03-B pour les essais |
 | 8 | mardi 29/12/2026 | TT + IG ; + IG essai | 17 Son prénom officiel vs les 14 surnoms qu'on lui donne ; **essai IG : 03 version B** | P2 ; essai P2 | mug, aperçu en dernier plan | 19h00 ; essai 12h30 | Humour, identification ; test n°3 | Tourner 17 (l'animal qui réagit, ou pas, à chaque surnom réel) ; tourner aussi 28 et 30 (pour libérer le 31/12 et le 1/1) |
-| 9 | mercredi 30/12/2026 | TT + IG | 08 Comment ton affiche est fabriquée (et pourquoi elle n'est pas en stock) | P3 | aucun (schéma, placard vide) | 19h00 | Expliquer l'impression à la demande, rassurer | Dessiner le schéma photo → commande → atelier → colis ; pays de l'atelier seulement s'il est vérifié |
+| 9 | mercredi 30/12/2026 | TT + IG | 08 Comment ton affiche est fabriquée (et pourquoi elle n'est pas en stock) | P3 | aucun (schéma, placard vide) | 19h00 | Expliquer l'impression à la demande, rassurer | Dessiner le schéma photo → commande → atelier → colis ; atelier en Europe (Espagne ou Lettonie, à vérifier dans Printful) : dire « imprimée en Europe », jamais « fabriquée en Europe » |
 | 10 | jeudi 31/12/2026 — Saint-Sylvestre | TT + IG | 28 Tu sais que tu es devenu(e) parent d'animal quand… | P2 | mug, aperçu | 11h00 | Contenu léger de fin d'année | Déjà tourné le 29/12 ; « Papa de [prénom] » seulement si la variante existe sur la fiche |
 | 11 | vendredi 01/01/2027 — Jour de l'an | TT + IG ; IG : partager la gagnante du test n°3 | 30 Je laisse mon chien choisir la photo de son affiche | P2 (+P3) | 3 photos imprimées sur A4 (pas le produit) | 17h00 | Contenu léger, vote du public | Déjà tourné le 29/12 ; lire les résultats des essais 03-A et 03-B (règle de décision) |
 | 12 | samedi 02/01/2027 | TT + IG | 14 Ce que je vérifie avant d'envoyer ton design en fabrication | P3 | affiche (design de test avec ton propre animal) | 11h00 | Confiance, qualité | Liste de contrôle papier ; **vérifier d'abord** si un contrôle manuel existe avant fabrication |
@@ -165,7 +165,7 @@ Si les vrais délais sont plus courts (par exemple 11 jours ouvrés, date limite
 2. Fermetures de Printful et des transporteurs pendant les fêtes (à vérifier).
 3. Choix de la photo de l'échantillon d'affiche (une photo de sieste rend possible le script 10) ; à réception, vérifier les mentions [À VÉRIFIER] des scripts (papier, format, cadre non inclus).
 4. Disponibilité et nom des comptes @petitetruffe (non vérifiés) ; création des comptes par toi, pas par un outil.
-5. Existence d'un contrôle manuel avant fabrication (script 14) et pays de l'atelier (script 08).
+5. Existence d'un contrôle manuel avant fabrication (script 14) et pays de l'atelier, Espagne ou Lettonie (script 08 ; à vérifier dans Printful, champ « Fulfilled in »).
 6. Accès aux Reels d'essai sur le compte Instagram, et à la bibliothèque musicale commerciale sur TikTok.
 7. Vrais délais Printful pour la Saint-Valentin : garder le scénario du 18/01 ou décaler (section 6).
 

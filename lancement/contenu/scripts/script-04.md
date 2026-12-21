@@ -47,6 +47,6 @@ Le premier échantillon de l'affiche est arrivé. Je l'ouvre sans coupe et je co
 
 - Filmer le vrai déballage, sans retouche des couleurs de l'affiche (pas de filtre qui sature l'image).
 - Montrer l'emballage tel qu'il est arrivé : si l'affiche est roulée et garde une courbure, ou si un coin est abîmé, le montrer et le dire (voir script 15).
-- Lieu de fabrication : ne pas l'écrire tant qu'il n'est pas vérifié [À CONFIRMER : lieu de fabrication, bordereau du colis ou champ « Fulfilled in » de Printful].
+- Origine : écrire seulement « imprimée en Europe », jamais « fabriquée en Europe » (impression en Espagne ou en Lettonie, papier fabriqué au Japon ; à vérifier dans Printful, champ « Fulfilled in », et sur le bordereau du colis).
 - Ne pas parler de qualité « premium », de papier « musée » ou de tenue des couleurs dans le temps tant que ce n'est pas vérifié (fiche Printful et échantillon).
 - Le cadre n'est pas fourni avec l'affiche [À VÉRIFIER sur la fiche Printful] : si un cadre apparaît à l'image, préciser à l'écran « cadre non inclus ».

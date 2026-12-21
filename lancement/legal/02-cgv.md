@@ -84,7 +84,7 @@ La fabrication n'est lancée qu'après confirmation du paiement.
 
 ### 7.1 Délais
 
-Chaque produit est fabriqué à la demande par notre partenaire d'impression [NOM DU FOURNISSEUR], dans l'Union européenne. **Le délai de fabrication et le délai de livraison estimés sont indiqués sur chaque fiche produit et rappelés avant la validation de la commande.** Le délai total s'entend à compter de la confirmation du paiement.
+Chaque produit est fabriqué à la demande et imprimé en Europe (Espagne ou Lettonie) [à vérifier dans Printful] par notre partenaire d'impression [NOM DU FOURNISSEUR]. **Le délai de fabrication et le délai de livraison estimés sont indiqués sur chaque fiche produit et rappelés avant la validation de la commande.** Le délai total s'entend à compter de la confirmation du paiement.
 
 À défaut d'indication de délai, la livraison intervient au plus tard **30 jours** après la conclusion du contrat (art. L216-1 du Code de la consommation).
 

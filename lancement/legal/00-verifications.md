@@ -122,7 +122,7 @@ Conséquence : **tout texte cité « mot pour mot » doit être recopié depuis 
 
 1. Remplir [NOM], [PRÉNOM NOM], [SIRET], [ADRESSE], [EMAIL], [TÉLÉPHONE], [RCS / RNE].
 2. **Choisir et adhérer à un médiateur de la consommation référencé** (payant pour le professionnel) puis remplir [MÉDIATEUR].
-3. Confirmer le prestataire d'impression [NOM DU FOURNISSEUR] et ses délais réels, ses pays de production, ses avertissements produits.
+3. Confirmer le prestataire d'impression [NOM DU FOURNISSEUR] et ses délais réels, ses pays de production (information du propriétaire au 21/12/2026 : impression en Espagne ou en Lettonie, mug vierge fabriqué en Chine, papier fabriqué au Japon ; à vérifier dans Printful), ses avertissements produits. Dans les textes, écrire « imprimé en Europe », jamais « fabriqué en Europe ».
 4. Recopier depuis Légifrance : formulaire type (annexe R221-1) et encadré garanties (annexe D211-2).
 5. Mettre en place la fonction « Renoncer au contrat ici » et la bannière cookies avec refus.
 6. Faire relire l'ensemble par un professionnel (avocat, juriste, CCI ou chambre des métiers, service juridique d'une assurance professionnelle).

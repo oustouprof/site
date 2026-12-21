@@ -4,10 +4,10 @@
 *Structure inspirée du gabarit « brand-profile » (social-media-skills). Les personas et les preuves sont des hypothèses de lancement, à confirmer avec les premiers clients réels.*
 
 ## 1. Identité
-- **En une phrase :** Petite Truffe transforme la photo ou le prénom de votre chien ou de votre chat en objets du quotidien (au lancement : affiche portrait, mug « Maman de [prénom] » et coffret affiche + mug ; plaid, coussin, bandana, gamelle et tote bag écartés pour l'instant, voir `produits/selection.md`), fabriqués à la demande en Europe [À CONFIRMER produit par produit].
+- **En une phrase :** Petite Truffe transforme la photo ou le prénom de votre chien ou de votre chat en objets du quotidien (au lancement : affiche portrait, mug « Maman de [prénom] » et coffret affiche + mug ; plaid, coussin, bandana, gamelle et tote bag écartés pour l'instant, voir `produits/selection.md`), imprimés à la demande en Europe (Espagne ou Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon ; à vérifier dans Printful).
 - **Catégorie :** accessoires et cadeaux personnalisés pour propriétaires de chiens et de chats.
 - **Marché :** France, en français, prix en euros.
-- **Modèle :** impression à la demande via des partenaires de fabrication dans l'Union européenne (Gelato et/ou Printful : lieux de fabrication exacts par produit **à vérifier** dans leurs catalogues). Pas de stock, chaque pièce est produite après la commande.
+- **Modèle :** impression à la demande via Printful (fournisseur retenu), dans ses ateliers d'Espagne ou de Lettonie ; le mug vierge est fabriqué en Chine et le papier au Japon (à vérifier dans Printful, champ « Fulfilled in »). Pas de stock, chaque pièce est produite après la commande.
 
 ## 2. Promesse et positionnement
 - **Promesse :** « Votre animal, en vrai, sur les objets de tous les jours. »
@@ -15,7 +15,7 @@
 - **Ce qui nous différencie :**
   1. **Chien *et* chat**, à égalité (beaucoup de boutiques sont « chien d'abord »).
   2. **Votre photo à vous**, pas un dessin générique de race : on montre l'animal réel.
-  3. **Fabrication à la demande en Europe** [À CONFIRMER produit par produit] : on ne fabrique que ce qui est commandé, donc pas de stock invendu. Ne pas en faire un argument environnemental (« moins de transport », « écologique », « responsable ») : ces allégations sont encadrées par la loi et demandent des preuves.
+  3. **Impression à la demande en Europe** (Espagne ou Lettonie, à vérifier dans Printful) : on ne fabrique que ce qui est commandé, donc pas de stock invendu. Ne pas en faire un argument environnemental (« moins de transport », « écologique », « responsable ») : ces allégations sont encadrées par la loi et demandent des preuves.
   4. **Une marque française qui parle comme les propriétaires** : humour du quotidien, zéro jargon.
 - **Pourquoi nous croire :** l'aperçu du produit avant commande (à mettre en place dans la boutique), les photos de produits réels dès qu'elles existent, les délais et conditions affichés clairement.
 - **Points de vue que la marque défend :**
@@ -65,7 +65,7 @@
 ### Trait 3 — Clair et honnête (on dit ce qui se passe vraiment)
 | À faire | À ne pas faire |
 |---|---|
-| « Fabriqué à la demande par notre partenaire en Europe. Délai indicatif : [X] jours ouvrés, à vérifier par produit. » | « Livraison ultra-rapide garantie ! » |
+| « Imprimé à la demande par notre partenaire en Europe. Délai indicatif : [X] jours ouvrés, à vérifier par produit. » | « Livraison ultra-rapide garantie ! » |
 | « Envoyez une photo nette, bien éclairée, avec les yeux visibles : voici des exemples. » | « Qualité premium exceptionnelle, la meilleure du marché. » |
 
 **Procédés signature :**
@@ -122,7 +122,7 @@ Seuils : 4,5:1 pour le texte courant (AA), 3:1 pour le grand texte (≥ 24 px, o
 ## 7. Ce qu'on dit
 - Ce qu'est le produit, en mots simples : matière, dimensions, entretien (repris des fiches fabricant, **à vérifier** produit par produit).
 - Comment réussir sa photo (lumière, netteté, cadrage), avec des exemples.
-- Où et comment c'est fabriqué : « à la demande, par notre partenaire de fabrication en Europe » (préciser le pays seulement s'il est confirmé).
+- Où et comment c'est fait : « imprimé à la demande, par notre partenaire d'impression en Europe » (Espagne ou Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon ; à vérifier dans Printful). Ne pas dire « fabriqué en Europe » : seule l'impression y est faite.
 - Les délais réels de fabrication et de livraison, et la date limite de commande réelle avant chaque fête.
 - Le droit de rétractation et ses limites pour un produit personnalisé (formulation juridique dans `/legal`, brouillon à faire relire).
 - Les moments de vie : adoption, anniversaire de l'animal, arrivée d'un chiot ou d'un chaton, cadeau pour un proche.
@@ -137,7 +137,7 @@ Seuils : 4,5:1 pour le texte courant (AA), 3:1 pour le grand texte (≥ 24 px, o
 6. **Aucun superlatif invérifiable** : « le meilleur », « n° 1 », « la plus douce du marché », « qualité premium ».
 7. **Pas d'« écologique », « éco-responsable », « zéro déchet », « neutre en carbone »** : allégations environnementales strictement encadrées en France ; se limiter au fait vérifiable (« fabriqué à la demande »).
 8. **Pas de « fait main » ni « artisanal »** : c'est de l'impression à la demande.
-9. **Pas de « Made in France »** : la fabrication est en Europe chez un partenaire, pas en France (sauf confirmation écrite pour un produit donné).
+9. **Pas de « Made in France » ni de « fabriqué en Europe »** : seule l'impression est faite en Europe (Espagne ou Lettonie), chez un partenaire ; le mug vierge vient de Chine et le papier du Japon (à vérifier dans Printful).
 10. **Aucune marque, personnage, logo ou oeuvre protégée** dans les designs ou les publications (pas de personnages de dessins animés, pas de logos de clubs, pas de paroles de chansons).
 11. **Pas de culpabilisation** (« vous l'aimez, prouvez-le ») ni de pression sur l'achat.
 12. **Pas d'humour aux dépens d'une race, d'un animal malade ou âgé**, ni d'images d'animaux en détresse.
@@ -149,7 +149,7 @@ Seuils : 4,5:1 pour le texte courant (AA), 3:1 pour le grand texte (≥ 24 px, o
 |---|---|
 | sa **truffe**, sa **bouille**, votre **boule de poils** | « votre toutou », « votre minou » (trop enfantin en continu) |
 | **personnalisé avec sa photo** / **à son prénom** | « customisé », « unique au monde » |
-| **fabriqué à la demande** (+ « en Europe » seulement après vérification du champ « Fulfilled in » de Printful, produit par produit) | « fait main », « artisanal », « Made in France » |
+| **fabriqué à la demande**, **imprimé en Europe** (Espagne ou Lettonie, à vérifier dans Printful) | « fait main », « artisanal », « Made in France », « fabriqué en Europe » |
 | **l'aperçu** (avant commande) | « le BAT », « le mockup » |
 | **la famille Petite Truffe**, **la team truffe** (réseaux) | « nos clients » (dans les posts) |
 | **Maman de Biscuit**, **Papa de Moka** (produits propriétaire) | « maître », « propriétaire » dans les textes chaleureux |

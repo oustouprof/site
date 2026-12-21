@@ -47,5 +47,5 @@ Jour 1. J'ai trop de photos de mon chien, alors je lance Petite Truffe : la phot
 
 - Ne montrer aucun produit fini : il n'existe pas encore. La phrase « premier produit » parle d'un projet.
 - Le nombre de photos doit être le vrai chiffre de la galerie, sinon écrire « beaucoup trop ».
-- Lieu de fabrication : ne pas écrire « fabriqué en Europe ». La formule autorisée, une fois vérifiée, est « produit par notre partenaire d'impression, en Europe pour les commandes françaises » [À CONFIRMER : lieu de fabrication, champ « Fulfilled in » du tableau de bord Printful pour l'affiche].
+- Origine : ne pas écrire « fabriqué en Europe ». La formule autorisée est « imprimée en Europe par notre partenaire d'impression » (impression en Espagne ou en Lettonie, papier fabriqué au Japon ; à vérifier dans Printful, champ « Fulfilled in »).
 - Pas de visage du fondateur : cadrer mains, écran, animal.

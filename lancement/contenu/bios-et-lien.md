@@ -51,7 +51,7 @@ Imprimés à la demande
 Boutique ↓
 ```
 
-Règles respectées : aucune promesse de délai, aucune affirmation de qualité non testée, aucun « n° 1 » ni « préféré des Français », aucun produit hors de la gamme retenue. **Pas de mention « fabriqué en Europe »** : le lieu de production n'est pas vérifié [À CONFIRMER : lieu de fabrication, champ « Fulfilled in » du tableau de bord Printful pour l'affiche et le mug, livraison France]. Une fois vérifié pour les deux produits, on pourra ajouter une ligne du type « Imprimés à la demande en Europe » en recomptant les caractères.
+Règles respectées : aucune promesse de délai, aucune affirmation de qualité non testée, aucun « n° 1 » ni « préféré des Français », aucun produit hors de la gamme retenue. **Jamais « fabriqué en Europe »** : seule l'impression est faite en Europe (Espagne ou Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon ; à vérifier dans Printful, champ « Fulfilled in »). Si la place le permet, on peut ajouter une ligne « Imprimés à la demande en Europe » en recomptant les caractères.
 
 ## 4. Catégorie de compte
 

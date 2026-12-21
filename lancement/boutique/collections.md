@@ -48,7 +48,7 @@
 
 Longueurs vérifiées : titres SEO 65 à 67 caractères ; méta-descriptions 138 à 154 caractères.
 
-Ne pas écrire dans ces descriptions : « best-seller », « les plus vendus », dates limites de livraison non confirmées (« reçu avant Noël »), « fabriqué en Europe » tant que le champ « Fulfilled in » n'est pas vérifié.
+Ne pas écrire dans ces descriptions : « best-seller », « les plus vendus », dates limites de livraison non confirmées (« reçu avant Noël »), « fabriqué en Europe » (seule l'impression est faite en Europe, en Espagne ou en Lettonie ; à vérifier dans Printful). « Imprimé en Europe » est possible.
 
 ## Étapes de création (admin Shopify, environ 6 minutes)
 

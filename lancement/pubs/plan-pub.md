@@ -2,23 +2,23 @@
 
 > Rédigé le 21/12/2026 vers 04h45. **Aucune campagne n'a été créée, aucun compte publicitaire ouvert, aucun euro dépensé.** Ce fichier sert de mode d'emploi pour le jour où les conditions de lancement (section 1) seront réunies.
 >
-> Gamme et chiffres repris de `/home/user/site/lancement/produits/selection.md` et `/home/user/site/lancement/produits/marges.xlsx`. Tous les coûts y sont « à vérifier » (sites Printful, Gelato et Shopify inaccessibles cette nuit). **Si les coûts réels changent, recalculer les seuils des sections 6 et 7 avec les nouvelles marges.**
+> Gamme et chiffres repris de `/home/user/site/lancement/produits/selection.md` et `/home/user/site/lancement/produits/marges.xlsx` (colonnes AE à AI pour les seuils pub). **Mis à jour le 21/12/2026 avec les coûts réels** (relevé printful.com le 21/12/2026, TTC, livraison Europe ; frais Shopify Payments 1,5 % + 0,25 €). **Seule exception : la livraison du coffret (7,98 €) est une estimation, à vérifier.** Si un coût change, recalculer les seuils des sections 6 et 7 avec les nouvelles marges.
 
 ---
 
 ## 0. Ce qu'on vend en pub (et ce qu'on ne vend pas)
 
-| Produit | Prix (livraison incluse) | Marge nette (JSON) | Rôle en pub |
+| Produit | Prix (livraison incluse) | Marge nette (coûts réels) | Rôle en pub |
 |---|---|---|---|
-| Affiche portrait de votre animal 21 x 30 cm | 39,90 € | **16,61 €** (41,6 %) | **Produit héros** : 1er test |
-| Mug « Maman de [prénom] » 11 oz | 32,90 € (peut passer à 33,90 €, voir selection.md) | **13,32 €** (40,5 %) | 2e test, angle humour |
-| Coffret affiche + mug | 70,90 € | **28,56 €** (40,3 %) | Angle cadeau, surtout avant la Saint-Valentin |
+| Affiche portrait de votre animal 21 x 30 cm | 39,90 € | **20,70 €** (51,9 %) | **Produit héros** : 1er test |
+| Mug « Maman de [prénom] » 11 oz | 32,90 € | **16,95 €** (51,5 %) | 2e test, angle humour |
+| Coffret affiche + mug | 70,90 € | **37,76 €** (53,3 %, livraison estimée) | Angle cadeau, surtout avant la Saint-Valentin |
 
-Écartés en l'état (marge insuffisante) : plaid, coussin, bandana, gamelle, tote bag. **Ne jamais les montrer en pub** tant qu'ils ne sont pas en vente. Le plaid pourra revenir comme héros si son coût livré réel est ≤ 27,06 € : refaire alors les sections 6 et 7.
+Écartés en l'état (marge insuffisante) : plaid, coussin, bandana, gamelle, tote bag. **Ne jamais les montrer en pub** tant qu'ils ne sont pas en vente. Le plaid pourra revenir comme héros si son coût livré réel est ≤ 27,36 € : refaire alors les sections 6 et 7.
 
 Honnêteté obligatoire dans toutes les pubs :
-- La photo et le prénom sont envoyés **par e-mail après la commande** et le visuel est mis en page par nos soins. Le dire, ne pas laisser croire à un outil de personnalisation en ligne.
-- Pays de fabrication **à vérifier** (champ « Fulfilled in » de Printful). Tant que ce n'est pas confirmé, ne pas écrire « fabriqué en France » ni « fabriqué en Europe ». Les textes ci-dessous portent la balise `[fabriqué en Europe : à confirmer]`, à supprimer si la vérification échoue.
+- Le prénom se saisit sur la fiche produit ; la photo est envoyée **par e-mail après la commande** et le visuel est mis en page par nos soins. Le dire, ne pas laisser croire à un outil de personnalisation en ligne.
+- Origine : affiche et mug **imprimés en Europe** (Espagne ou Lettonie) ; le mug vierge est fabriqué en Chine et le papier au Japon (à vérifier dans Printful, champ « Fulfilled in »). Écrire « imprimé en Europe », jamais « fabriqué en Europe » ni « fabriqué en France ».
 - Délais : « production 2 à 5 jours ouvrés + livraison 4 à 10 jours ouvrés » pour l'affiche, **à vérifier** avant toute mention de date.
 - Écrire « Livraison incluse », jamais « Livraison gratuite » ni « offerte ».
 - Pas de prix barré, pas de compte à rebours, pas de « stock limité », pas de « déjà 1 000 clients », pas d'avis tant qu'il n'existe pas de vrais avis.
@@ -35,7 +35,8 @@ Honnêteté obligatoire dans toutes les pubs :
 - [ ] **Bandeau cookies conforme** (Shopify « Confidentialité des clients » activé pour la France) : sans consentement, les pixels ne doivent pas se déclencher. Les chiffres remontés seront donc partiels : c'est normal.
 - [ ] Domaine de la boutique **vérifié** dans le Business Manager Meta.
 - [ ] Pages légales en ligne (mentions légales, CGV, politique de confidentialité, droit de rétractation et son exception pour les produits personnalisés), relues : voir `/home/user/site/lancement/legal/` (brouillons, à faire relire).
-- [ ] Coûts réels vérifiés dans le tableau de bord Printful (région France, EUR) et reportés dans `marges.xlsx` ; seuils des sections 6-7 recalculés si besoin.
+- [x] Coûts réels de l'affiche et du mug relevés (printful.com, 21/12/2026) et reportés dans `marges.xlsx` ; seuils des sections 6-7 recalculés.
+- [ ] Livraison du coffret vérifiée dans Printful (estimation actuelle : 7,98 €) ; seuils du coffret recalculés si elle change.
 - [ ] Moyen de paiement publicitaire ajouté **par vous** (je n'ajoute aucune carte, je ne crée aucun compte).
 - [ ] Photos d'animaux utilisées en pub : vos propres animaux, ou accord **écrit** du propriétaire (clients compris). Musique : uniquement la bibliothèque commerciale de chaque plateforme (pas de son tendance sous droits).
 
@@ -51,7 +52,7 @@ Tant qu'une case n'est pas cochée : **ne pas lancer**.
 | **B. Le parent d'animal assumé** | Humour sur la vie avec un chien ou un chat : « Officiellement, je suis la maman de Biscuit. » | P2 | Mug « Maman de [prénom] » | Complicité, sourire |
 | **C. Le cadeau qui parle de lui** | Le cadeau pour quelqu'un qui aime son animal plus que tout : anniversaire, Saint-Valentin, adoption, Fête des mères. | P4 | Coffret, affiche | Envie de faire plaisir |
 
-Ordre de test : **A d'abord** (produit héros, marge la plus forte en euros), puis B, puis C à l'approche d'un vrai moment cadeau (Saint-Valentin le 14/02/2027 : calculer la date limite de commande d'après les délais réels vérifiés, et ne l'annoncer que si elle est exacte).
+Ordre de test : **A d'abord** (produit héros, plus forte marge en euros des deux produits du premier test ; le coffret a une marge plus forte mais se teste à part, voir section 6), puis B, puis C à l'approche d'un vrai moment cadeau (Saint-Valentin le 14/02/2027 : calculer la date limite de commande d'après les délais réels vérifiés, et ne l'annoncer que si elle est exacte).
 
 ---
 
@@ -67,7 +68,7 @@ Règles communes : tutoiement (réseaux sociaux). Meta : titre ≈ 40 caractère
   Une photo de ton chien ou de ton chat sur ton téléphone, et c'est tout.
   On en fait un portrait imprimé en 21 x 30 cm, papier mat, prêt à encadrer.
   Après ta commande, tu nous envoies la photo par e-mail et on met en page le visuel nous-mêmes.
-  39,90 €, livraison incluse en France métropolitaine. `[fabriqué en Europe : à confirmer]`
+  39,90 €, livraison incluse en France métropolitaine. Imprimé en Europe.
 - **Description :** Portrait 21 x 30 cm, 39,90 €
 - **CTA (bouton) :** Acheter
 
@@ -99,7 +100,7 @@ Règles communes : tutoiement (réseaux sociaux). Meta : titre ≈ 40 caractère
 - **Texte principal :**
   Tu parles de ton chat comme de ton enfant ? Ton chien a plus de photos que toi dans ton téléphone ?
   Assume-le dès le café du matin : un mug « Maman de [son prénom] », écrit à son nom.
-  Existe aussi en « Papa de ». Tu nous donnes le prénom après la commande.
+  Existe aussi en « Papa de ». Tu indiques son prénom en commandant.
   32,90 €, livraison incluse.
 - **Description :** Mug 11 oz au prénom de ton animal
 - **CTA (bouton) :** Acheter
@@ -108,7 +109,7 @@ Règles communes : tutoiement (réseaux sociaux). Meta : titre ≈ 40 caractère
 - **Texte d'annonce :** Pour celles et ceux qui disent « mon bébé » en parlant du chat. Mug à son prénom, 32,90 €.
 - **CTA :** Acheter maintenant
 
-> Le prix du mug peut passer à 33,90 € (voir selection.md) : mettre à jour ce texte avant diffusion. « Papa de » : à proposer seulement si la variante est créée dans la boutique.
+> « Papa de » : à proposer seulement si la variante est créée dans la boutique.
 
 ### Texte 4 : Angle C, coffret cadeau
 
@@ -126,7 +127,7 @@ Règles communes : tutoiement (réseaux sociaux). Meta : titre ≈ 40 caractère
 - **Texte d'annonce :** Son portrait en affiche + un mug à son prénom. Le coffret cadeau, 70,90 € livraison incluse.
 - **CTA :** Acheter maintenant
 
-> « 1,90 € de moins que séparément » est exact d'après le JSON (72,80 € contre 70,90 €) et permanent : ce n'est pas un prix barré. À retirer si un des prix change.
+> « 1,90 € de moins que séparément » est exact (39,90 + 32,90 = 72,80 € contre 70,90 €) et permanent : ce n'est pas un prix barré. À retirer si un des prix change.
 
 ### Texte 5 : Angle C, moment de vie (adoption, anniversaire de l'animal)
 
@@ -172,7 +173,7 @@ Format 9:16, 15 à 25 s, sous-titres incrustés (beaucoup regardent sans le son)
 | 10-14 s | Enregistrement d'écran de la mise en page | « 3. On met en page son portrait nous-mêmes » |
 | 14-18 s | Affiche reçue, déballée par des mains | « 4. Imprimé à la demande, livré chez toi · 39,90 € » |
 
-Ne pas ajouter « fabriqué en Europe » tant que le pays de production n'est pas vérifié.
+Pour parler du lieu, écrire « imprimé en Europe », jamais « fabriqué en Europe » (seule l'impression y est faite ; à vérifier dans Printful).
 
 ### Script P3 : « Maman de » (angle B, mug) : 15 s
 
@@ -244,10 +245,10 @@ Pour chaque script : utiliser **uniquement** de vrais animaux (les vôtres ou av
 | Poste | Montant | Source |
 |---|---|---|
 | Plafond total du test | 150,00 € | consigne |
-| Échantillon du produit héros (affiche 21 x 30) | **17,29 €** | `total_cost_eur` du JSON (coût produit + port TTC, à vérifier ; Printful peut appliquer un tarif échantillon différent) |
-| **Budget publicitaire disponible** | **150,00 - 17,29 = 132,71 €** | calcul |
+| Échantillon du produit héros (affiche 21 x 30) | **13,40 €** | coût réel 8,41 € + port 4,99 € TTC (relevé printful.com le 21/12/2026) ; Printful peut appliquer un tarif échantillon différent |
+| **Budget publicitaire disponible** | **150,00 - 13,40 = 136,60 €** | calcul |
 
-Option : commander aussi un échantillon de mug (14,59 € d'après le JSON) pour filmer le script P3. Le budget pub tombe alors à 150,00 - 17,29 - 14,59 = **118,12 €** ; réduire la phase 3 (ci-dessous) de 14,59 € (elle passe à 8,12 €, soit 2,71 € par jour sur 3 jours) ou la supprimer.
+Option : commander aussi un échantillon de mug (11,13 € : 6,64 € + port 4,49 €, coût réel) pour filmer le script P3. Le budget pub tombe alors à 150,00 - 13,40 - 11,13 = **125,47 €** ; réduire la phase 3 (ci-dessous) de 11,13 € (elle passe à 15,47 €, soit environ 5,16 € par jour sur 3 jours) ou la supprimer.
 
 ### Répartition par jour et par plateforme (version avec un seul échantillon)
 
@@ -255,14 +256,14 @@ Option : commander aussi un échantillon de mug (14,59 € d'après le JSON) pou
 |---|---|---|---|---|---|
 | 1. Test des créations | J1 à J7 | Meta | 10,00 € | 70,00 € | 1 campagne Ventes, 1 ensemble de publicités (Advantage+), 3 pubs : P1 (texte 1), P2 (texte 2), P3 (texte 3) |
 | 2. Test TikTok | J8 à J9 | TikTok | 20,00 € | 40,00 € | 1 groupe d'annonces, 2 Spark Ads (les 2 meilleures vidéos organiques) |
-| 3. Relance de la gagnante | J10 à J12 | Meta | 7,57 € | 22,71 € | Uniquement la ou les pubs encore en vie après les règles d'arrêt |
-| **Total** | 12 jours | | | **132,71 €** | |
+| 3. Relance de la gagnante | J10 à J12 | Meta | environ 8,87 € (budget total de 26,60 €) | 26,60 € | Uniquement la ou les pubs encore en vie après les règles d'arrêt |
+| **Total** | 12 jours | | | **136,60 €** | |
 
-Vérification : 70,00 + 40,00 + 22,71 = 132,71 € ; 132,71 + 17,29 = 150,00 €.
+Vérification : 70,00 + 40,00 + 26,60 = 136,60 € ; 136,60 + 13,40 = 150,00 €.
 
 Remarques :
-- **Minimum TikTok** : le budget quotidien minimal d'un groupe d'annonces serait d'environ 20 € par jour (et un minimum par campagne existe aussi) : **à vérifier** dans l'interface TikTok Ads au moment de créer. Si le minimum est plus élevé que prévu, ou si le compte TikTok n'a pas encore de vidéo organique qui marche, **transférer les 40 € sur Meta** (phase 3 portée à 62,71 €, soit environ 12,54 € par jour sur 5 jours, J8 à J12).
-- Le coffret (angle C, texte 4, script P4) n'entre pas dans ce premier test : avec un coût par achat maximum de 28,56 € et une coupure à 42,84 €, il consommerait un tiers du budget pour un seul test. On le teste à part, plus tard, à l'approche de la Saint-Valentin, si les phases 1 à 3 ont donné au moins une vente.
+- **Minimum TikTok** : le budget quotidien minimal d'un groupe d'annonces serait d'environ 20 € par jour (et un minimum par campagne existe aussi) : **à vérifier** dans l'interface TikTok Ads au moment de créer. Si le minimum est plus élevé que prévu, ou si le compte TikTok n'a pas encore de vidéo organique qui marche, **transférer les 40 € sur Meta** (phase 3 portée à 66,60 €, soit 13,32 € par jour sur 5 jours, J8 à J12).
+- Le coffret (angle C, texte 4, script P4) n'entre pas dans ce premier test : avec un coût par achat maximum de 37,76 € et une coupure à 56,65 €, il consommerait plus de 40 % du budget pour un seul test. On le teste à part, plus tard, à l'approche de la Saint-Valentin, si les phases 1 à 3 ont donné au moins une vente.
 - Fixer une **limite de dépense du compte** (Meta : « Limite de dépenses du compte » ; TikTok : budget total de campagne) égale au budget de chaque phase : le plafond de 150 € ne peut pas être dépassé par erreur.
 - Ce test est **petit** : quelques ventes au mieux, aucune certitude statistique. Il sert à repérer une vidéo qui accroche et à vérifier que le tunnel (fiche produit, paiement, e-mail de photo) fonctionne, pas à prouver la rentabilité.
 
@@ -270,19 +271,20 @@ Remarques :
 
 ## 7. Règles d'arrêt chiffrées
 
-Principe : **coût par achat (CPA) maximum = marge nette du produit**. Au-delà, chaque vente fait perdre de l'argent (la marge du JSON est déjà calculée avant publicité). Une pub **sans aucune vente** est coupée quand sa dépense atteint **1,5 fois** ce montant.
+Principe : **coût par achat (CPA) maximum = marge nette du produit**. Au-delà, chaque vente fait perdre de l'argent (la marge de `marges.xlsx` est déjà calculée avant publicité). Une pub **sans aucune vente** est coupée quand sa dépense atteint **1,5 fois** ce montant. Seuils calculés sur la marge exacte du classeur (colonnes AE à AI), puis arrondis au centime.
 
 ### Règles obligatoires (par pub)
 
 | Produit | CPA maximum (= marge nette) | Couper la pub sans vente après une dépense de | Couper une pub qui vend si son CPA moyen dépasse, après 2 ventes ou plus |
 |---|---|---|---|
-| Affiche 21 x 30 | **16,61 €** | **24,92 €** (16,61 x 1,5 = 24,915) | 16,61 € |
-| Mug « Maman de » | **13,32 €** | **19,98 €** (13,32 x 1,5) | 13,32 € |
-| Coffret affiche + mug | **28,56 €** | **42,84 €** (28,56 x 1,5) | 28,56 € |
+| Affiche 21 x 30 | **20,70 €** | **31,06 €** (1,5 x 20,704) | 20,70 € |
+| Mug « Maman de » | **16,95 €** | **25,42 €** (1,5 x 16,947) | 16,95 € |
+| Coffret affiche + mug | **37,76 €** | **56,65 €** (1,5 x 37,765) | 37,76 € |
 
-- Une pub qui a **1 vente** mais dont la dépense dépasse 1,5 fois le CPA maximum (affiche : 24,92 € ; mug : 19,98 € ; coffret : 42,84 €) sans 2e vente est aussi coupée.
-- Si le code **BIENVENUE10** est utilisé dans la vente, la marge baisse (36,8 % pour l'affiche, 35,5 % pour le mug, 35,2 % pour le coffret d'après le JSON) : le CPA maximum en euros devient la marge après remise, à lire dans `marges.xlsx`. Tant que le code n'est pas actif, les seuils ci-dessus s'appliquent.
-- Si le prix du mug passe à 33,90 €, recalculer sa ligne avec la nouvelle marge.
+Coffret : livraison estimée (7,98 €), à vérifier. S'il part en deux colis plein tarif, CPA maximum 36,26 € et coupure 54,40 €.
+
+- Une pub qui a **1 vente** mais dont la dépense dépasse 1,5 fois le CPA maximum (affiche : 31,06 € ; mug : 25,42 € ; coffret : 56,65 €) sans 2e vente est aussi coupée.
+- Si le code **BIENVENUE10** est utilisé dans la vente, la marge baisse : le CPA maximum devient la marge après remise. Affiche **17,27 €** (48,1 %, coupure sans vente 25,90 €) ; mug **14,11 €** (47,7 %, coupure 21,17 €) ; coffret **31,66 €** (49,6 %, coupure 47,49 €). Tant que le code n'est pas actif, les seuils du tableau ci-dessus s'appliquent.
 - Les ventes comptées sont celles que **Shopify** enregistre (attribuées à la pub par l'UTM ou le rapport « Marketing » de Shopify), recoupées avec le Gestionnaire de publicités. En cas de doute, c'est la marge réellement encaissée qui compte.
 - On ne « laisse pas encore un jour pour voir » une fois un seuil atteint : on coupe, on note pourquoi dans le tableau (section 9), on passe à la suite.
 
@@ -295,9 +297,9 @@ Ce sont des repères de départ, pas des vérités : ils dépendent du produit, 
 | Taux d'accroche (vues de 3 s / impressions) | < 25 % | après 1 000 impressions | Changer les 2 premières secondes (voir accroches-ab.md) |
 | CTR sur le lien | < 0,8 % | après 1 000 impressions | Revoir l'accroche et le texte principal |
 | CPC sur le lien | > 1,00 € | après 5 € dépensés | Pub suspecte, surveiller de près |
-| Coût par ajout au panier, affiche | > 5,54 € (1/3 du CPA max) | après 10 € dépensés | Couper si aucun ajout au panier à 10 € dépensés |
-| Coût par ajout au panier, mug | > 4,44 € (1/3 du CPA max) | après 8 € dépensés | Idem |
-| Coût par ajout au panier, coffret | > 9,52 € (1/3 du CPA max) | après 15 € dépensés | Idem |
+| Coût par ajout au panier, affiche | > 6,90 € (1/3 du CPA max) | après 10 € dépensés | Couper si aucun ajout au panier à 10 € dépensés |
+| Coût par ajout au panier, mug | > 5,65 € (1/3 du CPA max) | après 8 € dépensés | Idem |
+| Coût par ajout au panier, coffret | > 12,59 € (1/3 du CPA max) | après 15 € dépensés | Idem |
 | Ajouts au panier sans aucun paiement initié | 3 ajouts ou plus, 0 paiement | à tout moment | Ce n'est pas la pub : vérifier la fiche produit, le prix final, la mention de l'e-mail photo, le paiement |
 
 Le repère « coût par ajout au panier = 1/3 du CPA maximum » suppose qu'environ un ajout au panier sur trois devient un achat : hypothèse de départ, à remplacer par vos propres chiffres après les premières ventes.
@@ -324,12 +326,12 @@ Une ligne par pub et par jour. Copier ce tableau dans un tableur si plus pratiqu
 
 | Date | Plateforme | Pub (script + texte) | Produit | Dépense du jour (€) | Dépense cumulée (€) | Impressions | Vues 3 s | Taux d'accroche (calculé) | Clics sur le lien | CTR lien (calculé) | Ajouts au panier | Coût / ajout (calculé) | Paiements initiés | Achats (Shopify) | CPA (calculé) | Seuil de coupure sans vente | Décision (garder / corriger / couper) | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| J1 | Meta | P1 + texte 1 | Affiche | | | | | | | | | | | | | 24,92 € | | |
-| J1 | Meta | P2 + texte 2 | Affiche | | | | | | | | | | | | | 24,92 € | | |
-| J1 | Meta | P3 + texte 3 | Mug | | | | | | | | | | | | | 19,98 € | | |
-| J2 | Meta | P1 + texte 1 | Affiche | | | | | | | | | | | | | 24,92 € | | |
-| J2 | Meta | P2 + texte 2 | Affiche | | | | | | | | | | | | | 24,92 € | | |
-| J2 | Meta | P3 + texte 3 | Mug | | | | | | | | | | | | | 19,98 € | | |
+| J1 | Meta | P1 + texte 1 | Affiche | | | | | | | | | | | | | 31,06 € | | |
+| J1 | Meta | P2 + texte 2 | Affiche | | | | | | | | | | | | | 31,06 € | | |
+| J1 | Meta | P3 + texte 3 | Mug | | | | | | | | | | | | | 25,42 € | | |
+| J2 | Meta | P1 + texte 1 | Affiche | | | | | | | | | | | | | 31,06 € | | |
+| J2 | Meta | P2 + texte 2 | Affiche | | | | | | | | | | | | | 31,06 € | | |
+| J2 | Meta | P3 + texte 3 | Mug | | | | | | | | | | | | | 25,42 € | | |
 | … | | | | | | | | | | | | | | | | | | |
 | J8 | TikTok | Spark Ad n° 1 | | | | | | | | | | | | | | selon produit | | |
 | J8 | TikTok | Spark Ad n° 2 | | | | | | | | | | | | | | selon produit | | |
@@ -339,8 +341,8 @@ Une ligne par pub et par jour. Copier ce tableau dans un tableur si plus pratiqu
 
 | Indicateur | Meta | TikTok | Total |
 |---|---|---|---|
-| Dépense publicitaire (€) | | | (plafond 132,71 €) |
-| Échantillon(s) (€) | — | — | 17,29 € (+ 14,59 € si mug) |
+| Dépense publicitaire (€) | | | (plafond 136,60 €) |
+| Échantillon(s) (€) | — | — | 13,40 € (+ 11,13 € si mug) |
 | Achats attribués (Shopify) | | | |
 | Chiffre d'affaires attribué (€) | | | |
 | Marge nette totale des ventes (€, d'après marges.xlsx) | | | |
