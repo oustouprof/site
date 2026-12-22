@@ -1,14 +1,29 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><title>n1 · Il lui manque un truc</title>
-<!-- node ../../outils/rendu.cjs video n1-bandana.html ../n1-bandana.mp4 ; son : son/morceaux_n.py ; seek(-1) = couverture -->
-<link rel="stylesheet" href="../../outils/base.css"><body><script>
-window.N={mes:2.068966,coupe:8.2759,duree:16.5517,voix:{"site": 1.02, "offre": 3.39, "code": 6.86, "fin": 7.98},
-couv:0.9,scenes:[
-{a:0,img:'chien-sans',fond:'rgb(254,237,237)',w:1330,titre:['Il lui manque','un truc…'],taille:142,zoom:[1,1.05],ry:1420},
-{a:1,img:'chien-pattes',fond:'rgb(254,237,237)',w:1330,ry:1420,entree:'rond',zoom:[1,1.03],titre:['Voilà.'],taille:150,html:'<div class="etq" style="left:0;right:0;margin:auto;width:max-content;top:448px">1 · Pattes</div>',extra:(u,d)=>{const e=d.querySelector('.etq');e.style.transform=`scale(${Math.max(.001,O.res(O.p(u,.22,.35),2))}) rotate(-3deg)`}},
-{a:2,img:'chien-etoiles',fond:'rgb(254,237,237)',w:1330,ry:1420,entree:'rond',zoom:[1,1.03],titre:['Ou ça ?'],taille:150,html:'<div class="etq" style="left:0;right:0;margin:auto;width:max-content;top:448px">2 · Étoiles</div>',extra:(u,d)=>{const e=d.querySelector('.etq');e.style.transform=`scale(${Math.max(.001,O.res(O.p(u,.22,.35),2))}) rotate(-3deg)`}},
-{a:2.5,img:'chien-rayures',fond:'rgb(254,237,237)',w:1330,ry:1420,entree:'rond',zoom:[1,1.03],titre:['Ou ça ?'],taille:150,html:'<div class="etq" style="left:0;right:0;margin:auto;width:max-content;top:448px">3 · Rayures</div>',extra:(u,d)=>{const e=d.querySelector('.etq');e.style.transform=`scale(${Math.max(.001,O.res(O.p(u,.22,.35),2))}) rotate(-3deg)`}},
-{a:3,bloc:'#1B2A4A',fond:'#1B2A4A',cy:0,entree:'coup',encre:'#fff',titre:['1, 2 ou 3 ?','Avec son prénom.'],taille:118,
- html:[['pattes',0],['etoiles',1],['rayures',2]].map(([m,i])=>`<div class="v" style="position:absolute;left:${[70,560,315][i]}px;top:${[570,570,1040][i]}px;width:450px;height:430px;border-radius:30px;overflow:hidden"><img src="n-photos/chien-${m}.jpg" style="position:absolute;left:-50px;top:-60px;width:550px"><b style="position:absolute;left:18px;top:18px;width:84px;height:84px;border-radius:50%;background:#E8A0B4;color:#1B2A4A;font:700 54px/84px Inter;text-align:center">${i+1}</b></div>`).join(''),
- extra:(u,d)=>[...d.querySelectorAll('.v')].forEach((e,i)=>{const k=O.res(O.p(u,.03+i*.12,.42),1.3);e.style.transform=`translateY(${(1-k)*700}px) rotate(${(1-k)*8+Math.sin(u*2+i*2)*.7}deg)`})}],
-fin:{titre:['Son bandana,','à son prénom.'],img:[['chien-pattes','50% 60%']],prix:'34,90 €',nom:'Bandana<br>personnalisé'}};
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>n1 · Son bandana, à son prénom</title>
+<!-- node ../../outils/rendu.cjs video n1-bandana.html muet.mp4 ; son : son/morceaux_n.py ; voix et instants : son/voix_locale.py ; seek(-1) = couverture -->
+<link rel="stylesheet" href="../../outils/base.css"><body><script src="voix-n.js"></script><script src="vivant.js"></script><script>
+window.N={nom:'n1-bandana',couv:6.6,coupes:[[1,3],[3,1,1],[2,2,4],[3],[2],[3],[2,4,3],[3,3,4],[3,2]],
+chocs:O=>[O.W(2,'boum'),O.T(3),O.T(4),O.T(5),O.W(8,'incluse')],
+scenes:[
+{l:0,fond:'rgb(254,237,237)',y:200,html:'<div class="c" style="position:absolute;left:0;top:0;width:1330px;height:1330px"><canvas width="1330" height="1330" style="position:absolute"></canvas><img class="b" style="position:absolute;left:0;top:0;width:1330px;transform-origin:50% 60%"></div>',
+ init(d){this.v=O.vivant(d.querySelector('canvas'),'chien');this.im=['pattes','etoiles','rayures'].map(m=>{const i=new Image();i.src='n-photos/bandana-'+m+'.png';return i.src});const b=d.querySelector('.b');d.querySelector('.c').insertAdjacentHTML('beforeend',this.im.slice(1).map(s=>`<img class="b" src="${s}" style="position:absolute;left:0;top:0;width:1330px;transform-origin:50% 60%">`).join(''));b.src=this.im[0];this.b=[...d.querySelectorAll('.b')];
+  this.H=O.parts(d,['coeur'],10);this.P=O.parts(d,['patte','coeur'],26);this.E=[O.parts(d,['patte'],20,['#E8A0B4','#fff','#1B2A4A']),O.parts(d,['etoile'],20,['#E8A0B4','#fff','#1B2A4A']),O.parts(d,['raie'],20,['#E8A0B4','#1B2A4A'])];
+  this.Q=[0,1,2].map(i=>{const e=document.createElement('b');e.textContent='?';e.style.cssText='position:absolute;left:0;top:0;font:700 190px/1 Fraunces;color:#C2496F;z-index:50';d.appendChild(e);return e});
+  this.B=[['Biscuit !',90,560,-7,64],['Salut Biscuit !',560,690,5,56],['Oh, Biscuit !',60,850,4,58],['Il s’appelle Biscuit ?',470,980,-4,52]].map(([m,x,y,r,s])=>{const e=document.createElement('div');e.textContent=m;e.style.cssText=`position:absolute;left:${x}px;top:${y}px;background:#fff;border:6px solid #1B2A4A;border-radius:60px 60px 60px 8px;padding:22px 34px 26px;font:700 ${s}px/1 Inter;z-index:50;white-space:nowrap;box-shadow:0 14px 26px rgba(27,42,74,.2);transform-origin:0 100%`;d.appendChild(e);return [e,r]})},
+ f(t,u,d){const {T,W,p,io,sort,res,ressort,cloche,eclat,cam}=O,R=W(0,'Regarde'),B=W(2,'boum'),N=W(2,'prénom'),PF=W(1,'parfait'),EN=W(1,'Enfin'),PR=W(1,'presque'),s3=[T(3),T(4),T(5)];
+  const gros=t<R?.62:.62*(1-res(p(t,R-.05,.4),1.8));
+  let te=.15*sort(p(t,R+.2,.35))-.30*io(p(t,PF-.1,.3))+.34*io(p(t,EN-.05,.3))-.19*io(p(t,B-.45,.3)); s3.forEach((x,i)=>te+=(i%2?-1:1)*.10*cloche(t,x+.2,.35)); te+=.09*cloche(t,T(6)+.5,.8)-.09*cloche(t,T(6)+1.6,.7);
+  let or=.16*ressort(t-R,12,4)+.24*ressort(t-B,14,4);s3.forEach(x=>or+=.14*ressort(t-x,14,5));
+  O.chien(this.v,t,{tete:te,oreilles:or,loupe:gros,clin:O.clins(t,[1.95,PR+.05,PR+.35,B+.9,T(4)-.25,T(6)+1.1]),...(t>B-.4&&t<B?{langue:1}:{})});
+  let z=1.0,cx=660,cy=700,vx=540,vy=1320; if(t<R){z=1.12;cy=480;vy=1090} const zn=io(p(t,N-.12,.35))*(1-io(p(t,T(3)-.2,.2)));z+=.75*zn;cy+=390*zn;vy+=215*zn; if(t>=T(6)-.08){const k=1+.03*(t-T(6));z=1.28*k;cy=930;vy=1440} s3.forEach(x=>z*=1+.05*cloche(t,x+.03,.16));z*=1+.012*Math.sin(t*1.3);
+  cam(d.querySelector('.c'),z,cx,cy,vx,vy,.6*Math.sin(t*1.1));
+  const n=t<T(4)?0:t<T(5)?1:t<T(6)-.08?2:1;this.b.forEach((e,i)=>{let v=i===n&&t>B-.42,ty=0,r=0,sx=1,sy=1;if(i===0&&n===0){const k=p(t,B-.42,.42);ty=-1500*(1-k*k);r=(1-k)*300;const q=ressort(t-B,20,7);sy=1+.10*q;sx=1-.07*q}
+   const x=[-9,T(4),T(5)][i];if(i&&i===n&&t<T(6)-.1){sx=res(p(t,x-.02,.3),2);r=(1-p(t,x,.25))*-25}
+   e.style.visibility=v?'visible':'hidden';e.style.transform=`translateY(${ty}px) rotate(${r+1.2*Math.sin(t*3)}deg) scale(${sx},${sy})`});
+  eclat(this.H,t-PF,540,900,.9);eclat(this.P,t-B,540,1500,1.35);this.E.forEach((e,i)=>eclat(e,t-s3[i],540,1500,1.15));
+  this.Q.forEach((e,i)=>{const k=res(p(t,EN+.08*i,.3),2)*(1-p(t,B-.45,.15));e.style.visibility=k>0?'visible':'hidden';e.style.transform=`translate(${[70,890,820][i]}px,${[700,620,1010][i]}px) scale(${k}) rotate(${[-16,14,22][i]+8*Math.sin(t*6+i)}deg)`});
+  this.B.forEach(([e,r],i)=>{const a=T(6)+.45+i*.38,k=res(p(t,a,.28),2);e.style.visibility=k>0?'visible':'hidden';e.style.transform=`scale(${k}) rotate(${r+1.5*Math.sin(t*4+i)}deg)`})}},
+{l:7,fond:'#FCEFF3',y:230,entree:'glisse',html:'<div class="t" style="position:absolute;left:115px;top:640px;width:850px;height:828px;overflow:hidden;box-shadow:0 34px 70px rgba(27,42,74,.35);border-radius:6px"><img src="n-photos/plat-bandana-pattes.jpg" style="position:absolute;left:-64px;top:-72px;width:968px"><div class="v" style="position:absolute;left:0;right:0;bottom:0;background:#1f2e54"></div><div class="r" style="position:absolute;left:0;right:0;height:26px;background:#E8A0B4;box-shadow:0 0 50px 22px rgba(232,160,180,.8)"></div></div>',
+ init(d){this.H=O.parts(d,['coeur','patte'],16)},f(t,u,d){const k=O.io(O.p(u,.15,1.25)),q=s=>d.querySelector(s);q('.v').style.height=(1-k)*828+'px';q('.r').style.top=k*828-13+'px';q('.r').style.opacity=k>0&&k<1?1:0;q('.t').style.transform=`rotate(${-3+2*Math.sin(u*1.7)}deg) scale(${1+.05*O.sort(O.p(u,1.35,.3))})`;O.eclat(this.H,t-O.W(7,'lui'),540,1050,1.2)}},
+{l:8,fond:'#1B2A4A',encre:'#fff',y:300,entree:'monte',init(d){d.innerHTML=O.colis('chien-pattes');this.P=O.parts(d,['coeur','patte'],14,['#fff','#E8A0B4'])},f(t,u,d){const c=O.W(8,'incluse');O.colisF(d,t,u,c);O.eclat(this.P,t-c,680,1180,1)}}],
+fin:{titre:['Son bandana,','à son prénom.'],img:[['chien-pattes','50% 60%'],['chien-etoiles','50% 60%'],['chien-rayures','50% 60%']],prix:'34,90 €',nom:'Bandana<br>personnalisé'}};
 </script><script src="n.js"></script></body></html>

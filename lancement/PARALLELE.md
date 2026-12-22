@@ -177,6 +177,7 @@ Prix Printful et port relus en direct ; 1 € = 1,0707 $ (BCE, 21/12) ; TVA à 2
 ## 22/12/2026, soir : 4 vidéos avec les photos réalistes
 - Comptes créés, 2 vidéos déjà publiées par le fondateur : ne pas refaire les anciennes.
 - Nouveau : `reseaux/videos/n1-bandana`, `n2-chat`, `n3-maman`, `n4-photo` (.mp4 et couverture), plan et légendes dans `PROCHAINES-VIDEOS.md`.
-- Recette : `source/n.js` (moteur), `source/n*.html` (scènes), `source/n-photos/`, `source/son/morceaux_n.py` (musique, réutilise les voix `sien` et `affiche`).
+- Recette : `source/n.js` (moteur), `source/n*.html` (scènes), `source/n-photos/`, `source/son/morceaux_n.py` (musique).
 - Le mug « Papa de » se vend seulement en duo (54,90 €) : ne pas l'annoncer seul.
 - La clé ElevenLabs répond « Invalid API key » depuis cette session.
+- **Refaites le soir même** (mêmes noms) : voix continue (`source/son/voix_locale.py`, voix libre), animaux animés (`source/vivant.js`), instants de la voix dans `source/voix-n.js`. Le fondateur veut une voix pendant toute la vidéo, toujours.

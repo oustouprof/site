@@ -1,4 +1,6 @@
-# Tes 4 prochaines vidéos (photos réalistes)
+# Tes 4 prochaines vidéos (voix du début à la fin, tout bouge)
+
+**Version 2 du 22/12, mêmes noms de fichiers :** utilise celles-ci, pas la première version. Elles durent 24 à 27 secondes.
 
 Même fichier pour TikTok et Instagram. Les heures sont des hypothèses : garde celles qui marchent chez toi.
 
@@ -13,15 +15,15 @@ Même fichier pour TikTok et Instagram. Les heures sont des hypothèses : garde 
 
 - Active l'étiquette **contenu créé par IA** : la voix et les animaux sont artificiels.
 - TikTok : Plus d'options, Divulgation de contenu, **Ta marque**.
-- Garde le son de la vidéo, n'ajoute pas de chanson.
+- Garde le son de la vidéo : la voix parle tout le long, n'ajoute pas de chanson.
 - Réponds à tous les commentaires pendant la première heure.
 
-## 1 · Il lui manque un truc (bandana)
+## 1 · Il est parfait. Enfin… presque (bandana)
 
 ```
-Il lui manquait juste ça. 🐾
+Il est parfait. Enfin… presque. 🐾
 
-Pattes, étoiles ou rayures : toujours avec son prénom. Tu mets lequel au tien ? 1, 2 ou 3 ?
+Il lui manquait un bandana avec son prénom. Pattes, étoiles ou rayures : tu mets lequel au tien ?
 
 👉 atelierpetitetruffe.fr
 Bandana personnalisé 34,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
@@ -30,12 +32,12 @@ Photos d'exemple et voix créées par IA.
 
 #bandanachien #chien #accessoirechien #chiendetiktok #cadeaupersonnalisé
 ```
-Commentaire à épingler : `1, 2 ou 3 ? Écris aussi le prénom de ton chien, je te montre son bandana 🐾`
+Commentaire à épingler : `Pattes, étoiles ou rayures ? Écris aussi le prénom de ton chien 🐾`
 
 ## 2 · Il dort (chat)
 
 ```
-Chut. Même en affiche, il dort. 😴
+Au mur, il dort. Sur mon mug, il dort. 😴
 
 Ton chat aussi passe sa vie à dormir ? Dis-moi son prénom.
 
@@ -64,10 +66,12 @@ Photos d'exemple et voix créées par IA.
 ```
 Commentaire à épingler : `Envoie cette vidéo à quelqu'un qui dit « viens voir maman » à son chien 😅`
 
-## 4 · Donne-moi une photo de lui
+## 4 · Mille photos, et zéro au mur
 
 ```
-Une photo de lui, son prénom, et c'est parti : affiche, toile ou mug.
+Mille photos de lui dans ton téléphone… et zéro au mur ? 👀
+
+Choisis la plus belle, on ajoute son prénom : affiche, toile ou mug.
 
 Tu reçois un aperçu par e-mail, et rien n'est imprimé avant ton accord.
 
