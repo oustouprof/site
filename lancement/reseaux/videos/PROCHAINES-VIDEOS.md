@@ -1,0 +1,87 @@
+# Tes 4 prochaines vidéos (photos réalistes)
+
+Même fichier pour TikTok et Instagram. Les heures sont des hypothèses : garde celles qui marchent chez toi.
+
+| Ordre | Quand | Vidéo | Couverture |
+|---|---|---|---|
+| 1 | mercredi 23/12, 18 h 30 | `n1-bandana.mp4` | `n1-bandana-couverture.jpg` |
+| 2 | jeudi 24/12, 11 h | `n2-chat.mp4` | `n2-chat-couverture.jpg` |
+| 3 | samedi 26/12, 18 h 30 | `n3-maman.mp4` | `n3-maman-couverture.jpg` |
+| 4 | dimanche 27/12, 18 h 30 | `n4-photo.mp4` | `n4-photo-couverture.jpg` |
+
+## À chaque fois
+
+- Active l'étiquette **contenu créé par IA** : la voix et les animaux sont artificiels.
+- TikTok : Plus d'options, Divulgation de contenu, **Ta marque**.
+- Garde le son de la vidéo, n'ajoute pas de chanson.
+- Réponds à tous les commentaires pendant la première heure.
+
+## 1 · Il lui manque un truc (bandana)
+
+```
+Il lui manquait juste ça. 🐾
+
+Pattes, étoiles ou rayures : toujours avec son prénom. Tu mets lequel au tien ? 1, 2 ou 3 ?
+
+👉 atelierpetitetruffe.fr
+Bandana personnalisé 34,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#bandanachien #chien #accessoirechien #chiendetiktok #cadeaupersonnalisé
+```
+Commentaire à épingler : `1, 2 ou 3 ? Écris aussi le prénom de ton chien, je te montre son bandana 🐾`
+
+## 2 · Il dort (chat)
+
+```
+Chut. Même en affiche, il dort. 😴
+
+Ton chat aussi passe sa vie à dormir ? Dis-moi son prénom.
+
+👉 atelierpetitetruffe.fr
+Affiche 21 × 30 cm avec sa photo et son prénom : 34,90 €. Mug photo : 32,90 €. Livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#chat #chatquidort #chatroux #portraitchat #cadeaupersonnalisé
+```
+Commentaire à épingler : `Ton chat dort combien d'heures par jour ? Je veux des chiffres 😴`
+
+## 3 · Viens voir maman (mug)
+
+```
+Si tu lui as déjà dit « viens voir maman », ce mug est pour toi. (Et il existe en duo avec papa.)
+
+Il s'appelle comment, ton bébé à quatre pattes ?
+
+👉 atelierpetitetruffe.fr
+Mug « Maman de » avec son prénom : 29,90 €. Duo « Maman de » et « Papa de » : 54,90 €. Livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#mamanchien #mamanchat #mugpersonnalisé #chien #chat
+```
+Commentaire à épingler : `Envoie cette vidéo à quelqu'un qui dit « viens voir maman » à son chien 😅`
+
+## 4 · Donne-moi une photo de lui
+
+```
+Une photo de lui, son prénom, et c'est parti : affiche, toile ou mug.
+
+Tu reçois un aperçu par e-mail, et rien n'est imprimé avant ton accord.
+
+👉 atelierpetitetruffe.fr
+Affiche 21 × 30 cm : 34,90 €. Mug photo : 32,90 €. Toile 20 × 25 cm : 59,90 €. Livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#portraitchien #portraitchat #cadeaupersonnalisé #chien #chat
+```
+Commentaire à épingler : `Affiche, toile ou mug : tu choisis quoi pour le tien ?`
+
+## Et ensuite
+
+Regarde laquelle a le plus de vues et surtout le plus de commentaires après 48 h : on en refait trois dans le même style. Les prochaines les plus fortes seront celles avec **un vrai chien ou un vrai chat** filmé par toi ou un proche, avec son accord.
+
+Après le 15 janvier 2027 : retirer la phrase « livrées en janvier » (vidéos et légendes).

@@ -173,3 +173,10 @@ Prix Printful et port relus en direct ; 1 € = 1,0707 $ (BCE, 21/12) ; TVA à 2
 - Prix, code et marché revérifiés dans Shopify le 22/12.
 - **Erreur corrigée :** les images `pieces/affiche-*.png` (personne qui tient l'affiche) montrent la **30 × 40 cm** (44,90 €). Avec le prix 34,90 €, utiliser `pieces/affiche21-*.png`. Corrigé dans `reel-ouverture.mp4`. Corrigé aussi le même jour dans `v2-photo-affiche-chien`, `v2-photo-affiche-chat` et `v6-etapes` (versions avec et sans offre) : image refaite, son inchangé. Pièces : `videos/source/affiche21-pieces.py`.
 - Voix enregistrée depuis l'environnement « Default » (la clé ElevenLabs y est) : environ 480 crédits.
+
+## 22/12/2026, soir : 4 vidéos avec les photos réalistes
+- Comptes créés, 2 vidéos déjà publiées par le fondateur : ne pas refaire les anciennes.
+- Nouveau : `reseaux/videos/n1-bandana`, `n2-chat`, `n3-maman`, `n4-photo` (.mp4 et couverture), plan et légendes dans `PROCHAINES-VIDEOS.md`.
+- Recette : `source/n.js` (moteur), `source/n*.html` (scènes), `source/n-photos/`, `source/son/morceaux_n.py` (musique, réutilise les voix `sien` et `affiche`).
+- Le mug « Papa de » se vend seulement en duo (54,90 €) : ne pas l'annoncer seul.
+- La clé ElevenLabs répond « Invalid API key » depuis cette session.
