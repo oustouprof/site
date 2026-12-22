@@ -12,6 +12,9 @@ Deux conversations Claude travaillent sur Petite Truffe. Ce fichier dit ce que l
 - **Ensuite, décision du fondateur : bandana remis en vente à 34,90 €** (11 produits actifs). Ne pas le repasser en brouillon. Plaid et housse restent en brouillon.
 - Tailles d'impression officielles dans `designs/outils/gabarits.json` : toile 3300 x 3900, plaid 4950 x 6450, bandana 4125 px.
 
+## 22/12/2026, soir : Page Facebook
+- Couverture et textes prêts dans `reseaux/facebook/`. Deux collaborations Instagram en discussion, −20 % prévu pour la première ambassadrice : code pas encore créé, il attend son accord.
+
 ## 21/12/2026, soir : outil de commande
 - Nouveau : `designs/outils/preparer_commande.py`, `rendu_svg.py`, `requirements.txt`, `test_preparer_commande.py`.
 - Corrigé dans `petite_truffe_designs.py` et `plaid_designs.py` :

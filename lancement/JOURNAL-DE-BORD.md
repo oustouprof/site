@@ -390,3 +390,7 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - **Refaites avec la même voix :** `n1-bandana`, `n2-chat`, `n3-maman`, `n4-photo` (21 à 23 s, plus rythmées). Calendrier et légendes : `reseaux/videos/PROCHAINES-VIDEOS.md`.
 - **Comment refaire une voix :** la clé ElevenLabs est dans l'environnement « Default », pas dans « site ». Ouvrir une session dans « Default » et lancer `source/son/voix_eleven.py dire`, puis `monter` depuis n'importe où. Le jeu d'acteur s'écrit entre crochets dans le texte (`[excited]`, `[whispers]`…).
 - Vérifié : son à −14 LUFS, voix nettement au-dessus de la musique, phrases reconnues par un logiciel de transcription. **À valider à l'oreille par le fondateur.**
+
+## 22/12/2026, soir : Page Facebook
+- Le fondateur crée une Page Facebook. Prêts : `reseaux/facebook/couverture-facebook.png` et `reseaux/facebook/CREER-LA-PAGE.md` (tous les champs, première publication, partage personnel).
+- Deux comptes Instagram ont proposé de collaborer (une propriétaire de chiot, une photographe débutante). Aucun produit offert. Photos à utiliser seulement après leur accord écrit, et en les identifiant à chaque publication.
