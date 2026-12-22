@@ -11,7 +11,7 @@ for p in k["publications"]:
     j,r=p["jour"],p["reseau"]; notes=[C.get(p["condition"],""),N.get((j,r),"")]
     if "v5-ouverture" in p["fichiers"][0]: notes=["À publier le jour où tu retires le mot de passe, seulement s’il y a encore 0 commande."]
     pubs.append(dict(jour=j,quand=J[j],heure=H.get((j,r),"vers 18 h"),titre=p["titre"],reseau=r,fichiers=p["fichiers"],
-      couverture=p["couverture"] if p["fichiers"][0].endswith("mp4") else "",legende=p["legende"],note=" ".join(filter(None,notes))))
+      couverture=p["couverture"] if p["fichiers"][0].endswith("mp4") else "",legende=p["legende"],sans=p.get("sans_offre"),note=" ".join(filter(None,notes))))
 def esp(x):  # espaces insécables devant la ponctuation française
     if isinstance(x,list): return [esp(y) for y in x]
     return re.sub(r" (?=[»:;?!€])","\u00a0",re.sub(r"« ","«\u00a0",x))
@@ -52,6 +52,6 @@ d["messages"]=[
 d["demain"]=[[a]+esp(b) for a,*b in d["demain"]]; d["ouvrir"]=[[a]+esp(b) for a,*b in d["ouvrir"]]
 s=(ici/"modele.html").read_text().replace("__DATA__",json.dumps(d,ensure_ascii=False).replace("<","\\u003c"))
 (ici/"index.html").write_text(s)
-f=sorted({x for p in pubs for x in p["fichiers"]+([p["couverture"]] if p["couverture"] else [])}|{s["fichier"] for s in k["stories"]}|set(d["grille"])|{u[1] for u in d["unes"]}|{"profil/photo-profil-instagram.png","profil/photo-profil-tiktok.png"})
+f=sorted({x for p in pubs for x in p["fichiers"]+([p["couverture"]] if p["couverture"] else [])+([p["sans"]["fichier"]] if p["sans"] else [])}|{s["fichier"] for s in k["stories"]}|set(d["grille"])|{u[1] for u in d["unes"]}|{"profil/photo-profil-instagram.png","profil/photo-profil-tiktok.png"})
 for x in f: assert (R/x).exists(), x
 print(json.dumps([{"as":"index.html","path":str((ici/"index.html").resolve())}]+[{"as":x,"path":str((R/x).resolve())} for x in f]))

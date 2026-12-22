@@ -18,7 +18,7 @@ def un(nom):
         if h % 12 not in pcs and any((h-c) % 12 in (1, 11) for c in pcs): fx.append(f"mes{mes} pas{p:g} {nn(h)} {d:g}")
     O.append("  notes hors accord à un demi-ton : "+(", ".join(fx) or "aucune"))
     _, x = wavfile.read(os.environ.get("SON_TMP", "/tmp/son")+f"/{nom}.wav"); x = x/32768
-    k = int(m.temps*SR); e = [20*np.log10(np.sqrt((x[int(b*m.temps*SR):int((b+1)*m.temps*SR)]**2).mean())+1e-9) for b in range(m.mes*4)]
+    k = int(m.temps*SR); e = [20*np.log10(np.sqrt((x[int(b*m.temps*SR):int((b+1)*m.temps*SR)]**2).mean())+1e-9) for b in range(len(m.accs)*4)]
     O.append("  niveau par temps : "+" | ".join(" ".join(f"{v:.0f}" for v in e[i:i+4]) for i in range(0, len(e), 4)))
     X = np.abs(np.fft.rfft(x.mean(1)))**2; f = np.fft.rfftfreq(len(x), 1/SR); O.append("  <120 Hz %.0f%%, 120-300 %.0f%%, 300-2k %.0f%%, 2k-6k %.0f%%, >6k %.0f%% ; mono/stéréo %.2f" % (*[100*X[(f >= a)&(f < z)].sum()/X.sum() for a, z in ((0, 120), (120, 300), (300, 2000), (2000, 6000), (6000, 24000))], (x.mean(1)**2).mean()/(x**2).mean()))
     tel = haut(x, 300, 4); O.append(f"  téléphone (>300 Hz) : {LU(tel)-LU(x):+.1f} LU")

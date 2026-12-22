@@ -67,12 +67,22 @@ class Prod(Morceau):
     # niveau de chaque groupe (dB, écoute pondérée)
     NIV = dict(kick=-6, clap=-9, perc=-14.5, hat=-13.5, crash=-14, basse=-6.5, large=-9, pluck=-6, montee=-13)
     ROLES = {**Morceau.ROLES, "clavier": -6.5, "piano": -6, "rhodes": -7, "marimba": -4, "xylo": -7, "guitare": -9, "vibra": -7, "cuivre": -10, "glock": -8, "clochette": -7, "pizz": -8, "flute": -8, "steel": -6}
-    def __init__(s, duree, mesures, accords, swing=0, graine=1, pompe=.5, decale=0, **niv):
+    def __init__(s, duree, mesures, accords, swing=0, graine=1, pompe=.5, decale=0, suite=(), **niv):
         super().__init__(duree, mesures*4, 0, graine); s.mes, s.acc, s.sw16, s.pompe, s.niv = mesures, accords, swing, pompe, {**s.NIV, **niv}
-        s.dec = decale; s.N = round(duree*SR); s.bus = {}; s.kicks = []; assert len(accords) == mesures
+        s.dec = decale; # suite : mesures rejouées après la dernière, pendant la page de vente
+        s.suite, s.base = tuple(suite), duree; s.d = duree+len(s.suite)*4*s.temps; s.accs = accords+[accords[k] for k in s.suite]
+        s.N = round(s.d*SR); s.bus = {}; s.kicks = []; assert len(accords) == mesures
     def sec(s, b):
         q = b*4; k = round(q); return (b+s.dec+(s.sw16/4 if abs(q-k) < .01 and k % 2 else 0))*s.temps
-    def mets(s, bus, t, y, g=1, pan=0):
+    def copies(s, t):
+        """L'instant t, puis ses reprises dans la suite."""
+        L = 4*s.temps; b, r = divmod(t-s.dec*s.temps+.02, L); return [t]+[t+(s.mes+j-k)*L for j, k in enumerate(s.suite) if k == b]
+    def note(s, nom, b, dur, h, v=90, t=None):
+        k = len(s.ev); super().note(nom, b, dur, h, v, t)
+        if t is None: s.ev += [(x, *e[1:]) for e in s.ev[k:] for x in s.copies(e[0])[1:]]
+    def mets(s, bus, t, y, g=1, pan=0, seul=False):
+        if not seul:
+            for x in s.copies(t)[1:]: s.mets(bus, x, y, g, pan, True)
         z = s.bus.setdefault(bus, np.zeros((s.N, 2))); i = (round(t*SR)+np.arange(len(y))) % s.N
         if y.ndim == 1: a = (pan+1)*np.pi/4; y = np.stack([y*np.cos(a), y*np.sin(a)], 1)*1.414
         np.add.at(z, i, y*g)
@@ -84,7 +94,7 @@ class Prod(Morceau):
                 if any(a <= b < z for a, z in sauf): continue
                 t = s.sec(b); g = v*(acc[p % len(acc)] if acc else 1)*s.r.uniform(.92, 1)
                 s.mets(BUS[nom], t, SONS[nom], g, PAN.get(nom, 0))
-                if BUS[nom] == "kick": s.kicks.append(t)
+                if BUS[nom] == "kick": s.kicks += s.copies(t)
     def joue(s, bus, son, mes, texte, v=1, k=.9, **o):
         """texte : 'pas:note:durée en pas' ; note en chiffre = degré de l'accord (0 = basse)."""
         for x in texte.split():
@@ -103,12 +113,12 @@ class Prod(Morceau):
     def sync(s, t, i, v=92, dur=.8, nom="glock", base=84, grille=None):
         """Note calée sur l'image (t en secondes), prise dans l'accord en cours : i = 0, 1, 2… monte."""
         if grille: t = s.sec(round((t/s.temps-s.dec)*grille)/grille)
-        c = s.acc[int(((t+.1-s.dec*s.temps) % s.d)/s.temps//4) % s.mes]; pc = sorted({n(h) % 12 for h in c[1:4]}); L = [h for h in range(base, base+40) if h % 12 in pc]; s.note(nom, 0, dur, L[i], v, t=t)
+        c = s.accs[int(((t+.1-s.dec*s.temps) % s.d)/s.temps//4) % len(s.accs)]; pc = sorted({n(h) % 12 for h in c[1:4]}); L = [h for h in range(base, base+40) if h % 12 in pc]; s.note(nom, 0, dur, L[i], v, t=t)
     def drop(s, b, montee=3, roule=1):
         """Montée, roulement, puis cymbale et grave au temps b."""
-        t = s.sec(b); d = round(montee*s.temps, 3); s.mets("montee", t-d, pluie(d))
-        for i in range(8): s.mets("clap", t-(8-i)*s.temps/4, SONS["snare"], (.18+.05*i)*roule)
-        s.mets("crash", t, SONS["crash"])
+        t = s.sec(b); d = round(montee*s.temps, 3); s.mets("montee", t-d, pluie(d), seul=True)
+        for i in range(8): s.mets("clap", t-(8-i)*s.temps/4, SONS["snare"], (.18+.05*i)*roule, seul=True)
+        s.mets("crash", t, SONS["crash"], seul=True)
     def rendre(s, **r):
         import pyloudnorm as pl
         M = pl.Meter(SR); G_ = s.ev and Morceau.rendre(s, **r); P = dict(s.pistes) if s.ev else {}

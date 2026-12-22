@@ -98,6 +98,12 @@ def papier(d=.34):
 def crayon(d=.4, coups=5):
     x = bande(G.normal(size=int(d*SR)), 2200, 7000); t = T(d); m = .35+.65*np.abs(np.sin(np.pi*coups*t/d))
     x = x*m*np.minimum(1, t/.02)*np.minimum(1, (d-t)/.04); return .27*x/np.abs(x).max()
+def caisse():
+    """Tiroir-caisse : deux clochettes métalliques et un petit choc."""
+    d = .9; t = T(d); y = np.zeros(len(t))
+    for a, g in ((0, .7), (.13, 1)):
+        u = np.maximum(0, t-a); y += g*(t >= a)*sum(w*np.sin(2*np.pi*f*u)*np.exp(-u/r) for f, w, r in ((2093, 1, .20), (3140, .6, .15), (4699, .4, .09), (6271, .25, .05)))
+    y += .8*(t >= .1)*bande(G.normal(size=len(t)), 1500, 6000)*np.exp(-np.maximum(0, t-.1)/.02); return .6*y/np.abs(y).max()*np.minimum(1, (d-t)/.05)
 def declic():
     """Appareil photo."""
     d = .16; y = np.zeros(int(d*SR))

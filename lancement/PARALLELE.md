@@ -77,3 +77,11 @@ Rien n'est créé ni publié sur les réseaux : le fondateur crée les comptes.
 - Relu par quatre relecteurs automatiques (harmonie, qualité du son, ressemblances, calage) ; deux passages qui rappelaient des thèmes connus ont été réécrits.
 - Contrôlé par mesures seulement (volume -14 LUFS, crêtes sous -2 dB, calage sur l'image). **Personne n'a encore écouté : le fondateur doit le faire avant de publier.**
 - À la publication : garder le son de la vidéo, ne pas ajouter de chanson.
+
+## 22/12/2026 : fin de vente dans les 8 vidéos (demande du fondateur)
+- Chaque vidéo finit par 4 à 5 secondes de vente : titre, produit, prix, « livraison incluse en France », « Commande sur atelierpetitetruffe.fr », « En ce moment : −10 % pour les nouveaux clients », code BIENVENUE10. L'adresse du site est aussi affichée pendant toute la vidéo.
+- Vérifié dans Shopify le 22/12 : code actif, −10 %, une fois par client, sans date de fin ; mug « Maman de » 29,90 €, affiche 21 × 30 cm 34,90 €. **Si un prix ou le code change, il faut refaire les vidéos** : `reseaux/videos/source/fin.js`, puis `rendu.cjs video <page>.html#vente`, puis `son/sonoriser.py`.
+- **À publier seulement quand la boutique est ouverte et peut encaisser.** Avant : dossier `reseaux/videos/sans-offre/` (mêmes vidéos, sans prix, site ni code). Exception : `v5-bientot.mp4`, qui dit « bientôt » et « dès l'ouverture ».
+- « Livraison incluse » suppose que le tarif « Standard » à 7,99 € est supprimé avant l'ouverture (toujours à faire à la main).
+- La phrase « Commandes de fin d'année livrées en janvier » est écrite dans les vidéos : à retirer après le 15/01/2027.
+- Légendes : la phrase d'achat avec le code est ajoutée aux vidéos ; une légende sans offre existe pour la période fermée.
