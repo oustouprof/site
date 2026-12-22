@@ -85,14 +85,14 @@ Le calendrier est écrit en **J1 à J14**. Les dates données en exemple suppose
 | Mug « Maman de » | 29,90 € | `designs/maquettes-printful/mug-maman-de/`, `pubs/visuels-bienvenue10/05-*` | Oui, c'est le plus simple (prénom seul, pas de photo) |
 | Affiche portrait 21 × 30 | 34,90 € | `designs/maquettes-printful/affiche-portrait-animal/`, `v2/affiche-portrait-animal/` | Oui |
 | Grande affiche 30 × 40 | 44,90 € | `v3/affiche-portrait-animal-30x40/`, `pubs/visuels-bienvenue10/01-*` | Oui |
-| Tote bag brodé « Maman de » | 44,90 € | `v3/tote-bag-brode-maman-de/` (broderie simulée, le dire) | Oui |
+| Tote bag brodé « Maman de » | 39,90 € | `v3/tote-bag-brode-maman-de/` (broderie simulée, le dire) | Oui |
 | Housse de coussin 45 × 45 | en brouillon depuis le 21/12 | `v3/housse-coussin-portrait-animal/` | **Non** : retirée de la vente le 21/12 |
-| Mug portrait | 32,90 € | `mug-portrait-animal/`, `v2/` | Oui |
+| Mug portrait | 29,90 € | `mug-portrait-animal/`, `v2/` | Oui |
 | Duo de mugs Maman/Papa | 54,90 € | `duo-mugs-maman-papa/` | Oui |
-| Toile 20 × 25 | 59,90 € | `toile-portrait-animal/`, `v2/` | Oui |
-| Coffret affiche + mug | 61,90 € | `coffret-affiche-mug/` | Oui |
+| Toile 20 × 25 | 54,90 € | `toile-portrait-animal/`, `v2/` | Oui |
+| Coffret affiche + mug | 57,90 € | `coffret-affiche-mug/` | Oui |
 | Plaid 76 × 102 | en brouillon depuis le 21/12 | `v3/plaid-portrait-animal/`, `pubs/visuels-bienvenue10/03-*` | **Non** : retiré de la vente le 21/12 |
-| Coffret toile + mug | 82,90 € | `coffret-toile-mug/` | Oui |
+| Coffret toile + mug | 77,90 € | `coffret-toile-mug/` | Oui |
 | Affiche souvenir | 34,90 / 44,90 € | `v3/affiche-souvenir-animal/` | **Non** (pas de contenu lié au deuil) |
 
 Les prix des toile, coffret toile + mug et tote sont « à valider par le fondateur » dans le journal : les vérifier sur la fiche en ligne le jour de la publication.
@@ -367,8 +367,8 @@ Les prix des toile, coffret toile + mug et tote sont « à valider par le fondat
 |---|---|---|---|---|
 | 1 | 0-1 s | Carton texte | 3 cadeaux pour la personne qui parle plus de son chat que de toi | Tu connais quelqu'un qui parle plus de son chat que de toi ? |
 | 2 | 1-6 s | Maquette mug « Maman de Olive » | 1. Le mug « Maman de » · 29,90 € | Un : le mug à son prénom. Elle le verra tous les matins. |
-| 3 | 6-11 s | Maquette tote brodé, chat | 2. Le tote brodé · 44,90 € (broderie simulée sur la maquette) | Deux : le tote brodé. Pour emporter son chat partout, en version fil. |
-| 4 | 11-16 s | Maquette coffret affiche + mug | 3. Le coffret affiche + mug · 61,90 € | Trois : le coffret, son portrait et le mug. |
+| 3 | 6-11 s | Maquette tote brodé, chat | 2. Le tote brodé · 39,90 € (broderie simulée sur la maquette) | Deux : le tote brodé. Pour emporter son chat partout, en version fil. |
+| 4 | 11-16 s | Maquette coffret affiche + mug | 3. Le coffret affiche + mug · 57,90 € | Trois : le coffret, son portrait et le mug. |
 | 5 | 16-19 s | Carton : « Son anniversaire · son anniversaire d'adoption · la Saint-Valentin » | Pour quand ? | Pour son anniversaire, celui de son chat, ou la Saint-Valentin. |
 | 6 | 19-22 s | Carton code + délais | −10 % 1re commande : BIENVENUE10 · Commandes de fin d'année livrées en janvier · Maquettes | Lien en bio. Et pour être honnête : commandé maintenant, c'est livré en janvier. |
 

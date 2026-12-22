@@ -45,5 +45,5 @@ Mon titre officiel est maintenant écrit sur un mug : Maman de Biscuit. Une idé
 - Remplacer « Biscuit » par le vrai prénom de l'animal filmé.
 - Ne pas parler de date de livraison pour une fête précise sans vérification du délai réel (environ 6 à 15 jours ouvrés, à confirmer ; aucune livraison avant Noël 2026 : une commande de fin décembre arrive en janvier).
 - Les variantes (Papa, Tata…) ne sont citées que si la personnalisation libre du texte est bien possible sur la fiche produit.
-- Si le plan 5 montre le mug et l'affiche ensemble, ne pas parler du coffret comme d'une « promo » : son prix (61,90 €, soit 2,90 € de moins que les deux articles séparés) est permanent, sans prix barré. Le citer seulement s'il est publié sur la boutique.
+- Si le plan 5 montre le mug et l'affiche ensemble, ne pas parler du coffret comme d'une « promo » : son prix (57,90 €, soit 6,90 € de moins que les deux articles séparés) est permanent, sans prix barré. Le citer seulement s'il est publié sur la boutique.
 - Ne pas parler de lave-vaisselle ni de micro-ondes sans vérification sur la fiche Printful.

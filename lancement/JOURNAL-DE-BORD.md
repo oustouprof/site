@@ -177,21 +177,21 @@ Un prompt écrit par une autre conversation Claude a été reçu. Il fixe la pri
 
 Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 %), avec le port Europe. Marge nette = prix − coût livré − frais de paiement (1,5 % + 0,25 €) − 12,4 % de cotisations URSSAF.
 
-**Prix en ligne au 22/12, marges recalculées le même jour** (TVA 20 %, cotisations 12,4 % ; les deux brouillons gardent l'ancien calcul). Détail : `PARALLELE.md`.
+**Prix en ligne depuis le 22/12 après-midi (6 prix baissés à la demande du fondateur), marges recalculées** (TVA 20 %, cotisations 12,4 % ; les deux brouillons gardent l'ancien calcul). Détail : `PARALLELE.md`.
 
 | Produit (handle) | Prix | Coût livré | Reste | Après BIENVENUE10 |
 |---|---|---|---|---|
 | Mug « Maman de » (`mug-maman-de`) | 29,90 € | 13,83 € | 11,66 € (39 %) | 9,09 € (34 %) |
-| Mug photo (`mug-portrait-animal`) | 32,90 € | 15,13 € | 12,95 € (39 %) | 10,11 € (34 %) |
+| Mug photo (`mug-portrait-animal`) | 29,90 € | 15,13 € | 10,36 € (35 %) | 7,79 € (29 %) |
 | Affiche 21×30 (`affiche-portrait-animal`) | 34,90 € | 15,81 € | 13,98 € (40 %) | 10,98 € (35 %) |
-| Bandana (`bandana-personnalise`) | 34,90 € | 16,79 € | 13,01 € (37 %) | 10,01 € (32 %) |
+| Bandana (`bandana-personnalise`) | 29,90 € | 16,79 € | 8,70 € (29 %) | 6,13 € (23 %) |
 | Affiche souvenir 21×30 / 30×40 (`affiche-souvenir-animal`) | 34,90 / 44,90 € | comme l'affiche | comme l'affiche | comme l'affiche |
 | Affiche 30×40 (`affiche-portrait-animal-30x40`) | 44,90 € | 19,31 € | 19,10 € (43 %) | 15,23 € (38 %) |
-| Tote brodé (`tote-bag-brode-maman-de`) | 44,90 € | 20,31 € | 18,10 € (40 %) | 14,23 € (35 %) |
+| Tote brodé (`tote-bag-brode-maman-de`) | 39,90 € | 20,31 € | 13,79 € (35 %) | 10,36 € (29 %) |
 | Duo de mugs (`duo-mugs-maman-papa`) | 54,90 € | 23,92 € | 23,10 € (42 %) | 18,37 € (37 %) |
-| Toile 20×25 (`toile-portrait-animal`) | 59,90 € | 25,33 € | 25,99 € (43 %) | 20,84 € (39 %) |
-| Coffret affiche + mug (`coffret-affiche-mug`) | 61,90 € | 29,64 € | 23,40 € (38 %) | 18,07 € (32 %) |
-| Coffret toile + mug (`coffret-toile-mug`) | 82,90 € | 39,16 € | 31,97 € (39 %) | 24,83 € (33 %) |
+| Toile 20×25 (`toile-portrait-animal`) | 54,90 € | 25,33 € | 21,69 € (40 %) | 16,96 € (34 %) |
+| Coffret affiche + mug (`coffret-affiche-mug`) | 57,90 € | 29,64 € | 19,96 € (34 %) | 14,98 € (29 %) |
+| Coffret toile + mug (`coffret-toile-mug`) | 77,90 € | 39,16 € | 27,66 € (36 %) | 20,95 € (30 %) |
 | *Brouillon* : housse (`housse-coussin-portrait-animal`) | 49,90 € | 21,53 € | 21,19 € (42 %) | 16,89 € (38 %) |
 | *Brouillon* : plaid (`plaid-portrait-animal`) | 82,90 € | 35,23 € | 35,90 € (43 %) | 28,76 € (38 %) |
 
@@ -381,3 +381,4 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - Voix : synthèse libre et gratuite calculée ici (`source/son/voix_locale.py`), car la clé ElevenLabs n'est pas enregistrée dans l'environnement « site ». Si elle y est remise (Paramètres de l'environnement, secrets réseau, hôte `api.elevenlabs.io`, en-tête `xi-api-key`), on peut revenir à la voix de Chloé.
 - Vérifié : son à −14 LUFS, voix environ 9,5 dB au-dessus de la musique, phrases reconnues par un logiciel de transcription. **Non vérifié :** personne n'a encore écouté ; l'intonation est à valider par le fondateur.
 - Canva (vraies vidéos par IA) : limite mensuelle atteinte, retour le 01/01/2027. Rien n'a été généré ni payé.
+- **22/12/2026, après-midi, prix :** à la demande du fondateur (« corrige les prix pour commencer à faire des ventes »), 6 prix baissés dans Shopify : mug photo 32,90 → 29,90 €, toile 59,90 → 54,90 €, bandana 34,90 → 29,90 €, tote 44,90 → 39,90 €, coffret affiche + mug 61,90 → 57,90 €, coffret toile + mug 82,90 → 77,90 €. Fiches, e-mails, légendes et vidéos mis en accord. Règle des 40 % de marge abandonnée pour ces produits ; anciennes fiches dans `boutique/fiches-en-ligne/fiches-avant-baisse-prix-22-12.json`. Détail : `PARALLELE.md`.

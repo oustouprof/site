@@ -138,17 +138,17 @@ Les frais de PayPal peuvent varier selon l'éligibilité ou un contrat personnal
 
 ### Au prix normal
 
-> Recalculé avec les prix en ligne depuis le 21/12/2026 au soir. Coûts livrés inchangés.
+> Recalculé avec les prix en ligne depuis le 22/12/2026 après-midi (4 prix de ce tableau baissés : la règle des 40 % n'est plus tenue pour eux, choix du fondateur). Coûts livrés inchangés.
 
 | Produit | Prix | Coût livré | Frais Shopify Payments | Marge avec Shopify Payments | Frais PayPal + 2 % Shopify | Marge avec PayPal | Écart |
 |---|---|---|---|---|---|---|---|
 | Affiche portrait 21×30 | 34,90 € | 15,58 € | 0,77 € | 14,22 € (40,7 %) | 1,36 + 0,70 = 2,06 € | 12,93 € (**37,1 %**) | −1,29 € |
 | Mug « Maman de » | 29,90 € | 12,65 € | 0,70 € | 12,84 € (43,0 %) | 1,22 + 0,60 = 1,82 € | 11,73 € (**39,2 %**) | −1,12 € |
-| Coffret affiche + mug | 61,90 € | 28,23 € | 1,18 € | 24,82 € (40,1 %) | 2,15 + 1,24 ≈ 3,38 € | 22,61 € (**36,5 %**) | −2,20 € |
-| Toile 8×10 po | 59,90 € | 24,95 € | 1,15 € | 26,37 € (44,0 %) | 2,09 + 1,20 = 3,29 € | 24,24 € (40,5 %) | −2,14 € |
-| Mug portrait | 32,90 € | 14,90 € | 0,74 € | 13,18 € (40,1 %) | 1,30 + 0,66 = 1,96 € | 11,96 € (**36,3 %**) | −1,22 € |
+| Coffret affiche + mug | 57,90 € | 28,23 € | 1,12 € | 21,37 € (36,9 %) | 2,03 + 1,16 = 3,19 € | 19,30 € (33,3 %) | −2,07 € |
+| Toile 8×10 po | 54,90 € | 24,95 € | 1,07 € | 22,07 € (40,2 %) | 1,94 + 1,10 = 3,04 € | 20,10 € (36,6 %) | −1,97 € |
+| Mug portrait | 29,90 € | 14,90 € | 0,70 € | 10,59 € (35,4 %) | 1,22 + 0,60 = 1,82 € | 9,48 € (31,7 %) | −1,12 € |
 | Duo de mugs Maman/Papa | 54,90 € | 21,61 € | 1,07 € | 25,41 € (46,3 %) | 1,94 + 1,10 = 3,04 € | 23,44 € (42,7 %) | −1,97 € |
-| Coffret toile + mug | 82,90 € | 37,60 € | 1,49 € | 33,53 € (40,4 %) | 2,75 + 1,66 = 4,41 € | 30,61 € (**36,9 %**) | −2,92 € |
+| Coffret toile + mug | 77,90 € | 37,60 € | 1,42 € | 29,22 € (37,5 %) | 2,61 + 1,56 = 4,17 € | 26,47 € (34,0 %) | −2,75 € |
 
 ### Avec le code BIENVENUE10 (−10 %)
 
@@ -156,13 +156,13 @@ Les frais de PayPal peuvent varier selon l'éligibilité ou un contrat personnal
 |---|---|---|---|---|
 | Affiche portrait 21×30 | 31,41 € | 11,21 € (35,7 %) | 10,05 € (32,0 %) | −1,17 € |
 | Mug « Maman de » | 26,91 € | 10,27 € (38,2 %) | 9,25 € (34,4 %) | −1,01 € |
-| Coffret affiche + mug | 55,71 € | 19,49 € (35,0 %) | 17,49 € (31,4 %) | −1,99 € |
-| Toile 8×10 po | 53,91 € | 21,22 € (39,4 %) | 19,28 € (35,8 %) | −1,93 € |
-| Mug portrait | 29,61 € | 10,34 € (34,9 %) | 9,24 € (31,2 %) | −1,11 € |
+| Coffret affiche + mug | 52,11 € | 16,39 € (31,4 %) | 14,51 € (27,9 %) | −1,87 € |
+| Toile 8×10 po | 49,41 € | 17,34 € (35,1 %) | 15,56 € (31,5 %) | −1,78 € |
+| Mug portrait | 26,91 € | 8,02 € (29,8 %) | 7,00 € (26,0 %) | −1,01 € |
 | Duo de mugs Maman/Papa | 49,41 € | 20,68 € (41,9 %) | 18,90 € (38,3 %) | −1,78 € |
-| Coffret toile + mug | 74,61 € | 26,39 € (35,4 %) | 23,75 € (31,8 %) | −2,64 € |
+| Coffret toile + mug | 70,11 € | 22,51 € (32,1 %) | 20,03 € (28,6 %) | −2,48 € |
 
-**Ce qu'il faut retenir :**
+**Ce qu'il faut retenir** (écrit avant la baisse du 22/12 ; pour le mug photo, la toile et les coffrets, lire les tableaux) **:**
 - Avec PayPal seul, on perd **1,1 à 2,9 € par commande** au prix normal.
 - Avec PayPal seul, **5 produits sur 7 passent sous la règle des 40 %** au prix normal : l'affiche, les deux mugs et les deux coffrets. Ils restent au-dessus de 10 €. Seuls la toile et le duo de mugs restent à 40 % ou plus.
 - Avec BIENVENUE10 **et** PayPal, **aucun produit** ne reste à 40 %, et les deux mugs passent sous 10 € (9,25 € et 9,24 €). Même avec Shopify Payments, seul le duo de mugs reste au-dessus de 40 % avec le code.

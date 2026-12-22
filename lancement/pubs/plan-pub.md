@@ -19,9 +19,9 @@
 |---|---|---|---|
 | Affiche portrait de votre animal 21 x 30 cm | 34,90 € | **14,22 €** (40,7 %) | **Produit héros** : 1er test |
 | Mug « Maman de [prénom] » 11 oz | 29,90 € | **12,84 €** (43,0 %) | 2e test, angle humour |
-| Coffret affiche + mug | 61,90 € | **24,82 €** (40,1 %, livraison estimée) | Angle cadeau, surtout avant la Saint-Valentin |
+| Coffret affiche + mug | 57,90 € | **19,96 €** (34 %, livraison estimée) | Angle cadeau, surtout avant la Saint-Valentin |
 
-Pas en vente : plaid et housse de coussin (en brouillon depuis le 21/12), gamelle. Le bandana est en vente depuis le 22/12 à 34,90 € (reste 13,01 €, ou 10,01 € avec BIENVENUE10). **Ne jamais les montrer en pub** tant qu'ils ne sont pas en vente. Le plaid pourra revenir comme héros si son coût livré réel est ≤ 27,36 € : refaire alors les sections 6 et 7.
+Pas en vente : plaid et housse de coussin (en brouillon depuis le 21/12), gamelle. Le bandana est en vente depuis le 22/12 (29,90 € ; reste 8,70 €, ou 6,13 € avec BIENVENUE10). **Ne jamais les montrer en pub** tant qu'ils ne sont pas en vente. Le plaid pourra revenir comme héros si son coût livré réel est ≤ 27,36 € : refaire alors les sections 6 et 7.
 
 Honnêteté obligatoire dans toutes les pubs :
 - Le prénom se saisit sur la fiche produit ; la photo est envoyée **par e-mail après la commande** et le visuel est mis en page par nos soins. Le dire, ne pas laisser croire à un outil de personnalisation en ligne.
@@ -125,16 +125,16 @@ Règles communes : tutoiement (réseaux sociaux). Meta : titre ≈ 40 caractère
 - **Texte principal :**
   Tu cherches un cadeau pour quelqu'un dont le chien ou le chat est toute la vie ?
   Le coffret réunit son portrait en affiche 21 x 30 cm et un mug « Maman de [prénom] ».
-  61,90 €, livraison incluse, soit 2,90 € de moins que les deux achetés séparément.
+  57,90 €, livraison incluse, soit 6,90 € de moins que les deux achetés séparément.
   Bon à savoir : il peut arriver en deux colis.
 - **Description :** Affiche + mug personnalisés
 - **CTA (bouton) :** Acheter
 
 **TikTok Ads**
-- **Texte d'annonce :** Son portrait en affiche + un mug à son prénom. Le coffret cadeau, 61,90 € livraison incluse.
+- **Texte d'annonce :** Son portrait en affiche + un mug à son prénom. Le coffret cadeau, 57,90 € livraison incluse.
 - **CTA :** Acheter maintenant
 
-> « 2,90 € de moins que séparément » est exact (34,90 + 29,90 = 64,80 € contre 61,90 €) et permanent : ce n'est pas un prix barré. À retirer si un des prix change.
+> « 6,90 € de moins que séparément » est exact (34,90 + 29,90 = 64,80 € contre 57,90 €) et permanent : ce n'est pas un prix barré. À retirer si un des prix change.
 
 ### Texte 5 : Angle C, moment de vie (adoption, anniversaire de l'animal)
 
@@ -202,7 +202,7 @@ Version chat : le chat assis sur le clavier de l'ordinateur, « Réunion importa
 | 0-3 s | Mains qui emballent un paquet kraft | « Le cadeau pour ma soeur, qui préfère son chat à moi » |
 | 3-9 s | Ouverture : l'affiche du chat apparaît | « Son portrait en affiche… » |
 | 9-14 s | Le mug « Maman de Pacha » sort du papier | « …et un mug à son prénom » |
-| 14-19 s | Les deux objets posés côte à côte, le chat qui renifle | « Le coffret : 61,90 €, livraison incluse » |
+| 14-19 s | Les deux objets posés côte à côte, le chat qui renifle | « Le coffret : 57,90 €, livraison incluse » |
 | 19-22 s | Logo Petite Truffe sur fond blanc | « Il peut arriver en deux colis » (petite ligne honnête) |
 
 ### Script P5 : « Son premier anniversaire » (angle C, moment de vie) : 16 s

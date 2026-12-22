@@ -1,9 +1,9 @@
 # Saisonnalité 2027 — Petite Truffe
 
 > ### PÉRIMÉ en partie (21/12/2026, soir)
-> Ce fichier suppose encore un **échantillon** reçu et filmé ; le fondateur a décidé de ne pas en commander. Ne tourner que des vidéos sans échantillon, avec les visuels présentés comme des **maquettes** ou des **aperçus**. Gamme à jour (prix du 21/12 au soir) : 10 produits (affiche 21×30 34,90 €, affiche 30×40 44,90 €, affiche souvenir 34,90 / 44,90 €, mug « Maman de » 29,90 €, mug portrait 32,90 €, toile 59,90 €, duo de mugs 54,90 €, tote brodé 44,90 €, coffret affiche + mug 61,90 €, coffret toile + mug 82,90 €). Les commandes de fin d'année arrivent **en janvier**. Scripts à jour : `contenu/scripts/` (voir `MISES-A-JOUR-21-12.md`) ; plan d'acquisition : `croissance/plan-acquisition.md`. Rien n'a été supprimé de ce fichier.
+> Ce fichier suppose encore un **échantillon** reçu et filmé ; le fondateur a décidé de ne pas en commander. Ne tourner que des vidéos sans échantillon, avec les visuels présentés comme des **maquettes** ou des **aperçus**. Gamme à jour (prix du 22/12) : 11 produits (affiche 21×30 34,90 €, affiche 30×40 44,90 €, affiche souvenir 34,90 / 44,90 €, mug « Maman de » 29,90 €, mug portrait 29,90 €, bandana 29,90 €, toile 54,90 €, duo de mugs 54,90 €, tote brodé 39,90 €, coffret affiche + mug 57,90 €, coffret toile + mug 77,90 €). Les commandes de fin d'année arrivent **en janvier**. Scripts à jour : `contenu/scripts/` (voir `MISES-A-JOUR-21-12.md`) ; plan d'acquisition : `croissance/plan-acquisition.md`. Rien n'a été supprimé de ce fichier.
 
-Marché : France. Deux temps forts au premier semestre 2027 : **Saint-Valentin (« Valentin à quatre pattes »)** et **Fête des mères**. Gamme retenue par le tableau des marges (`lancement/produits/selection.md`) : **affiche portrait de l'animal 21 x 30 cm** (34,90 €, produit d'appel), **mug « Maman de [prénom] » 11 oz** (29,90 €) et **coffret affiche + mug** (61,90 €), livraison incluse en France métropolitaine. Prix à recontrôler après vérification des coûts réels. Fournisseur retenu : **Printful**. Toutes les dates limites ci-dessous sont des **exemples de calcul** à refaire avec les vrais délais relevés dans le tableau de bord Printful avant toute publication.
+Marché : France. Deux temps forts au premier semestre 2027 : **Saint-Valentin (« Valentin à quatre pattes »)** et **Fête des mères**. Gamme retenue par le tableau des marges (`lancement/produits/selection.md`) : **affiche portrait de l'animal 21 x 30 cm** (34,90 €, produit d'appel), **mug « Maman de [prénom] » 11 oz** (29,90 €) et **coffret affiche + mug** (57,90 €), livraison incluse en France métropolitaine. Prix à recontrôler après vérification des coûts réels. Fournisseur retenu : **Printful**. Toutes les dates limites ci-dessous sont des **exemples de calcul** à refaire avec les vrais délais relevés dans le tableau de bord Printful avant toute publication.
 
 ## 0. Noël 2026 : ne rien promettre
 
@@ -64,7 +64,7 @@ Note de cohérence (mise à jour du 21/12, après l'adaptation des scripts) : `p
 3. **Après le 14 février (facultatif)** : « Et si vous le fêtiez toute l'année ? » sans pression, idée de l'anniversaire d'adoption.
 
 ### Offre éventuelle
-- Option sans remise : mise en avant du coffret affiche + mug à 61,90 €, prix réel et permanent (2,90 € de moins que les deux produits achetés séparément, sans prix barré).
+- Option sans remise : mise en avant du coffret affiche + mug à 57,90 €, prix réel et permanent (6,90 € de moins que les deux produits achetés séparément, sans prix barré).
 - Option avec remise (si le tableau des marges le permet) : petite remise valable du [DATE DÉBUT] au [DATE FIN], annoncée dès le départ et **réellement** arrêtée à la date prévue, après recalcul dans `marges.xlsx` (marge après remise ≥ 30 %). La livraison étant déjà incluse dans les prix, pas d'offre « livraison offerte ». Jamais de prix barré fictif (le prix de référence doit être un prix réellement pratiqué auparavant, règle à faire vérifier : Brouillon, à faire relire).
 - Une vraie date limite de commande est une **information** utile au client, pas une fausse urgence.
 
@@ -104,7 +104,7 @@ Si les délais réels sont plus courts, rapprocher les lignes J-49 et J-31 de la
 3. **Variante « famille »** : « Offrez-lui le portrait de votre animal en affiche » pour les enfants qui offrent à leur mère.
 
 ### Offre éventuelle
-Mêmes règles que pour la Saint-Valentin : offre réelle, dates annoncées à l'avance, pas de prix barré fictif, pas de stock fictif. Exemple : coffret affiche + mug à son prix réel (61,90 €), ou petite remise datée si les marges le permettent.
+Mêmes règles que pour la Saint-Valentin : offre réelle, dates annoncées à l'avance, pas de prix barré fictif, pas de stock fictif. Exemple : coffret affiche + mug à son prix réel (57,90 €), ou petite remise datée si les marges le permettent.
 
 ## 4. Autres moments à garder en tête (toute l'année)
 - **Anniversaire de l'animal** et **anniversaire d'adoption** (scripts 23 et 29, affiche portrait) : contenus permanents, sans date limite. Idée : proposer dans un formulaire d'inscription à la lettre d'information de noter la date d'anniversaire de l'animal (avec consentement, voir politique de confidentialité, Brouillon à faire relire).

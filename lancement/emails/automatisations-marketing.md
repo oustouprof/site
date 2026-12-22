@@ -479,7 +479,7 @@ Chaque nouvelle commande relance le compteur de 60 jours ; grâce à la conditio
 > - le **mug « Maman de »** à son prénom (29,90 €), pour le café du matin ;
 > - la **grande affiche 30 × 40** (44,90 €), pour avoir sa bouille au mur ;
 > - le **duo de mugs « Maman de » et « Papa de »** (54,90 €), pour les petits-déjeuners à deux ;
-> - le **tote brodé « Maman de »** (44,90 €), pour l'emmener partout.
+> - le **tote brodé « Maman de »** (39,90 €), pour l'emmener partout.
 >
 > Livraison incluse en France métropolitaine. Pour une date précise, prévoyez environ trois semaines : le temps de la photo et de l'aperçu, 2 à 5 jours ouvrés de fabrication, puis 4 à 10 jours ouvrés de livraison.
 >

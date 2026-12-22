@@ -12,12 +12,12 @@ D'après le tableau des marges (`lancement/produits/selection.md`), livraison in
 |---|---|---|---|
 | `affiche-portrait-animal` | Affiche portrait de l'animal, 21 x 30 cm, papier mat, sans cadre | 34,90 € | Prénom sur la fiche + photo par e-mail après la commande |
 | `mug-maman-de` | Mug « Maman de [prénom] » 11 oz | 29,90 € | Prénom sur la fiche |
-| `coffret-affiche-mug` | Coffret affiche portrait + mug « Maman de [prénom] » | 61,90 € (2,90 € de moins que séparément, remise permanente, sans prix barré) | Prénom sur la fiche + photo par e-mail |
+| `coffret-affiche-mug` | Coffret affiche portrait + mug « Maman de [prénom] » | 57,90 € (6,90 € de moins que séparément, remise permanente, sans prix barré) | Prénom sur la fiche + photo par e-mail |
 
 - Délai indicatif repris dans les e-mails : production 2 à 5 jours ouvrés + livraison 4 à 10 jours ouvrés, soit **environ 6 à 15 jours ouvrés après réception de la photo, à confirmer** dans le tableau de bord Printful.
 - Origine : les e-mails disent « imprimé(e) à la demande en Europe par notre partenaire d'impression » (impression en Espagne ou en Lettonie ; mug vierge fabriqué en Chine, papier fabriqué au Japon (à vérifier dans Printful, champ « Fulfilled in », avant activation)). Ne jamais écrire « fabriqué en Europe » : seule l'impression y est faite.
 - Coffret : deux colis possibles, sans emballage cadeau [À CONFIRMER : envoi groupé].
-- Prix en ligne depuis le 21/12/2026 au soir : 34,90 €, 29,90 € et 61,90 €, calculés avec les coûts relevés sur printful.com le 21/12/2026 (TTC, livraison Europe ; livraison du coffret estimée, à vérifier). Aucun prix de repli n'est prévu.
+- Prix en ligne : 34,90 € et 29,90 € depuis le 21/12/2026 au soir, coffret à 57,90 € depuis le 22/12/2026, calculés avec les coûts relevés sur printful.com le 21/12/2026 (TTC, livraison Europe ; livraison du coffret estimée, à vérifier). Aucun prix de repli n'est prévu.
 - Aucun autre produit n'est cité dans les e-mails.
 
 ## Vue d'ensemble
