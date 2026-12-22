@@ -1,4 +1,5 @@
-"""Voix des vidéos n1 à n4, du début à la fin. Voix de synthèse libre (Supertonic 3, voix n° 2, code MIT), calculée sur la machine : gratuite, sans compte ni clé.
+"""ABANDONNÉE le 22/12/2026 (le fondateur la trouve nulle) : utiliser voix_eleven.py.
+Voix des vidéos n1 à n4, du début à la fin. Voix de synthèse libre (Supertonic 3, voix n° 2, code MIT), calculée sur la machine : gratuite, sans compte ni clé.
 1. pip install sherpa-onnx==2.0.4 soundfile ; décompresser le modèle Supertonic 3 (publications GitHub de k2-fsa/sherpa-onnx, « tts-models ») dans st/ et se placer dans le dossier qui contient st/
 2. python3 voix_locale.py dire    : enregistre les phrases dans lignes/ (celles qui ont changé)
 3. python3 voix_locale.py monter  : les pose sur le tempo, écrit voix/<nom>.mp3, voix/n.json et ../voix-n.js (instant de chaque mot, dont l'image et le son se servent)

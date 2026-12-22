@@ -197,3 +197,9 @@ Prix Printful et port relus en direct ; 1 € = 1,0707 $ (BCE, 21/12) ; TVA à 2
 - Vidéos `n1-bandana`, `annonce-ouverture` et `reel-ouverture` : image refaite avec les nouveaux prix, son identique. Légendes, kit, e-mails et documents mis en accord.
 - **Attention :** bandana et mug photo laissent 6 à 8 € avec le code : pas de publicité payante dessus, pas d'autre remise.
 - Revenir en arrière : colonne « Avant » et `boutique/fiches-en-ligne/fiches-avant-baisse-prix-22-12.json`.
+
+## 22/12/2026, soir : voix ElevenLabs enthousiaste pour n1 à n5
+- `source/son/voix_eleven.py` remplace `voix_locale.py` (voix gratuite refusée par le fondateur). Prises brutes dans `source/son/voix/brut/` (graines 7 et 21), prise retenue dans `PRISE`.
+- `n5-tarifs` : prix écrits dans `source/n5-tarifs.html` et dans le texte de la voix. Si un prix change, refaire les deux.
+- `n.js` accepte maintenant des instants calculés sur la voix (`t:()=>…`, `couv:()=>…`) et cache le sous-titre quand un prix géant s'affiche.
+

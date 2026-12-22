@@ -1,7 +1,7 @@
 <!doctype html><html lang="fr"><meta charset="utf-8"><title>n3 · Viens voir maman</title>
-<!-- node ../../outils/rendu.cjs video n3-maman.html muet.mp4 ; son : son/morceaux_n.py ; voix et instants : son/voix_locale.py ; seek(-1) = couverture -->
+<!-- node ../../outils/rendu.cjs video n3-maman.html muet.mp4 ; son : son/morceaux_n.py ; voix et instants : son/voix_eleven.py ; seek(-1) = couverture -->
 <link rel="stylesheet" href="../../outils/base.css"><body><script src="voix-n.js"></script><script src="v1-prenom/donnees.js"></script><script src="vivant.js"></script><script>
-window.N={nom:'n3-maman',couv:5.4,coupes:[[5,3],[3,4],[3],[3],[3],[1,4,3],[2,5],[4,2,2],[3,2]],
+window.N={nom:'n3-maman',couv:()=>O.W(3,'Caramel')+.5,coupes:[[5,3],[3,4],[3],[3],[3],[1,4,3],[2,5],[4,2,2],[3,2]],
 chocs:O=>[O.W(0,'maman')+.05,O.T(1)+.28,O.W(8,'incluse')],
 scenes:[
 {l:0,fond:'rgb(254,237,237)',y:200,html:'<div class="c" style="position:absolute;left:0;top:0;width:1330px;height:1330px"><canvas width="1330" height="1330"></canvas></div>',
