@@ -26,7 +26,8 @@ Tout est prêt à publier depuis ton téléphone. Suis cette page de haut en bas
 
 - **Carrousel** : choisis les images dans l’ordre des lettres, a puis b puis c. Sur Instagram, garde le format 4:5, sans recadrer.
 - **Vidéo** : choisis l’image `…-couverture.jpg` du même nom comme couverture. Sur Instagram, une vidéo s’appelle un reel.
-- **Son** : chaque vidéo a déjà sa musique et ses bruitages, composés pour elle. **Publie-la telle quelle, sans ajouter de son.** L’application affichera « son original » : c’est normal.
+- **Son** : chaque vidéo a déjà sa musique et ses bruitages, composés pour elle. **Publie-la telle quelle, sans ajouter de son.** À la fin, une voix dit l’adresse et le code. L’application affichera « son original » : c’est normal.
+- **Voix artificielle** : la voix de fin est créée par ordinateur (ElevenLabs). TikTok n’oblige pas à le signaler pour une simple narration, mais je conseille d’activer **Contenu généré par l’IA** dans Plus d’options : c’est plus honnête.
 - **TikTok, si on voit un objet ou la boutique** : Plus d’options, Divulgation de contenu, Ta marque.
 - Regarde la vidéo une fois en entier, puis publie. Réponds ensuite aux commentaires pendant 15 minutes.
 

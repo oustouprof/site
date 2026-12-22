@@ -1,20 +1,22 @@
 """Une musique rythmée et une piste de bruitages par vidéo. Les instants viennent des fichiers source/v*.html et .js.
 Accords : la première note est la basse. Le drop tombe sur le moment fort de l'image."""
 from prod import *
+from voix import reperes, PHRASE, AVANCE, D as DV
 
-def _vente(m, s, c, *cloche):
-    """Page de vente (source/fin.js) : c = instant où elle démarre. Le beat y joue en plein."""
+def _vente(m, s, c, nom, *cloche):
+    """Page de vente (source/fin.js) : c = instant où elle démarre. Le beat continue sous la voix."""
+    r = reperes(nom); S, O = r["site"]-.2, r["offre"]-.15; s.voix = (c-AVANCE, DV/f"{PHRASE[nom]}.mp3")
     s.pose(c-.3, souffle(.55, 450, 3200, .55), .42); m.mets("crash", c, SONS["crash"], .8, seul=True)
     for j in range(4): m.sync(c+.02+.07*j, 1+j, 100, .9, *cloche)
     s.pose(c+.24, papier(.4), .6); s.pose(c+.64, pop(520), .8)             # produit, puis pastille du prix
-    s.pose(c+.94, pop(380), .75); s.pose(c+1.3, papier(.4), .75)           # adresse du site, puis bon
-    for j in range(11): s.pose(c+1.72+.05*(j+1), touche(j), .6)            # le code se tape
-    s.pose(c+2.34, caisse(), .85); s.pose(c+3.5, pop(440), .4)
+    s.pose(c+S+.02, pop(380), .6); s.pose(c+O-.02, papier(.4), .6)           # adresse du site, puis bon
+    for j in range(11): s.pose(c+O+.4+.05*(j+1), touche(j), .3)            # le code se tape
+    s.pose(min(c+r["fin"]-.05, m.d-.88), caisse(), .7)               # la caisse sonne quand la voix se tait
 
 def v1_prenom():
     """Jersey club joueur, 131 à la minute. Reprise du beat quand la question finale s'affiche."""
     A = [("Bb1", "F4", "A4", "C5", "D5"), ("C2", "E4", "G4", "Bb4", "D5"), ("A1", "E4", "G4", "C5"), ("D2", "F4", "A4", "C5"), ("Bb1", "F4", "A4", "C5", "D5"), ("C2", "E4", "G4", "Bb4", "C5")]
-    m = Prod(11, 6, A, suite=(0, 5), swing=.06, graine=11, pompe=.55, montee=-9); s = Bruits(m.d)
+    m = Prod(11, 6, A, suite=(0, 5, 0, 5), swing=.06, graine=11, pompe=.55, montee=-9); s = Bruits(m.d)
     m.piste("xylo", 13, 100, 78); m.piste("marimba", 12, 100, 52); m.piste("glock", 9, 90, 84, 70)
     creux = [(18, 19.75)]
     m.frappe("kick", [0, 4, 8, 11, 14], sauf=creux); m.frappe("clap", [4, 12], sauf=creux); m.frappe("snap", [4, 12], v=.6)
@@ -34,7 +36,7 @@ def v1_prenom():
         s.pose(e+.1, souffle(.45, 400, 2400), .36)
     s.pose(5.05+.3, bogue(.26), 1, -.3); s.pose(5.05+.72, bogue(.2), 1, .3)
     for j in range(3): s.pose(8.62+.14*j, pop(380+110*j), .6)
-    _vente(m, s, 10.083)
+    _vente(m, s, 10.083, "v1-prenom")
     return m, s
 
 def _photo(m, s, prenom):
@@ -48,13 +50,13 @@ def _photo(m, s, prenom):
     for j in range(len(prenom)): s.pose(5.15+.12*j, touche(j), .75); m.sync(5.15+.12*j, j % 6, 66+4*j, .25, grille=4)
     s.pose(5.97, crayon(.5, 6), .45)
     for j in range(5): s.pose(6.2+.08*j, pop(420+70*j, .1), .45, -.4+.2*j)
-    _vente(m, s, 10.267)
+    _vente(m, s, 10.267, "v2-photo-affiche-chien")
     for j in range(4): m.sync(7.467+.07*j, 1+j, 100, 1)
 
 def v2_chien():
     """House au piano, joyeuse, 129 à la minute. Drop quand l'affiche finie apparaît."""
     A = [("A1", "E4", "G4", "A4", "C5"), ("F1", "F4", "A4", "C5"), ("C2", "E4", "G4", "C5"), ("G1", "D4", "G4", "B4"), ("F1", "A4", "C5", "E5", "F4"), ("G1", "G4", "B4", "D5")]
-    m = Prod(11.2, 6, A, suite=(4, 5), graine=21, pompe=.6); s = Bruits(m.d)
+    m = Prod(11.2, 6, A, suite=(4, 5, 4, 5), graine=21, pompe=.6); s = Bruits(m.d)
     m.piste("piano", 1, 110, 60, 40); m.piste("glock", 9, 90, 80, 70); m.piste("cuivre", 61, 90, 70, 40)
     creux = [(12, 16)]
     m.frappe("kick", [0, 4, 8, 12], sauf=creux); m.frappe("clap", [4, 12], sauf=[(14, 16)]); m.frappe("ouvert", [2, 6, 10, 14], sauf=creux)
@@ -71,7 +73,7 @@ def v2_chien():
 def v2_chat():
     """Garage à deux temps, chaloupé, 129 à la minute. Même drop que la version chien."""
     A = [("F1", "E4", "G4", "A4", "C5"), ("E1", "D4", "G4", "B4"), ("D2", "F4", "A4", "C5"), ("E1", "D4", "G4", "B4"), ("F1", "E4", "G4", "A4", "C5"), ("G1", "F4", "A4", "B4", "D5")]
-    m = Prod(11.2, 6, A, suite=(4, 5), swing=.30, graine=22, pompe=.4); s = Bruits(m.d)
+    m = Prod(11.2, 6, A, suite=(4, 5, 4, 5), swing=.30, graine=22, pompe=.4); s = Bruits(m.d)
     m.piste("rhodes", 4, 110, 56, 45); m.piste("vibra", 11, 96, 78, 70); m.piste("glock", 9, 80, 80, 80)
     creux = [(12.5, 16)]
     m.frappe("kick", [0, 10], sauf=creux); m.frappe("kick", [7], [1, 4, 5]); m.frappe("snare", [4, 12], sauf=[(14, 16)]); m.frappe("snap", [4, 12], v=.7)
@@ -86,7 +88,7 @@ def v2_chat():
 def v3_vote():
     """Amapiano, 116 à la minute. Drop quand les trois affiches se rejoignent."""
     A = [("D2", "F4", "A4", "C5"), ("Bb1", "F4", "A4", "D5"), ("G1", "F4", "Bb4", "D5"), ("A1", "E4", "G4", "C5")]
-    m = Prod(8.3, 4, A, suite=(2, 3), swing=.08, graine=31, pompe=.35, perc=-13, decale=.5); s = Bruits(m.d)
+    m = Prod(8.3, 4, A, suite=(2, 3, 2, 3), swing=.08, graine=31, pompe=.35, perc=-13, decale=.5); s = Bruits(m.d)
     m.piste("rhodes", 4, 100, 50, 45); m.piste("marimba", 12, 108, 74); m.piste("glock", 9, 96, 80, 70)
     creux = [(6.5, 8)]
     m.frappe("kickdoux", [0, 4, 8, 12], sauf=creux); m.frappe("clap", [4, 12], [2, 3]); m.frappe("snap", [4, 12]); m.frappe("shaker", range(16), acc=[.8, .45, 1, .5], sauf=creux)
@@ -102,13 +104,13 @@ def v3_vote():
     for j in range(2): s.pose(4.5+.13*j, papier(.3), .6, -.4+.3*j)
     for j in range(3): s.pose(4.78+.12*j, pop(420+90*j), .65, -.4+.4*j)
     for j, t0 in enumerate((5.75, 6.35, 6.95)): s.pose(t0, crayon(.36, 3), .8, -.4+.4*j); m.sync(t0+.3, 1+j, 98, .6)
-    _vente(m, s, 7.522)
+    _vente(m, s, 7.522, "v3-vote")
     return m, s
 
 def v4_pov():
     """Tech house malicieuse, 121 à la minute. Tout s'arrête avant « Enfin », puis drop sur la photo nette."""
     A = [("A1", "E4", "A4", "C5"), ("A1", "E4", "A4", "C5"), ("E1", "E4", "G#4", "D5"), ("C2", "E4", "G4", "C5", "D5"), ("G1", "D4", "G4", "B4", "E5")]
-    m = Prod(9.9, 5, A, suite=(3, 4), swing=.10, graine=41, pompe=.55); s = Bruits(m.d)
+    m = Prod(9.9, 5, A, suite=(3, 4, 3, 4), swing=.10, graine=41, pompe=.55); s = Bruits(m.d)
     m.piste("pizz", 45, 110, 56); m.piste("marimba", 12, 100, 76); m.piste("glock", 9, 92, 82, 70)
     creux = [(5, 6), (9, 12)]
     m.frappe("kick", [0, 4, 8, 12], sauf=creux); m.frappe("clap", [4, 12], sauf=creux); m.frappe("hat", range(16), acc=[.4, .3, 1, .45], sauf=creux); m.frappe("ouvert", [2, 6, 10, 14], [3, 4])
@@ -127,22 +129,22 @@ def v4_pov():
     for j in range(4): m.sync(5.98+.06*j, 1+j, 104, 1)
     s.pose(6.82, papier(.5), .85); s.pose(7.32, papier(.4), .7, .4)
     for j, t0 in enumerate((8.42, 8.82)): s.pose(t0-.3, crayon(.32, 2), .6, -.4+.8*j); m.sync(t0, 2+2*j, 104, .9)
-    _vente(m, s, 9.405)
+    _vente(m, s, 9.405, "v4-pov")
     return m, s
 
-def _enseigne(m, s, Ts, Fin, tours):
+def _enseigne(m, s, nom, Ts, Fin, tours):
     """Bruitages communs à « bientôt » et « ouverture » : l'enseigne se retourne, une clochette de boutique sonne."""
     for k, h in enumerate(tours):
         s.pose(h, souffle(.4, 600, 2400), .38); s.pose(h+.36, pop(300, .1), .55)
         for j in range(4 if k == 0 else 2): m.sync(h+.24+.075*j, 1+2*(j % 2), 104-10*j, .7, "clochette")
     s.pose(Ts[3]-.12, souffle(.6, 450, 2600), .34)
     s.pose(Ts[3]+.12, papier(.4), .75, -.4); s.pose(Ts[3]+.32, papier(.4), .75, .4); s.pose(Ts[4]+.08, papier(.45), .8)
-    s.pose(Ts[5]-.12, souffle(.6, 2400, 500), .34); s.pose(Ts[5]+.3, pop(440), .7); _vente(m, s, Fin, "clochette")
+    s.pose(Ts[5]-.12, souffle(.6, 2400, 500), .34); s.pose(Ts[5]+.3, pop(440), .7); _vente(m, s, Fin, nom, "clochette")
 
 def v5_bientot():
     """Disco funk, 114 à la minute. Reprise du beat quand « Suis l'ouverture ici » s'affiche."""
     A = [("F1", "E4", "A4", "C5"), ("G1", "D4", "G4", "B4"), ("E1", "D4", "G4", "B4"), ("A1", "E4", "G4", "C5")]
-    m = Prod(8.4, 4, A, suite=(1, 3), swing=.06, graine=51, pompe=.5); s = Bruits(m.d)
+    m = Prod(8.4, 4, A, suite=(1, 3, 1, 3), swing=.06, graine=51, pompe=.5); s = Bruits(m.d)
     m.piste("guitare", 27, 100, 44, 30); m.piste("clavier", 4, 90, 78, 40); m.piste("clochette", 9, 96, 80, 80)
     creux = [(10.5, 12)]
     m.frappe("kick", [0, 4, 8, 12], sauf=creux); m.frappe("clap", [4, 12], sauf=creux); m.frappe("snap", [4, 12], v=.6); m.frappe("ouvert", [2, 6, 10, 14], sauf=creux); m.frappe("hat", range(16), acc=[.8, .4, .3, .5], sauf=creux); m.frappe("conga1", [3, 10, 11], v=.8); m.frappe("conga2", [7, 14], v=.8)
@@ -152,12 +154,12 @@ def v5_bientot():
         m.clavier("guitare", i, "2:1 3:1 6:1.5 9:1 10:1 14:1.5", 92, 0); m.clavier("clavier", i, "0:3 6:2 11:3", 84)
         m.plaque(i, "0:1.5 3:1.5 6:3" if i % 2 == 0 else "0:1.5 3:1.5 6:1.5 10:1.5 13:1.5", .9)
     for i, h in enumerate(["0:C6:2 3:A5:2 6:E5:2 8:A5:3 12:C6:2 14:D6:2", "0:B5:2 3:G5:2 6:D5:2 8:G5:4", "0:B5:2 3:G5:2 6:E5:2 8:G5:2", "0:C6:2 3:E6:2 6:C6:2 8:A5:2 10:G5:2 12:E5:2 14:G5:2"]): m.joue("pluck", pluck, i, h)
-    m.drop(12, 1.5); _enseigne(m, s, [0, 1.8, 1.8, 3, 4.3, 5.7], 7.35, [.75, 1.75]); return m, s
+    m.drop(12, 1.5); _enseigne(m, s, "v5-bientot", [0, 1.8, 1.8, 3, 4.3, 5.7], 7.35, [.75, 1.75]); return m, s
 
 def v5_ouverture():
     """House filtrée et festive, 120 à la minute. Drop quand la boutique s'éclaire et montre les affiches."""
     A = [("C2", "E4", "G4", "B4", "D5"), ("A1", "E4", "G4", "C5"), ("F1", "E4", "A4", "C5"), ("C2", "E4", "G4", "C5"), ("G1", "D4", "G4", "B4")]
-    m = Prod(10, 5, A, suite=(2, 4), graine=52, pompe=.65, large=-7.5, decale=1); s = Bruits(m.d)
+    m = Prod(10, 5, A, suite=(2, 4, 2, 4), graine=52, pompe=.65, large=-7.5, decale=1); s = Bruits(m.d)
     m.piste("piano", 1, 100, 60, 45); m.piste("guitare", 27, 90, 40, 30); m.piste("clochette", 9, 100, 80, 80)
     creux = [(6, 8)]
     m.frappe("kick", [0, 4, 8, 12], sauf=creux); m.frappe("clap", [4, 12], sauf=creux); m.frappe("ouvert", [2, 6, 10, 14], [2, 3, 4]); m.frappe("hat", range(16), acc=[.8, .4, .4, .5], sauf=creux); m.frappe("shaker", range(16), [2, 3, 4], acc=[1, .5, .7, .5]); m.frappe("conga1", [3, 11], v=.8); m.frappe("conga2", [6, 14], v=.8)
@@ -168,12 +170,12 @@ def v5_ouverture():
         m.clavier("guitare", i, "2:1 6:1 7:1 10:1 14:1", 88)
         if i > 1: m.clavier("piano", i, "0:2 3:2 6:3 10:2 13:2", 94)
     for i, h in enumerate(["0:G5:2 3:B5:2 6:D6:4 12:B5:2 14:G5:2", "0:E5:2 3:G5:2 6:C6:2", "0:A5:2 3:C6:2 6:E6:2 8:C6:2 11:A5:2 14:C6:2", "0:G5:2 3:C6:2 6:E6:2 8:D6:2 11:C6:2 14:G5:2", "0:B5:2 3:D6:2 6:B5:2 8:G5:2 11:A5:2 14:B5:2"]): m.joue("pluck", pluck, i, h, .7 if i < 2 else 1)
-    m.drop(8, 2); _enseigne(m, s, [0, 1.8, 3.15, 4.3, 5.5, 6.75], 9, [.75, 1.75, 3.05]); return m, s
+    m.drop(8, 2); _enseigne(m, s, "v5-ouverture", [0, 1.8, 3.15, 4.3, 5.5, 6.75], 9, [.75, 1.75, 3.05]); return m, s
 
 def v6_etapes():
     """Moombahton, 111 à la minute. Drop quand l'affiche finie arrive dans les mains."""
     A = [("A1", "E4", "A4", "C5"), ("F1", "F4", "A4", "C5"), ("C2", "E4", "G4", "C5"), ("G1", "D4", "G4", "B4"), ("F1", "F4", "A4", "C5"), ("G1", "D4", "G4", "B4")]
-    m = Prod(13, 6, A, suite=(1, 5), graine=61, pompe=.5, montee=-9); s = Bruits(m.d)
+    m = Prod(13, 6, A, suite=(1, 5, 1, 5), graine=61, pompe=.5, montee=-9); s = Bruits(m.d)
     m.piste("steel", 114, 96, 72, 45); m.piste("marimba", 12, 100, 54); m.piste("glock", 9, 92, 82, 70)
     creux = [(18, 20)]
     m.frappe("kick", [0, 4, 8, 12], sauf=creux); m.frappe("snare", [3, 6, 11, 14], sauf=creux); m.frappe("snap", [4, 12], v=.7); m.frappe("hat", range(16), acc=[.9, .35, .7, .45], sauf=creux); m.frappe("ouvert", [2, 10], v=.6, sauf=creux); m.frappe("conga1", [5, 7, 13], v=.8); m.frappe("conga2", [9, 15], v=.8); m.frappe("shaker", range(16), [5, 0, 1], acc=[1, .5, .7, .5])
@@ -190,7 +192,7 @@ def v6_etapes():
     s.pose(6.95, pop(600), .85); s.pose(7.1, souffle(.6, 600, 2800, .6), .36); s.pose(7.72, pop(460), .75); s.pose(8.02, souffle(.5, 500, 1800), .26)
     s.pose(9.35, pop(600), .9); s.pose(10.1, souffle(.6, 500, 2600), .38); s.pose(10.48, papier(.4), .7)
     for j in range(4): m.sync(9.45+.08*j, j, 108, 1)                 # c'est validé
-    _vente(m, s, 12.458)
+    _vente(m, s, 12.458, "v6-etapes")
     return m, s
 
 TOUT = {"v1-prenom": v1_prenom, "v2-photo-affiche-chien": v2_chien, "v2-photo-affiche-chat": v2_chat, "v3-vote": v3_vote,

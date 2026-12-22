@@ -1,5 +1,6 @@
 /* Fin de vente, commune aux 8 vidéos. Active seulement si l'adresse de la page finit par #vente :
    node ../../outils/rendu.cjs video v1-prenom.html#vente ../v1-prenom.mp4
+   La voix (son/voix.py) dit la même chose que l'écran : ses instants viennent de voix.js.
    Sans #vente, la page donne l'ancienne version, sans offre (dossier videos/sans-offre).
    À relire si un prix ou le code change : prix et code vérifiés dans Shopify le 22/12/2026. */
 if(location.hash==='#vente')(()=>{
@@ -7,15 +8,15 @@ const A='../../pieces/design-affiche-', M='../../pieces/mug-maman-classique-bisc
 const AFF={img:[A+'arche.png',A+'medaillon.png'],prix:'34,90 €',nom:'Affiche 21 × 30 cm'};
 // gel : la scène d'avant s'immobilise ce délai avant la fin, avant son retour de boucle (0,2 s par défaut)
 const CFG={ // coupe : instant où la fin démarre ; duree : durée totale (nombre entier de mesures de musique)
- 'v1-prenom':{coupe:10.083,duree:14.667,titre:['Mets son prénom','sur ton mug.'],img:[M],prix:'29,90 €',nom:'Mug « Maman de »',mug:1},
- 'v2-photo-affiche-chien':{coupe:10.267,duree:14.933,titre:['Commande','son affiche.'],...AFF},
- 'v2-photo-affiche-chat':{coupe:10.267,duree:14.933,titre:['Commande','son affiche.'],...AFF,img:[A+'medaillon.png',A+'arche.png']},
- 'v3-vote':{coupe:7.522,duree:12.45,titre:['Commande','ta préférée.'],...AFF,img:[A+'arche.png',A+'medaillon.png',A+'geometrique.png']},
- 'v4-pov':{coupe:9.405,duree:13.86,titre:['Sa photo mérite','ton mur.'],...AFF},
- 'v5-bientot':{coupe:7.35,gel:.25,duree:12.6,titre:['La boutique','ouvre bientôt.'],...AFF,bientot:1},
- 'v5-ouverture':{coupe:9,duree:14,titre:['C’est ouvert :','crée le tien.'],...AFF},
- 'v6-etapes':{coupe:12.458,gel:.42,duree:17.333,titre:['À toi : crée','son affiche.'],...AFF,img:[A+'medaillon.png',A+'arche.png']}};
-const nom=location.pathname.split('/').pop().replace('.html',''), c=CFG[nom], base=window.seek;
+ 'v1-prenom':{coupe:10.083,duree:18.333,titre:['Mets son prénom','sur ton mug.'],img:[M],prix:'29,90 €',nom:'Mug « Maman de »',mug:1},
+ 'v2-photo-affiche-chien':{coupe:10.267,duree:18.667,titre:['Commande','son affiche.'],...AFF},
+ 'v2-photo-affiche-chat':{coupe:10.267,duree:18.667,titre:['Commande','son affiche.'],...AFF,img:[A+'medaillon.png',A+'arche.png']},
+ 'v3-vote':{coupe:7.522,duree:16.6,titre:['Commande','ta préférée.'],...AFF,img:[A+'arche.png',A+'medaillon.png',A+'geometrique.png']},
+ 'v4-pov':{coupe:9.405,duree:17.82,titre:['Sa photo mérite','ton mur.'],...AFF},
+ 'v5-bientot':{coupe:7.35,gel:.25,duree:16.8,titre:['La boutique','ouvre bientôt.'],...AFF,bientot:1},
+ 'v5-ouverture':{coupe:9,duree:18,titre:['C’est ouvert :','crée le tien.'],...AFF},
+ 'v6-etapes':{coupe:12.458,gel:.42,duree:21.667,titre:['À toi : crée','son affiche.'],...AFF,img:[A+'medaillon.png',A+'arche.png']}};
+const nom=location.pathname.split('/').pop().replace('.html',''), c=CFG[nom], V=VOIX[nom], S=V.site-.2, O=V.offre-.15, base=window.seek;
 window.DUREE=c.duree;
 document.head.insertAdjacentHTML('beforeend',`<style>
 #sitept{position:absolute;left:0;top:1530px;width:1080px;text-align:center;z-index:90}
@@ -61,11 +62,11 @@ window.seek=t=>{
   qa('.pr').forEach((e,i)=>{const [x,y,l,r]=P[i],k=res(p(u,.22+i*.1,.5),1.2),b=Math.sin(Math.max(0,u-1)*2.1+i*1.4)*.8;e.style.width=l+'px';const h=c.mug?l*481/563:l*1300/910;
     e.style.transform=`translate(${x-l/2}px,${y-h/2+(1-k)*900}px) rotate(${r+(1-k)*9+b}deg)`});
   const k=res(p(u,.62,.4),2);q('.prix').style.transform=`translate(${PX[0]-165}px,${PX[1]-165}px) scale(${Math.max(.001,k)*pe}) rotate(${8-14*(1-k)}deg)`;
-  q('.ou').style.opacity=p(u,.8,.2);q('.ou').style.transform=`translateY(${(1-sort(p(u,.8,.35)))*40}px)`;
-  const g=res(p(u,.92,.42),1.4),bat=x=>x<0?0:Math.exp(-x*5)*Math.sin(Math.min(x*9,Math.PI));
-  q('.url').style.transform=`scale(${Math.max(.001,g)*(1+.07*bat(u-2.6)+.07*bat(u-3.5))})`;
-  const n=res(p(u,1.32,.42),1.3);q('.bon').style.transform=`translateY(${(1-n)*900}px) rotate(${(1-n)*5}deg)`;
-  div.textContent=CODE.slice(0,Math.floor(lim((u-1.72)/.55)*CODE.length+.001)); // frappe du code : 1,72 à 2,27 s
-  q('.bas').style.opacity=p(u,1.5,.3);
+  q('.ou').style.opacity=p(u,S-.12,.2);q('.ou').style.transform=`translateY(${(1-sort(p(u,S-.12,.35)))*40}px)`;
+  const g=res(p(u,S,.42),1.4),bat=x=>x<0?0:Math.exp(-x*5)*Math.sin(Math.min(x*9,Math.PI));
+  q('.url').style.transform=`scale(${Math.max(.001,g)*(1+.07*bat(u-V.site-1))})`;
+  const n=res(p(u,O,.42),1.3);q('.bon').style.transform=`translateY(${(1-n)*900}px) rotate(${(1-n)*5}deg) scale(${1+.05*bat(u-V.code)+.05*bat(u-V.code-.6)})`;
+  div.textContent=CODE.slice(0,Math.floor(lim((u-O-.4)/.55)*CODE.length+.001)); // le code se tape dès que l'offre arrive, puis il bat quand la voix le dit
+  q('.bas').style.opacity=p(u,O+.2,.3);
 };
 })();

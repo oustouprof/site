@@ -145,11 +145,18 @@ class Bruits:
         i = (round(t*SR)+np.arange(len(y))) % s.N; a = (pan+1)*np.pi/4
         np.add.at(s.x[:, 0], i, y*g*np.cos(a)*1.414); np.add.at(s.x[:, 1], i, y*g*np.sin(a)*1.414)
 
-def mixer(musique, bruits, creux=.35):
+def parole(fichier, t, n):
+    """Piste de voix : grave inutile coupé, volume égalisé, posée à l'instant t. Rend aussi le creux de musique (0 à 1)."""
+    import subprocess
+    y = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(fichier), "-af", "highpass=f=95,equalizer=f=3200:t=q:w=1:g=2,acompressor=threshold=-26dB:ratio=3:attack=8:release=120", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).astype(float)
+    i = round(t*SR); k = min(len(y), n-i); y = y[:k]*np.minimum(1, (k-np.arange(k))/(.03*SR)); v = np.zeros(n); v[i:i+k] = y
+    a = np.abs(y) > .02*np.abs(y).max(); v *= .122/np.sqrt((y[a]**2).mean()); b, f = np.flatnonzero(a)[[0, -1]]; x = np.arange(n)/SR
+    return np.stack([v, v], 1), np.clip((x-(i+b)/SR+.15)/.2, 0, 1)*np.clip(((i+f)/SR+.35-x)/.35, 0, 1)
+def mixer(musique, bruits, creux=.35, voix=0):
     """La musique baisse un peu sous les bruitages, puis niveau -14 LUFS et crêtes à -4 dB (l'encodage AAC en rajoute un peu)."""
     import pyloudnorm as pl
     e = np.abs(bruits).max(1); sos = butter(1, 6, fs=SR, output="sos"); E3 = np.tile(e, 3); L = len(e); e = np.clip(sosfiltfilt(sos, E3)[L:2*L], 0, None)
-    x = musique*(1-creux*np.clip(e/.12, 0, 1))[:, None]+bruits
+    x = musique*(1-creux*np.clip(e/.12, 0, 1))[:, None]+bruits+voix
     hp = butter(2, 55, "high", fs=SR, output="sos"); x = sosfilt(hp, np.tile(x, (3, 1)), axis=0)[L:2*L]
     m = pl.Meter(SR); X = lambda y: m.integrated_loudness(np.tile(y, (3, 1)))
     from scipy.ndimage import minimum_filter1d, uniform_filter1d

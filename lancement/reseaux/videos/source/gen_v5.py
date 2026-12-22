@@ -37,5 +37,5 @@ for k, v in V.items():
 <p class="petit" id="url" style="color:#fff;top:1202px;font-weight:600;font-size:62px;letter-spacing:-.01em">{L(v["url"])}</p>
 <p class="petit" id="bas" style="color:#fff;top:1330px">{v["bas"]}</p>
 <p class="mention">Maquettes · exemples illustrés</p>
-<script src="v5-v6-commun.js"></script><script>const V={v["js"]};</script><script src="v5.js"></script><script src="fin.js"></script></body></html>'''
+<script src="v5-v6-commun.js"></script><script>const V={v["js"]};</script><script src="v5.js"></script><script src="voix.js"></script><script src="fin.js"></script></body></html>'''
     open(os.path.join(ICI, f"v5-{k}.html"), "w").write(html)

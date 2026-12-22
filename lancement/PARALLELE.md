@@ -85,3 +85,9 @@ Rien n'est créé ni publié sur les réseaux : le fondateur crée les comptes.
 - « Livraison incluse » suppose que le tarif « Standard » à 7,99 € est supprimé avant l'ouverture (toujours à faire à la main).
 - La phrase « Commandes de fin d'année livrées en janvier » est écrite dans les vidéos : à retirer après le 15/01/2027.
 - Légendes : la phrase d'achat avec le code est ajoutée aux vidéos ; une légende sans offre existe pour la période fermée.
+
+## 22/12/2026 : une voix dit l'offre à la fin des 8 vidéos (demande du fondateur)
+- Voix « Chloé » d'ElevenLabs, forfait Starter du fondateur (usage commercial autorisé). Phrase : « Commande le sien / son affiche / ta préférée sur atelierpetitetruffe.fr ! En ce moment, moins 10 % pour les nouveaux clients, avec le code BIENVENUE10. » `v5-bientot` dit « Bientôt sur… Dès l'ouverture… ».
+- La page de vente dure maintenant 8 à 9 secondes : l'adresse et le code arrivent quand la voix les dit, et la musique baisse sous la voix. Vidéos de 16,6 à 21,7 secondes.
+- Technique : `reseaux/videos/source/son/voix.py` (recréer une phrase), `son/voix/` (fichiers), `voix.js` (instants). La clé n'est ni dans le dépôt ni dans le code : elle est enregistrée dans l'environnement « Default » de Claude Code, et `.env` est ignoré par Git.
+- Les versions sans offre n'ont pas de voix. Si le code, l'adresse ou les conditions changent, il faut recréer la voix.
