@@ -138,13 +138,15 @@ Les frais de PayPal peuvent varier selon l'éligibilité ou un contrat personnal
 
 ### Au prix normal
 
+> Recalculé avec les prix en ligne depuis le 21/12/2026 au soir. Coûts livrés inchangés.
+
 | Produit | Prix | Coût livré | Frais Shopify Payments | Marge avec Shopify Payments | Frais PayPal + 2 % Shopify | Marge avec PayPal | Écart |
 |---|---|---|---|---|---|---|---|
-| Affiche portrait 21×30 | 39,90 € | 15,58 € | 0,85 € | 18,52 € (46,4 %) | 1,51 + 0,80 = 2,31 € | 17,07 € (42,8 %) | −1,46 € |
-| Mug « Maman de » | 32,90 € | 12,65 € | 0,74 € | 15,43 € (46,9 %) | 1,30 + 0,66 = 1,96 € | 14,21 € (43,2 %) | −1,22 € |
-| Coffret affiche + mug | 70,90 € | 28,23 € | 1,31 € | 32,56 € (45,9 %) | 2,41 + 1,42 = 3,82 € | 30,05 € (42,4 %) | −2,51 € |
-| Toile 8×10 po | 54,90 € | 24,95 € | 1,07 € | 22,07 € (40,2 %) | 1,94 + 1,10 = 3,04 € | 20,10 € (**36,6 %**) | −1,97 € |
-| Mug portrait | 34,90 € | 14,90 € | 0,77 € | 14,90 € (42,7 %) | 1,36 + 0,70 = 2,06 € | 13,61 € (**39,0 %**) | −1,29 € |
+| Affiche portrait 21×30 | 34,90 € | 15,58 € | 0,77 € | 14,22 € (40,7 %) | 1,36 + 0,70 = 2,06 € | 12,93 € (**37,1 %**) | −1,29 € |
+| Mug « Maman de » | 29,90 € | 12,65 € | 0,70 € | 12,84 € (43,0 %) | 1,22 + 0,60 = 1,82 € | 11,73 € (**39,2 %**) | −1,12 € |
+| Coffret affiche + mug | 61,90 € | 28,23 € | 1,18 € | 24,82 € (40,1 %) | 2,15 + 1,24 ≈ 3,38 € | 22,61 € (**36,5 %**) | −2,20 € |
+| Toile 8×10 po | 59,90 € | 24,95 € | 1,15 € | 26,37 € (44,0 %) | 2,09 + 1,20 = 3,29 € | 24,24 € (40,5 %) | −2,14 € |
+| Mug portrait | 32,90 € | 14,90 € | 0,74 € | 13,18 € (40,1 %) | 1,30 + 0,66 = 1,96 € | 11,96 € (**36,3 %**) | −1,22 € |
 | Duo de mugs Maman/Papa | 54,90 € | 21,61 € | 1,07 € | 25,41 € (46,3 %) | 1,94 + 1,10 = 3,04 € | 23,44 € (42,7 %) | −1,97 € |
 | Coffret toile + mug | 82,90 € | 37,60 € | 1,49 € | 33,53 € (40,4 %) | 2,75 + 1,66 = 4,41 € | 30,61 € (**36,9 %**) | −2,92 € |
 
@@ -152,18 +154,18 @@ Les frais de PayPal peuvent varier selon l'éligibilité ou un contrat personnal
 
 | Produit | Prix payé | Marge avec Shopify Payments | Marge avec PayPal | Écart |
 |---|---|---|---|---|
-| Affiche portrait 21×30 | 35,91 € | 15,09 € (42,0 %) | 13,77 € (38,3 %) | −1,32 € |
-| Mug « Maman de » | 29,61 € | 12,59 € (42,5 %) | 11,49 € (38,8 %) | −1,11 € |
-| Coffret affiche + mug | 63,81 € | 26,46 € (41,5 %) | 24,19 € (37,9 %) | −2,27 € |
-| Toile 8×10 po | 49,41 € | 17,34 € (35,1 %) | 15,56 € (31,5 %) | −1,78 € |
-| Mug portrait | 31,41 € | 11,89 € (37,9 %) | 10,73 € (34,1 %) | −1,17 € |
+| Affiche portrait 21×30 | 31,41 € | 11,21 € (35,7 %) | 10,05 € (32,0 %) | −1,17 € |
+| Mug « Maman de » | 26,91 € | 10,27 € (38,2 %) | 9,25 € (34,4 %) | −1,01 € |
+| Coffret affiche + mug | 55,71 € | 19,49 € (35,0 %) | 17,49 € (31,4 %) | −1,99 € |
+| Toile 8×10 po | 53,91 € | 21,22 € (39,4 %) | 19,28 € (35,8 %) | −1,93 € |
+| Mug portrait | 29,61 € | 10,34 € (34,9 %) | 9,24 € (31,2 %) | −1,11 € |
 | Duo de mugs Maman/Papa | 49,41 € | 20,68 € (41,9 %) | 18,90 € (38,3 %) | −1,78 € |
 | Coffret toile + mug | 74,61 € | 26,39 € (35,4 %) | 23,75 € (31,8 %) | −2,64 € |
 
 **Ce qu'il faut retenir :**
-- Avec PayPal seul, on perd **1,2 à 2,9 € par commande** au prix normal.
-- **3 produits passent sous la règle des 40 %** au prix normal : la toile, le mug portrait et le coffret toile + mug. Ils restent au-dessus de 10 €.
-- Avec BIENVENUE10 **et** PayPal, **aucun produit** ne reste à 40 %.
+- Avec PayPal seul, on perd **1,1 à 2,9 € par commande** au prix normal.
+- Avec PayPal seul, **5 produits sur 7 passent sous la règle des 40 %** au prix normal : l'affiche, les deux mugs et les deux coffrets. Ils restent au-dessus de 10 €. Seuls la toile et le duo de mugs restent à 40 % ou plus.
+- Avec BIENVENUE10 **et** PayPal, **aucun produit** ne reste à 40 %, et les deux mugs passent sous 10 € (9,25 € et 9,24 €). Même avec Shopify Payments, seul le duo de mugs reste au-dessus de 40 % avec le code.
 - Décision à prendre par le fondateur si PayPal est le seul moyen de paiement au départ : accepter ces marges quelques semaines, ou ne pas appliquer BIENVENUE10 à certains produits (déjà proposé dans `questions-fondateur.md`, question 6). Tous ces chiffres sont à recalculer avec les vrais frais affichés dans les comptes et la vraie facture Printful.
 
 ## 8. La règle : aucune ouverture sans paiement réel réussi

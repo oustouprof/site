@@ -3,6 +3,7 @@
 > Version du 22/12/2026, préparée par Claude Code. **Brouillon : rien n'est publié, aucune publicité n'est lancée, aucun compte n'est créé.** C'est le fondateur qui crée les comptes, colle les textes et appuie sur « Publier ».
 > Complète `croissance/plan-acquisition.md` (section 6 : seuils de rentabilité) et `contenu/scripts/`.
 > Visuels prêts : `pubs/visuels-bienvenue10/` (10 images), régénérables avec `python3 pubs/outils/visuels_bienvenue10.py` depuis `lancement/`.
+> **Depuis le 21/12 au soir, ne plus utiliser les 4 images `02-housse-coussin-*` et `03-plaid-*` : la housse, le plaid et le bandana ne sont plus en vente.** Restent utilisables : 01 (affiche 30 × 40), 04 (tote brodé) et 05 (mug « Maman de »). Aucun prix n'est écrit sur les images.
 
 ---
 
@@ -28,7 +29,7 @@
 |---|---|---|---|
 | **0. Avant l'ouverture** | Tant que la boutique a son mot de passe | 0 € | Rien qui renvoie vers la boutique. On peut publier des vidéos « je lance ma boutique » sans lien ni code (voir `croissance/plan-acquisition.md` §2.3). |
 | **1. Organique** | Dès l'ouverture | 0 € | Le code partout où c'est gratuit : bio, stories à la une, publications épinglées, épingles Pinterest, messages aux proches, newsletter. Section 3. |
-| **2. Payant (Meta : Instagram + Facebook)** | Quand les conditions de la section 4.1 sont remplies | **Budget décidé par le fondateur** (proposition : 50 € de test) | 1 campagne « Ventes », 5 visuels, règles d'arrêt strictes. Section 4. |
+| **2. Payant (Meta : Instagram + Facebook)** | Quand les conditions de la section 4.1 sont remplies | **Budget décidé par le fondateur** (proposition : 50 € de test) | 1 campagne « Ventes », 3 visuels, règles d'arrêt strictes. Section 4. |
 
 TikTok Ads : **plus tard**. Le montant minimum par groupe d'annonces y est plus élevé, et les vidéos organiques TikTok doivent d'abord montrer ce qui accroche. Les meilleures vidéos organiques pourront ensuite être poussées en « Spark Ads ».
 
@@ -37,16 +38,16 @@ TikTok Ads : **plus tard**. Le montant minimum par groupe d'annonces y est plus 
 ## 3. Temps 1 : organique (gratuit), prêt à copier
 
 ### 3.1 Bio et lien
-- **Instagram :** « Le portrait de votre chien ou de votre chat, sur une affiche, un mug, un coussin… Imprimé en Europe, livraison incluse. −10 % sur la 1re commande : BIENVENUE10 »
+- **Instagram :** « Le portrait de votre chien ou de votre chat, sur une affiche, un mug, une toile… Imprimé en Europe, livraison incluse. −10 % sur la 1re commande : BIENVENUE10 »
 - **TikTok :** « Son portrait, sur un objet unique 🐾 −10 % avec BIENVENUE10 (1re commande) ». Un seul émoji, c'est la limite de la marque sur les réseaux.
 - **Lien en bio :** `https://atelierpetitetruffe.fr/?utm_source=instagram&utm_medium=bio&utm_campaign=bienvenue10` (remplacer `instagram` par `tiktok` ou `pinterest`).
 
 ### 3.2 Publication épinglée (Instagram, en carrousel)
-Les 5 visuels `pubs/visuels-bienvenue10/*-1080x1350.jpg`, dans l'ordre 01 → 05.
+Les 3 visuels `pubs/visuels-bienvenue10/*-1080x1350.jpg` encore valables, dans l'ordre 01, 04, 05 (pas 02 ni 03 : produits retirés le 21/12).
 
 **Légende :**
 > Votre compagnon mérite son portrait. 🐾
-> Affiche, coussin, plaid, mug ou tote brodé : vous choisissez le modèle, vous tapez son prénom, et pour les portraits vous ajoutez sa photo. Nous vous envoyons un aperçu avant d'imprimer.
+> Affiche, toile, mug ou tote brodé : vous choisissez le modèle, vous tapez son prénom, et pour les portraits vous ajoutez sa photo. Nous vous envoyons un aperçu avant d'imprimer.
 > −10 % sur votre première commande avec le code BIENVENUE10 (une fois par client, non cumulable).
 > Imprimé à la demande en Europe · Livraison incluse en France · Commandes de fin d'année livrées en janvier.
 > Les images sont des maquettes : produit réel + notre design, avec un animal illustré et un prénom d'exemple.
@@ -57,7 +58,7 @@ Les 5 visuels `pubs/visuels-bienvenue10/*-1080x1350.jpg`, dans l'ordre 01 → 05
 2. Visuel `05-mug-maman-de-1080x1920.jpg` + sticker sondage « Il s'appelle comment, votre compagnon ? » (vraies réponses uniquement).
 3. Texte sur fond blanc : « Le code BIENVENUE10 : −10 % sur votre 1re commande. À saisir au paiement. » + sticker lien.
 
-### 3.4 Trois vidéos courtes (TikTok et Reels), tournables sans produit réel
+### 3.4 Vidéos courtes (TikTok et Reels), tournables sans produit réel
 Les maquettes sont toujours signalées à l'écran : « maquette ».
 
 **V1 « Donne-moi son prénom » (15 s)**
@@ -72,6 +73,7 @@ Les maquettes sont toujours signalées à l'écran : « maquette ».
 - Fin : code BIENVENUE10 + « on t'envoie un aperçu avant d'imprimer ».
 
 **V3 « Le coin canapé » (15 s)**
+**Ne pas utiliser : produit retiré le 21/12** (plaid et housse).
 - Accroche : « Le plaid qui a sa tête. » On montre les maquettes du plaid et de la housse.
 - Fin : code BIENVENUE10, « livraison incluse ».
 
@@ -81,13 +83,13 @@ Musique : uniquement des sons de la bibliothèque commerciale de TikTok ou d'Ins
 On peut recadrer les visuels story 1080 × 1920 en 1000 × 1500 ou les utiliser tels quels. Titres :
 - « Idée cadeau pour une maman de chien : mug personnalisé à son prénom »
 - « Affiche portrait de chat personnalisée, 30 × 40 cm »
-- « Plaid personnalisé avec le portrait de votre chien »
+- « Tote bag brodé « Maman de », personnalisé au prénom de votre chien »
 
 Description : « Imprimé à la demande en Europe, livraison incluse en France. −10 % sur la 1re commande avec BIENVENUE10. » Lien : `?utm_source=pinterest&utm_medium=organic&utm_campaign=bienvenue10`.
 
 ### 3.6 Le premier cercle (le plus rentable : 0 €)
 Message à envoyer **soi-même** à ses proches, sur WhatsApp ou par SMS, un par un et jamais en masse :
-> Coucou ! J'ai lancé ma petite boutique : des objets avec le portrait ou le prénom de ton chien ou de ton chat (affiche, mug, coussin…). Si ça te plaît, le code BIENVENUE10 te fait −10 % sur ta première commande : atelierpetitetruffe.fr. Et si tu as un avis honnête après réception, ça m'aide énormément. Merci !
+> Coucou ! J'ai lancé ma petite boutique : des objets avec le portrait ou le prénom de ton chien ou de ton chat (affiche, mug, toile…). Si ça te plaît, le code BIENVENUE10 te fait −10 % sur ta première commande : atelierpetitetruffe.fr. Et si tu as un avis honnête après réception, ça m'aide énormément. Merci !
 
 Pas d'avis demandé avant réception, et pas d'avis rédigé à la place de quelqu'un.
 
@@ -111,14 +113,14 @@ Le plan d'acquisition conseillait d'attendre 10 commandes. Le fondateur veut all
 |---|---|
 | Campagne | Objectif **Ventes**. Nom : `PT_Ventes_BIENVENUE10_test1`. Catégorie spéciale : aucune. Budget de campagne (Advantage) : **5 € par jour**, plafond de dépense de campagne **50 €** |
 | Groupe d'annonces | Conversion : **site web**, événement **Achat**. Lieu : **France**. Âge : 25-65+. Audience : large (Advantage+), sans centres d'intérêt imposés. Placements : Advantage+. **Exclusions :** aucune audience liée au deuil ou à la perte d'un animal (l'affiche souvenir n'est jamais mise en avant en publicité) |
-| Annonces | 5 annonces, une par visuel (format 1080 × 1350, avec la version 1080 × 1920 pour les stories et les Reels). Bouton : **Acheter** |
+| Annonces | 3 annonces, une par visuel encore valable : 01, 04 et 05 (format 1080 × 1350, avec la version 1080 × 1920 pour les stories et les Reels). Bouton : **Acheter** |
 | Lien | `https://atelierpetitetruffe.fr/collections/personnalise?utm_source=meta&utm_medium=paid&utm_campaign=bienvenue10&utm_content=<nom-du-visuel>` |
 | Durée | 10 jours, puis bilan |
 
 ### 4.3 Les textes (3 textes principaux, 5 titres)
 
 **Texte principal A (émotion) :**
-> Il fait partie de la famille : il mérite son portrait. 🐾 Affiche, coussin, plaid, mug ou tote brodé, avec sa photo ou son prénom. Aperçu envoyé avant impression.
+> Il fait partie de la famille : il mérite son portrait. 🐾 Affiche, toile, mug ou tote brodé, avec sa photo ou son prénom. Aperçu envoyé avant impression.
 > −10 % sur votre 1re commande avec BIENVENUE10.
 
 **Texte principal B (cadeau) :**
@@ -129,22 +131,22 @@ Le plan d'acquisition conseillait d'attendre 10 commandes. Le fondateur veut all
 > Choisissez le modèle, tapez son prénom, ajoutez sa photo. On s'occupe du reste.
 > Code BIENVENUE10 : −10 % sur votre 1re commande.
 
-**Titres :** « Son portrait, sur un objet unique » · « −10 % sur votre 1re commande » · « Le mug de sa maman préférée » · « Sa place sur le canapé » · « Brodé à son prénom »
+**Titres :** « Son portrait, sur un objet unique » · « −10 % sur votre 1re commande » · « Le mug de sa maman préférée » · « Son portrait, en grand » · « Brodé à son prénom »
 
 **Description (sous le titre) :** « Livraison incluse · Commandes de fin d'année livrées en janvier »
 
 Chaque visuel porte déjà en bas la mention « Maquette : produit Printful + notre design, animal illustré et prénom d'exemple ». Ne pas la recadrer.
 
 ### 4.4 Combien une vente peut coûter au maximum (avec le code)
-Source : `JOURNAL-DE-BORD.md` §3 (colonne « Après BIENVENUE10 »). Ces marges ne sont **pas encore vérifiées sur une vraie facture Printful** : à refaire avec les prix affichés dans Printful.
+Recalculé avec les prix du 21/12 au soir (prix après −10 % × 0,861 − 0,25 € − coût livré). Ces marges ne sont **pas encore vérifiées sur une vraie facture Printful** : à refaire avec les prix affichés dans Printful.
 
 | Produit mis en avant | Prix | Marge nette après −10 % = coût par achat maximal | Coût par achat visé (moitié) |
 |---|---|---|---|
-| Affiche 30 × 40 (visuel 01) | 49,90 € | 19,40 € | ≈ 9,70 € |
-| Housse de coussin (visuel 02) | 49,90 € | 16,89 € | ≈ 8,45 € |
-| Plaid (visuel 03) | 82,90 € | 28,76 € | ≈ 14,40 € |
-| Tote brodé (visuel 04) | 49,90 € | 18,41 € | ≈ 9,20 € |
-| Mug « Maman de » (visuel 05) | 32,90 € | 12,59 € | ≈ 6,30 € |
+| Affiche 30 × 40 (visuel 01) | 44,90 € | 15,52 € | ≈ 7,75 € |
+| ~~Housse de coussin (visuel 02)~~ | retirée le 21/12 | ne pas utiliser | — |
+| ~~Plaid (visuel 03)~~ | retiré le 21/12 | ne pas utiliser | — |
+| Tote brodé (visuel 04) | 44,90 € | 14,54 € | ≈ 7,25 € |
+| Mug « Maman de » (visuel 05) | 29,90 € | 10,27 € | ≈ 5,15 € |
 
 **Lecture :** au-delà du coût par achat maximal, chaque vente fait **perdre** de l'argent.
 
@@ -176,7 +178,7 @@ Dans un tableau (`finances/tableau-de-bord.md` ou un tableur) : dépense, impres
 ## 6. Ce que le fondateur fait, dans l'ordre
 1. Ouvrir la boutique (journal §5).
 2. Créer les comptes Instagram, TikTok et Pinterest, puis mettre les bios de la section 3.1.
-3. Publier le carrousel épinglé (3.2), les stories (3.3), puis une vidéo par jour pendant 3 jours (3.4).
+3. Publier le carrousel épinglé (3.2), les stories (3.3), puis une vidéo par jour pendant 2 jours (3.4 : V1 et V2, pas V3).
 4. Envoyer le message au premier cercle (3.6).
 5. Quand les cases de la section 4.1 sont toutes cochées : créer la campagne Meta de la section 4.2, en **brouillon**, la relire avec Claude, puis la publier soi-même.
 6. Chaque jour, noter les chiffres (4.6) et appliquer les règles (4.5).

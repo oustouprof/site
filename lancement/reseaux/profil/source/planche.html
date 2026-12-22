@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Planche de contrôle</title>
+<link rel="stylesheet" href="../../outils/base.css">
+<style>
+.f{background:#fff;padding:56px 70px 50px}.f.s{background:#121212;color:#fff}.f h2{font-size:44px;margin-bottom:34px}
+.l{display:flex;align-items:center;gap:60px;margin-bottom:26px}.l>p{width:230px;font:600 34px Inter;margin-bottom:41px}
+figure{text-align:center}figcaption{font:400 24px Inter;margin-top:12px}
+.r{display:block;border-radius:50%;margin:auto}
+.u{display:flex;justify-content:space-between;margin-top:16px}.u figure{width:240px}.u figcaption{font-size:26px}
+</style>
+<section class="visuel" data-nom="planche-controle" data-png style="width:1400px;background:#121212"></section>
+<script>
+const t=[320,110,56,40], nb='\u00a0';
+const ligne=(n,f)=>`<div class="l"><p>${n}</p>${t.map(x=>`<figure><img class="r" width="${x}" height="${x}" src="../${f}.png"><figcaption>${x}${nb}px</figcaption></figure>`).join('')}</div>`;
+const unes=[['une-1-comment-ca-marche','Comment ça marche'],['une-2-modeles','Modèles'],['une-3-delais','Délais'],['une-4-guide-photo','Guide photo'],['une-5-questions','Questions']];
+document.querySelector('.visuel').innerHTML=[['Fond clair',''],['Fond sombre','s']].map(([n,c])=>`<div class="f ${c}"><h2>${n}</h2>`+
+ ligne('TikTok','photo-profil-tiktok')+ligne('Instagram','photo-profil-instagram')+
+ `<div class="u">${unes.map(([f,l])=>`<figure><img class="r" style="object-fit:cover" width="150" height="150" src="../${f}.png"><figcaption>${l}</figcaption></figure>`).join('')}</div></div>`).join('');
+</script></html>

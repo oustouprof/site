@@ -39,11 +39,11 @@ passer sur 2 lignes (coupure à l'espace) si le prénom contient un espace.
 import argparse, base64, io, math, os, sys
 from xml.sax.saxutils import escape
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-import cairosvg
+from rendu_svg import POLICES, svg2png
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)  # .../designs
-FONTDIRS = [os.path.expanduser("~/.fonts"), "/tmp/claude-0/s/037292072717/scratchpad/fonts"]
+FONTDIRS = [POLICES, os.path.expanduser("~/.fonts")]  # les polices du dépôt d'abord
 
 # Anciennes couleurs (abandonnées le 22/12/2026, trop proches de l'identité de Claude). Gardées
 # seulement pour les scripts qui les importent encore ; les designs utilisent la palette A ci-dessous.
@@ -65,8 +65,8 @@ FONT_FILES = {
     ("Fraunces", "normal"): lambda: _f("Fraunces-400.ttf"),
     ("Caveat", "bold"): lambda: _f("Caveat-700.ttf"),
     ("Caveat", "normal"): lambda: _f("Caveat-400.ttf"),
-    ("Inter", "bold"): lambda: "/usr/share/fonts/opentype/inter/Inter-Bold.otf",
-    ("Inter", "normal"): lambda: "/usr/share/fonts/opentype/inter/Inter-Regular.otf",
+    ("Inter", "bold"): lambda: _f("Inter-Bold.otf"),
+    ("Inter", "normal"): lambda: _f("Inter-Regular.otf"),
 }
 _cache = {}
 def font(family, weight, size=1000):
@@ -208,7 +208,7 @@ def aff_arche(name, mode, photo_b64=None, sub="notre petite truffe adorée"):
         body.append(paw(AW/2 + (i - 2) * 170, 3260, 70, ROSE, rot=(-12 if i % 2 else 12)))
     return svg_doc(AW, AH, d, "\n".join(body), AFF_NOTE), ok, size, lines
 
-def aff_medaillon(name, mode, photo_b64=None, sub="PETIT COEUR À QUATRE PATTES"):
+def aff_medaillon(name, mode, photo_b64=None, sub="PETIT CŒUR À QUATRE PATTES"):
     cx, cy, r = AW/2, 1330, 800
     d, pz = photo_zone("clip-medaillon", f'<circle cx="{cx}" cy="{cy}" r="{r}"/>', (cx-r, cy-r, 2*r, 2*r), mode, photo_b64)
     body = [f'<rect width="{AW}" height="{AH}" fill="{NUIT}"/>',
@@ -231,7 +231,7 @@ def aff_medaillon(name, mode, photo_b64=None, sub="PETIT COEUR À QUATRE PATTES"
     body.append(text_el([sub], AW/2, 3260, "Inter", "bold", 84, BLANC, ls_em=0.18, el_id="sous-titre"))
     return svg_doc(AW, AH, d, "\n".join(body), AFF_NOTE), ok, size, lines
 
-def aff_geometrique(name, mode, photo_b64=None, sub="petit nom, grand coeur"):
+def aff_geometrique(name, mode, photo_b64=None, sub="petit nom, grand cœur"):
     x, y, w, h = 340, 400, 1800, 1800
     d, pz = photo_zone("clip-geo", f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="90"/>', (x, y, w, h), mode, photo_b64)
     body = [f'<rect width="{AW}" height="{AH}" fill="{BLANC}"/>',
@@ -343,7 +343,7 @@ PRODUCTS = {
 
 def render_png(svg, w, h, out_w=None):
     kw = dict(bytestring=svg.encode("utf-8"), output_width=out_w or w, output_height=(int(h * out_w / w) if out_w else h))
-    return Image.open(io.BytesIO(cairosvg.svg2png(**kw))).convert("RGBA")
+    return Image.open(io.BytesIO(svg2png(**kw))).convert("RGBA")
 
 def label_font(size, bold=False):
     return ImageFont.truetype(FONT_FILES[("Inter", "bold" if bold else "normal")](), size)
@@ -400,7 +400,7 @@ def apercu(product, title, design_img, path, face_cx=675):
 def save_print_png(img, path, transparent):
     if not transparent:
         img = img.convert("RGB")
-    img.save(path, dpi=(300, 300), optimize=True)
+    img.save(path, dpi=(300, 300))
 
 def build_all():
     report = []
@@ -446,9 +446,27 @@ EXPO_REFUS, EXPO_OK = (40, 225), (70, 195)
 VERDICTS = ["OK", "Limite (prévenir le client)", "Refus (demander une autre photo)"]
 
 def charger_photo(photo):
-    """Ouvre la photo (orientation EXIF corrigée) et renvoie (image RGB, base64 JPEG)."""
-    from PIL import ImageOps
-    im = ImageOps.exif_transpose(Image.open(photo)).convert("RGB")
+    """Ouvre la photo (HEIC d'iPhone compris, orientation EXIF corrigée, couleurs converties en sRGB)
+    et renvoie (image RGB, base64 JPEG)."""
+    from PIL import ImageCms, ImageOps
+    try:
+        import pillow_heif
+        pillow_heif.register_heif_opener()
+    except ImportError:
+        if str(photo).lower().endswith((".heic", ".heif")):
+            sys.exit("Photo HEIC (iPhone) : installer les outils avec « python3 -m pip install -r requirements.txt ».")
+    im = ImageOps.exif_transpose(Image.open(photo))
+    icc = im.info.get("icc_profile")
+    if icc and im.mode == "RGB":   # iPhone : Display P3 ; sans conversion les couleurs seraient ternes
+        try:
+            im = ImageCms.profileToProfile(im, ImageCms.ImageCmsProfile(io.BytesIO(icc)),
+                                           ImageCms.createProfile("sRGB"), outputMode="RGB")
+        except ImageCms.PyCMSError:
+            print("Remarque : profil de couleurs illisible, couleurs gardées telles quelles.", file=sys.stderr)
+    if im.mode in ("RGBA", "LA", "P"):   # image détourée : fond blanc, pas noir
+        im = im.convert("RGBA")
+        im = Image.alpha_composite(Image.new("RGBA", im.size, "white"), im)
+    im = im.convert("RGB")
     buf = io.BytesIO(); im.save(buf, "JPEG", quality=95)
     return im, base64.b64encode(buf.getvalue()).decode()
 
@@ -656,7 +674,7 @@ def housse_arche(name, mode, photo_b64=None, sub="notre petite truffe adorée"):
         body.append(paw(HS/2 + (i - 2) * 160, 2575, 60, ROSE, rot=(-12 if i % 2 else 12)))
     return _hdoc(defs, body), ok, size, lines
 
-def housse_medaillon(name, mode, photo_b64=None, sub="PETIT COEUR À QUATRE PATTES"):
+def housse_medaillon(name, mode, photo_b64=None, sub="PETIT CŒUR À QUATRE PATTES"):
     cx, cy, r = HS/2, 1110, 700
     defs, pz = photo_zone("clip-h-med", f'<circle cx="{cx}" cy="{cy}" r="{r}"/>', (cx-r, cy-r, 2*r, 2*r), mode, photo_b64)
     body = [f'<rect width="{HS}" height="{HS}" fill="{NUIT}"/>',
@@ -677,7 +695,7 @@ def housse_medaillon(name, mode, photo_b64=None, sub="PETIT COEUR À QUATRE PATT
     body.append(text_el([sub], HS/2, 2565, "Inter", "bold", 74, BLANC, ls_em=0.18, el_id="sous-titre"))
     return _hdoc(defs, body), ok, size, lines
 
-def housse_geometrique(name, mode, photo_b64=None, sub="petit nom, grand coeur"):
+def housse_geometrique(name, mode, photo_b64=None, sub="petit nom, grand cœur"):
     x, y, w, h = 675, 300, 1500, 1500
     defs, pz = photo_zone("clip-h-geo", f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="90"/>', (x, y, w, h), mode, photo_b64)
     body = [f'<rect width="{HS}" height="{HS}" fill="{BLANC}"/>',
@@ -817,7 +835,7 @@ def _final_v3(product, model, name, b64, out, prefix=None, taille="21x30", naiss
         svg, ok, size, lines = HOUSSE_MODELES[model - 1][1](name, mode, b64)
         w, h, dpi, transp = HS, HS, HDPI, False
         verso = Image.new("RGB", (HS, HS), HOUSSE_FOND[model])
-        verso.save(f"{base}-verso.png", dpi=(HDPI, HDPI), optimize=True)
+        verso.save(f"{base}-verso.png", dpi=(HDPI, HDPI))
         print(f"écrit {base}-verso.png ({HS}x{HS}px, verso uni {HOUSSE_FOND[model]})")
     elif product == "tote-bag-brode-maman-de":
         if len(name.strip()) > TOTE_MAX:
@@ -838,7 +856,7 @@ def _final_v3(product, model, name, b64, out, prefix=None, taille="21x30", naiss
     if product == "plaid-portrait-animal":   # zone officielle Printful : 33 x 43 po = 4950 x 6450 px
         img = bord_etendu(img, 225)
         w, h = img.size
-    img.save(out, dpi=(dpi, dpi), optimize=True)
+    img.save(out, dpi=(dpi, dpi))
     open(base + ".svg", "w", encoding="utf-8").write(svg)
     print(f"{product} : taille {w}x{h}px à {dpi} dpi (zone officielle Printful, API du 22/12/2026).", file=sys.stderr)
     return _resultat(ok, out, w, h, size, lines, f", {dpi} dpi")

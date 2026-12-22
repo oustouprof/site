@@ -25,7 +25,7 @@ Si un doute existe sur le prénom (faute probable, emoji, caractère bizarre) : 
 
 ## Étape 3. Attendre la photo (temps d'attente, non compté)
 
-Produits **avec photo** : affiches (21×30, 30×40, souvenir), toile, mug portrait, housse de coussin, plaid, coffret affiche + mug, coffret toile + mug. Le mug « Maman de », le duo de mugs, le tote brodé et le bandana n'en ont pas besoin.
+Produits **avec photo** : affiches (21×30, 30×40, souvenir), toile, mug portrait, housse de coussin (en brouillon depuis le 21/12), plaid (en brouillon depuis le 21/12), coffret affiche + mug, coffret toile + mug. Le mug « Maman de », le duo de mugs, le tote brodé et le bandana (en brouillon depuis le 21/12) n'en ont pas besoin.
 
 **Depuis le 22/12 : le client peut ajouter sa photo sur la fiche produit** (champ facultatif « Choisir sa photo »). Ouvre la commande dans Shopify : si la ligne du produit affiche une propriété **« Photo »** avec un lien, la photo est déjà là. Clique sur le lien, télécharge le fichier original et passe directement à l'étape 4 (pas de relance). Sans propriété « Photo », la demande par e-mail ci-dessous s'applique. **À tester une fois** avant l'ouverture : commande test avec une photo, vérifier que le lien apparaît dans la commande et que le fichier téléchargé est en pleine résolution.
 
@@ -47,6 +47,8 @@ Produits **avec photo** : affiches (21×30, 30×40, souvenir), toile, mug portra
 - [ ] Enregistre la photo dans un dossier `commandes/<n°>/photo.jpg` sur ton ordinateur. Coche « photo reçue » dans le suivi.
 
 ## Étape 5. Préparer le fichier d'impression avec le script (3 min)
+
+> **Méthode conseillée depuis le 21/12 au soir : `preparer_commande.py`.** Une seule commande fabrique le fichier d'impression, l'aperçu « APERÇU » à envoyer au client et la fiche à relire, pour tous les produits. Il range tout hors du dépôt. Mode d'emploi : début de `designs/outils/LISEZ-MOI.md`. La suite de cette étape décrit l'ancienne méthode, qui marche toujours.
 
 Le script est `lancement/designs/outils/petite_truffe_designs.py`. Il a besoin de Python 3, de Pillow et de cairosvg. Sur Windows, remplace `python3` par `py`, et écris chaque commande **sur une seule ligne** (sans le `\` de fin de ligne).
 
@@ -152,10 +154,10 @@ Dans le tableau de bord Printful : **Orders** > **New order** (commande manuelle
 | Duo de mugs | 2 mugs blancs 11 oz | 19 (×2) | 1320 (×2) |
 | Coffret toile + mug | Toile + mug blanc « Maman de » | 3 + 19 | 19293 + 1320 (mug à vérifier) |
 | Grande affiche 30×40 (ajoutée le 22/12) | Affiche 30×40 cm | 268 | 8948 |
-| Housse de coussin 45×45 (ajoutée le 22/12) | All-Over Print Basic Pillow Case 18″×18″ | 89 | 4568 |
+| Housse de coussin 45×45 (ajoutée le 22/12, **en brouillon depuis le 21/12**) | All-Over Print Basic Pillow Case 18″×18″ | 89 | 4568 |
 | Tote bag brodé « Maman de » (ajouté le 22/12) | Westford Mill W101, naturel, **broderie** | 1553 | 49323 |
-| Bandana au prénom (ajouté le 22/12) | All-Over Print Bandana (Lettonie), prénom + modèle composés avec `designs/outils/bandana_designs.py` | 630 | S 16031, M 16032, L 16033 |
-| Plaid 76×102 (ajouté le 22/12) | Throw Blanket 30″×40″ | 395 | 22609 |
+| Bandana au prénom (ajouté le 22/12, **en brouillon depuis le 21/12**) | All-Over Print Bandana (Lettonie), prénom + modèle composés avec `designs/outils/bandana_designs.py` | 630 | S 16031, M 16032, L 16033 |
+| Plaid 76×102 (ajouté le 22/12, **en brouillon depuis le 21/12**) | Throw Blanket 30″×40″ | 395 | 22609 |
 | Affiche souvenir 21×30 / 30×40 (ajoutée le 22/12) | Affiche 21×30 ou 30×40 cm | 268 | 8947 / 8948 |
 
 Pour les 5 produits du 22/12 : codes du script et tailles de fichier dans `designs/outils/LISEZ-MOI.md` (gabarits **à vérifier dans l'éditeur Printful** avant la première commande). Le tote est **brodé** : pas de photo, seulement « Maman de » + prénom + motif ; vérifie dans l'éditeur Printful que le prénom tient et que le prix de l'emplacement avant est bien compris. Affiche souvenir : propriété « Dates (facultatif) » dans la commande ; **jamais d'impression sans accord écrit** sur l'aperçu.

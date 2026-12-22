@@ -402,13 +402,13 @@ def icone(kind, taille):
 
 ETAPES_PHOTO = [
     ("modeles", "Choisissez le modèle", "Arche, Médaillon ou Géométrique : regardez la planche des 3 modèles."),
-    ("prenom", "Tapez son prénom", "14 caractères maximum. Relisez-le bien : il est imprimé tel quel."),
+    ("prenom", "Tapez son prénom", "14 caractères maximum. Relisez-le bien : nous gardons votre orthographe."),
     ("photo", "Ajoutez sa photo", "Sur la fiche du produit, ou après la commande en répondant à l'e-mail de confirmation."),
     ("valider", "Validez l'aperçu", "Vous recevez un aperçu par e-mail avant l'impression : dites-nous OK ou ce qu'il faut changer."),
 ]
 ETAPES_TEXTE = [
     ("modeles", "Choisissez le modèle", "Classique, Badge et pattes ou Étoiles : regardez la planche des 3 modèles."),
-    ("prenom", "Tapez son prénom", "14 caractères maximum. Relisez-le bien : il est imprimé tel quel."),
+    ("prenom", "Tapez son prénom", "14 caractères maximum. Relisez-le bien : nous gardons votre orthographe."),
     ("mug", "Rien d'autre à envoyer", "Pas de photo pour ce produit : on place le prénom dans le modèle choisi."),
     ("colis", "Fabriqué à la demande, puis expédié", "Vous recevez un e-mail avec le numéro de suivi dès l'expédition."),
 ]

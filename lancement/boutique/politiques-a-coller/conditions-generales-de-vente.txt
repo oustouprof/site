@@ -23,7 +23,7 @@
 <li>pour les produits avec photo, validez l'aperçu que nous vous envoyons par e-mail avant impression (article 4.4).</li>
 </ol>
 <p>Le contrat est conclu à la confirmation du paiement. Un e-mail de confirmation récapitulant votre commande vous est envoyé à l'adresse indiquée.</p>
-<p><strong>Modification ou annulation avant fabrication</strong> : la fabrication démarrant rapidement, vous pouvez nous demander de corriger ou d'annuler une commande en nous écrivant à contact@atelierpetitetruffe.fr dans un délai de [DÉLAI À CONFIRMER, par exemple 12 heures] après la commande. Passé ce délai, la fabrication peut avoir commencé et la modification n'est plus possible.</p>
+<p><strong>Modification ou annulation avant fabrication</strong> : vous pouvez nous demander de corriger ou d'annuler une commande en nous écrivant à contact@atelierpetitetruffe.fr tant que sa fabrication n'est pas lancée. Pour un produit avec photo, elle démarre après votre validation de l'aperçu. Pour un produit sans photo, elle peut démarrer très vite après la commande : écrivez-nous sans attendre. Une fois la fabrication lancée, la modification n'est plus possible.</p>
 <p>Nous pouvons refuser ou annuler une commande, avec remboursement intégral, en cas de contenu non conforme à l'article 4, de litige antérieur de paiement, ou d'impossibilité de fabrication. Vous en êtes informé par e-mail.</p>
 <h2>Article 4 - Photos et textes fournis par le client</h2>
 <h3>4.1 Votre responsabilité sur le contenu</h3>

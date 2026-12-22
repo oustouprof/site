@@ -52,8 +52,8 @@ Le GPSR est le règlement européen sur la sécurité des produits (UE 2023/988)
 
 ## 5. Fiches produits, images et prix
 
-- [x] Exactement **7 produits actifs** (les 7 Printful) ; les 6 produits Bien-être restent en brouillon ; la gamelle reste archivée. **API** *(vérifié par Claude via l'API le 21/12/2026)*
-- [x] Les prix sont : affiche 39,90 €, mug « Maman de » 32,90 €, coffret affiche + mug 70,90 €, toile 59,90 €, mug portrait 34,90 €, duo de mugs 54,90 €, coffret toile + mug 87,90 € (toile et coffret toile augmentés le 21/12 au soir pour garder 40 % de marge). **API** *(vérifié par Claude via l'API le 21/12/2026)*
+- [ ] Exactement **10 produits actifs** (tous Printful) ; le plaid, la housse de coussin et le bandana sont en brouillon depuis le 21/12 au soir ; les 6 produits Bien-être restent en brouillon ; la gamelle reste archivée. **API** *(à revérifier : la gamme a changé le 21/12 au soir)*
+- [ ] Les prix sont : affiche 21×30 34,90 €, affiche 30×40 44,90 €, affiche souvenir 34,90 € / 44,90 €, mug « Maman de » 29,90 €, mug portrait 32,90 €, duo de mugs 54,90 €, toile 59,90 €, tote brodé 44,90 €, coffret affiche + mug 61,90 €, coffret toile + mug 82,90 € (nouveaux prix du 21/12 au soir). **API** *(à revérifier : les prix ont changé après la dernière vérification)*
 - [x] Aucun prix barré, aucun faux stock, aucune fausse urgence (compte à rebours, « plus que 2 »…). **API** *(vérifié par Claude via l'API le 21/12/2026)*
 - [ ] Aucun crochet « [À COMPLÉTER] » ou « [À VÉRIFIER] » visible sur les 7 fiches, l'accueil et les collections. **API**
 - [x] Chaque fiche a ses 3 photos (maquettes Printful) avec la mention « Maquette : photo du produit Printful + notre design (prénom d'exemple) ». **API** *(vérifié par Claude via l'API le 21/12/2026)*
@@ -63,7 +63,7 @@ Le GPSR est le règlement européen sur la sécurité des produits (UE 2023/988)
 - [x] Le champ « Prénom de l'animal » est présent et **obligatoire** sur les 7 fiches, limité à 14 caractères. **API** *(vérifié par Claude via l'API le 21/12/2026)*
 - [ ] Sur le duo de mugs, le client peut saisir clairement les deux textes (Maman de / Papa de). **Fondateur**
 - [x] Partout, « imprimé en Europe », jamais « fabriqué en Europe ». **API** *(vérifié par Claude via l'API le 21/12/2026)*
-- [x] Les descriptions Google (titre et description pour les moteurs de recherche) des 7 produits ont les bons prix. **API** *(vérifié par Claude via l'API le 21/12/2026)*
+- [ ] Les descriptions Google (titre et description pour les moteurs de recherche) des 10 produits ont les bons prix. **API** *(à revérifier : les prix ont changé le 21/12 au soir)*
 
 ## 6. Liens, navigation et e-mails
 

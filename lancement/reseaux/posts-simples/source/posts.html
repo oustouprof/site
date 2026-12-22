@@ -1,0 +1,85 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>6 posts simples</title>
+<link rel="stylesheet" href="../../outils/base.css">
+<style>
+.visuel{margin-bottom:40px}
+h2{position:absolute;left:70px;right:70px;letter-spacing:-.02em;line-height:1.02}
+.pied{position:absolute;left:70px;right:70px;bottom:56px;display:flex;justify-content:space-between;align-items:baseline;font-size:34px;font-weight:600}
+.pied .m{font-size:26px;font-weight:400}
+.pied .nom{font-family:Fraunces;font-weight:600;font-size:34px}
+.visuel>img{position:absolute;display:block}
+.ombre{position:absolute;border-radius:50%;background:var(--nuit)}
+/* 1 phrase chat */
+.p1 h2{font-size:156px;top:78px;line-height:1.0}
+.p1 h2 span{display:block}
+.p1 h2 span+span{margin-top:56px}
+.p1 h2 .fin{color:var(--rose)}
+/* 2 mug */
+.p2 h2{font-size:142px;top:70px}
+.p2 .sol{position:absolute;left:0;right:0;bottom:0;height:322px;background:#E193A9}
+/* 3 affiche */
+.p3 .bas{position:absolute;left:0;right:0;bottom:0;height:446px;background:var(--rose)}
+.p3 h2{font-size:130px;bottom:148px}
+/* 4 duo */
+.p4 h2{font-size:126px;top:84px;white-space:nowrap}
+.p4 .sol{position:absolute;left:0;right:0;bottom:0;height:306px;background:#24365C}
+/* 5 toile */
+.p5 h2{font-size:106px;top:72px}
+/* canapé vu de face, coupé par le bas du cadre : la toile est au mur */
+.p5 .dossier{position:absolute;left:96px;right:96px;bottom:-60px;height:290px;border-radius:64px 64px 0 0;background:var(--rose)}
+.p5 .dossier::after{content:"";position:absolute;left:50%;top:26px;bottom:0;width:6px;margin-left:-3px;border-radius:3px;background:#D98CA3}
+.p5 .bras{position:absolute;bottom:-60px;width:190px;height:216px;border-radius:70px 70px 0 0;background:#E193A9}
+.p5 .assise{position:absolute;left:0;right:0;bottom:0;height:120px;background:#E193A9}
+/* toile vue de face : tranche gauche de la maquette masquée (elle faisait « livre ») */
+.p5 .cache{position:absolute;inset:0;overflow:hidden}.p5 .cache img{position:absolute;right:0;top:0;height:100%}
+.p5 .toile{position:absolute;left:269px;top:348px;width:542px;height:683px;box-shadow:-10px 14px 22px rgba(27,42,74,.30),-34px 44px 70px rgba(27,42,74,.28)}
+/* 6 phrase chien */
+.p6 h2{font-size:94px}
+.p6 .lettres{position:absolute;left:70px;right:70px;top:216px;height:810px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);font-family:Fraunces;font-weight:700;font-size:298px;line-height:.8}
+.p6 .lettres b{display:flex;align-items:center;justify-content:center;font-weight:700;position:relative}
+.p6 .lettres b:nth-child(4)::after{margin-right:-12px}
+.p6 .lettres b:not(:nth-child(3n))::after{content:"";position:absolute;right:-19px;top:50%;width:38px;height:18px;border-radius:9px;background:var(--rose)}
+</style>
+<body>
+<section class="visuel portrait nuit p1" data-nom="1-phrase-chat">
+ <h2><span>La gamelle est pleine.</span><span>Mais on voit le fond.</span><span class="fin">Donc elle est vide.</span></h2>
+ <div class="pied"><span>Un chat, tous les matins.</span><span class="m nom">Petite Truffe</span></div>
+</section>
+
+<section class="visuel portrait rose p2" data-nom="2-mug-maman-de-biscuit">
+ <div class="sol"></div>
+ <h2>C’est écrit,<br>donc c’est<br>officiel.</h2>
+ <div class="ombre" style="left:400px;top:1118px;width:640px;height:80px;opacity:.38;filter:blur(20px)"></div>
+ <img src="hd/mug-maman-classique-biscuit.png" style="left:120px;top:524px;width:790px">
+ <div class="pied"><span>atelierpetitetruffe.fr</span><span class="m">Maquette</span></div>
+</section>
+
+<section class="visuel portrait pale p3" data-nom="3-affiche-biscuit">
+ <img src="hd/affiche-arche-biscuit.png" style="left:50px;top:0;width:980px">
+ <div class="bas"></div>
+ <h2>Sa bouille,<br>en grand.</h2>
+ <div class="pied"><span>atelierpetitetruffe.fr</span><span class="m">Maquette · exemple illustré</span></div>
+</section>
+
+<section class="visuel portrait nuit p4" data-nom="4-duo-maman-papa">
+ <div class="sol"></div>
+ <h2>Un chat,<br>deux employés.</h2>
+ <div class="ombre" style="left:50px;top:1110px;width:980px;height:70px;background:#0E1830;opacity:.8;filter:blur(18px)"></div>
+ <img src="hd/mug-maman-classique-caramel.png" style="left:-133px;top:584px;width:668px">
+ <img src="hd/mug-papa-classique-caramel.png" style="left:545px;top:584px;width:668px">
+ <div class="pied"><span>atelierpetitetruffe.fr</span><span class="m">Maquette</span></div>
+</section>
+
+<section class="visuel portrait pale p5" data-nom="5-toile-caramel">
+ <h2>Le canapé est à lui.<br>Le mur aussi.</h2>
+ <div class="toile"><div class="cache"><img src="hd/toile-medaillon-caramel.png"></div></div>
+ <div class="dossier"></div><div class="bras" style="left:-50px"></div><div class="bras" style="right:-50px"></div><div class="assise"></div>
+ <div class="pied"><span>atelierpetitetruffe.fr</span><span class="m">Maquette · exemple illustré</span></div>
+</section>
+
+<section class="visuel portrait p6" data-nom="6-phrase-chien">
+ <h2 style="top:80px">Devant lui, on épelle.</h2>
+ <div class="lettres"><b>P</b><b>R</b><b>O</b><b style="left:-12px">M</b><b>E</b><b>N</b><b>A</b><b>D</b><b>E</b></div>
+ <h2 style="top:1068px">Il a appris à épeler.</h2>
+ <div class="pied"><span>Un chien, tous les soirs.</span><span class="m nom">Petite Truffe</span></div>
+</section>
+</body></html>

@@ -1,0 +1,101 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Reel du matin de l'ouverture</title>
+<!-- node ../../outils/rendu.cjs video reel-ouverture.html sortie.mp4 ; seek(-1) = image de couverture. Les plans sont coupés sur la voix son/voix/reel.mp3 (posée à 0,1 s). -->
+<link rel="stylesheet" href="../../outils/base.css">
+<style>
+body{width:1080px;height:1920px;overflow:hidden;background:var(--rose);position:relative}
+.sc{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}.sc>*{position:absolute}
+.R{background:var(--rose)}.P{background:var(--pale)}.N{background:var(--nuit);color:#fff}
+.h{left:0;width:1080px;text-align:center;font:700 136px/1.03 Fraunces;letter-spacing:-.022em;white-space:nowrap;top:262px}
+.l{display:block;overflow:hidden;padding:.02em 0 .2em;margin-bottom:-.2em}.l>span{display:block}
+.m{left:0;width:1080px;text-align:center;top:212px;font:600 27px/1.3 Inter}
+.px{left:0;width:1080px;text-align:center}.px b{display:inline-block;background:var(--nuit);color:#fff;border-radius:60px;font:700 50px/1 Inter;padding:26px 44px 27px}.px small{font:600 36px/1 Inter}
+.N .px b{background:var(--rose);color:var(--nuit)}
+.barre{left:0;width:1080px;background:#fff;height:118px;font:700 46px/118px Inter;padding:0 48px;color:var(--nuit)}.barre em{float:right;font-style:normal;color:#A83A5C}
+.gr{left:0;width:1080px;overflow:hidden;background:#fff}.gr>div{position:absolute;left:0;top:0;width:1080px}.gr img{position:absolute;width:352px;height:352px;object-fit:cover}
+.ph{overflow:hidden;background:#fff}.ph img{position:absolute;top:0;height:100%}
+#post{width:1100px;height:1572px;left:0;top:0;transform-origin:0 0;box-shadow:0 40px 90px rgba(27,42,74,.3)}#post>*{position:absolute}#post>img{left:0;top:0;width:1100px;height:1572px;border-radius:4px}
+#nom{left:0;width:1100px;text-align:center;top:1090px;font:700 177px/1 Fraunces;white-space:nowrap}
+.doigt{left:0;top:0;z-index:9}.doigt i{position:absolute;left:0;top:0;width:92px;height:92px;border-radius:50%}.doigt i:first-child{background:rgba(27,42,74,.88);border:8px solid #fff;box-shadow:0 8px 20px rgba(27,42,74,.35)}.doigt i:last-child{border:7px solid #fff}
+.url{left:90px;width:900px;height:132px;border-radius:66px;background:var(--nuit);color:#fff;font:700 74px/128px Inter;letter-spacing:-.025em;text-align:center}
+.bon{width:900px;height:276px;background:#fff;color:var(--nuit);border-radius:26px;text-align:center;box-shadow:0 14px 30px rgba(27,42,74,.22)}
+.bon p{font:700 42px/1.2 Inter;padding-top:30px}.bon p b{color:#A83A5C}.bon div{margin:16px 60px 0;height:130px;border:5px dashed var(--nuit);border-radius:16px;font:700 90px/116px Inter;letter-spacing:.03em}
+#s9 .bon{background:var(--nuit);color:#fff}#s9 .bon p b{color:var(--rose)}#s9 .bon div{border-color:var(--rose)}
+.bas{left:90px;width:900px;text-align:center;font:600 29px/1.42 Inter}
+.pd{box-shadow:0 22px 44px rgba(27,42,74,.32)}.mg{filter:drop-shadow(0 22px 24px rgba(27,42,74,.3))}
+</style><body>
+<section class="sc R" id="s0"><h1 class="h" style="font-size:150px;top:262px"><span class="l"><span>1 000 photos</span></span><span class="l"><span>de lui…</span></span></h1><div class="barre" style="top:660px">Mes photos<em>1 000</em></div><div class="gr" style="top:778px;height:1142px"><div></div></div></section>
+<section class="sc N" id="s1"><h1 class="h" style="font-size:182px;top:262px"><span class="l"><span>0 au mur ?</span></span></h1><svg id="cadre" width="700" height="980" viewBox="-350 0 700 980" style="left:190px;top:520px;overflow:visible"><circle r="15" cy="20" fill="#fff"/><path d="M0 20 L-190 170 M0 20 L190 170" stroke="#fff" stroke-width="6"/><rect x="-280" y="170" width="560" height="700" fill="none" stroke="#E8A0B4" stroke-width="34"/><rect x="-216" y="234" width="432" height="572" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="20 18" opacity=".6"/></svg></section>
+<section class="sc R" id="s2"><h1 class="h"><span class="l"><span>Choisis</span></span><span class="l"><span>la meilleure.</span></span></h1><div class="barre" style="top:660px">Mes photos<em>1 000</em></div><div class="gr" style="top:778px;height:1142px"><div></div></div></section>
+<section class="sc P" id="s3"><p class="m">Maquette · exemple illustré</p><h1 class="h" style="font-size:114px"><span class="l"><span>Écris son prénom.</span></span></h1></section>
+<section class="sc R" id="s4"><p class="m">Maquette · exemple illustré</p><h1 class="h" style="font-size:156px"><span class="l"><span>En affiche.</span></span></h1><img src="../../pieces/affiche21-arche.png" width="940"><p class="px" style="top:1462px"><b>34,90 € <small>21 × 30 cm, livraison incluse</small></b></p></section>
+<section class="sc P" id="s5"><p class="m">Maquette · exemple illustré</p><h1 class="h" style="font-size:150px"><span class="l"><span>Sur un mug.</span></span></h1><img class="mg" src="../../pieces/mug-photo-rose-arche.png" width="860"><p class="px" style="top:1462px"><b>32,90 € <small>livraison incluse</small></b></p></section>
+<section class="sc N" id="s6"><p class="m">Maquette · exemple illustré</p><h1 class="h" style="font-size:140px"><span class="l"><span>Sur une toile.</span></span></h1><img src="../../pieces/toile-arche.png" width="650" style="object-view-box:inset(0 0 0 4.6%);height:819px;object-fit:fill;box-shadow:0 36px 70px rgba(0,0,0,.5)"><p class="px" style="top:1462px"><b>59,90 € <small>livraison incluse</small></b></p></section>
+<section class="sc P" id="s7"><p class="m">Maquette · exemple illustré</p><h1 class="h" style="font-size:112px"><span class="l"><span>Tu valides avant</span></span><span class="l"><span>l’impression.</span></span></h1>
+ <div id="tel" style="left:220px;top:0;width:640px;height:1400px;border:17px solid var(--nuit);border-radius:88px;background:#fff"><p style="text-align:center;font:700 50px/1 Fraunces;padding-top:46px">Ton aperçu</p><div id="ok" style="position:absolute;left:70px;right:70px;top:836px;height:108px;border-radius:54px;text-align:center;font:700 48px/106px Inter"></div></div></section>
+<div id="post" class="sc" style="overflow:visible"><img src="v5-v6-calques/vide-arche.png"><div id="nom"></div></div>
+<div id="photo" class="ph" style="position:absolute"><img src="../../pieces/animal-chien.png"></div>
+<section class="sc R" id="s8"><h1 class="h" style="font-size:150px;top:262px"><span class="l"><span>On ouvre</span></span><span class="l"><span>aujourd’hui !</span></span></h1><p class="px" style="top:680px"><b style="font-size:66px;padding:30px 60px 32px">cet après-midi</b></p>
+ <img class="pd" src="../../pieces/design-affiche-medaillon.png" width="430"><img class="pd" src="../../pieces/design-affiche-arche.png" width="430"><img class="mg" src="../../pieces/mug-photo-rose-arche.png" width="480"></section>
+<section class="sc P" id="s9"><p style="left:0;width:1080px;top:236px;text-align:center;font:700 92px/1.1 Fraunces;letter-spacing:-.02em">Rendez-vous sur</p><div class="url" style="top:362px">atelierpetitetruffe.fr</div>
+ <img class="pd" src="../../pieces/design-affiche-arche.png" width="292"><img class="pd" src="../../pieces/toile-medaillon.png" width="306"><img class="mg" src="../../pieces/mug-photo-rose-arche.png" width="390">
+ <div class="bon" style="left:90px;top:1000px"><p><b>−10 %</b> sur ta première commande</p><div></div></div>
+ <p class="bas" style="top:1312px">Code valable une fois par client, non cumulable.<br>Commandes de fin d’année livrées en janvier.<br>Maquettes, exemples illustrés.</p></section>
+<section class="sc N" id="s10"><h1 class="h" style="font-size:156px;top:254px"><span class="l"><span>Enregistre</span></span><span class="l"><span>ce reel.</span></span></h1><svg id="sig" width="260" height="330" viewBox="0 0 130 165" style="left:410px;top:654px;overflow:visible"><path d="M14 8 H116 V150 L65 108 L14 150 Z" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/><path id="plein" d="M14 8 H116 V150 L65 108 L14 150 Z" fill="#E8A0B4" stroke="#E8A0B4" stroke-width="11" stroke-linejoin="round"/></svg>
+ <div class="bon" style="left:90px;top:1040px"><p><b>−10 %</b> sur ta première commande</p><div>BIENVENUE10</div></div><p class="bas" style="top:1356px;font-size:40px">Et envoie-le à quelqu’un qui a<br>1 000 photos de son chien ou de son chat.</p></section>
+<div class="sc" id="boucle"></div><div class="doigt" style="position:absolute"><i></i><i></i></div>
+<script src="v5-v6-commun.js"></script><script>
+window.DUREE=22.4;
+const C=[0,2.2,3.72,4.95,6.05,7.42,8.2,9.38,11.45,13.05,19.42,22.4], S=[...Array(11)].map((_,i)=>$('#s'+i));   // début de chaque plan
+const O=['dodo','truffe','coupe','flou','table','pattes','penche','cafe','dos','boule','nuit','loin','envers','fauteuil','oreille','plante','plaid','gamelle'], PAS=364;
+const LC=10, remplir=g=>{for(let l=0;l<14;l++)for(let c=0;c<3;c++){const i=new Image(),n=l*3+c,choix=l===LC&&c===1;i.src=choix?'../../pieces/animal-chien.png':`v2-pieces/chien-${O[(n+Math.floor(n/18)*5)%18]}.jpg`;i.style.cssText=`left:${c*PAS}px;top:${l*PAS}px`;if(choix)i.className='choix';g.append(i)}};
+$$('.gr>div').forEach(remplir);
+$('#boucle').innerHTML=$('#s0').innerHTML; $('#boucle').classList.add('R');
+$('#nom').innerHTML=[...'Biscuit'].map(c=>`<span>${c}</span>`).join('');
+const pose=(e,x,y,s=1,r=0)=>{const w=+e.getAttribute('width'),h=e.offsetHeight;e.style.transform=`translate(${x-w/2}px,${y-h/2}px) rotate(${r}deg) scale(${Math.max(.001,s)})`};
+const L=(i,t,d=-.06)=>{const e=$('.h',S[i]);lignes(e,t,C[i]+d,null,.06,.34)};
+const bat=(x,k=6)=>x<0?0:Math.exp(-x*k)*Math.sin(Math.min(x*11,Math.PI));
+const U=1100/2480, AR=[390*U,330*U,1700*U,2000*U];                                   // arche dans l'affiche
+window.seek=t=>{
+  const couv=t<0; if(couv)t=.9;
+  const n=C.findIndex((c,i)=>t>=c&&t<(C[i+1]??99)), k=n<0||n>10?10:n, u=t-C[k];
+  S.forEach((s,i)=>s.style.visibility=i===k?'visible':'hidden'); $$('.l>span,.h').forEach(e=>e.style.visibility='inherit');
+  const post=$('#post'), ph=$('#photo'), dg=$('.doigt'); [post,ph,dg].forEach(e=>e.style.visibility='hidden'); dg.querySelectorAll('i').forEach(i=>i.style.opacity=0);
+  const im=j=>$$('img',S[k])[j];
+  // galerie : elle défile très vite puis freine
+  if(k===0){$('.gr>div',S[0]).style.transform=`translateY(${-PAS*8*(.55*t/2.2+.45*sort(p(t,0,2.2)))-40}px)`; $('.barre em',S[0]).style.transform=`scale(${1+.0*u})`;
+    $('.h',S[0]).style.transform=`scale(${1+.05*bat(t-.32)})`;}
+  if(k===1){L(1,t);const h=$('.h',S[1]);h.style.visibility='visible';h.style.transform=`scale(${1+.1*bat(u-.36)})`;$('#cadre').style.transformOrigin='350px 20px';$('#cadre').style.transform=`rotate(${11*Math.exp(-u*1.5)*Math.cos(u*7.5)}deg)`;}
+  // choisir : la photo s'agrandit
+  const tuile=[PAS,778+PAS*.9,352,352], TAP=4.3, vol=inout(p(t,TAP+.08,.42)), carte=[215,760,650,650];
+  const s3=.60, px=540-550*s3, py=478; const arche=[px+AR[0]*s3,py+AR[1]*s3,AR[2]*s3,AR[3]*s3];
+  const rect=(r,rh,rb,o)=>{ph.style.cssText+=`;left:${r[0]}px;top:${r[1]}px;width:${r[2]}px;height:${r[3]}px;border-radius:${rh}px ${rh}px ${rb}px ${rb}px;visibility:${o?'visible':'hidden'}`;$('img',ph).style.left=(r[2]-r[3])/2+'px'};
+  if(k===2){L(2,t);$('.gr>div',S[2]).style.transform=`translateY(${-(LC-.9)*PAS-(1-sort(p(u,-.05,.5)))*700}px)`;
+    const g=doux(p(t,TAP-.02,.2));$$('.gr img',S[2]).forEach(i=>i.style.opacity=i.className?(t>TAP?0:1):1-.7*g);
+    const r=tuile.map((v,i)=>mix(v,carte[i],vol));rect(r,mix(0,40,vol),mix(0,40,vol),t>TAP);ph.style.transform=`rotate(${-3*vol}deg) scale(${1-.08*bat(t-TAP,9)})`;ph.style.boxShadow=`0 30px 60px rgba(27,42,74,${.35*vol})`;
+    dg.style.visibility='visible';appui(dg,t,TAP,PAS+176,778+PAS*.9+190);}
+  if(k===3){L(3,t);const e=sort(p(u,-.04,.34)), v=inout(p(u,-.08,.34));post.style.visibility='visible';post.style.transform=`translate(${px}px,${py+(1-e)*900}px) scale(${s3})`;
+    rect(carte.map((x,i)=>mix(x,arche[i]+(i===1?0:0),v)),mix(40,arche[2]/2,v),mix(40,0,v),1);ph.style.transform=`rotate(${-3*(1-v)}deg)`;ph.style.boxShadow='none';
+    $$('#nom span').forEach((s,i)=>s.style.opacity=u>.3+i*.085?1:0);}
+  const pop=(i,x,y,am=0)=>{const g=ressort(p(u,-.04,.34),1.5);pose(im(i),x,y,.72+.28*g+.03*p(u,.3,1.2),Math.sin(u*2.4)*.8+am*(1-g));const q=$('.px',S[k]);q.style.transform=`scale(${Math.max(.001,ressort(p(u,.16,.3),1.6))})`;};
+  if(k===4){L(4,t);pop(0,540,960,-6)}
+  if(k===5){L(5,t);pop(0,585,960,8)}
+  if(k===6){L(6,t);pop(0,540,980,-5)}
+  // aperçu à valider
+  if(k===7){L(7,t);const e=ressort(p(u,-.02,.42),.8),y=600+(1-e)*1300,TP=10.72,ok=t>TP+.03;$('#tel').style.transform=`translateY(${y}px)`;
+    const b=$('#ok');b.textContent=ok?'Validé ✓':'OK pour moi';b.style.background=ok?'#E8A0B4':'#1B2A4A';b.style.color=ok?'#1B2A4A':'#fff';b.style.transform=`scale(${1-.1*bat(t-TP+.05,9)+.1*bat(t-TP-.1)})`;
+    const s7=.42,x7=540-550*s7,y7=y+146;post.style.visibility='visible';post.style.transform=`translate(${x7}px,${y7}px) scale(${s7})`;$$('#nom span').forEach(s=>s.style.opacity=1);
+    const r=[x7+AR[0]*s7,y7+AR[1]*s7,AR[2]*s7,AR[3]*s7];rect(r,r[2]/2,0,1);ph.style.transform='none';ph.style.boxShadow='none';dg.style.visibility='visible';appui(dg,t,TP,752,y+950);}
+  if(k===8){L(8,t);$('.px',S[8]).style.transform=`scale(${Math.max(.001,ressort(p(t,12.34,.34),1.8))*(1+.06*bat(t-12.75))})`;
+    [[250,1190,-7],[800,1180,6],[560,1330,0]].forEach(([x,y,r],i)=>{const g=ressort(p(u,.06+i*.1,.45),1.2);pose(im([1,0,2][i]),x,y+(1-g)*1100,1,r+Math.sin(t*2+i)*.9)});}
+  if(k===9){const a=ressort(p(u,-.04,.36),1.3);$('.url',S[9]).style.transform=`scale(${a*(1+.06*bat(t-13.9)+.06*bat(t-14.6))})`;
+    [[220,760,-6],[540,752,2],[850,790,0]].forEach(([x,y,r],i)=>{const g=ressort(p(u,.12+i*.09,.45),1.2);pose(im(i),x,y+(1-g)*1300,1,r+Math.sin(t*2+i)*.8)});
+    const b=ressort(p(t,15.45,.4),1.2),bn=$('.bon',S[9]);bn.style.transform=`translateY(${(1-b)*1000}px) scale(${1+.06*bat(t-16.2)+.05*bat(t-17.2)+.05*bat(t-18.2)})`;$('div',bn).textContent='BIENVENUE10'.slice(0,Math.floor(lim((t-15.78)/.55)*11+.001));
+    $('.bon p b',S[9]).style.cssText=`display:inline-block;transform:scale(${1+.35*bat(t-17.2,4)})`;$('.bas',S[9]).style.opacity=p(t,15.7,.3);}
+  if(k===10){L(10,t);const TP=19.95,f=sort(p(t,TP,.3));$('#plein').style.clipPath=`inset(${(1-f)*110-5}% -10% -10% -10%)`;$('#sig').style.transformOrigin='50% 50%';$('#sig').style.transform=`scale(${ressort(p(u,-.04,.36),1.4)*(1+.18*bat(t-TP-.02))})`;
+    dg.style.visibility='visible';appui(dg,t,TP,560,860);const b=ressort(p(u,.1,.4),1.1);$('.bon',S[10]).style.transform=`translateY(${(1-b)*900}px) scale(${1+.05*bat(t-21.1)})`;$('.bas',S[10]).style.opacity=p(t,20.3,.3);}
+  // retour à la première image : le reel tourne en boucle sans coupure
+  const q=inout(p(t,22.08,.3)),B=$('#boucle');B.style.visibility=q>0?'visible':'hidden';B.style.transform=`translateY(${(1-q)*1920}px)`;$('.gr>div',B).style.transform='translateY(-40px)';
+  if(couv){$('.gr>div',S[0]).style.transform=`translateY(${-(LC-.9)*PAS}px)`;}
+};
+window.seek(0);
+</script></body></html>

@@ -25,7 +25,7 @@ Si Shopify Payments est déjà activé, utilise plutôt son **mode test** : Para
 - **1 affiche portrait 21×30** (`affiche-portrait-animal`), **avec une photo ajoutée par le bouton « Choisir sa photo »** (une photo que tu as le droit d'utiliser).
 - Prénom : **« Câline »**, pour vérifier les accents.
 - Code **BIENVENUE10**.
-- Montant attendu : 72,80 € moins 10 % (7,28 €) = **65,52 €**, livraison 0 €.
+- Montant attendu : 34,90 + 29,90 = 64,80 € moins 10 % (6,48 €) = **58,32 €**, livraison 0 €.
 
 La boutique est protégée : entre avec son mot de passe, de préférence **sur ton téléphone**.
 
@@ -37,7 +37,7 @@ La boutique est protégée : entre avec son mot de passe, de préférence **sur 
 - [ ] 2. Le champ refuse plus de **14 caractères** (essaie « Princesse Caramel », 17 caractères : il doit s'arrêter à 14).
 - [ ] 3. Ajoute le mug avec « Câline », puis l'affiche avec « Câline ».
 - [ ] 3 bis. **Photo** : « Photo choisie : … » s'affiche après ton choix, puis la photo apparaît dans le panier sous l'affiche.
-- [ ] 4. **Panier sur mobile** : le prénom apparaît sous chaque produit, avec l'accent ; le modèle choisi est le bon ; les prix sont au format « 32,90 € » ; rien ne déborde de l'écran ; les boutons sont lisibles et cliquables.
+- [ ] 4. **Panier sur mobile** : le prénom apparaît sous chaque produit, avec l'accent ; le modèle choisi est le bon ; les prix sont au format « 29,90 € » ; rien ne déborde de l'écran ; les boutons sont lisibles et cliquables.
 - [ ] 5. **Boutons de paiement rapide** (Shop Pay, PayPal, Apple Pay, Google Pay, sur la fiche ou dans le panier) : essaie d'en utiliser un **depuis la fiche produit sans avoir tapé de prénom**. Si la commande peut partir sans prénom, **arrête-toi** et préviens Claude : il faudra masquer ces boutons avant d'ouvrir. Ne va pas jusqu'au paiement avec ce bouton.
 - [ ] 6. Aucune phrase sur la fiche, dans le panier ou dans un bandeau ne promet une **livraison avant Noël**.
 
@@ -46,14 +46,14 @@ La boutique est protégée : entre avec son mot de passe, de préférence **sur 
 - [ ] 7. Entre ton adresse de livraison (en France métropolitaine).
 - [ ] 8. **Livraison : un seul tarif proposé**, « Livraison standard (incluse) » à **0 €**. S'il y a un tarif à 7,99 € ou un deuxième choix « Standard », arrête-toi : les tarifs n'ont pas été supprimés.
 - [ ] 9. **Aucune TVA facturée** : pas de ligne « TVA » ou « Taxes » avec un montant, pas de mention « dont TVA ». Le total est le prix affiché, sans rien ajouté.
-- [ ] 10. Tape **BIENVENUE10** : la remise de 10 % apparaît **une seule fois**, sur le total des deux produits (−7,28 €). Essaie de le retaper ou d'ajouter un deuxième code : il ne doit pas se cumuler.
+- [ ] 10. Tape **BIENVENUE10** : la remise de 10 % apparaît **une seule fois**, sur le total des deux produits (−6,48 €). Essaie de le retaper ou d'ajouter un deuxième code : il ne doit pas se cumuler.
 - [ ] 11. Les liens en bas de la page de paiement (CGV, remboursement, livraison, confidentialité, mentions légales) s'ouvrent et **ne contiennent aucun crochet** du type « [ADRESSE] ».
 - [ ] 12. Paie avec la **fausse carte** du point 0. Tu arrives sur la page « Merci » avec un numéro de commande. Note-le.
 
 ## C. Après le paiement (administration Shopify et e-mails)
 
 - [ ] 14. Dans **Commandes**, la commande existe, statut **« Payée »**, avec **le prénom « Câline » sous chaque article** (accents corrects) et le bon modèle. **La ligne « Photo » est là, et son lien ouvre ta photo en pleine taille.** C'est le point le plus important du test.
-- [ ] 16. Tu reçois **l'e-mail de confirmation de commande** : bon numéro, bons produits, prénom visible, total 65,52 €, livraison 0 €, pas de TVA.
+- [ ] 16. Tu reçois **l'e-mail de confirmation de commande** : bon numéro, bons produits, prénom visible, total 58,32 €, livraison 0 €, pas de TVA.
 - [ ] 17. L'e-mail de confirmation contient **l'adresse de la boutique** (celle de Paramètres > Général) : c'est bien l'adresse publique que tu as choisie, pas une adresse privée que tu ne veux pas montrer.
 - [ ] 18. L'e-mail de confirmation contient le **lien « Renoncer au contrat ici »** (fonction de rétractation obligatoire depuis le 19/06/2026) et ce lien ouvre la bonne page. Si la page n'existe pas encore, note-le : c'est bloquant pour l'ouverture (à faire relire).
 - [ ] 19. Une fois le bloc « version 3 » collé (`emails/notifications/confirmation-commande.md`), l'e-mail dit « Bien reçu, merci pour la photo » et ne redemande pas la photo.

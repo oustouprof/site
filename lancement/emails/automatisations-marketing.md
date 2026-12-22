@@ -1,7 +1,7 @@
 # E-mails automatiques Petite Truffe : textes à coller dans Shopify Messaging
 
 > **Version 1 du 21/12/2026 (soir), préparée par Claude Code. BROUILLONS : rien n'est envoyé ni activé, rien n'a été modifié dans Shopify.** C'est le fondateur qui colle les textes, envoie les tests et appuie lui-même sur « Activer ».
-> Ce fichier regroupe les 5 automatisations marketing, avec les textes à jour (12 produits, aperçu avant impression, photo ajoutable sur la fiche, « livrées en janvier », signature « L'atelier Petite Truffe »).
+> Ce fichier regroupe les 5 automatisations marketing, avec les textes à jour (10 produits, aperçu avant impression, photo ajoutable sur la fiche, « livrées en janvier », signature « L'atelier Petite Truffe »).
 > **Il remplace, pour le collage, `bienvenue-1.md`, `panier-abandonne-1.md` et `panier-abandonne-2.md`.** Ces anciens fichiers parlent encore de 7 produits, signent avec un prénom et disent « début janvier ».
 > Les e-mails liés à une commande restent dans `notifications/` (confirmation, expédition) et les e-mails envoyés à la main dans `notifications/relance-photo.md`, `bat-apercu.md` et `notifications/livraison-avis.md`. **Ce fichier ne les remplace pas.**
 > Les intitulés de menus viennent de l'aide Shopify. Ils changent parfois : **[à vérifier]** signale ceux dont on n'est pas sûr. Si un menu est introuvable, tapez le mot dans la barre de recherche en haut de l'administration.
@@ -164,7 +164,7 @@ Pas de refus culpabilisant (« Non, je n'aime pas les bonnes affaires »). Pas d
 
 > Bonjour [Prénom],
 >
-> Merci de nous avoir rejoints. Chez Petite Truffe, la photo ou le prénom de votre chien ou de votre chat devient un objet du quotidien : une affiche, une toile, un mug, un coussin, un plaid ou un tote brodé.
+> Merci de nous avoir rejoints. Chez Petite Truffe, la photo ou le prénom de votre chien ou de votre chat devient un objet du quotidien : une affiche, une toile, un mug ou un tote brodé.
 >
 > **Comment ça marche, en trois étapes**
 > 1. Vous choisissez votre objet et vous tapez le prénom de votre compagnon.
@@ -266,7 +266,7 @@ Il existe aussi un modèle « panier abandonné » (le client a ajouté au panie
 > Choisir la bonne photo ou le bon objet, ce n'est pas toujours évident, surtout pour un cadeau. Si ça peut aider :
 >
 > - **Envoyez-nous votre photo** en réponse à cet e-mail : on vous dit si elle donnera un beau portrait, et sur quel objet elle rendra le mieux.
-> - **Vous hésitez entre une affiche, un mug, un coussin ou un plaid ?** Dites-nous à qui c'est destiné : on vous conseille, franchement.
+> - **Vous hésitez entre une affiche, un mug, une toile ou un tote brodé ?** Dites-nous à qui c'est destiné : on vous conseille, franchement.
 > - **Pas encore la photo ?** Vous pouvez commander et nous l'envoyer plus tard. On l'attend, et rien n'est imprimé avant que vous ayez validé l'aperçu.
 >
 > Votre panier est toujours là :
@@ -476,10 +476,10 @@ Chaque nouvelle commande relance le compteur de 60 jours ; grâce à la conditio
 > Petite question : vous connaissez la date d'anniversaire de votre compagnon ? Ou le jour de son arrivée à la maison ? Beaucoup de familles fêtent l'un ou l'autre, avec une friandise de plus et une photo de trop.
 >
 > Si vous cherchez une idée pour marquer le coup, ou pour faire plaisir à un proche qui adore son animal :
-> - le **mug « Maman de »** à son prénom (32,90 €), pour le café du matin ;
-> - la **grande affiche 30 × 40** (49,90 €), pour avoir sa bouille au mur ;
-> - la **housse de coussin** (49,90 €) ou le **plaid** (82,90 €), pour le coin canapé ;
-> - le **tote brodé « Maman de »** (49,90 €), pour l'emmener partout.
+> - le **mug « Maman de »** à son prénom (29,90 €), pour le café du matin ;
+> - la **grande affiche 30 × 40** (44,90 €), pour avoir sa bouille au mur ;
+> - le **duo de mugs « Maman de » et « Papa de »** (54,90 €), pour les petits-déjeuners à deux ;
+> - le **tote brodé « Maman de »** (44,90 €), pour l'emmener partout.
 >
 > Livraison incluse en France métropolitaine. Pour une date précise, prévoyez environ trois semaines : le temps de la photo et de l'aperçu, 2 à 5 jours ouvrés de fabrication, puis 4 à 10 jours ouvrés de livraison.
 >
@@ -493,7 +493,7 @@ Chaque nouvelle commande relance le compteur de 60 jours ; grâce à la conditio
 **Bouton :** **Voir les idées cadeaux** → `https://atelierpetitetruffe.fr/collections/idees-cadeaux`
 
 **Notes :**
-- Prix repris du journal de bord (§3) : **les revérifier dans la boutique avant d'activer**, et à chaque changement de prix.
+- Prix en ligne depuis le 21/12/2026 au soir : **les revérifier dans la boutique avant d'activer**, et à chaque changement de prix.
 - Aucun code ici : BIENVENUE10 ne sert qu'une fois par client et la plupart l'auront déjà utilisé. Pas de nouveau code sans décision du fondateur.
 - Aucune date inventée (« son anniversaire approche ») : on ne connaît pas la date. Ne jamais demander la date de naissance de l'animal dans un formulaire sans mettre à jour la politique de confidentialité.
 - Les premiers envois auront lieu fin février 2027 (commandes de fin décembre + 60 jours) : pas de bloc de fin d'année ici. En décembre 2027, ajouter si besoin une phrase honnête sur les délais avant Noël.
@@ -545,7 +545,7 @@ Ensuite seulement : **Activer**, une automatisation à la fois. Une fois par sem
 | Fréquence de la newsletter (proposition : deux e-mails par mois au maximum), à écrire dans 1.1 et 1.2 | Fondateur |
 | Installer ou non Shopify Forms pour la fenêtre d'inscription | Fondateur |
 | Activer le double opt-in | Fondateur (conseillé) |
-| `bienvenue-2.md` et `bienvenue-3.md` : avant de les ajouter à la séquence de bienvenue, les aligner (12 produits et prix du journal §3, signature « L'atelier Petite Truffe », « livrées en janvier », carte cadeau au futur seulement) | Claude, sur demande |
+| `bienvenue-2.md` et `bienvenue-3.md` : avant de les ajouter à la séquence de bienvenue, les aligner (10 produits et prix du journal §3, signature « L'atelier Petite Truffe », « livrées en janvier », carte cadeau au futur seulement) | Claude, sur demande |
 | `bienvenue-1.md`, `panier-abandonne-1.md`, `panier-abandonne-2.md` : à marquer « remplacé par `automatisations-marketing.md` » | Claude, sur demande |
 | Application d'avis (section 4) et page « Comment nous gérons les avis » | Fondateur, puis Claude |
 | Durée de conservation des photos et des abonnés dans la politique de confidentialité | Fondateur, relecture juridique |
