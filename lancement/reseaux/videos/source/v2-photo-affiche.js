@@ -43,12 +43,15 @@ const zb = el(`<div style="position:absolute;left:0;top:${BAS - 2}px;width:1080p
   <div style="position:absolute;left:0;right:0;top:98px;font-size:36px;font-weight:600">Imprimée à la demande en Europe</div></div>`);
 const [zbLogo, zbTexte] = zb.children;
 
+/* affiche 21 x 30 cm (34,90 €) tenue en main : feuille de 499 x 708 px, coin (211, 109) dans la photo, agrandie I fois ; centre visé par la caméra */
+const I = 1.265, FX = 211 * I, FY = 109 * I, U = 499 * I / 2480, CX = FX + 249.5 * I, CY = FY + 354 * I;
+
 /* ---------- le monde : affiche tenue, photo, design vectoriel ---------- */
 const monde = el(`<div style="position:absolute;overflow:hidden"><div id="int" style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0">
   <div id="fondm" style="position:absolute;left:-40px;top:-40px;width:1160px;height:2000px;background:${ROSE}"></div>
   <div id="corps" style="position:absolute;inset:0">
-    <img id="tenue" src="${D}tenue-vierge.png" style="position:absolute;left:0;top:0;width:1138px;height:1120px;transform-origin:0 0">
-    <svg id="design" viewBox="-88.6 0 2657.25 3543" style="position:absolute;left:0;top:0;width:712px;height:949.33px;transform-origin:0 0;overflow:visible">
+    <img id="tenue" src="${D}tenue21-vierge.png" style="position:absolute;left:0;top:0;width:${956 * I}px;height:${1018 * I}px;transform-origin:0 0">
+    <svg id="design" viewBox="0 0 2480 3543" style="position:absolute;left:0;top:0;width:${2480 * U}px;height:${3543 * U}px;transform-origin:0 0;overflow:visible">
       <defs><clipPath id="cs"><rect id="csr" x="300" y="2860" width="0" height="320"/></clipPath></defs>
       <path id="trait" d="M1240,284 A896,896 0 0 1 2136,1180 L2136,2376 L344,2376 L344,1180 A896,896 0 0 1 1240,284 Z" fill="none" stroke="#B84A70" stroke-width="16" pathLength="1" stroke-dasharray="1 1"/>
       <text id="prenom" x="1240" y="2800" text-anchor="middle" font-family="Fraunces" font-weight="700" font-size="400" fill="${NUIT}">${[...V.prenom].map(c => `<tspan>${c}</tspan>`).join('')}</text>
@@ -63,9 +66,7 @@ const inter = $('#int'), corps = $('#corps'), tenue = $('#tenue'), design = $('#
 const lettres = [...monde.querySelectorAll('tspan')], pattes = [...monde.querySelectorAll('.patte')];
 pattes.forEach(p => p.setAttribute('fill', ROSE));
 
-/* feuille dans la pièce : coin (207, 75), 712 x 948 px ; centre visé par la caméra */
-const FX = 207, FY = 75, CX = 563, CY = 549, U = 712 / 2657.25;
-const ARCHE = [FX + (390 + 88.6) * U, FY + 330 * U, 1700 * U, 2000 * U];
+const ARCHE = [FX + 390 * U, FY + 330 * U, 1700 * U, 2000 * U];
 
 /* ---------- textes ---------- */
 const doigt = el(`<div style="position:absolute;width:150px;height:150px;border-radius:50%;border:12px solid ${NUIT};background:rgba(255,255,255,.35)"></div>`);
@@ -119,11 +120,11 @@ window.seek = t => {
 
   /* caméra */
   const p = io(B(T.recul, T.recul + 1, t));
-  const cam = geo(1.27, .83, p), k = geo(1.7, 1, p), cy = L(985, 907.7, p);
+  const cam = geo(1.34, .83, p), k = geo(1.7, 1, p), cy = L(985, 907.7, p);
   const monte = 1920 * (1 - io(B(T.papier, T.papier + .7, t)));
   tenue.style.transform = `translate(${540 - CX * cam * k}px,${cy - CY * cam * k + monte}px) scale(${cam * k})`;
   tenue.style.visibility = t > T.papier ? '' : 'hidden';
-  tenue.style.clipPath = t < T.recul ? 'inset(81px 0 0 0)' : '';                 // la feuille monte seule, le porteur n'apparaît qu'au recul
+  tenue.style.clipPath = t < T.recul ? `inset(${113 * I}px 0 0 0)` : '';                 // la feuille monte seule, le porteur n'apparaît qu'au recul
   const ox = 540 - CX * cam, oy = cy - CY * cam;
   design.style.transform = `translate(${ox + FX * cam}px,${oy + FY * cam}px) scale(${cam})`;
   design.style.visibility = t > T.papier ? '' : 'hidden';

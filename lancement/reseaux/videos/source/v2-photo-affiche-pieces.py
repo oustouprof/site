@@ -3,6 +3,7 @@
 1. v2-tuiles.html : les « photos » de la galerie (dessins vectoriels, mêmes animaux que illustrations_animaux.py), puis
    node ../../outils/rendu.cjs images v2-tuiles.html v2-pieces
 2. v2-pieces/tenue-vierge.png : l'affiche tenue en main, feuille vidée (le design est redessiné en vectoriel par la page).
+   ATTENTION : c'est la 30 × 40 cm (44,90 €). La page utilise maintenant tenue21-vierge.png (21 × 30 cm, 34,90 €), faite par affiche21-pieces.py.
 """
 import os, re, sys
 import numpy as np
