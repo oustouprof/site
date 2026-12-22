@@ -113,9 +113,9 @@ def sifflet(d=.42, f0=700, f1=1900):
     t = T(d); f = f0*(f1/f0)**((t/d)**1.4)*(1+.006*np.sin(2*np.pi*7*t)); ph = 2*np.pi*np.cumsum(f)/SR
     return .5*(np.sin(ph)+.12*np.sin(2*ph)+.03*G.normal(size=len(t)))*np.minimum(1, t/.04)*np.minimum(1, (d-t)/.03)
 def atchoum():
-    d = .42; t = T(d); x = bande(G.normal(size=len(t)), 1800, 8500)*np.minimum(1, t/.006)*np.exp(-t/.075)
+    d = .42; t = T(d); x = bande(G.normal(size=len(t)), 1300, 5200)*np.minimum(1, t/.006)*np.exp(-t/.075)
     v = np.sin(2*np.pi*np.cumsum(np.interp(t, [0, .1, d], [430, 300, 170]))/SR); v = np.tanh(2.2*v)*np.minimum(1, t/.012)*np.exp(-t/.085)
-    return .75*x/np.abs(x).max()+.28*v
+    return .6*x/np.abs(x).max()+.36*v
 def renifle(d=.13):
     x = bande(G.normal(size=int(d*SR)), 900, 3600)*bosse(d, .65); return .5*x/np.abs(x).max()
 def bogue(d=.22):

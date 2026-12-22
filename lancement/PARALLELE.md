@@ -70,7 +70,10 @@ Rien n'est créé ni publié sur les réseaux : le fondateur crée les comptes.
 
 ## 22/12/2026 : du son dans les 8 vidéos
 - Chaque vidéo a maintenant sa musique et ses bruitages, calés sur les gestes à l'écran. L'image n'a pas changé, la durée non plus, et la musique boucle.
+- **Deuxième version le même jour, à la demande du fondateur : musiques plus rythmées et plus actuelles** (batterie électronique, basse, montée puis reprise du beat sur le moment fort de l'image). La première version, plus douce, reste dans l'historique du dépôt (commit « musique et bruitages originaux »).
+- Chansons connues : non. Les licences de TikTok ne couvrent pas l'usage commercial ; seuls les « Sons commerciaux » de l'application sont autorisés pour la boutique.
 - Tout est original : notes écrites pour la boutique, bruitages calculés. Instruments : banque FluidR3 GM (licence MIT). Aucun achat, aucun crédit utilisé, aucun morceau existant.
-- Recette : `reseaux/videos/source/son/` (`morceaux.py` pour les musiques, `sonoriser.py` pour refaire le son, `controle.py` pour les mesures).
+- Recette : `reseaux/videos/source/son/` (`morceaux.py` pour les musiques, `prod.py` pour la batterie et les synthés, `sonoriser.py` pour refaire le son, `controle.py` pour les mesures).
+- Relu par quatre relecteurs automatiques (harmonie, qualité du son, ressemblances, calage) ; deux passages qui rappelaient des thèmes connus ont été réécrits.
 - Contrôlé par mesures seulement (volume -14 LUFS, crêtes sous -2 dB, calage sur l'image). **Personne n'a encore écouté : le fondateur doit le faire avant de publier.**
 - À la publication : garder le son de la vidéo, ne pas ajouter de chanson.
