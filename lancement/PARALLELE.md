@@ -98,3 +98,10 @@ Rien n'est créé ni publié sur les réseaux : le fondateur crée les comptes.
 - **À publier seulement si la boutique ouvre l'après-midi même avec un paiement qui marche.** Relevé cette nuit dans Shopify : mot de passe actif, paiement pas encore opérationnel, 5 politiques encore en « Brouillon » avec environ 89 crochets, tarif de livraison « Standard » à 7,99 € encore actif alors que tout annonce « livraison incluse ».
 - Erreur vue sur la fiche « Grande affiche 30 × 40 » : elle dit que l'affiche 21 × 30 est à 39,90 €, alors qu'elle est à 34,90 €. Pas corrigé d'ici.
 - Règle Instagram (décembre 2026) : une voix artificielle réaliste doit porter l'étiquette IA, sinon le reel est moins recommandé. Valable pour toutes les vidéos avec la voix.
+
+## 22/12/2026, nuit : relier les produits à Printful (demande du fondateur)
+- **Pas encore relié : il manque la clé du compte Printful**, que seul le fondateur peut créer. Tout est prêt dans `printful/` (script, 25 fichiers provisoires, essai 10/10 contre un faux Printful). Mode d'emploi : `printful/LISEZ-MOI.md`.
+- 25 variantes de 7 produits seront reliées. Les 2 coffrets et le duo (15 variantes) resteront à la main : deux articles dans un seul produit.
+- **Correction sur la livraison :** la caisse utilise les tarifs du marché France, où il n'y a que « Livraison standard (incluse) » à 0 € (Express est inactif). Le « Standard » à 7,99 € est dans l'ancien profil de livraison, que Shopify dit ne plus utiliser à la caisse. Ce n'est donc plus un point bloquant ; à confirmer pendant la commande test.
+- Modifié dans Shopify : ce tarif à 0 € couvre maintenant aussi le lieu « Printful ».
+- Paiement : Shop Pay, Apple Pay et Google Pay apparaissent maintenant comme actifs. État du compte de paiement non visible d'ici.
