@@ -154,3 +154,9 @@ Prix Printful et port relus en direct ; 1 € = 1,0707 $ (BCE, 21/12) ; TVA à 2
 - Côté Shopify, l'application Printful et son lieu d'expédition existent depuis le 21/12. Deux explications possibles : connexion pas terminée, ou boutique reliée à un autre compte Printful. À vérifier par le fondateur (la carte bancaire est peut-être aussi sur l'autre compte).
 - La clé a plus de droits que demandé (commandes comprises, accès au compte entier). Ne l'utiliser que pour les produits : ne jamais créer ni confirmer de commande avec.
 - `relier_printful.py` cherche maintenant tout seul la boutique Shopify du compte et s'arrête s'il n'y en a pas. Rien n'a été modifié dans Printful ni dans Shopify.
+
+### 22/12, début d'après-midi : le fondateur veut ouvrir avec des commandes faites à la main
+- C'est possible : la boutique manuelle « Boutique de Amine » de Printful sert exactement à ça. Le rattachement automatique peut attendre.
+- L'application Printful a créé aujourd'hui l'article « White glossy mug » (en anglais, 6,16 à 10,65 €, donc au prix coûtant). **Mis en brouillon**, pas supprimé. Il était actif et publié.
+- Les 10 articles vendus sont disponibles et leurs produits Printful sont en stock en Europe. Outil `preparer_commande.py` revérifié (mug, affiche, tote).
+- Restent au fondateur avant de retirer le mot de passe : mentions légales (encore l'adresse de Senlis, sans SIREN), code postal et ville dans l'adresse des politiques, médiateur (CGV vides à cet endroit), adresse dans Paramètres > Général, paiement hors mode test, puis une commande test.
