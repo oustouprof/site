@@ -134,3 +134,8 @@ Prix Printful et port relus en direct ; 1 € = 1,0707 $ (BCE, 21/12) ; TVA à 2
 - Le mug blanc coûte maintenant 6,95 $ (6,07 $ dans les anciens tableaux). Quatre produits passent juste sous la règle des 40 %.
 - État de la boutique relevé ce midi : mot de passe actif, 0 commande, paiement qui semble activé (à confirmer à l'écran), tarif « Standard » à 7,99 € encore affiché à côté de la livraison gratuite.
 - Politiques collées par le fondateur, à compléter : code postal et ville, SIREN, médiateur, mentions légales (version de Shopify en ligne), ajout photos à la confidentialité.
+
+## 22/12/2026, après-midi : tarif de livraison à 7,99 € supprimé (accord du fondateur)
+- Supprimé du « Profil général » : « Standard » à 7,99 €, avec sa variante gratuite dès 65 €. Il reste « Livraison standard (incluse) » à 0 € (active) et « Express » à 10,99 € (inactif). Pour le recréer : zone France, 7,99 €, gratuit dès 65 €.
+- **Correction de la note précédente :** ce tarif n'était sans doute pas montré aux clients. La boutique utilise la livraison par **marché**. Le marché France n'a qu'une option active : « Livraison standard (incluse) » à 0 €. **Pour changer la livraison au paiement, modifier le marché France (`marketUpdate`), pas le profil.**
+- À confirmer à l'écran pendant la commande test.
