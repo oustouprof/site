@@ -1,5 +1,7 @@
 # Fournisseurs moins chers que Printful ? (22/12/2026)
 
+> **Correction du soir :** une deuxième recherche a trouvé un port France de 6,99 € pour l’affiche merchOne (au lieu de 4,99 €). Coût livré plus probable : **environ 12,40 €**, soit 3,40 € de gain et non 5,80 €. Voir la dernière partie.
+>
 > Rien n’est changé dans la boutique. Hors Printful, les prix viennent d’extraits de recherche, à confirmer avant toute décision.
 
 **Verdict : oui, sans doute, pour les affiches. Presque rien à gagner sur les mugs. Rien de prouvé pour la toile 20x25, le bandana et le tote brodé.**
@@ -85,3 +87,78 @@ Formule : ventes par mois = 29,99 / (prix produit TTC hors port x remise). Exemp
 - Remises Growth : https://podvector.ai/articles/printful/costs-and-charges/printful-growth-pricing-full-breakdown-for-pod-sellers et https://stablecommerce.ai/blog/printful-pricing (articles 2024 à 2026)
 
 **Fichier du projet consulté** (coûts Printful actuels, 0 commande) : `PARALLELE.md`
+
+---
+
+# Suite : AliExpress depuis l’Europe (22/12/2026)
+
+**En bref :** oui, des vendeurs AliExpress expédient depuis l'Europe. Mais je n'en ai trouvé aucun qui le fasse pour un objet avec photo ou prénom. La meilleure piste moins chère est hors AliExpress : l'affiche chez merchOne, environ 3,40 € de moins que Printful.
+
+**Limite :** AliExpress, merchOne et la Douane sont bloqués depuis cette session. Aucune fiche n'a été ouverte, tout vient d'extraits de recherche. Les liens apparaissent dans les résultats, mais je n'ai pas pu vérifier que les pages sont encore actives. Les coûts livrés sont mes calculs : (prix HT + port HT) x 1,20.
+
+## 1) Offres qui tiennent (aucune n'est sur AliExpress)
+
+| Produit | Vendeur | Coût livré France, TTC | Expédié depuis | Face à Printful | Certitude | URL |
+|---|---|---|---|---|---|---|
+| Affiche A4 (21 x 29,7) | merchOne | **12,41 €** (3,35 € + port France 6,99 €) | Europe (usines en Lettonie, Pologne, Allemagne ; site exact non trouvé) | 15,81 € : **3,40 € de moins** | Moyenne : tableau « France » vu en extrait, page d'environ 411 jours | https://merchone.com/wall-decoration/poster/ |
+| Mug céramique 33 cl | TPOP (français) | **13,02 €** (5,95 € + port France 4,90 €) | non trouvé | Mug blanc 13,83 € : 0,81 € de moins. Mug photo 15,13 € : 2,11 € de moins, si le modèle est équivalent | Moyenne à faible : pages d'environ 1 200 jours | https://www.tpop.com/en/products/ceramic-mug-premium-for-print-on-demand |
+
+**Pistes à chiffrer, pas encore prouvées :**
+- **Toile merchOne :** dès 4,33 € HT, mais en 20x20 et non en 20x25. Avec le même port que l'affiche (hypothèse), cela ferait environ 13,60 € TTC, contre 25,33 € chez Printful en 20x25. L'écart possible est gros, mais le prix du bon format et le port France n'ont pas été trouvés. https://merchone.com/wall-decoration/canvas-2-cm/
+- **Mug merchOne :** 6,06 € HT, port France incertain. Total de 12,06 € (port 3,99 €) à 15,66 € (port 6,99 €, comme l'affiche). Le gain n'est donc pas garanti. https://merchone.com/home-decor-accessories/classic-mug/
+
+**À savoir sur merchOne :**
+- Pas d'abonnement et envoi sous la marque du client, selon leur site.
+- Avis partagés : environ 4,1/5 sur Shopify, 3,2/5 sur Trustpilot. Des toiles mal coupées et des retards sont signalés.
+- Le coût d'une appli pour que le client ajoute sa photo ou un prénom n'a pas été trouvé. Il peut annuler le gain.
+
+## 2) Offres rejetées
+
+**AliExpress**
+- **Mug, toile, plaid, bandana, médaille et colliers personnalisés :** aucun départ d'Europe confirmé. Le pays existe dans le filtre, mais aucune annonce personnalisée n'y est rattachée.
+- **Toile photo « ready to ship from Europe » :** piège. L'article cité au départ de France est une toile décorative toute faite (plumes dorées). Une vraie fiche de toile photo indique la Chine comme origine : https://www.aliexpress.us/item/3256812236939019.html
+- **Colliers brodés ou gravés « depuis l'Espagne » :** non confirmé après deux nouvelles recherches.
+- **Arbres à chat PAWZ Road :** le départ d'Allemagne et de France est bien indiqué en extrait (https://www.aliexpress.us/item/3256810182555147.html). Mais ils ne sont pas personnalisables, le port France n'est pas trouvé et c'est une marque.
+- **Lits pour chien :** annonces anciennes, ou origine déduite du seul titre.
+- **Tapis, gants, laisses, bandanas unis, fontaines :** aucun stock européen trouvé.
+
+**Hors AliExpress**
+- **Printify :** environ 13,70 €, presque comme Printful.
+- **Gelato :** le mug est estimé à environ 13 €, mais en mélangeant plusieurs sources. Le prix de l'affiche A4 livrée n'a pas été trouvé.
+- **MarketPrint, Shirtigo, Tunetoo :** port ou prix total incomplet.
+- **Gamelle merchOne :** environ 29,89 € livrée, trop cher.
+- **Prodigi :** expédie du Royaume-Uni, donc hors UE. Port et taxes non trouvés.
+- **Graveurs de médailles (Machu, Medaléa, etc.) :** vente au détail, aucune offre à l'unité en envoi neutre trouvée.
+- **CJ et BigBuy :** rien de personnalisé dans les articles relevés. BigBuy coûte en plus environ 89 €/mois.
+
+## 3) Réponse à la question
+
+**Oui, ces boutiques existent. Non, rien ne prouve qu'elles puissent remplacer Printful pour des produits personnalisés.**
+
+- Les entrepôts européens d'AliExpress (programme « Local+ » : Allemagne, Espagne, Royaume-Uni) gardent des articles déjà fabriqués. Un objet au prénom se fait à la commande, donc probablement en Chine le plus souvent (c'est ma déduction).
+- **Depuis la Chine, le petit prix affiché peut tromper.** Il existe un droit de 3 € par catégorie d'article depuis le 1er juillet 2026 (colis jusqu'à 150 €), plus 2 € de frais depuis le 1er novembre 2026. Soit **5 € possibles en plus** pour un seul article. Je n'ai pas trouvé si AliExpress les inclut déjà. Source : https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne
+- **Mon conseil :** garder Printful pour l'instant et comparer d'abord l'affiche et la toile chez merchOne. AliExpress Europe peut servir plus tard, pour des accessoires non personnalisés.
+
+Ne pas avoir trouvé d'offre ne prouve pas qu'il n'en existe pas : la vérification ci-dessous est utile.
+
+## 4) À vérifier dans l'appli AliExpress (sans rien payer)
+
+1. Régler le pays de livraison sur **France** et la devise sur **EUR**.
+2. Taper exactement, un par un :
+   - `mug personnalisé photo chien`
+   - `toile personnalisée photo`
+   - `affiche personnalisée photo`
+   - `bandana chien personnalisé prénom`
+   - `collier chien brodé prénom`
+   - `médaille chien gravée`
+3. Dans les filtres, ouvrir **« Expédié depuis »** et choisir **France**, puis **Espagne**, **Allemagne**, **Pologne**. Regarder aussi le badge **« Local+ »**. « Choice » ne veut pas dire stock en Europe.
+4. Ouvrir la fiche, choisir **la version avec photo ou prénom**, puis regarder si « Expédié depuis » reste en Europe. S'il repasse sur **Chine**, écarter l'offre.
+5. Mettre **1 article** au panier et aller jusqu'au récapitulatif, sans payer. Noter le total avec port et taxes, la date de livraison et le nom de la boutique.
+6. Lire les avis récents avec photos venant de France : délai réel, pays de départ du suivi.
+7. Avant de vendre, il faudra aussi savoir si le vendeur fournit une facture, un colis sans publicité ni prix, et un responsable du produit dans l'UE.
+
+**À battre, tout compris :** mug photo 15,13 € ; mug blanc 13,83 € ; affiche 15,81 € (ou 12,41 € chez merchOne) ; bandana 16,79 € ; toile 25,33 € ; tote brodé 20,31 €. En dessous de 2 € d'écart, changer n'en vaut sans doute pas la peine.
+
+**Ensuite, sur merchone.com :** ouvrir les pages affiche, toile et mug, choisir **France**, et noter le prix du bon format et le port du premier article.
+
+Aucun compte créé, aucun message envoyé, aucune information sur la boutique donnée.
