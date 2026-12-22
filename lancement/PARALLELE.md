@@ -13,7 +13,7 @@ Deux conversations Claude travaillent sur Petite Truffe. Ce fichier dit ce que l
 - Tailles d'impression officielles dans `designs/outils/gabarits.json` : toile 3300 x 3900, plaid 4950 x 6450, bandana 4125 px.
 
 ## 22/12/2026, soir : Page Facebook
-- Couverture et textes prêts dans `reseaux/facebook/`. Deux collaborations Instagram en discussion, −20 % prévu pour la première ambassadrice : code pas encore créé, il attend son accord.
+- Couverture et textes prêts dans `reseaux/facebook/`. Deux collaborations Instagram en discussion, la première a dit oui le 22/12 pour les réseaux, avec identification. Son code −20 % est créé dans Shopify (une seule utilisation, non cumulable) : ne pas l'écrire dans ce dépôt public. Ses aperçus sont envoyés au fondateur, ses photos restent hors du dépôt.
 
 ## 21/12/2026, soir : outil de commande
 - Nouveau : `designs/outils/preparer_commande.py`, `rendu_svg.py`, `requirements.txt`, `test_preparer_commande.py`.

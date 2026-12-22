@@ -394,3 +394,4 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 ## 22/12/2026, soir : Page Facebook
 - Le fondateur crée une Page Facebook. Prêts : `reseaux/facebook/couverture-facebook.png` et `reseaux/facebook/CREER-LA-PAGE.md` (tous les champs, première publication, partage personnel).
 - Deux comptes Instagram ont proposé de collaborer (une propriétaire de chiot, une photographe débutante). Aucun produit offert. Photos à utiliser seulement après leur accord écrit, et en les identifiant à chaque publication.
+- **Première ambassadrice : accord reçu** pour les réseaux, avec identification à chaque fois. Code −20 % à usage unique créé dans Shopify, aperçus affiche et mug envoyés au fondateur. Photos et code gardés hors du dépôt, qui est public.
