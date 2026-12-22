@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Petite Truffe - modèle de design. Souvenir, affiche 21 x 30 cm, 2480 x 3543 px à 300 dpi (calcul, à confirmer avec le gabarit Printful).
+     Prénom : élément id="prenom" (texte réel, police nommée). Photo : groupe id="zone-photo".
+     Pour un fichier final, préférer outils/petite_truffe_designs.py (ajuste la taille du prénom). -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2480" height="3543" viewBox="0 0 2480 3543">
+<defs><clipPath id="clip-souv-1"><path d="M390,2330 L390,1180.0 A850.0,850.0 0 0 1 2090,1180.0 L2090,2330 Z"/></clipPath></defs>
+<rect width="2480" height="3543" fill="#FFFFFF"/>
+<g id="zone-photo" clip-path="url(#clip-souv-1)"><rect x="390" y="330" width="1700" height="2000" fill="#FCEFF3"/><g stroke="#F3D5DF" stroke-width="22.9"><line x1="390.0" y1="330" x2="-1610.0" y2="2330"/><line x1="511.4" y1="330" x2="-1488.6" y2="2330"/><line x1="632.9" y1="330" x2="-1367.1" y2="2330"/><line x1="754.3" y1="330" x2="-1245.7" y2="2330"/><line x1="875.7" y1="330" x2="-1124.3" y2="2330"/><line x1="997.1" y1="330" x2="-1002.9" y2="2330"/><line x1="1118.6" y1="330" x2="-881.4" y2="2330"/><line x1="1240.0" y1="330" x2="-760.0" y2="2330"/><line x1="1361.4" y1="330" x2="-638.6" y2="2330"/><line x1="1482.9" y1="330" x2="-517.1" y2="2330"/><line x1="1604.3" y1="330" x2="-395.7" y2="2330"/><line x1="1725.7" y1="330" x2="-274.3" y2="2330"/><line x1="1847.1" y1="330" x2="-152.9" y2="2330"/><line x1="1968.6" y1="330" x2="-31.4" y2="2330"/><line x1="2090.0" y1="330" x2="90.0" y2="2330"/><line x1="2211.4" y1="330" x2="211.4" y2="2330"/><line x1="2332.9" y1="330" x2="332.9" y2="2330"/><line x1="2454.3" y1="330" x2="454.3" y2="2330"/><line x1="2575.7" y1="330" x2="575.7" y2="2330"/><line x1="2697.1" y1="330" x2="697.1" y2="2330"/><line x1="2818.6" y1="330" x2="818.6" y2="2330"/><line x1="2940.0" y1="330" x2="940.0" y2="2330"/><line x1="3061.4" y1="330" x2="1061.4" y2="2330"/><line x1="3182.9" y1="330" x2="1182.9" y2="2330"/><line x1="3304.3" y1="330" x2="1304.3" y2="2330"/><line x1="3425.7" y1="330" x2="1425.7" y2="2330"/><line x1="3547.1" y1="330" x2="1547.1" y2="2330"/><line x1="3668.6" y1="330" x2="1668.6" y2="2330"/><line x1="3790.0" y1="330" x2="1790.0" y2="2330"/></g><text x="1240.0" y="1330.0" font-family="Inter" font-weight="bold" font-size="128" fill="#1B2A4A" text-anchor="middle">VOTRE PHOTO ICI</text><text x="1240.0" y="1470" font-family="Inter" font-weight="normal" font-size="46" fill="#1B2A4A" text-anchor="middle">(photo de l’animal, recadrée dans ce cadre)</text></g>
+<path d="M350,2370 L350,1180.0 A890.0,890.0 0 0 1 2130,1180.0 L2130,2370 Z" fill="none" stroke="#1B2A4A" stroke-width="6"/>
+<path d="M250,226 Q254.08,255.92 284,260 Q254.08,264.08 250,294 Q245.92,264.08 216,260 Q245.92,255.92 250,226 Z" fill="#E8A0B4" opacity="0.9"/>
+<path d="M420,130 Q422.4,147.6 440,150 Q422.4,152.4 420,170 Q417.6,152.4 400,150 Q417.6,147.6 420,130 Z" fill="#E8A0B4" opacity="0.7"/>
+<path d="M2230,190 Q2234.8,225.2 2270,230 Q2234.8,234.8 2230,270 Q2225.2,234.8 2190,230 Q2225.2,225.2 2230,190 Z" fill="#E8A0B4" opacity="0.9"/>
+<path d="M2080,98 Q2082.64,117.36 2102,120 Q2082.64,122.64 2080,142 Q2077.36,122.64 2058,120 Q2077.36,117.36 2080,98 Z" fill="#E8A0B4" opacity="0.7"/>
+<path d="M1240,84 Q1243.12,106.88 1266,110 Q1243.12,113.12 1240,136 Q1236.88,113.12 1214,110 Q1236.88,106.88 1240,84 Z" fill="#E8A0B4" opacity="0.8"/>
+<path d="M190,742 Q192.16,757.84 208,760 Q192.16,762.16 190,778 Q187.84,762.16 172,760 Q187.84,757.84 190,742 Z" fill="#E8A0B4" opacity="0.6"/>
+<path d="M2300,800 Q2302.4,817.6 2320,820 Q2302.4,822.4 2300,840 Q2297.6,822.4 2280,820 Q2297.6,817.6 2300,800 Z" fill="#E8A0B4" opacity="0.6"/>
+<path d="M760,161 Q761.68,173.32 774,175 Q761.68,176.68 760,189 Q758.32,176.68 746,175 Q758.32,173.32 760,161 Z" fill="#E8A0B4" opacity="0.6"/>
+<path d="M1720,154 Q1721.92,168.08 1736,170 Q1721.92,171.92 1720,186 Q1718.08,171.92 1704,170 Q1718.08,168.08 1720,154 Z" fill="#E8A0B4" opacity="0.6"/>
+<text id="prenom" x="1240.0" font-family="Fraunces" font-weight="normal" font-size="330" fill="#1B2A4A" text-anchor="middle"><tspan x="1240.0" y="2710.0">Prénom</tspan></text>
+<text id="dates" x="1240.0" font-family="Inter" font-weight="normal" font-size="78" fill="#5B6475" text-anchor="middle" letter-spacing="9.4"><tspan x="1240.0" y="2880.0">2010 – 2025</tspan></text>
+<rect x="1150.0" y="2970" width="180" height="4" rx="2" fill="#E8A0B4"/>
+<text id="phrase" x="1240.0" font-family="Fraunces" font-weight="normal" font-size="116" fill="#1B2A4A" text-anchor="middle"><tspan x="1240.0" y="3120.0">Pour toujours dans nos cœurs</tspan></text>
+</svg>

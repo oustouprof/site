@@ -1,0 +1,44 @@
+<p><strong>Brouillon, à faire relire par un professionnel avant publication. Les éléments entre crochets restent à compléter.</strong></p>
+<p><em>Dernière mise à jour : 21 décembre 2026</em></p>
+<h2>1. Éditeur du site</h2>
+<p>Le site <strong>Petite Truffe</strong> (accessible à l'adresse https://atelierpetitetruffe.fr) est édité par :</p>
+<ul>
+<li><strong>[PRÉNOM NOM]</strong>, entrepreneur individuel (EI), exerçant sous le nom commercial « Petite Truffe »</li>
+<li>Adresse : [ADRESSE]</li>
+<li>Téléphone : [TÉLÉPHONE]</li>
+<li>E-mail : contact@atelierpetitetruffe.fr</li>
+<li>SIRET : [SIRET]</li>
+<li>Immatriculation : [RCS VILLE + NUMÉRO, ou mention RNE, selon l'inscription réelle]</li>
+<li>TVA : TVA non applicable, art. 293 B du CGI</li>
+</ul>
+<p><strong>Directeur de la publication</strong> : [PRÉNOM NOM]</p>
+<h2>2. Hébergeur</h2>
+<p>Le site est hébergé par la plateforme Shopify :</p>
+<ul>
+<li><strong>Shopify International Limited</strong>, Victoria Buildings, 2e étage, 1-2 Haddington Road, Dublin 4, D04 XN32, Irlande</li>
+<li>Site : https://www.shopify.com</li>
+<li>Téléphone : [TÉLÉPHONE DE L'HÉBERGEUR, À RELEVER SUR LA PAGE MENTIONS LÉGALES DE SHOPIFY]</li>
+</ul>
+<h2>3. Médiation de la consommation</h2>
+<p>Conformément aux articles L611-1 et suivants du Code de la consommation, en cas de litige non résolu avec notre service client, vous pouvez recourir gratuitement au médiateur de la consommation suivant :</p>
+<ul>
+<li><strong>[MÉDIATEUR]</strong> (nom)</li>
+<li>Adresse : [ADRESSE DU MÉDIATEUR]</li>
+<li>Site internet : [SITE DU MÉDIATEUR]</li>
+</ul>
+<p>Avant de saisir le médiateur, vous devez d'abord avoir adressé une réclamation écrite à notre service client (contact@atelierpetitetruffe.fr).</p>
+<h2>4. Propriété intellectuelle</h2>
+<p>Le nom « Petite Truffe », le logo, les textes, illustrations et visuels créés pour ce site sont la propriété de [PRÉNOM NOM], sauf mention contraire. Toute reproduction sans autorisation écrite est interdite.</p>
+<p>Les polices de caractères utilisées (Fraunces, Inter, Caveat) sont diffusées sous licence SIL Open Font License.</p>
+<p>Les photos envoyées par les clients pour la personnalisation restent leur propriété (voir nos Conditions générales de vente, article 4 « Photos et textes fournis par le client »).</p>
+<h2>5. Données personnelles et cookies</h2>
+<p>Le traitement de vos données personnelles et l'utilisation de cookies sont décrits dans notre <a href="/policies/privacy-policy">Politique de confidentialité</a>. Vous pouvez modifier vos choix de cookies à tout moment [À COMPLÉTER une fois le bandeau de consentement Shopify activé : nom exact du lien en bas de page].</p>
+<h2>6. Informations sur la sécurité des produits (règlement (UE) 2023/988)</h2>
+<ul>
+<li><strong>Fabricant / responsable de la mise sur le marché</strong> : [PRÉNOM NOM] EI, « Petite Truffe », [ADRESSE], contact@atelierpetitetruffe.fr</li>
+<li><strong>Fabrication et origine</strong> : produit imprimé à la demande par notre partenaire d'impression Printful, dans un de ses ateliers en Europe (Espagne ou Lettonie) ; mug vierge fabriqué en Chine, papier de l'affiche fabriqué au Japon.</li>
+<li><strong>Identification du produit</strong> : affiche portrait 21 x 30 cm (papier) ; mug « Maman de » 11 oz (céramique) ; coffret affiche + mug. Références : [RÉFÉRENCES PRODUIT].</li>
+<li><strong>Avertissements et consignes</strong> : [AVERTISSEMENTS ET CONSIGNES D'ENTRETIEN FOURNIS PAR LE FABRICANT, EN FRANÇAIS]</li>
+</ul>
+<h2>7. Contact</h2>
+<p>Pour toute question : contact@atelierpetitetruffe.fr ou via notre <a href="/pages/contact">page Contact</a>.</p>

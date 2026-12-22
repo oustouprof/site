@@ -1,0 +1,89 @@
+{%- comment -%}
+  Petite Truffe : champ « Prénom de l'animal » pour les produits personnalisés.
+
+  Fichier à créer dans le thème : snippets/personnalisation.liquid (copier tout ce fichier).
+  À insérer DANS le formulaire produit (ou n'importe où dans la section produit grâce à l'attribut form),
+  juste avant le bouton « Ajouter au panier » :
+
+    {%- render 'personnalisation', product: product, form_id: product_form_id, section_id: section.id -%}
+
+  - product_form_id : remplacer par la variable qui contient l'id du formulaire produit dans le thème
+    (souvent product_form_id ou 'product-form-' | append: section.id). À lire dans la section produit.
+  - Le champ ne s'affiche que si le produit porte le tag « personnalisable ».
+  - La valeur saisie arrive dans la commande comme propriété de ligne « Prénom de l'animal »
+    (visible dans l'admin, le panier, et transmise à Printful dans les notes de ligne).
+  - Textes : clés de langue products.product.personalization.* (voir boutique/fiche-produit-elements.md),
+    à ajouter dans le fichier de langue français du thème (et en.default.json en secours).
+  - La note sur la photo (clé photo_note) ne s'affiche que sur les produits qui portent le tag
+    « photo-par-email » (affiche et coffret) : jamais sur le mug, qui ne porte que du texte.
+  - maxlength 14 : même valeur que la fiche produit, la FAQ et designs/README.md. Les affiches tiennent
+    jusqu'à 17-18 caractères, mais 14 est gardé par prudence pour le mug (modèle 2 surtout : voir
+    designs/README.md, section 1). Changer max_length ci-dessous si besoin : le texte d'aide suit.
+{%- endcomment -%}
+
+{%- assign max_length = 14 -%}
+{%- assign pt_id = section_id | default: 'produit' -%}
+{%- assign pt_photo = false -%}
+{%- if product and product.tags contains 'photo-par-email' -%}{%- assign pt_photo = true -%}{%- endif -%}
+
+{%- if product and product.tags contains 'personnalisable' -%}
+  <div class="pt-personnalisation">
+    <label class="pt-personnalisation__label" for="pt-prenom-{{ pt_id }}">
+      {{- 'products.product.personalization.name_label' | t -}}
+      <span class="pt-personnalisation__requis" aria-hidden="true"> *</span>
+    </label>
+    <input
+      class="pt-personnalisation__champ"
+      type="text"
+      id="pt-prenom-{{ pt_id }}"
+      name="properties[Prénom de l'animal]"
+      {% if form_id != blank %}form="{{ form_id }}"{% endif %}
+      required
+      aria-required="true"
+      maxlength="{{ max_length }}"
+      autocomplete="off"
+      spellcheck="false"
+      aria-describedby="pt-prenom-aide-{{ pt_id }}{% if pt_photo %} pt-prenom-photo-{{ pt_id }}{% endif %}"
+    >
+    <p class="pt-personnalisation__aide" id="pt-prenom-aide-{{ pt_id }}">
+      {{- 'products.product.personalization.name_help' | t: max: max_length -}}
+    </p>
+    {%- if pt_photo -%}
+    <p class="pt-personnalisation__aide" id="pt-prenom-photo-{{ pt_id }}">
+      {{- 'products.product.personalization.photo_note' | t -}}
+    </p>
+    {%- endif -%}
+  </div>
+
+  <style>
+    .pt-personnalisation { margin: 0 0 1.25rem; }
+    .pt-personnalisation__label { display: block; font-weight: 600; margin-bottom: 0.4rem; }
+    .pt-personnalisation__champ {
+      width: 100%; max-width: 28rem; min-height: 44px; padding: 0.6rem 0.8rem;
+      font: inherit; color: #2B2622; background: #FFFFFF;
+      border: 1px solid #2B2622; border-radius: 6px;
+    }
+    .pt-personnalisation__champ:focus-visible { outline: 3px solid #A84E2E; outline-offset: 2px; }
+    .pt-personnalisation__aide { margin: 0.4rem 0 0; font-size: 0.9em; }
+  </style>
+
+  <script>
+    (function () {
+      // Si le thème ajoute au panier en JavaScript (sans envoi natif du formulaire),
+      // l'attribut required peut être contourné : on bloque l'envoi tant que le champ est vide.
+      var champ = document.getElementById('pt-prenom-{{ pt_id }}');
+      if (!champ) return;
+      var form = champ.form;
+      if (!form) return;
+      form.addEventListener('submit', function (event) {
+        champ.value = champ.value.trim();
+        if (!champ.checkValidity()) {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          champ.reportValidity();
+          champ.focus();
+        }
+      }, true);
+    })();
+  </script>
+{%- endif -%}

@@ -1,0 +1,45 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Image Src,Image Position,Image Alt Text,Gift Card,SEO Title,SEO Description,Status
+plaid-photo-personnalise,Plaid photo personnalisé de votre animal 127 x 153 cm,"<p><strong>Votre chien ou votre chat sur un grand plaid, pour le canapé.</strong> Vous choisissez le modèle, vous nous donnez son prénom et votre photo préférée : nous composons le visuel, puis le plaid est imprimé à la demande, rien que pour vous.</p>
+<h3>Ce que vous recevez</h3>
+<ul>
+<li>Un plaid imprimé en polyester doux, 127 x 153 cm.</li>
+<li>La photo de votre animal et son prénom, dans le modèle choisi.</li>
+<li>Impression sur une face [À CONFIRMER avec la fiche Printful].</li>
+</ul>
+<h3>Les 3 modèles</h3>
+<ul>
+<li><strong>Modèle 1</strong> : photo dans une arche, prénom en grandes lettres, fond blanc.</li>
+<li><strong>Modèle 2</strong> : photo dans un médaillon rond, prénom dans un ruban, fond bleu nuit.</li>
+<li><strong>Modèle 3</strong> : photo dans un cadre carré, prénom en capitales, formes géométriques sur fond blanc.</li>
+</ul>
+<h3>Comment se passe la personnalisation</h3>
+<ol>
+<li>Choisissez le modèle et indiquez le prénom de votre animal (14 caractères maximum, espaces compris).</li>
+<li>Après la commande, envoyez-nous votre photo en répondant à l'e-mail que nous vous adressons.</li>
+<li>Nous préparons le fichier d'impression. Le plaid est grand : si la photo risque de donner un résultat flou, nous vous prévenons avant impression.</li>
+</ol>
+<h3>Conseils pour la photo</h3>
+<ul>
+<li>Lumière du jour, sans flash.</li>
+<li>Photo nette, mise au point sur les yeux.</li>
+<li>Le fichier d'origine de votre téléphone, en pleine résolution : sur un grand format, chaque pixel compte (évitez les captures d'écran et les photos reçues par messagerie, souvent compressées).</li>
+<li>Votre animal bien cadré, sans oreilles coupées.</li>
+</ul>
+<h3>Délais</h3>
+<p>Fabrication à la demande à partir de la réception de votre photo, puis livraison : délai total [À CONFIRMER avant publication]. Les délais peuvent être plus longs en période de fêtes.</p>
+<h3>Entretien</h3>
+<ul>
+<li>Lavez le plaid une fois avant la première utilisation.</li>
+<li>Lavage en machine à 30 °C maximum, sans eau de Javel.</li>
+<li>Séchage à l'air libre ou au sèche-linge à basse température. Pas de nettoyage à sec.</li>
+</ul>
+<h3>Livraison et retours</h3>
+<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom et, selon le modèle, la photo que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=""/policies/refund-policy"">Voir la politique de retours</a>.</p>
+<h3>Informations sur la sécurité du produit</h3>
+<p>Fabricant : [À COMPLÉTER depuis l'app Printful : réglages GPSR de la boutique]<br>
+Personne responsable dans l'UE : Petite Truffe, [NOM], [ADRESSE], contact@atelierpetitetruffe.fr<br>
+Composition : 100 % polyester [À CONFIRMER avec la fiche Printful]<br>
+Lieu de fabrication : [À COMPLÉTER : champ « Fulfilled in » du catalogue Printful]</p>
+",Petite Truffe,Home & Garden > Linens & Bedding > Bedding > Blankets,Plaid,"chien, chat, cadeau, plaid, portrait, personnalisable",FALSE,Modèle,Modèle 1,,,PT-PLA-5060-M1,0,,deny,manual,59.90,,TRUE,FALSE,,,,FALSE,Plaid photo personnalisé de votre chien ou chat | Petite Truffe,"Votre chien ou votre chat sur un plaid 127 x 153 cm en polyester doux, avec sa photo et son prénom. Fabriqué à la demande, livraison incluse en France métropolitaine.",draft
+plaid-photo-personnalise,,,,,,,,,Modèle 2,,,PT-PLA-5060-M2,0,,deny,manual,59.90,,TRUE,FALSE,,,,,,,
+plaid-photo-personnalise,,,,,,,,,Modèle 3,,,PT-PLA-5060-M3,0,,deny,manual,59.90,,TRUE,FALSE,,,,,,,

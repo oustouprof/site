@@ -1,0 +1,20 @@
+@import url(../../outils/base.css);
+body{display:flex;flex-wrap:wrap;gap:20px}
+.visuel *{position:absolute}
+.visuel .flux,.visuel .flux *,.visuel b,.visuel em,.visuel br,.visuel svg *{position:static}
+.t{left:70px;right:70px;top:72px;font-size:118px;letter-spacing:-.022em;line-height:1.02}
+.s{left:74px;right:90px;font-size:38px;line-height:1.42}
+.mention{left:74px;bottom:44px;opacity:1}
+.nuit .s{color:#fff}
+.num{left:70px;top:70px;width:128px;height:128px;border-radius:50%;background:var(--rose);color:var(--nuit);font:700 78px/122px Fraunces;text-align:center}
+.rose .num,.num.n{background:var(--nuit);color:#fff}
+.num+.t{left:226px;top:72px;right:60px}
+.boite{overflow:hidden}
+.tel{background:var(--nuit);border-radius:76px}
+.tel>.ecran{inset:20px;border-radius:58px;background:#fff;overflow:hidden}
+.cav{font-family:Caveat;font-weight:700;font-size:62px;line-height:1}
+
+/* toile vue de face : on masque la tranche gauche de la maquette, qui la faisait ressembler à un livre */
+.toile{overflow:hidden;box-shadow:-4px 8px 14px rgba(27,42,74,.22)}
+.toile img{height:100%;width:auto;right:0;top:0}
+.visuel sup{position:static;font-size:.6em;line-height:0;vertical-align:.5em}

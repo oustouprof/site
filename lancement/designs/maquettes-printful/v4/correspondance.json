@@ -1,0 +1,416 @@
+{
+ "remplacements": [
+  {
+   "id": "gid://shopify/MediaImage/64716819333459",
+   "path": "designs/maquettes-printful/v4/galerie/affiche-situation.jpg",
+   "alt": "Affiche personnalisée 21 × 30 cm avec la photo d'un chien et son prénom, tenue à deux mains"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715557536083",
+   "path": "designs/maquettes-printful/v4/galerie/affiche-1.jpg",
+   "alt": "Affiche personnalisée 21 × 30 cm, modèle Arche, accrochée au mur avec un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715557568851",
+   "path": "designs/maquettes-printful/v4/galerie/affiche-2.jpg",
+   "alt": "Affiche personnalisée 21 × 30 cm, modèle Médaillon bleu nuit, accrochée au mur avec un chat roux et le prénom Caramel"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715557601619",
+   "path": "designs/maquettes-printful/v4/galerie/affiche-3.jpg",
+   "alt": "Affiche personnalisée 21 × 30 cm, modèle Géométrique, accrochée au mur avec un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819366227",
+   "path": "designs/maquettes-printful/v4/affiche-portrait-animal/affiche-portrait-animal-avant-apres.jpg",
+   "alt": "De la photo du chien à la création : affiche personnalisée 21 × 30 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819398995",
+   "path": "designs/maquettes-printful/v4/affiche-portrait-animal/affiche-portrait-animal-planche-3-modeles.jpg",
+   "alt": "Affiche personnalisée 21 × 30 cm : les 3 modèles Arche, Médaillon et Géométrique"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819431763",
+   "path": "designs/maquettes-printful/v4/affiche-portrait-animal/affiche-portrait-animal-dimensions.jpg",
+   "alt": "Dimensions : affiche personnalisée 21 × 30 cm, comparée à une carte bancaire"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716820054355",
+   "path": "designs/maquettes-printful/v4/galerie/toile-situation.jpg",
+   "alt": "Toile personnalisée 20 × 25 cm avec la photo d'un chien et son prénom, tenue à deux mains"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715558584659",
+   "path": "designs/maquettes-printful/v4/galerie/toile-1.jpg",
+   "alt": "Toile personnalisée 20 × 25 cm, modèle Arche, accrochée au mur avec un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715558617427",
+   "path": "designs/maquettes-printful/v4/galerie/toile-2.jpg",
+   "alt": "Toile personnalisée 20 × 25 cm, modèle Médaillon bleu nuit, accrochée au mur avec un chat roux et le prénom Caramel"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715558650195",
+   "path": "designs/maquettes-printful/v4/galerie/toile-3.jpg",
+   "alt": "Toile personnalisée 20 × 25 cm, modèle Géométrique, accrochée au mur avec un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716820087123",
+   "path": "designs/maquettes-printful/v4/toile-portrait-animal/toile-portrait-animal-avant-apres.jpg",
+   "alt": "De la photo du chien à la création : toile personnalisée 20 × 25 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716820119891",
+   "path": "designs/maquettes-printful/v4/toile-portrait-animal/toile-portrait-animal-planche-3-modeles.jpg",
+   "alt": "Toile personnalisée 20 × 25 cm : les 3 modèles Arche, Médaillon et Géométrique"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716820152659",
+   "path": "designs/maquettes-printful/v4/toile-portrait-animal/toile-portrait-animal-dimensions.jpg",
+   "alt": "Dimensions : toile personnalisée 20 × 25 cm, comparée à une carte bancaire"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716816908627",
+   "path": "designs/maquettes-printful/v4/galerie/mug-maman-situation.jpg",
+   "alt": "Femme souriante avec son mug « Maman de Biscuit » personnalisé au prénom de son chien"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715558355283",
+   "path": "designs/maquettes-printful/v4/galerie/mug-maman-1.jpg",
+   "alt": "Mug « Maman de » personnalisé, modèle Classique, avec le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715558388051",
+   "path": "designs/maquettes-printful/v4/galerie/mug-maman-2.jpg",
+   "alt": "Mug « Maman de » personnalisé, modèle Badge et pattes, avec le prénom Caramel"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715558420819",
+   "path": "designs/maquettes-printful/v4/galerie/mug-maman-3.jpg",
+   "alt": "Mug « Maman de » personnalisé, modèle Étoiles, avec le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716816941395",
+   "path": "designs/maquettes-printful/v4/mug-maman-de/mug-maman-de-planche-3-modeles.jpg",
+   "alt": "Mug « Maman de » : les 3 modèles Classique, Badge et pattes, Étoiles"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716816974163",
+   "path": "designs/maquettes-printful/v4/mug-maman-de/mug-maman-de-dimensions.jpg",
+   "alt": "Dimensions du mug 11 oz : hauteur 9,6 cm, diamètre 8,2 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819759443",
+   "path": "designs/maquettes-printful/v4/galerie/duo-situation.jpg",
+   "alt": "Une femme et un homme avec leurs mugs « Maman de Biscuit » et « Papa de Biscuit »"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715559076179",
+   "path": "designs/maquettes-printful/v4/galerie/duo-1.jpg",
+   "alt": "Duo de mugs « Maman de » et « Papa de », modèle Classique, avec le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715559108947",
+   "path": "designs/maquettes-printful/v4/galerie/duo-2.jpg",
+   "alt": "Duo de mugs « Maman de » et « Papa de », modèle Badge et pattes, avec le prénom Caramel"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715559141715",
+   "path": "designs/maquettes-printful/v4/galerie/duo-3.jpg",
+   "alt": "Duo de mugs « Maman de » et « Papa de », modèle Étoiles, avec le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819792211",
+   "path": "designs/maquettes-printful/v4/duo-mugs-maman-papa/duo-mugs-maman-papa-planche-3-modeles.jpg",
+   "alt": "Duo de mugs : les 3 modèles Classique, Badge et pattes, Étoiles"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819824979",
+   "path": "designs/maquettes-printful/v4/duo-mugs-maman-papa/duo-mugs-maman-papa-dimensions.jpg",
+   "alt": "Dimensions des deux mugs 11 oz : hauteur 9,6 cm, diamètre 8,2 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819923283",
+   "path": "designs/maquettes-printful/v4/galerie/rose-1.jpg",
+   "alt": "Mug photo personnalisé blanc à intérieur rose avec la photo d'un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716820021587",
+   "path": "designs/maquettes-printful/v4/galerie/noir-ou-blanc.jpg",
+   "alt": "Mug photo personnalisé : version noire et version blanche à intérieur rose côte à côte"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715558682963",
+   "path": "designs/maquettes-printful/v4/galerie/noir-1.jpg",
+   "alt": "Mug photo noir brillant, modèle Arche, avec la photo d'un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819890515",
+   "path": "designs/maquettes-printful/v4/mug-portrait-animal/mug-portrait-animal-avant-apres.jpg",
+   "alt": "De la photo du chat au mug personnalisé avec son prénom"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819956051",
+   "path": "designs/maquettes-printful/v4/mug-portrait-animal/mug-portrait-animal-planche-3-modeles.jpg",
+   "alt": "Mug photo : les 3 modèles Arche, Médaillon et Géométrique"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819988819",
+   "path": "designs/maquettes-printful/v4/mug-portrait-animal/mug-portrait-animal-dimensions.jpg",
+   "alt": "Dimensions des mugs photo blanc et noir, comparés à une carte bancaire"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715558715731",
+   "path": "designs/maquettes-printful/v4/galerie/rose-2.jpg",
+   "alt": "Mug photo blanc à intérieur rose, modèle Médaillon, avec la photo d'un chat et le prénom Caramel"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715558748499",
+   "path": "designs/maquettes-printful/v4/galerie/rose-3.jpg",
+   "alt": "Mug photo blanc à intérieur rose, modèle Géométrique, avec la photo d'un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819497299",
+   "path": "designs/maquettes-printful/v4/galerie/coffret-affiche-1.jpg",
+   "alt": "Coffret cadeau affiche et mug personnalisés avec la photo d'un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715558453587",
+   "path": "designs/maquettes-printful/v4/coffret-affiche-mug/coffret-affiche-mug-planche-3-modeles.jpg",
+   "alt": "Coffret cadeau affiche et mug : les 3 duos assortis"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715558486355",
+   "path": "designs/maquettes-printful/v4/galerie/coffret-affiche-2.jpg",
+   "alt": "Coffret cadeau affiche et mug, duo assorti 2, avec un chat roux et le prénom Caramel"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715558519123",
+   "path": "designs/maquettes-printful/v4/galerie/coffret-affiche-3.jpg",
+   "alt": "Coffret cadeau affiche et mug, duo assorti 3, avec un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819530067",
+   "path": "designs/maquettes-printful/v4/coffret-affiche-mug/coffret-affiche-mug-avant-apres.jpg",
+   "alt": "De la photo du chien au coffret cadeau affiche et mug"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819595603",
+   "path": "designs/maquettes-printful/v4/coffret-affiche-mug/coffret-affiche-mug-dimensions.jpg",
+   "alt": "Dimensions du coffret cadeau affiche et mug"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819628371",
+   "path": "designs/maquettes-printful/v4/galerie/coffret-toile-1.jpg",
+   "alt": "Coffret cadeau toile et mug personnalisés avec la photo d'un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715559174483",
+   "path": "designs/maquettes-printful/v4/coffret-toile-mug/coffret-toile-mug-planche-3-modeles.jpg",
+   "alt": "Coffret cadeau toile et mug : les 3 duos assortis"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715559207251",
+   "path": "designs/maquettes-printful/v4/galerie/coffret-toile-2.jpg",
+   "alt": "Coffret cadeau toile et mug, duo assorti 2, avec un chat roux et le prénom Caramel"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64715559240019",
+   "path": "designs/maquettes-printful/v4/galerie/coffret-toile-3.jpg",
+   "alt": "Coffret cadeau toile et mug, duo assorti 3, avec un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819661139",
+   "path": "designs/maquettes-printful/v4/coffret-toile-mug/coffret-toile-mug-avant-apres.jpg",
+   "alt": "De la photo du chien au coffret cadeau toile et mug"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819726675",
+   "path": "designs/maquettes-printful/v4/coffret-toile-mug/coffret-toile-mug-dimensions.jpg",
+   "alt": "Dimensions du coffret cadeau toile et mug"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819562835",
+   "path": "designs/maquettes-printful/v4/galerie/affiche-situation.jpg",
+   "alt": "L'affiche du coffret, 21 × 30 cm, tenue à deux mains"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64716819693907",
+   "path": "designs/maquettes-printful/v4/galerie/toile-situation.jpg",
+   "alt": "La toile du coffret, 20 × 25 cm, tenue à deux mains"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130367315",
+   "path": "designs/maquettes-printful/v4/galerie/affiche40-1.jpg",
+   "alt": "Grande affiche personnalisée 30 × 40 cm, modèle Arche, avec un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130498387",
+   "path": "designs/maquettes-printful/v4/galerie/housse-1.jpg",
+   "alt": "Housse de coussin personnalisée 45 × 45 cm, modèle Arche, sur un canapé, avec un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130826067",
+   "path": "designs/maquettes-printful/v4/galerie/plaid-1.jpg",
+   "alt": "Plaid personnalisé 76 × 102 cm, modèle Arche, avec un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130400083",
+   "path": "designs/maquettes-printful/v4/galerie/affiche40-2.jpg",
+   "alt": "Grande affiche personnalisée 30 × 40 cm, modèle Médaillon bleu nuit, avec un chat roux et le prénom Caramel"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130563923",
+   "path": "designs/maquettes-printful/v4/galerie/housse-2.jpg",
+   "alt": "Housse de coussin personnalisée 45 × 45 cm, modèle Médaillon bleu nuit, sur un canapé, avec un chat roux et le prénom Caramel"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130858835",
+   "path": "designs/maquettes-printful/v4/galerie/plaid-2.jpg",
+   "alt": "Plaid personnalisé 76 × 102 cm, modèle Médaillon bleu nuit, avec un chat roux et le prénom Caramel"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130432851",
+   "path": "designs/maquettes-printful/v4/galerie/affiche40-3.jpg",
+   "alt": "Grande affiche personnalisée 30 × 40 cm, modèle Géométrique, avec un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130596691",
+   "path": "designs/maquettes-printful/v4/galerie/housse-3.jpg",
+   "alt": "Housse de coussin personnalisée 45 × 45 cm, modèle Géométrique, sur un canapé, avec un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130891603",
+   "path": "designs/maquettes-printful/v4/galerie/plaid-3.jpg",
+   "alt": "Plaid personnalisé 76 × 102 cm, modèle Géométrique, avec un chien et le prénom Biscuit"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130465619",
+   "path": "designs/maquettes-printful/v4/affiche-portrait-animal-30x40/affiche-30x40-comparaison-tailles.jpg",
+   "alt": "Comparaison des affiches 21 × 30 cm et 30 × 40 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130531155",
+   "path": "designs/maquettes-printful/v4/housse-coussin-portrait-animal/housse-seule-coussin-non-fourni.jpg",
+   "alt": "Vous recevez la housse seule, le coussin intérieur n'est pas fourni"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130629459",
+   "path": "designs/maquettes-printful/v4/housse-coussin-portrait-animal/housse-dimensions.jpg",
+   "alt": "Dimensions de la housse de coussin : 45 × 45 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130924371",
+   "path": "designs/maquettes-printful/v4/plaid-portrait-animal/plaid-dimensions.jpg",
+   "alt": "Dimensions du plaid : 76 × 102 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130662227",
+   "path": "designs/maquettes-printful/v4/galerie/tote-detail.jpg",
+   "alt": "Broderie « Maman de Biscuit » en gros plan sur le tote bag en coton"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130694995",
+   "path": "designs/maquettes-printful/v4/galerie/tote-1.jpg",
+   "alt": "Tote bag en coton brodé « Maman de Biscuit », modèle Chien"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130727763",
+   "path": "designs/maquettes-printful/v4/galerie/tote-2.jpg",
+   "alt": "Tote bag en coton brodé « Maman de Caramel », modèle Chat"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130760531",
+   "path": "designs/maquettes-printful/v4/galerie/tote-3.jpg",
+   "alt": "Tote bag en coton brodé « Maman de Biscuit », modèle Pattes"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130793299",
+   "path": "designs/maquettes-printful/v4/tote-bag-brode-maman-de/tote-dimensions.jpg",
+   "alt": "Dimensions du tote bag : 38 × 42 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130957139",
+   "path": "designs/maquettes-printful/v4/galerie/souvenir-1-40.jpg",
+   "alt": "Affiche souvenir 30 × 40 cm, modèle Étoiles, avec la photo du chien, son prénom et ses années"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717130989907",
+   "path": "designs/maquettes-printful/v4/galerie/souvenir-2-21.jpg",
+   "alt": "Affiche souvenir 21 × 30 cm, modèle Arc discret, avec la photo du chat et son prénom"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717131022675",
+   "path": "designs/maquettes-printful/v4/galerie/souvenir-1-21.jpg",
+   "alt": "Affiche souvenir 21 × 30 cm, modèle Étoiles, avec la photo du chien, son prénom et ses années"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717131055443",
+   "path": "designs/maquettes-printful/v4/galerie/souvenir-2-40.jpg",
+   "alt": "Affiche souvenir 30 × 40 cm, modèle Arc discret, avec la photo du chat, son prénom et ses années"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717131088211",
+   "path": "designs/maquettes-printful/v4/affiche-souvenir-animal/souvenir-comparaison-tailles.jpg",
+   "alt": "Affiche souvenir : comparaison des formats 21 × 30 cm et 30 × 40 cm"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717363708243",
+   "path": "designs/maquettes-printful/v4/galerie/bandana-porte-pattes.jpg",
+   "alt": "Chien portant le bandana personnalisé au prénom Biscuit, modèle Pattes"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717363741011",
+   "path": "designs/maquettes-printful/v4/galerie/bandana-porte-rayures.jpg",
+   "alt": "Chien portant le bandana personnalisé au prénom Biscuit, modèle Rayures"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717363773779",
+   "path": "designs/maquettes-printful/v4/galerie/bandana-porte-etoiles.jpg",
+   "alt": "Chien portant le bandana personnalisé au prénom Biscuit, modèle Étoiles"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717363806547",
+   "path": "designs/maquettes-printful/v3/bandana-personnalise/bandana-4-pliage.jpg",
+   "alt": "Comment plier et nouer le bandana en 3 étapes"
+  },
+  {
+   "id": "gid://shopify/MediaImage/64717363839315",
+   "path": "designs/maquettes-printful/v3/bandana-personnalise/bandana-5-tailles.jpg",
+   "alt": "Guide des tailles du bandana : S 44 cm, M 54 cm, L 64 cm"
+  }
+ ],
+ "ajouts": [
+  {
+   "handle": "mug-portrait-animal",
+   "path": "designs/maquettes-printful/v4/galerie/noir-2.jpg",
+   "alt": "Mug photo noir brillant, modèle Médaillon, avec la photo d'un chat et le prénom Caramel"
+  },
+  {
+   "handle": "mug-portrait-animal",
+   "path": "designs/maquettes-printful/v4/galerie/noir-3.jpg",
+   "alt": "Mug photo noir brillant, modèle Géométrique, avec la photo d'un chien et le prénom Biscuit"
+  },
+  {
+   "handle": "affiche-portrait-animal-30x40",
+   "path": "designs/maquettes-printful/v4/galerie/affiche40-situation.jpg",
+   "alt": "Grande affiche 30 × 40 cm accrochée au mur d'une cuisine"
+  },
+  {
+   "handle": "plaid-portrait-animal",
+   "path": "designs/maquettes-printful/v4/galerie/plaid-detail.jpg",
+   "alt": "Plaid personnalisé plié : toucher doux et couleurs en gros plan"
+  },
+  {
+   "handle": "bandana-personnalise",
+   "path": "designs/maquettes-printful/v4/galerie/bandana-pattes.jpg",
+   "alt": "Bandana personnalisé à plat, modèle Pattes, avec le prénom Biscuit"
+  },
+  {
+   "handle": "bandana-personnalise",
+   "path": "designs/maquettes-printful/v4/galerie/bandana-detail.jpg",
+   "alt": "Bandana personnalisé en gros plan : tissu, ourlet et prénom imprimé"
+  }
+ ]
+}

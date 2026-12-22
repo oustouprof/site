@@ -1,0 +1,45 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Stories : où coller les autocollants, ordre des « à la une »</title>
+<link rel="stylesheet" href="../../outils/base.css">
+<!-- À rendre après stories.html : node ../../outils/rendu.cjs images guide.html ../guides
+     Aide-mémoire pour le fondateur, à ne pas publier. Coordonnées en pixels de la story (1080 x 1920). -->
+<style>
+.visuel{padding:64px 60px}
+h1{font-size:76px;margin-bottom:14px}
+.intro{font-size:32px;line-height:1.4;color:var(--gris);margin-bottom:36px}
+.g{display:grid;grid-template-columns:repeat(3,300px);gap:34px 30px}
+.v{position:relative;width:300px;height:533px;overflow:hidden;box-shadow:0 0 0 2px #c9d0de}
+.v img{width:300px;display:block}
+.s{position:absolute;border:4px dashed #1B2A4A;background:rgba(255,255,255,.94);color:#1B2A4A;font-weight:700;font-size:21px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.1}
+.l{font-size:25px;line-height:1.35;margin-top:14px}.l b{display:block;font-size:28px}
+.une{display:grid;grid-template-columns:200px 1fr;gap:34px;align-items:center;margin-bottom:30px}
+.une>div:first-child{width:200px;height:200px;border-radius:50%;overflow:hidden;position:relative}
+.une>div:first-child img{position:absolute;width:200px;left:0;top:-78px}
+.une b{font:600 46px/1.15 Fraunces}.une p{font-size:31px;line-height:1.38}
+</style><body><script>
+const S={
+'01-ouverture':['Lien',80,900,600,140,'1. Ouverture','Lien vers la boutique'],
+'02-son-prenom':['Question',240,985,540,290,'2. Son prénom','Question, dans la médaille'],
+'03-chien-ou-chat':['Sondage',150,610,720,340,'3. Chien ou chat','Sondage : Chien / Chat'],
+'04-un-deux-ou-trois':['Sondage',548,1180,392,320,'4. 1, 2 ou 3','Sondage : 1 / 2 / 3'],
+'05-bienvenue10':['Lien',80,1080,600,150,'5. Code −10 %','Lien vers la boutique'],
+'06-delais':['Lien',210,1375,560,120,'6. Délais','Lien vers la FAQ'],
+'07-guide-photo':['Lien',80,1360,600,130,'7. Guide photo','Lien vers le guide photo'],
+'08-pose-ta-question':['Question',190,1165,640,320,'8. Questions','Question, sous le titre'],
+'09-comment-ca-marche':[null,0,0,0,0,'9. Bonus : comment','Aucun autocollant'],
+'10-quelle-affiche':['Sondage',548,1180,392,320,'10. Bonus : affiches','Sondage : 1 / 2 / 3']};
+const k=300/1080;
+const v=n=>{const[t,x,y,w,h,a,b]=S[n];return `<div><div class="v"><img src="../${n}.jpg">${t?`<div class="s" style="left:${x*k}px;top:${y*k}px;width:${w*k}px;height:${h*k}px">${t}</div>`:''}</div><p class="l"><b>${a}</b>${b}</p></div>`};
+const page=(nom,t,i,c)=>`<section class="visuel vertical" data-nom="${nom}"><h1>${t}</h1><p class="intro">${i}</p>${c}</section>`;
+const n=Object.keys(S), aide='Aide-mémoire, à ne pas publier. Le cadre en pointillés montre la place de l’autocollant.';
+const une=(i,t,s)=>`<div class="une"><div><img src="../../profil/${i}.png"></div><div><b>${t}</b><p>${s}</p></div></div>`;
+document.body.innerHTML=
+ page('ou-coller-1','Où coller (1 sur 2)',aide,`<div class="g">${n.slice(0,6).map(v).join('')}</div>`)+
+ page('ou-coller-2','Où coller (2 sur 2)',aide,`<div class="g">${n.slice(6).map(v).join('')}</div>`)+
+ page('ordre-a-la-une','Les 5 à la une','Aide-mémoire, à ne pas publier. Publie d’abord les 6 stories, puis crée les à la une <b>dans cet ordre</b> : la dernière créée passe en premier sur ton profil.',
+  une('une-5-questions','1re à créer : Questions','Story 8, « Pose ta question ».')+
+  une('une-4-guide-photo','2e : Guide photo','Story 7, « La bonne photo ».')+
+  une('une-3-delais','3e : Délais','Story 6, « Les délais, sans flou ».')+
+  une('une-2-modeles','4e : Modèles','Stories 4 et 10, les mugs puis les affiches.')+
+  une('une-1-comment-ca-marche','5e : Mode d’emploi','Story 9, « Comment ça marche ? ».')+
+  `<p class="intro" style="margin-top:10px;color:var(--nuit)"><b>Sur le profil, de gauche à droite :</b><br>Mode d’emploi · Modèles · Délais · Guide photo · Questions.</p>`);
+</script></body></html>

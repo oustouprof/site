@@ -1,0 +1,232 @@
+[
+ {
+  "title": "Bandana personnalisé au prénom de votre chien ou chat",
+  "handle": "bandana-personnalise",
+  "productType": "Bandana",
+  "tags": [
+   "accessoire",
+   "bandana",
+   "cadeau",
+   "chat",
+   "chien",
+   "personnalisable"
+  ],
+  "collections": [
+   "gid://shopify/Collection/713958097235",
+   "gid://shopify/Collection/713911009619",
+   "gid://shopify/Collection/713911042387",
+   "gid://shopify/Collection/713911075155",
+   "gid://shopify/Collection/713980313939"
+  ],
+  "descriptionHtml": "<p><strong>Son prénom, noué autour du cou.</strong> Un bandana en tissu bleu nuit et rose poudré, avec le prénom de votre chien ou de votre chat écrit en grand dans la pointe. Pas de photo à envoyer : il suffit de taper le prénom.</p>\n<p><strong>Bon à savoir :</strong> c'est un bandana classique, un carré de tissu à plier en triangle et à nouer. Il n'a ni boucle ni attache. Les tailles M et L peuvent aussi se porter par vous.</p>\n<h3>Ce que vous recevez</h3>\n<ul>\n<li>Un bandana carré en tissu léger : 65 % polyester recyclé, 35 % polyester (100 g/m²), bords ourlés.</li>\n<li>Le motif choisi imprimé sur une face, envers blanc.</li>\n<li>Le prénom écrit une fois, dans un coin : il se lit bien droit quand le bandana est plié en triangle, pointe en bas.</li>\n<li>Fabriqué à la demande en Lettonie.</li>\n</ul>\n<h3>Les 3 modèles</h3>\n<ul>\n<li><strong>Pattes</strong> : des petites pattes roses et blanches sur fond bleu nuit.</li>\n<li><strong>Rayures</strong> : de larges rayures bleu nuit et rose poudré.</li>\n<li><strong>Étoiles</strong> : des étoiles roses et blanches sur fond bleu nuit.</li>\n</ul>\n<h3>Quelle taille choisir ?</h3>\n<ul>\n<li><strong>S</strong> : 44 x 44 cm. Plié en triangle : environ 62 cm de long et 31 cm de haut. Tour de cou jusqu'à 35 cm environ.</li>\n<li><strong>M</strong> : 54 x 54 cm. Plié en triangle : environ 76 cm de long et 38 cm de haut. Tour de cou jusqu'à 50 cm environ.</li>\n<li><strong>L</strong> : 64 x 64 cm. Plié en triangle : environ 91 cm de long et 45 cm de haut. Tour de cou jusqu'à 65 cm environ.</li>\n</ul>\n<p>Les tours de cou sont des repères que nous avons calculés : la longueur du triangle, moins 25 cm pour faire le nœud. Mesurez le cou de votre animal avec un mètre souple avant de choisir. Les dimensions réelles peuvent varier d'environ 2,5 cm.</p>\n<p>Pour un chat ou un petit chien, même la taille S est ample : roulez le grand côté du triangle jusqu'à la bonne hauteur avant de nouer, le prénom reste visible.</p>\n<h3>Précaution</h3>\n<p>Bandana en tissu à nouer, ne remplace pas un collier. Ne laissez pas votre animal sans surveillance avec un accessoire autour du cou.</p>\n<h3>Comment se passe la personnalisation</h3>\n<ol>\n<li>Choisissez la taille et le modèle.</li>\n<li>Tapez le prénom de votre animal (14 caractères maximum, espaces compris) et vérifiez son orthographe : il est imprimé tel quel.</li>\n<li>C'est tout : le bandana part en fabrication après la commande.</li>\n</ol>\n<p>Plus le prénom est court, plus les lettres sont grandes.</p>\n<h3>Délais</h3>\n<p>Imprimé à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication, puis 4 à 10 jours ouvrés de livraison, soit environ 6 à 15 jours ouvrés au total. Les délais peuvent être plus longs en période de fêtes : les commandes de fin d'année arrivent en janvier.</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu de fabrication : Europe (Lettonie). Composants d'origine : Chine ou Mexique.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n",
+  "variants": [
+   {
+    "optionValues": [
+     {
+      "optionName": "Taille",
+      "name": "S (44 x 44 cm)"
+     },
+     {
+      "optionName": "Modèle",
+      "name": "Pattes"
+     }
+    ],
+    "price": "39.90",
+    "sku": "PT-BAND-S-M1",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    }
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Taille",
+      "name": "S (44 x 44 cm)"
+     },
+     {
+      "optionName": "Modèle",
+      "name": "Rayures"
+     }
+    ],
+    "price": "39.90",
+    "sku": "PT-BAND-S-M2",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    }
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Taille",
+      "name": "S (44 x 44 cm)"
+     },
+     {
+      "optionName": "Modèle",
+      "name": "Étoiles"
+     }
+    ],
+    "price": "39.90",
+    "sku": "PT-BAND-S-M3",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    }
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Taille",
+      "name": "M (54 x 54 cm)"
+     },
+     {
+      "optionName": "Modèle",
+      "name": "Pattes"
+     }
+    ],
+    "price": "39.90",
+    "sku": "PT-BAND-M-M1",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    }
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Taille",
+      "name": "M (54 x 54 cm)"
+     },
+     {
+      "optionName": "Modèle",
+      "name": "Rayures"
+     }
+    ],
+    "price": "39.90",
+    "sku": "PT-BAND-M-M2",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    }
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Taille",
+      "name": "M (54 x 54 cm)"
+     },
+     {
+      "optionName": "Modèle",
+      "name": "Étoiles"
+     }
+    ],
+    "price": "39.90",
+    "sku": "PT-BAND-M-M3",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    }
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Taille",
+      "name": "L (64 x 64 cm)"
+     },
+     {
+      "optionName": "Modèle",
+      "name": "Pattes"
+     }
+    ],
+    "price": "39.90",
+    "sku": "PT-BAND-L-M1",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    }
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Taille",
+      "name": "L (64 x 64 cm)"
+     },
+     {
+      "optionName": "Modèle",
+      "name": "Rayures"
+     }
+    ],
+    "price": "39.90",
+    "sku": "PT-BAND-L-M2",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    }
+   },
+   {
+    "optionValues": [
+     {
+      "optionName": "Taille",
+      "name": "L (64 x 64 cm)"
+     },
+     {
+      "optionName": "Modèle",
+      "name": "Étoiles"
+     }
+    ],
+    "price": "39.90",
+    "sku": "PT-BAND-L-M3",
+    "inventoryPolicy": "DENY",
+    "inventoryItem": {
+     "tracked": false,
+     "requiresShipping": true
+    }
+   }
+  ],
+  "status": "DRAFT",
+  "vendor": "Petite Truffe",
+  "seo": {
+   "title": "Bandana au prénom de votre chien ou chat | Petite Truffe",
+   "description": "Bandana à nouer avec le prénom de votre chien ou de votre chat, 3 tailles, 3 modèles. Fabriqué à la demande en Lettonie, livraison incluse en France."
+  },
+  "productOptions": [
+   {
+    "name": "Taille",
+    "values": [
+     {
+      "name": "S (44 x 44 cm)"
+     },
+     {
+      "name": "M (54 x 54 cm)"
+     },
+     {
+      "name": "L (64 x 64 cm)"
+     }
+    ]
+   },
+   {
+    "name": "Modèle",
+    "values": [
+     {
+      "name": "Pattes"
+     },
+     {
+      "name": "Rayures"
+     },
+     {
+      "name": "Étoiles"
+     }
+    ]
+   }
+  ]
+ }
+]

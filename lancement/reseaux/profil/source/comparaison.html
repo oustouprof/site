@@ -1,0 +1,10 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Photo de profil : cadrages comparés</title>
+<link rel="stylesheet" href="../../outils/base.css"><script src="signes.js"></script>
+<style>.b{display:flex;align-items:center;gap:44px;padding:0 50px;height:300px}.r{position:relative;overflow:hidden;border-radius:50%;flex:none;background:#1B2A4A}
+.b b{width:190px;font:600 26px Inter}.i{position:absolute;inset:0;width:1080px;height:1080px;transform-origin:0 0}</style>
+<section class="visuel" data-nom="comparaison-cadrages" data-png style="width:1080px;background:#121212"></section>
+<script>
+const V=[['A. Icône telle\u00a0quelle',368],['B. Disque presque plein',508],['C. Rose à fond perdu',600]];
+const rond=(px,t)=>`<div class="r" style="width:${t}px;height:${t}px"><div class="i" style="transform:scale(${t/1080})">${disque(px)}</div></div>`;
+document.querySelector('.visuel').innerHTML=['#FFFFFF','#121212'].map(f=>`<div style="background:${f};color:${f=='#FFFFFF'?'#1B2A4A':'#fff'}">`+V.map(([n,p])=>`<div class="b"><b>${n}</b>${[240,110,56,40,32].map(t=>rond(p,t)).join('')}</div>`).join('')+'</div>').join('');
+</script></html>

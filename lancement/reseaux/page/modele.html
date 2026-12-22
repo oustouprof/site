@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Kit Petite Truffe</title>
+<meta name="claude:search" content="Kit de lancement TikTok et Instagram d'une boutique d'objets personnalisés chien et chat. On y copie le pseudo, les bios et les légendes, on y regarde et télécharge les photos de profil, vidéos, carrousels et stories, et on coche les étapes. Bleu nuit et rose poudré, avec un aperçu de profil.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111c33);--ink:light-dark(#1b2a4a,#f6edf1);--doux:light-dark(#5b6475,#b9c0cf);--pale:light-dark(#fceff3,#1f2d4d);--rose:#e8a0b4;--nuit:#1b2a4a;--trait:light-dark(#e6d3da,#3a4a6e);--fort:light-dark(#a53d5f,#f3b3c4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,7vw,52px)}h2{font-size:clamp(28px,5vw,40px)}h3{font-size:21px}
+p{margin:0;max-width:68ch}a{color:inherit}
+.in{max-width:1120px;margin:auto;padding:0 18px}
+.haut{background:var(--rose);color:#1b2a4a}
+.haut .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:36px;align-items:end;padding-top:44px}
+.haut .txt{padding-bottom:44px;display:grid;gap:18px}
+.tel{background:#fff;color:#1b2a4a;border-radius:28px 28px 0 0;padding:20px 18px 0;overflow:hidden;box-shadow:0 0 0 7px #1b2a4a}
+.tel .id{display:grid;grid-template-columns:86px minmax(0,1fr);gap:16px;align-items:center}
+.tel .id img{width:86px;border-radius:50%}
+.tel b{display:block}.tel p{font-size:14px;line-height:1.45;white-space:pre-line;margin:12px 0}
+.gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin:0 -18px}
+.gr img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav a{background:#1b2a4a;color:#fff;text-decoration:none;padding:11px 16px;border-radius:12px;font-weight:600}
+section{padding:52px 0}section .in{display:grid;gap:24px}.pale{background:var(--pale)}.nuit{background:var(--nuit);color:#fff}
+button{font:600 16px Inter,sans-serif;min-height:44px;border:0;border-radius:12px;padding:10px 16px;background:var(--rose);color:#1b2a4a;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--fort);outline-offset:3px}
+.etapes{list-style:none;margin:0;padding:0}
+.etapes li{border-top:1px solid var(--trait)}.etapes li:last-child{border-bottom:1px solid var(--trait)}
+.etapes label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:14px 0;cursor:pointer}
+.etapes input{width:24px;height:24px;margin:1px 0 0;accent-color:#b84a70}
+.etapes small{display:block;font-size:15px;color:var(--doux)}.etapes input:checked+span{opacity:.55;text-decoration:line-through}
+.nuit .etapes li{border-color:#465778}.nuit small{color:#c9d0df}
+.seg{display:inline-flex;border:2px solid var(--ink);border-radius:14px;padding:3px;justify-self:start;flex-wrap:wrap}
+.seg button{background:none;color:var(--ink)}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.copie{display:grid;gap:8px;padding-bottom:16px;border-top:1px solid var(--trait);padding-top:16px}
+.copie .l{display:flex;gap:12px;justify-content:space-between;align-items:center}
+.copie .t,.leg{white-space:pre-line;overflow-wrap:anywhere}
+.copie .t{font-size:18px}.copie .l b{font-size:15px;color:var(--doux)}
+.deux{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.profils{display:flex;gap:18px;flex-wrap:wrap;align-items:center}.profils img{width:96px;border-radius:50%}
+.pub{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px;border-top:2px solid var(--ink);padding-top:22px;align-items:start}
+.pub video,.un{width:100%;display:block;border-radius:14px;background:#1b2a4a}
+.car{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px}
+.car img{flex:none;width:86%;scroll-snap-align:start;border-radius:14px;display:block}
+.pub .c{display:grid;gap:14px;justify-items:start}
+.pubs{display:grid;gap:44px}.copie summary{border:0;font:600 16px Inter,sans-serif;padding:8px 0}#msg{gap:8px}details .pubs{margin-top:28px}summary{font:600 21px Fraunces,Georgia,serif;cursor:pointer;padding:14px 0;border-top:2px solid var(--ink)}
+.nav{display:flex;gap:8px;margin-top:8px;align-items:center}.nav span{font-size:15px;color:var(--doux)}
+.qui{font-size:15px;color:var(--doux)}.att{font-weight:600;color:var(--fort)}
+.bt{display:flex;gap:8px;flex-wrap:wrap}.bt .s{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.sto{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:26px 18px}
+.sto>div{display:grid;gap:10px;align-content:start}.sto img{width:100%;border-radius:12px;display:block;box-shadow:0 0 0 1px var(--trait)}.sto p{font-size:15px;overflow-wrap:anywhere}
+#dit{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:600;max-width:90vw;opacity:0;pointer-events:none}
+#dit.on{opacity:1}
+@media(max-width:760px){.haut .in,.pub,.deux{grid-template-columns:minmax(0,1fr)}.haut .in{gap:0;padding-top:30px}.haut .txt{padding-bottom:28px}.pub video{max-width:300px}section{padding:40px 0}}
+</style></head><body>
+<header class="haut"><div class="in"><div class="txt">
+<h1>Tes comptes TikTok et Instagram sont prêts à créer</h1>
+<p>Copie les textes, enregistre les images et les vidéos, publie. Rien n’est encore en ligne : c’est toi qui crées les comptes.</p>
+<nav><a href="#demain">Demain</a><a href="#textes">Textes</a><a href="#publier">Publier</a><a href="#stories">Stories</a><a href="#ouvrir">Ouvrir</a></nav></div>
+<div class="tel" id="tel"></div></div></header>
+<main>
+<section id="demain"><div class="in"><h2>Demain matin, dans l’ordre</h2><ul class="etapes" id="e1"></ul><h3>Les trois messages à envoyer</h3><div class="pubs" id="msg"></div></div></section>
+<section id="textes" class="pale"><div class="in"><h2>Les textes à copier</h2>
+<div class="seg" role="group" aria-label="État de la boutique"><button id="ferme" aria-pressed="true">Boutique fermée</button><button id="ouvert" aria-pressed="false">Boutique ouverte</button></div>
+<div class="deux"><div id="t1"></div><div id="t2"></div></div>
+<div class="profils" id="pp"></div></div></section>
+<section id="publier"><div class="in"><h2>Quoi publier, jour par jour</h2><p>Le jour 1 est le mardi 22 décembre. Si tu commences plus tard, décale tout. Les vidéos ont déjà leur musique et leurs bruitages : publie-les telles quelles, sans ajouter de son. Elles finissent par une page de vente : produit, prix, adresse du site et code BIENVENUE10, dits par une voix. À publier quand la boutique est ouverte. En attendant, prends la version sans offre, sous chaque vidéo.</p><p>Quand on voit un objet ou la boutique sur TikTok : Plus d’options, Divulgation de contenu, Ta marque. La voix est créée par ordinateur : signale-la à chaque fois. Sur Instagram, l’étiquette IA est demandée, et un reel sans étiquette est moins montré. Sur TikTok, active Contenu généré par l’IA.</p><div class="pubs" id="pubs"></div><details><summary>La suite, du jour 8 au jour 20</summary><div class="pubs" id="suite"></div></details></div></section>
+<section id="stories" class="pale"><div class="in"><h2>Les stories Instagram</h2><p>L’espace vide sur certaines images est voulu : il attend l’autocollant.</p><div class="sto" id="sto"></div></div></section>
+<section id="ouvrir" class="nuit"><div class="in"><h2>Avant de retirer le mot de passe</h2><p>Tant que ces points ne sont pas cochés, garde la boutique fermée et la bio « ouverture bientôt ». Personne d’autre que toi ne peut les faire.</p><ul class="etapes" id="e2"></ul></div></section>
+</main><div id="dit" role="status"></div>
+<script type="application/json" id="data">__DATA__</script>
+<script>{
+const K=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
+const h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const T=[],C=(s)=>T.push(s)-1;
+let tm;const dit=m=>{$('dit').textContent=m;$('dit').className='on';clearTimeout(tm);tm=setTimeout(()=>$('dit').className='',2600)};
+let ouvert=false,dl=null,mem={};
+try{mem=JSON.parse(localStorage.getItem('truffe-etapes')||'{}')}catch{}
+const bloc=(n,t)=>`<div class="copie"><div class="l"><b>${h(n)}</b><button data-c="${C(t)}">Copier</button></div><div class="t">${h(t)}</div></div>`;
+const save=(f,n)=>`<button class="s" data-f="${h(f)}" hidden>${h(n)}</button>`;
+const nom=f=>f.split('/').pop();
+function textes(){const b=K.bios,e=ouvert?'ouverte':'avant';
+$('t1').innerHTML=bloc('Pseudo, le même partout',K.pseudo)+bloc('Nom affiché',K.nom)+bloc('Si le pseudo est pris, dans cet ordre',K.replis.join('\n'));
+$('t2').innerHTML=bloc('Bio Instagram',b['instagram_'+e])+bloc('Bio TikTok',b['tiktok_'+e])+(ouvert?bloc('Lien Instagram',K.lien):'');
+$('ferme').setAttribute('aria-pressed',!ouvert);$('ouvert').setAttribute('aria-pressed',ouvert);
+$('tel').innerHTML=`<div class="id"><img src="profil/photo-profil-instagram.png" alt="Photo de profil : une truffe bleu nuit sur un rond rose"><div><b>${h(K.pseudo)}</b>${h(K.nom)}</div></div><p>${h(b['instagram_'+e])}</p><div class="gr">${K.grille.map(f=>`<img src="${h(f)}" alt="">`).join('')}</div>`;voir()}
+const media=p=>{const v=p.fichiers.filter(f=>/mp4$/.test(f)),i=p.fichiers.filter(f=>!/mp4$/.test(f));
+return v.length?`<video controls playsinline preload="none" poster="${h(p.couverture||'')}" src="${h(v[0])}"></video>`:i.length>1?`<div class="car" tabindex="0" aria-label="Images du carrousel, à faire défiler">${i.map((f,n)=>`<img loading="lazy" src="${h(f)}" alt="Image ${n+1} sur ${i.length}">`).join('')}</div><div class="nav"><button data-p="-1" aria-label="Image précédente">←</button><button data-p="1" aria-label="Image suivante">→</button><span>${i.length} images</span></div>`:`<img class="un" loading="lazy" src="${h(i[0])}" alt="${h(p.titre)}">`};
+const carte=p=>`<article class="pub"><div>${media(p)}</div><div class="c"><h3>${h(p.titre)}</h3><p class="qui">${p.jour?`Jour ${p.jour}, `:''}${h(p.quand)}, ${h(p.heure)} · ${h(p.reseau)}</p>${p.note?`<p class="att">${h(p.note)}</p>`:''}<p class="leg">${h(p.legende)}</p><div class="bt"><button data-c="${C(p.legende)}">Copier la légende</button>${p.fichiers.map((f,n)=>save(f,p.fichiers.length>1?(/mp4$/.test(f)?'Vidéo '+nom(f).replace('.mp4',''):'Image '+(n+1)):/mp4$/.test(f)?'Enregistrer la vidéo':'Enregistrer l’image')).join('')}${p.couverture?save(p.couverture,'Couverture'):''}</div>${p.sans?`<details><summary>Boutique encore fermée ? Version sans offre</summary><p>Même vidéo, sans prix, sans site et sans code. Une page de vente n’a de sens que si on peut acheter.</p><div class="bt"><button data-c="${C(p.sans.legende)}">Copier la légende sans offre</button>${save(p.sans.fichier,'Enregistrer la vidéo sans offre')}</div></details>`:''}</div></article>`;
+$('pubs').innerHTML=K.publications.filter(p=>p.jour<8).map(carte).join('');$('suite').innerHTML=K.publications.filter(p=>p.jour>7).map(carte).join('');
+$('sto').innerHTML=K.stories.map(s=>`<div><img loading="lazy" src="${h(s.fichier)}" alt=""><p>${h(s.quoi_faire)}</p><div class="bt">${save(s.fichier,'Enregistrer')}${s.lien?`<button data-c="${C(s.lien)}">Copier le lien</button>`:''}</div></div>`).join('');
+$('msg').innerHTML=K.messages.map(m=>`<div class="copie"><div class="l"><b>${h(m[0])}</b><button data-c="${C(m[2])}">Copier</button></div><p class="qui">${h(m[1])}</p><details><summary>Lire le message</summary><p class="leg">${h(m[2])}</p></details></div>`).join('');
+$('pp').innerHTML=`<img src="profil/photo-profil-tiktok.png" alt="Photo de profil Petite Truffe"><div class="bt">${save('profil/photo-profil-instagram.png','Photo Instagram')}${save('profil/photo-profil-tiktok.png','Photo TikTok')}${K.unes.map(u=>save(u[1],'Couverture '+u[0])).join('')}</div>`;
+for(const[i,l]of[['e1',K.demain],['e2',K.ouvrir]])$(i).innerHTML=l.map(([id,t,d])=>`<li><label><input type="checkbox" id="${id}" ${mem[id]?'checked':''}><span>${h(t)}${d?`<small>${h(d)}</small>`:''}</span></label></li>`).join('');
+function voir(){if(dl)document.querySelectorAll('[data-f]').forEach(b=>b.hidden=false)}
+textes();
+$('ferme').onclick=()=>{ouvert=false;textes()};$('ouvert').onclick=()=>{ouvert=true;textes()};
+document.addEventListener('change',e=>{if(e.target.type==='checkbox'){mem[e.target.id]=e.target.checked;try{localStorage.setItem('truffe-etapes',JSON.stringify(mem))}catch{}}});
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+if(b.dataset.p){const c=b.closest('.pub').querySelector('.car');c.scrollBy({left:b.dataset.p*c.firstElementChild.offsetWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});return}
+if(b.dataset.c){try{await navigator.clipboard.writeText(T[b.dataset.c]);dit('Copié')}catch{dit('Copie bloquée : appuie longuement sur le texte')}}
+if(b.dataset.f){dit('Préparation du fichier…');try{const r=await fetch(b.dataset.f);if(!r.ok)throw 0;await dl.save({filename:nom(b.dataset.f),data:await r.blob()});dit('Fichier proposé')}catch{dit('Fichier non enregistré')}}});
+Promise.resolve(window.claude?.use?.('downloads')).then(d=>{dl=d;voir()}).catch(()=>{});
+}</script></body></html>
