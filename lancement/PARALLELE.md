@@ -115,3 +115,22 @@ Rien n'est créé ni publié sur les réseaux : le fondateur crée les comptes.
 - **Reste à faire :** médiateur, bannière cookies, notice européenne « Garantie légale » à afficher (règlement (UE) 2025/1960), fiches produit à compléter avec le fabricant une fois l'adresse publique en ligne.
 - **Suite, 12 h 30 :** le fondateur a reçu un numéro SIREN (validé par l'INSEE le 21/12/2026). Le greffe doit encore valider, et le SIRET reste à relever. La page accepte maintenant un SIREN seul, avec « inscription au RCS et au RNE en cours ». Les valeurs ne sont pas dans le dépôt (public).
 - **À vérifier par le fondateur :** l'adresse de la boutique dans Shopify (Paramètres > Général) est différente de l'adresse déclarée de l'entreprise. Elle doit correspondre pour le paiement.
+
+## 22/12/2026, après-midi : marges recalculées, livraison offerte
+Prix Printful et port relus en direct ; 1 € = 1,0707 $ (BCE, 21/12) ; TVA à 20 % ; Shopify 1,5 % + 0,25 € ; cotisations 12,4 %. Hors abonnement, publicité et impôt. Toujours pas confirmé par une vraie facture.
+
+| Produit | Prix | Coût livré | Reste | Reste avec BIENVENUE10 |
+|---|---|---|---|---|
+| Mug « Maman de » | 29,90 € | 13,83 € | 11,66 € (39 %) | 9,09 € (34 %) |
+| Mug photo | 32,90 € | 15,13 € | 12,95 € (39 %) | 10,11 € (34 %) |
+| Affiche 21×30 | 34,90 € | 15,81 € | 13,98 € (40 %) | 10,98 € (35 %) |
+| Affiche 30×40 | 44,90 € | 19,31 € | 19,10 € (43 %) | 15,23 € (38 %) |
+| Tote brodé | 44,90 € | 20,31 € | 18,10 € (40 %) | 14,23 € (35 %) |
+| Duo de mugs | 54,90 € | 23,92 € | 23,10 € (42 %) | 18,37 € (37 %) |
+| Toile 20×25 | 59,90 € | 25,33 € | 25,99 € (43 %) | 20,84 € (39 %) |
+| Coffret affiche + mug | 61,90 € | 29,64 € | 23,40 € (38 %) | 18,07 € (32 %) |
+| Coffret toile + mug | 82,90 € | 39,16 € | 31,97 € (39 %) | 24,83 € (33 %) |
+
+- Le mug blanc coûte maintenant 6,95 $ (6,07 $ dans les anciens tableaux). Quatre produits passent juste sous la règle des 40 %.
+- État de la boutique relevé ce midi : mot de passe actif, 0 commande, paiement qui semble activé (à confirmer à l'écran), tarif « Standard » à 7,99 € encore affiché à côté de la livraison gratuite.
+- Politiques collées par le fondateur, à compléter : code postal et ville, SIREN, médiateur, mentions légales (version de Shopify en ligne), ajout photos à la confidentialité.
