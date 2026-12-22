@@ -47,6 +47,10 @@ def ecrire(img, handle, nom):
     p = os.path.join(OUT, handle, nom); os.makedirs(os.path.dirname(p), exist_ok=True)
     img.convert("RGB").save(p, "JPEG", quality=90, optimize=True, progressive=True)
     print("écrit", handle, nom)
+# mug noir : la zone d'impression est blanche (Printful), les couleurs claires ressortent
+_mug = mp.mug
+mp.mug = lambda photos, kind, des, cu, ink=False: _mug(photos, kind, des, cu, True)
+vf.mug_noir_honnete = lambda photos, des, cu=675: _mug(photos, "noir", des, cu, True)
 vf.BANDE = m3.BANDE = BAS
 vf.finir = lambda img, mention, *c: ecrire(img, c[0], c[-1])
 m3.finir = lambda img, mention, handle, nom, alt: ecrire(img, handle, nom)
@@ -55,5 +59,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--photos", required=True); ap.add_argument("--photos3", required=True)
     a = ap.parse_args()
+    vf.comparaison_mugs = lambda photos: None     # remplacée par galerie/noir-ou-blanc.jpg
     vf.main(a.photos); m3.INDEX = {}
     for f in (m3.affiche_30x40, m3.housse, m3.tote, m3.plaid, m3.souvenir): f(a.photos3)

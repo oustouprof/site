@@ -171,7 +171,7 @@ def fichier_impression(prenom, modele, cote_px):
 
 
 def cote_impression(taille):
-    return round(MESURE_CM[taille] / 2.54 * DPI)
+    return 4125   # zone officielle Printful pour S, M et L (API du 22/12/2026) : l'imprimeur met à l'échelle
 
 
 def valider(prenom):
@@ -195,7 +195,7 @@ def produire(prenom, modele, taille, sortie, px=None):
 
 
 # ------------------------------------------------------------------ maquettes
-S, BANDE = 1500, 78
+S, BANDE = 1500, 20
 M_MAQ = "Maquette : notre design sur une forme dessinée, ce n'est pas une photo du produit (prénom d'exemple)"
 M_SCH = "Maquette : schéma à l'échelle, ce n'est pas une photo du produit"
 VUS = []
@@ -212,9 +212,6 @@ def base(titre, sous=None):
 
 
 def finir(img, mention, nom, alt):
-    dr = ImageDraw.Draw(img)
-    dr.rectangle([0, S - BANDE, S, S], fill=NUIT)
-    dr.text((S / 2, S - BANDE / 2), mention, font=police("Inter-Regular.otf", 28), fill=BLANC, anchor="mm")
     os.makedirs(MAQUETTES, exist_ok=True)
     p = os.path.join(MAQUETTES, nom)
     img.save(p, "JPEG", quality=88, optimize=True, progressive=True)

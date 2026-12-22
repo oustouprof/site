@@ -5,59 +5,105 @@
       "printful_produit": 268,
       "printful_variante": 8947,
       "nom_printful": "Enhanced Matte Paper Poster 21×30 cm",
-      "taille_px": [2480, 3543],
+      "taille_px": [
+        2480,
+        3543
+      ],
       "dpi": 300,
       "fond": "plein",
-      "modeles": ["1 Arche", "2 Médaillon", "3 Géométrique"],
-      "note": "à vérifier",
+      "modeles": [
+        "1 Arche",
+        "2 Médaillon",
+        "3 Géométrique"
+      ],
+      "note": "confirmé",
       "statut_ids": "confirmé",
-      "statut_taille": "à vérifier",
+      "statut_taille": "confirmé (API Printful, 22/12/2026)",
       "detail": "21 x 30 cm à 300 dpi (calcul). Fond perdu non confirmé : textes et photo à plus de 120 px des bords."
     },
     "mug-maman-de": {
       "printful_produit": 19,
       "printful_variante": 1320,
       "nom_printful": "White Glossy Mug 11 oz",
-      "taille_px": [2700, 1050],
+      "taille_px": [
+        2700,
+        1050
+      ],
       "dpi": 300,
       "fond": "transparent",
-      "modeles": ["1 Classique", "2 Badge et pattes", "3 Étoiles"],
-      "note": "à vérifier",
+      "modeles": [
+        "1 Classique",
+        "2 Badge et pattes",
+        "3 Étoiles"
+      ],
+      "note": "confirmé",
       "statut_ids": "confirmé",
-      "statut_taille": "à vérifier",
+      "statut_taille": "confirmé (API Printful, 22/12/2026)",
       "detail": "Tour complet 9 x 3,5 po à 300 dpi (hypothèse). Anse sur les bords gauche et droit : rien d'important à moins de 150 px des bords. Option --prefixe \"Papa de\" pour le duo."
     },
     "toile-portrait-animal": {
       "printful_produit": 3,
       "printful_variante": 19293,
       "nom_printful": "Canvas (in) 8″×10″",
-      "taille_px": [2400, 3000],
+      "taille_px": [
+        3300,
+        3900
+      ],
       "dpi": 300,
       "fond": "plein",
-      "modeles": ["1 Arche", "2 Médaillon", "3 Géométrique"],
-      "note": "à vérifier",
+      "modeles": [
+        "1 Arche",
+        "2 Médaillon",
+        "3 Géométrique"
+      ],
+      "note": "confirmé",
       "statut_ids": "confirmé",
-      "statut_taille": "à vérifier",
-      "detail": "Face 8 x 10 po à 300 dpi (calcul). Le design doit couvrir toute la zone d'impression. Bords du châssis (miroir, couleur unie ou image prolongée) non documentés publiquement : option --bord-toile miroir (marge de 375 px = 1,25 po par côté, soit 3150 x 3750 px, épaisseur supposée, réglable avec --marge-toile). Dimensions exactes à confirmer dans l'éditeur de commande Printful."
+      "statut_taille": "confirmé (API Printful, 22/12/2026)",
+      "detail": "Zone officielle 11 x 13 po à 300 dpi : face 2400 x 3000 px + 450 px de tranche par côté. Le script prolonge la couleur du bord (--bord-toile etendu, par défaut)."
     },
     "mug-portrait-animal": {
       "variantes": [
-        {"couleur": "noir brillant", "printful_produit": 300, "printful_variante": 9323, "nom_printful": "Black Glossy Mug (11 oz)"},
-        {"couleur": "blanc, intérieur rose", "printful_produit": 403, "printful_variante": 12578, "nom_printful": "Ceramic Mug with Color Inside (Pink / 11 oz)"}
+        {
+          "couleur": "noir brillant",
+          "printful_produit": 300,
+          "printful_variante": 9323,
+          "nom_printful": "Black Glossy Mug (11 oz)"
+        },
+        {
+          "couleur": "blanc, intérieur rose",
+          "printful_produit": 403,
+          "printful_variante": 12578,
+          "nom_printful": "Ceramic Mug with Color Inside (Pink / 11 oz)"
+        }
       ],
-      "taille_px": [2700, 1050],
+      "taille_px": [
+        2700,
+        1050
+      ],
       "dpi": 300,
       "fond": "transparent",
-      "modeles": ["1 Arche", "2 Médaillon", "3 Géométrique"],
-      "note": "à vérifier",
+      "modeles": [
+        "1 Arche",
+        "2 Médaillon",
+        "3 Géométrique"
+      ],
+      "note": "confirmé",
       "statut_ids": "confirmé",
-      "statut_taille": "à vérifier",
-      "detail": "Même fichier pour les deux variantes : le design de l'affiche (990 px de haut) répété deux fois, centres à x = 675 et x = 2025. Format 2700 x 1050 non confirmé officiellement. Mug noir : rendu des couleurs claires (encre blanche ou non) à confirmer."
+      "statut_taille": "confirmé (API Printful, 22/12/2026)",
+      "detail": "Zone officielle : 2700 x 1050 px (blanc intérieur rose), 2250 x 925 px (noir, Printful réduit le fichier). Sur le mug noir, la zone d'impression est blanche et Printful imprime le noir autour : les couleurs claires ressortent bien."
     },
     "coffret-toile-mug": {
       "fichiers": [
-        {"suffixe": "-toile", "gabarit": "toile-portrait-animal", "modele": "N (1 Arche, 2 Médaillon, 3 Géométrique)"},
-        {"suffixe": "-mug", "gabarit": "mug-maman-de", "modele": "N assorti (1 Classique, 2 Badge et pattes, 3 Étoiles)"}
+        {
+          "suffixe": "-toile",
+          "gabarit": "toile-portrait-animal",
+          "modele": "N (1 Arche, 2 Médaillon, 3 Géométrique)"
+        },
+        {
+          "suffixe": "-mug",
+          "gabarit": "mug-maman-de",
+          "modele": "N assorti (1 Classique, 2 Badge et pattes, 3 Étoiles)"
+        }
       ],
       "note": "à vérifier",
       "statut_ids": "confirmé",
@@ -68,78 +114,154 @@
       "printful_produit": 268,
       "printful_variante": 8948,
       "nom_printful": "Enhanced Matte Paper Poster 30×40 cm",
-      "taille_px": [3543, 4724],
+      "taille_px": [
+        3543,
+        4724
+      ],
       "dpi": 300,
       "fond": "plein",
-      "modeles": ["1 Arche", "2 Médaillon", "3 Géométrique"],
-      "note": "à vérifier",
+      "modeles": [
+        "1 Arche",
+        "2 Médaillon",
+        "3 Géométrique"
+      ],
+      "note": "confirmé",
       "statut_ids": "confirmé",
-      "statut_taille": "à vérifier dans l'éditeur Printful",
+      "statut_taille": "confirmé (API Printful, 22/12/2026)",
       "detail": "30 x 40 cm à 300 dpi (calcul). Mêmes designs que l'affiche 21 x 30, viewBox élargi (fond prolongé, rien d'étiré). API 21/12/2026 : 11,44 $, ateliers EU_LV et EU_ES en stock."
     },
     "housse-coussin-portrait-animal": {
       "printful_produit": 89,
       "printful_variante": 4568,
       "nom_printful": "All-Over Print Basic Pillow Case 18×18",
-      "taille_px": [2850, 2850],
+      "taille_px": [
+        2850,
+        2850
+      ],
       "dpi": 150,
       "fond": "plein",
-      "fichiers": ["recto (front)", "verso (back) : -verso.png, couleur unie du modèle"],
-      "modeles": ["1 Arche", "2 Médaillon", "3 Géométrique"],
-      "note": "à vérifier",
+      "fichiers": [
+        "recto (front)",
+        "verso (back) : -verso.png, couleur unie du modèle"
+      ],
+      "modeles": [
+        "1 Arche",
+        "2 Médaillon",
+        "3 Géométrique"
+      ],
+      "note": "confirmé",
       "statut_ids": "confirmé",
-      "statut_taille": "à vérifier dans l'éditeur Printful",
+      "statut_taille": "confirmé (API Printful, 22/12/2026)",
       "detail": "L'API donne dimensions 19x19 (po) : fichier 19 po à 150 dpi = 2850 px (l'étude prévoyait 2700). Couture supposée 75 px par côté ; visage et prénom à plus de 230 px du bord du fichier (> 2,5 cm du bord fini). Verso sans surcoût selon l'API. Option fil de couture blanc/noir. Coussin intérieur non fourni. API : 14,51 $, EU_LV seulement."
     },
     "tote-bag-brode-maman-de": {
       "printful_produit": 1553,
       "printful_variante": 49323,
       "nom_printful": "BagBase W101 | Bag of Life - Long Handles (fiche : Cotton Color Tote Bag | Westford Mill W101)",
-      "taille_px": [1200, 1200],
+      "taille_px": [
+        1200,
+        1200
+      ],
       "dpi": 300,
       "fond": "transparent",
       "technique": "EMBROIDERY",
       "emplacement": "embroidery_apparel_front",
-      "fils": {"1966 Navy": "#333366", "1910 Flamingo": "#CC3366"},
+      "fils": {
+        "1966 Navy": "#333366",
+        "1910 Flamingo": "#CC3366"
+      },
       "prenom_max_caracteres": 14,
-      "modeles": ["1 Chien", "2 Chat", "3 Pattes"],
-      "note": "à vérifier",
+      "modeles": [
+        "1 Chien",
+        "2 Chat",
+        "3 Pattes"
+      ],
+      "note": "confirmé",
       "statut_ids": "confirmé",
-      "statut_taille": "à vérifier dans l'éditeur Printful",
+      "statut_taille": "confirmé (API Printful, 22/12/2026)",
       "detail": "Broderie ≈ 10 x 10 cm (4 po à 300 dpi, hypothèse), 2 couleurs de fil par modèle, aplats sans dégradé. Texte « Maman de » + prénom (option --prefixe). L'API indique un supplément de 2,95 $ pour embroidery_apparel_front (et autant pour le dos) : l'avant semble facturé en plus du prix de base 10,18 $. Zone maximale, supplément et rendu des petits textes à confirmer. EU_LV seulement."
     },
     "plaid-portrait-animal": {
       "printful_produit": 395,
       "printful_variante": 22609,
       "nom_printful": "All-Over Print Minky Blanket 30″×40″",
-      "taille_px": [4500, 6000],
+      "taille_px": [
+        4950,
+        6450
+      ],
       "dpi": 150,
       "fond": "plein",
-      "modeles": ["1 Arche", "2 Médaillon", "3 Géométrique"],
-      "note": "à vérifier",
+      "modeles": [
+        "1 Arche",
+        "2 Médaillon",
+        "3 Géométrique"
+      ],
+      "note": "confirmé",
       "statut_ids": "confirmé",
-      "statut_taille": "à vérifier dans l'éditeur Printful",
-      "detail": "30 x 40 po (76 x 102 cm) à 150 dpi (calcul), portrait. Adapté de plaid_designs.py (hauteur prolongée sans étirer). Impression une face, verso blanc. Orientation et marge d'ourlet à confirmer. API : 24,62 $, EU_LV seulement. La description Printful parle d'« hypoallergenic » et « flame retardant » : non repris sur la fiche."
+      "statut_taille": "confirmé (API Printful, 22/12/2026)",
+      "detail": "Zone officielle 33 x 43 po à 150 dpi : design 4500 x 6000 + 225 px de bord prolongé."
     },
     "affiche-souvenir-animal": {
       "variantes": [
-        {"taille": "21x30", "printful_produit": 268, "printful_variante": 8947, "taille_px": [2480, 3543]},
-        {"taille": "30x40", "printful_produit": 268, "printful_variante": 8948, "taille_px": [3543, 4724]}
+        {
+          "taille": "21x30",
+          "printful_produit": 268,
+          "printful_variante": 8947,
+          "taille_px": [
+            2480,
+            3543
+          ]
+        },
+        {
+          "taille": "30x40",
+          "printful_produit": 268,
+          "printful_variante": 8948,
+          "taille_px": [
+            3543,
+            4724
+          ]
+        }
       ],
       "dpi": 300,
       "fond": "plein",
-      "modeles": ["1 Étoiles", "2 Arc discret"],
-      "note": "à vérifier",
+      "modeles": [
+        "1 Étoiles",
+        "2 Arc discret"
+      ],
+      "note": "confirmé",
       "statut_ids": "confirmé",
-      "statut_taille": "à vérifier dans l'éditeur Printful",
+      "statut_taille": "confirmé (API Printful, 22/12/2026)",
       "detail": "Designs de souvenir.py. Option --taille 21x30|30x40, dates facultatives --naissance et --depart (les deux ou aucune, ex. 2011 et 2025). API : 8,32 $ (21x30) et 11,44 $ (30x40), EU_LV et EU_ES."
     }
   },
   "controle_photo": {
-    "resolution_dpi_dans_le_cadre": {"refus_sous": 150, "ok_des": 200},
-    "resolution_dpi_dans_le_cadre_produits_150dpi": {"refus_sous": 100, "ok_des": 150, "produits": ["housse-coussin-portrait-animal", "plaid-portrait-animal"]},
-    "nettete_variance_laplacien": {"refus_sous": 50, "ok_des": 150, "mesure": "image ramenée à 1000 px max (ou à la taille du cadre imprimé), contraste étiré, 90e centile des carreaux 8 x 8"},
-    "exposition_luminosite_moyenne": {"refus_hors": [40, 225], "ok_entre": [70, 195]},
+    "resolution_dpi_dans_le_cadre": {
+      "refus_sous": 150,
+      "ok_des": 200
+    },
+    "resolution_dpi_dans_le_cadre_produits_150dpi": {
+      "refus_sous": 100,
+      "ok_des": 150,
+      "produits": [
+        "housse-coussin-portrait-animal",
+        "plaid-portrait-animal"
+      ]
+    },
+    "nettete_variance_laplacien": {
+      "refus_sous": 50,
+      "ok_des": 150,
+      "mesure": "image ramenée à 1000 px max (ou à la taille du cadre imprimé), contraste étiré, 90e centile des carreaux 8 x 8"
+    },
+    "exposition_luminosite_moyenne": {
+      "refus_hors": [
+        40,
+        225
+      ],
+      "ok_entre": [
+        70,
+        195
+      ]
+    },
     "note": "à vérifier",
     "detail": "Seuils réglés sur des photos de test synthétiques : à ajuster avec les premières vraies photos de clients."
   }

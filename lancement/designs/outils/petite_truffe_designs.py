@@ -524,7 +524,7 @@ def controle_photo(im, product, model, label="photo", avant_generation=True, tai
 # Bords du châssis : NON DOCUMENTÉS publiquement. Dimensions à confirmer dans l'éditeur de commande Printful.
 # =====================================================================
 TW, TH = 2400, 3000
-MARGE_MIROIR_PX = 375  # 1,25 po à 300 dpi : épaisseur de châssis SUPPOSÉE, à confirmer chez Printful
+MARGE_MIROIR_PX = 450  # 1,5 po à 300 dpi : zone officielle 3300 x 3900 px (API Printful, 22/12/2026)
 TOILE_NOTE = ("Toile 8 x 10 po (Printful 3 / 19293), face 2400 x 3000 px à 300 dpi (calcul, À CONFIRMER dans "
               "l'éditeur de commande Printful). Bords du châssis non documentés : voir l'option « bord-toile » du script.")
 AVERT_TOILE = ("ATTENTION toile : dimensions et bords (miroir, couleur unie ou image prolongée) À CONFIRMER dans "
@@ -541,6 +541,13 @@ def toile_svg(fn, name, mode, photo_b64=None):
     assert svg.count(head_old) == 1 and svg.count(bg_old) == 1, "gabarit d'affiche inattendu"
     svg = svg.replace(head_old, head_new).replace(bg_old, bg_new).replace(AFF_NOTE, TOILE_NOTE)
     return svg, ok, size, lines
+
+def bord_etendu(img, m):
+    """Ajoute m px sur les 4 côtés en prolongeant la couleur du bord (pas de texte répété sur la tranche)."""
+    import numpy as np
+    a = np.asarray(img.convert("RGB"))
+    return Image.fromarray(np.pad(a, ((m, m), (m, m), (0, 0)), mode="edge"))
+
 
 def bord_miroir(img, m):
     """Ajoute une marge de m px sur les 4 côtés, remplie par le bord de l'image en miroir."""
@@ -565,8 +572,8 @@ def bord_miroir(img, m):
 # =====================================================================
 MUG_PORTRAIT_H = MH - 60
 MUG_PORTRAIT_FACES = (675, 2025)
-AVERT_MUG = ("ATTENTION mug : le format 2700 x 1050 px n'est pas confirmé officiellement par Printful. "
-             "Vérifier dans l'éditeur de commande Printful (zone d'impression et position de l'anse).")
+AVERT_MUG = ("Mug : 2700 x 1050 px, zone officielle Printful pour les mugs blancs ; sur le mug noir (2250 x 925 px), "
+             "Printful réduit le même fichier pour le faire tenir. Zone imprimée blanche : le blanc ressort bien.")
 
 def mug_portrait_img(fn, name, mode, photo_b64=None):
     svg, ok, size, lines = fn(name, mode, photo_b64)
@@ -828,9 +835,12 @@ def _final_v3(product, model, name, b64, out, prefix=None, taille="21x30", naiss
     img = render_png(svg, w, h)
     if not transp:
         img = img.convert("RGB")
+    if product == "plaid-portrait-animal":   # zone officielle Printful : 33 x 43 po = 4950 x 6450 px
+        img = bord_etendu(img, 225)
+        w, h = img.size
     img.save(out, dpi=(dpi, dpi), optimize=True)
     open(base + ".svg", "w", encoding="utf-8").write(svg)
-    print(f"ATTENTION {product} : taille {w}x{h}px à {dpi} dpi calculée, À VÉRIFIER dans l'éditeur Printful.", file=sys.stderr)
+    print(f"{product} : taille {w}x{h}px à {dpi} dpi (zone officielle Printful, API du 22/12/2026).", file=sys.stderr)
     return _resultat(ok, out, w, h, size, lines, f", {dpi} dpi")
 
 def _resultat(ok, out, w, h, size, lines, extra=""):
@@ -842,6 +852,8 @@ def _resultat(ok, out, w, h, size, lines, extra=""):
 def _final_standard(product, model, name, b64, out, prefix=None):
     spec = PRODUCTS[product]
     mname, fn = spec["models"][model - 1]
+    if prefix and model in (2, 3):   # Badge et Étoiles : tout en capitales, comme « MAMAN DE »
+        prefix = prefix.upper()
     kwargs = {"prefix": prefix} if prefix and not spec["photo"] else {}
     svg, ok, size, lines = fn(name, "final" if b64 else "template", b64, **kwargs)
     w, h = spec["size"]
@@ -849,12 +861,15 @@ def _final_standard(product, model, name, b64, out, prefix=None):
     open(os.path.splitext(out)[0] + ".svg", "w", encoding="utf-8").write(svg)
     return _resultat(ok, out, w, h, size, lines)
 
-def _final_toile(model, name, b64, out, bord="aucun", marge=MARGE_MIROIR_PX):
+def _final_toile(model, name, b64, out, bord="etendu", marge=MARGE_MIROIR_PX):
     fn = AFF_MODELES[model - 1][1]
     svg, ok, size, lines = toile_svg(fn, name, "final" if b64 else "template", b64)
     img = render_png(svg, TW, TH)
     open(os.path.splitext(out)[0] + ".svg", "w", encoding="utf-8").write(svg)  # face seule
     extra = ", face seule"
+    if bord == "etendu":
+        img = bord_etendu(img, marge)
+        extra = f", face {TW}x{TH} + bord prolongé de {marge} px"
     if bord == "miroir":
         img = bord_miroir(img.convert("RGB"), marge)
         extra = f", face {TW}x{TH} + bord miroir de {marge} px"
@@ -870,7 +885,7 @@ def _final_mug_portrait(model, name, b64, out):
     print("Même fichier pour le mug noir (Printful 300 / 9323) et le mug blanc à intérieur rose (Printful 403 / 12578).")
     return _resultat(ok, out, MW, MH, round(size * MUG_PORTRAIT_H / AH, 1), lines, ", fond transparent")
 
-def build_final(product, model, name, photo, out, prefix=None, bord="aucun", marge=MARGE_MIROIR_PX,
+def build_final(product, model, name, photo, out, prefix=None, bord="etendu", marge=MARGE_MIROIR_PX,
                 taille="21x30", naissance=None, depart=None):
     a_photo = PRODUCTS[product]["photo"] if product in PRODUCTS else NOUVEAUX[product]["photo"]
     if product in V3 and model > V3[product]["modeles"]:
@@ -918,10 +933,10 @@ if __name__ == "__main__":
     ap.add_argument("--depart", help="affiche-souvenir-animal : date de départ (texte libre, avec --naissance)")
     ap.add_argument("--photo")
     ap.add_argument("--sortie")
-    ap.add_argument("--bord-toile", choices=["aucun", "miroir"], default="aucun",
-                    help="toile : aucun = face seule 2400x3000 ; miroir = marge en miroir autour (à confirmer chez Printful)")
+    ap.add_argument("--bord-toile", choices=["etendu", "miroir", "aucun"], default="etendu",
+                    help="toile : etendu (défaut) = 3300x3900, couleur du bord prolongée sur la tranche ; miroir ; aucun = face seule 2400x3000")
     ap.add_argument("--marge-toile", type=int, default=MARGE_MIROIR_PX,
-                    help=f"toile, avec --bord-toile miroir : largeur de la marge en px (défaut {MARGE_MIROIR_PX} = 1,25 po, à confirmer)")
+                    help=f"toile, avec --bord-toile miroir : largeur de la marge en px (défaut {MARGE_MIROIR_PX} = 1,25 po, zone officielle Printful)")
     ap.add_argument("--controle-seul", action="store_true", help="contrôler la photo sans produire de fichier")
     a = ap.parse_args()
     if a.tout:
