@@ -195,5 +195,37 @@ def v6_etapes():
     _vente(m, s, 12.458, "v6-etapes")
     return m, s
 
-TOUT = {"v1-prenom": v1_prenom, "v2-photo-affiche-chien": v2_chien, "v2-photo-affiche-chat": v2_chat, "v3-vote": v3_vote,
+def reel_ouverture():
+    """Reel du matin de l'ouverture : house au piano, 118 à la minute, 11 mesures. Drop sur « Et le voilà en affiche », cymbale sur « aujourd'hui » et sur le code.
+    La voix (voix/reel.mp3) court du début à la fin ; les instants viennent de source/reel-ouverture.html."""
+    A = [("A1", "E4", "G4", "C5"), ("F1", "E4", "A4", "C5"), ("G1", "D4", "G4", "B4"), ("C2", "E4", "G4", "B4", "D5"), ("A1", "E4", "G4", "C5"), ("F1", "E4", "A4", "C5"), ("G1", "D4", "G4", "B4"), ("C2", "E4", "G4", "C5"), ("A1", "E4", "G4", "C5"), ("F1", "E4", "A4", "C5"), ("G1", "D4", "G4", "B4")]
+    m = Prod(22.4, 11, A, graine=81, pompe=.6, large=-8); s = Bruits(m.d); s.voix = (.1, DV/"reel.mp3")
+    m.piste("piano", 1, 100, 60, 45); m.piste("guitare", 27, 90, 40, 30); m.piste("clochette", 9, 100, 80, 80)
+    creux = [(4.35, 7.2), (10.5, 12), (22.5, 24)]                    # silence sur « zéro au mur », puis avant les deux reprises
+    m.frappe("kick", [0, 4, 8, 12], sauf=creux); m.frappe("clap", [4, 12], sauf=creux); m.frappe("hat", range(16), acc=[.8, .4, .4, .5], sauf=creux)
+    m.frappe("ouvert", [2, 6, 10, 14], range(3, 11), sauf=creux); m.frappe("shaker", range(16), range(3, 11), acc=[1, .5, .7, .5], sauf=creux); m.frappe("conga1", [3, 11], v=.8, sauf=creux); m.frappe("conga2", [6, 14], v=.8, sauf=creux)
+    for i in range(11):
+        b = [1700, 2000, 2600][i] if i < 3 else 6000
+        if i != 1: m.plaque(i, "0:2 3:2 6:2 8:1.5 10:2 13:2" if i not in (2, 5) else "0:2 3:2 6:2 8:1.5", .8 if i < 3 else 1, bril=b, sombre=min(900, b/2)); m.joue("basse", basse_fm, i, "0:0:1.5 3:0:1.5 6:0:2 10:0:1.5 12:0:1 14:0:1.5" if i not in (2, 5) else "0:0:1.5 3:0:1.5 6:0:2")
+        if i != 1: m.clavier("guitare", i, "2:1 6:1 7:1 10:1 14:1" if i not in (2, 5) else "2:1 6:1 7:1", 88)
+        if i > 2 and i != 5: m.clavier("piano", i, "0:2 3:2 6:3 10:2 13:2", 94)
+    H = {0: "0:E5:2 3:G5:2 6:C6:2 8:B5:2 11:G5:2 14:E5:2", 2: "0:D5:2 3:G5:2 6:B5:2", 3: "0:G5:2 3:B5:2 6:D6:4 12:B5:2 14:G5:2", 4: "0:E5:2 3:G5:2 6:C6:2 10:B5:2 13:G5:2", 5: "0:A5:2 3:C6:2 6:E6:2", 6: "0:G5:2 3:B5:2 6:D6:4 12:B5:2 14:G5:2", 7: "0:G5:2 3:C6:2 6:E6:2 8:D6:2 11:C6:2 14:G5:2", 8: "0:E5:2 3:G5:2 6:C6:2 10:B5:2 13:G5:2", 9: "0:A5:2 3:C6:2 6:E6:2 8:C6:2 11:A5:2 14:C6:2", 10: "0:B5:2 3:D6:2 6:B5:2 8:G5:2 11:D5:2 14:B4:2"}
+    for i, h in H.items(): m.joue("pluck", pluck, i, h, .7 if i < 3 else 1)
+    m.drop(12, 1.5); m.drop(24, 1.5); m.mets("crash", m.sec(32), SONS["crash"], .7, seul=True)
+    for k in range(13): s.pose(.05+.16*k*(1+.02*k), tique(1900), .3)                    # la galerie défile
+    s.pose(2.2, bogue(.3), .9); s.pose(2.55, pop(220, .12), .5)                          # le mur vide
+    s.pose(3.72, souffle(.4, 900, 2200, .3), .25); s.pose(4.3, pop(560), .9); s.pose(4.42, souffle(.45, 500, 2600), .3)
+    s.pose(4.98, papier(.45), .7)
+    for j in range(7): s.pose(5.25+.085*j, touche(j), .7)
+    for x, h in ((6.05, 420), (7.42, 480), (8.2, 540)): s.pose(x-.1, souffle(.3, 600, 2600), .3); s.pose(x+.24, pop(h), .7)
+    s.pose(9.38, souffle(.4, 600, 2200), .3); s.pose(10.72, pop(600), .9)
+    for j in range(3): m.sync(10.86+.08*j, 1+j, 104, .7, "clochette")
+    s.pose(11.4, souffle(.5, 450, 3200, .5), .35)
+    for j in range(4): m.sync(12.36+.075*j, 1+2*(j % 2), 104-10*j, .7, "clochette")
+    s.pose(12.4, pop(440), .7); s.pose(13.07, pop(380), .7); s.pose(15.47, papier(.4), .7)
+    for j in range(11): s.pose(15.78+.05*(j+1), touche(j), .35)
+    s.pose(17.2, pop(660), .6); s.pose(19.42, souffle(.35, 600, 2400), .3); s.pose(19.95, pop(520), .9); s.pose(21.38, caisse(), .7); s.pose(22.05, souffle(.35, 600, 2400), .25)
+    return m, s
+
+TOUT = {"reel-ouverture": reel_ouverture, "v1-prenom": v1_prenom, "v2-photo-affiche-chien": v2_chien, "v2-photo-affiche-chat": v2_chat, "v3-vote": v3_vote,
         "v4-pov": v4_pov, "v5-bientot": v5_bientot, "v5-ouverture": v5_ouverture, "v6-etapes": v6_etapes}

@@ -27,7 +27,7 @@ Tout est prêt à publier depuis ton téléphone. Suis cette page de haut en bas
 - **Carrousel** : choisis les images dans l’ordre des lettres, a puis b puis c. Sur Instagram, garde le format 4:5, sans recadrer.
 - **Vidéo** : choisis l’image `…-couverture.jpg` du même nom comme couverture. Sur Instagram, une vidéo s’appelle un reel.
 - **Son** : chaque vidéo a déjà sa musique et ses bruitages, composés pour elle. **Publie-la telle quelle, sans ajouter de son.** À la fin, une voix dit l’adresse et le code. L’application affichera « son original » : c’est normal.
-- **Voix artificielle** : la voix de fin est créée par ordinateur (ElevenLabs). TikTok n’oblige pas à le signaler pour une simple narration, mais je conseille d’activer **Contenu généré par l’IA** dans Plus d’options : c’est plus honnête.
+- **Voix artificielle** : la voix est créée par ordinateur (ElevenLabs). **Sur Instagram, active l’étiquette IA** : elle est demandée pour une voix réaliste, et depuis décembre 2026 un reel sans étiquette est moins montré. Sur TikTok, active **Contenu généré par l’IA** dans Plus d’options : conseillé, pour l’honnêteté.
 - **TikTok, si on voit un objet ou la boutique** : Plus d’options, Divulgation de contenu, Ta marque.
 - Regarde la vidéo une fois en entier, puis publie. Réponds ensuite aux commentaires pendant 15 minutes.
 
@@ -37,6 +37,7 @@ Elle est fermée tant qu’un mot de passe la protège.
 
 - **Fermée** : publie tout ce qui est marqué « toujours » ou « boutique pas encore ouverte ». Il y a de quoi tenir 11 jours. Pas de lien, pas de code : pour les vidéos, prends la version du dossier `videos/sans-offre/` et enlève la phrase « Commande sur… » de la légende. Seule `videos/v5-bientot.mp4` peut annoncer le code, car elle dit « dès l’ouverture ».
 - **Ouverte** : prends les vidéos du dossier `videos/`. Elles finissent par la page de vente (produit, prix, atelierpetitetruffe.fr, code BIENVENUE10).
+- **Le matin de l’ouverture** : publie `videos/reel-ouverture.mp4` sur Instagram (légende dans `videos/reel-ouverture-legende.txt`), seulement si le paiement marche et que tu ouvres l’après-midi même.
 - **Le jour de l’ouverture** : publie `videos/v5-ouverture.mp4` et la story `stories/01-ouverture.jpg`, puis passe aux bios « boutique ouverte » et ajoute les liens (`textes/PROFILS.md`, parties 2 et 4).
 - **Pas encore ouverte au jour 12 ?** Attends pour les publications marquées « boutique ouverte ». Filme ton animal en attendant (`textes/PROFILS.md`, partie 8).
 

@@ -15,6 +15,17 @@
   },
   "publications": [
     {
+      "jour": 0,
+      "reseau": "Instagram",
+      "titre": "Reel du matin : « On ouvre aujourd’hui »",
+      "fichiers": [
+        "videos/reel-ouverture.mp4"
+      ],
+      "couverture": "videos/reel-ouverture-couverture.jpg",
+      "legende": "Le portrait personnalisé de ton chien ou de ton chat, en affiche, sur un mug ou sur une toile. La boutique ouvre cet après-midi !\n\nTu choisis sa plus belle photo, tu écris son prénom, et tu valides l’aperçu avant l’impression.\n\n👉 atelierpetitetruffe.fr\n−10 % sur ta première commande avec le code BIENVENUE10 (une fois par client, non cumulable).\n\nEnregistre ce reel pour garder le code, et envoie-le à quelqu’un qui a 1 000 photos de son chien ou de son chat.\n\nAlors, combien de photos de lui dans ton téléphone ?\n\nLivraison incluse en France métropolitaine. Commandes de fin d’année livrées en janvier. Maquettes, exemples illustrés. Voix créée par IA.\n\n#portraitchien #portraitchat #cadeaupersonnalisé #chien #chat",
+      "condition": "matin de l’ouverture"
+    },
+    {
       "jour": 1,
       "reseau": "TikTok",
       "titre": "Vidéo : le prénom sur le mug",

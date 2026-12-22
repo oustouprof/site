@@ -10,7 +10,8 @@ pubs=[]
 for p in k["publications"]:
     j,r=p["jour"],p["reseau"]; notes=[C.get(p["condition"],""),N.get((j,r),"")]
     if "v5-ouverture" in p["fichiers"][0]: notes=["À publier le jour où tu retires le mot de passe, seulement s’il y a encore 0 commande."]
-    pubs.append(dict(jour=j,quand=J[j],heure=H.get((j,r),"vers 18 h"),titre=p["titre"],reseau=r,fichiers=p["fichiers"],
+    if j==0: notes=["Seulement si tu ouvres cet après-midi et que le paiement marche. Sinon, publie « v5-bientot ». Active l’étiquette IA d’Instagram : la voix est artificielle."]  # reel-ouverture
+    pubs.append(dict(jour=j,quand=J[j] or "le matin de l’ouverture",heure=H.get((j,r),"vers 8 h" if j==0 else "vers 18 h"),titre=p["titre"],reseau=r,fichiers=p["fichiers"],
       couverture=p["couverture"] if p["fichiers"][0].endswith("mp4") else "",legende=p["legende"],sans=p.get("sans_offre"),note=" ".join(filter(None,notes))))
 def esp(x):  # espaces insécables devant la ponctuation française
     if isinstance(x,list): return [esp(y) for y in x]

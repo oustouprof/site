@@ -91,3 +91,10 @@ Rien n'est créé ni publié sur les réseaux : le fondateur crée les comptes.
 - La page de vente dure maintenant 8 à 9 secondes : l'adresse et le code arrivent quand la voix les dit, et la musique baisse sous la voix. Vidéos de 16,6 à 21,7 secondes.
 - Technique : `reseaux/videos/source/son/voix.py` (recréer une phrase), `son/voix/` (fichiers), `voix.js` (instants). La clé n'est ni dans le dépôt ni dans le code : elle est enregistrée dans l'environnement « Default » de Claude Code, et `.env` est ignoré par Git.
 - Les versions sans offre n'ont pas de voix. Si le code, l'adresse ou les conditions changent, il faut recréer la voix.
+
+## 22/12/2026, nuit : reel Instagram du matin de l'ouverture
+- Nouveau : `reseaux/videos/reel-ouverture.mp4` (22,4 s, voix de Chloé du début à la fin), sa couverture et `reel-ouverture-legende.txt`. Source : `reseaux/videos/source/reel-ouverture.html`, musique `reel_ouverture()` dans `son/morceaux.py`, voix `son/voix/reel.mp3`.
+- Message : « 1 000 photos de lui, 0 au mur ? », puis affiche 34,90 €, mug photo 32,90 €, toile 59,90 €, aperçu à valider, « On ouvre aujourd'hui, cet après-midi », adresse, BIENVENUE10, « Enregistre ce reel ».
+- **À publier seulement si la boutique ouvre l'après-midi même avec un paiement qui marche.** Relevé cette nuit dans Shopify : mot de passe actif, paiement pas encore opérationnel, 5 politiques encore en « Brouillon » avec environ 89 crochets, tarif de livraison « Standard » à 7,99 € encore actif alors que tout annonce « livraison incluse ».
+- Erreur vue sur la fiche « Grande affiche 30 × 40 » : elle dit que l'affiche 21 × 30 est à 39,90 €, alors qu'elle est à 34,90 €. Pas corrigé d'ici.
+- Règle Instagram (décembre 2026) : une voix artificielle réaliste doit porter l'étiquette IA, sinon le reel est moins recommandé. Valable pour toutes les vidéos avec la voix.
