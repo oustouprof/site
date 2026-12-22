@@ -30,7 +30,7 @@
 | Fournisseur | **Printful** (impression à la demande en Europe). App installée, commandes en confirmation manuelle |
 | Statut juridique | Micro-entreprise **déclarée le 21/12/2026** sur le guichet unique : vente à distance, début d'activité le 21/12/2026, nom commercial « Petite Truffe ». **SIRET en attente** (1 à 4 semaines) |
 | Modèle économique | Le client paie d'abord. Ensuite, le fondateur crée la commande dans Printful, qui débite sa carte. Pas de stock, pas d'échantillons (décision du fondateur) |
-| Boutique en ligne ? | **Non : protégée par mot de passe.** 11 produits actifs et 2 en brouillon (plaid, housse), derrière le mot de passe |
+| Boutique en ligne ? | **Oui, ouverte par le fondateur le 22/12/2026** (mot de passe retiré, vérifié dans Shopify). 11 produits actifs, 2 en brouillon (plaid, housse). 0 commande ce jour-là |
 | Commandes reçues | 0 (aucune commande test non plus) |
 
 **Verdict honnête pour le 22/12.** Ouvrir demain n'est possible que si **deux conditions** sont remplies :
@@ -371,3 +371,4 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - **22/12/2026, nuit (suite) :** 5 nouveaux produits actifs (12 en vente), tote à 49,90 €, accueil avec photos d'ambiance et bandeau BIENVENUE10, vignettes plus jolies, photo ajoutable sur la fiche produit, modèle de fiche souvenir, politiques et e-mails mis à jour.
 - **22/12/2026, nuit (fin) :** nouvelle identité et nouveau logo en ligne, bandana (13 produits), fiches SEO, 71 images remplacées, audit et corrections, campagne, contenu et e-mails prêts, études niches et fournisseurs, bilan.
 - **22/12/2026, journée :** 82 images réalistes sans bandeau, bandana porté, tailles d'impression officielles, correction du mug noir.
+- **22/12/2026, ouverture :** boutique ouverte par le fondateur. Contrôlé sur le site public : accueil, fiche, prénom, panier et livraison à 0 €. La page de paiement n'a pas pu être ouverte d'ici : à vérifier au téléphone. Reste ouvert dans les pages légales : médiateur non nommé, adresse incomplète et différente d'une page à l'autre, « [agent name] » dans les conditions de service. Ordre conseillé : proches, puis TikTok et Instagram, puis Meta Ads après les premières ventes.
