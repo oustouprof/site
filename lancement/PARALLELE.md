@@ -139,3 +139,12 @@ Prix Printful et port relus en direct ; 1 € = 1,0707 $ (BCE, 21/12) ; TVA à 2
 - Supprimé du « Profil général » : « Standard » à 7,99 €, avec sa variante gratuite dès 65 €. Il reste « Livraison standard (incluse) » à 0 € (active) et « Express » à 10,99 € (inactif). Pour le recréer : zone France, 7,99 €, gratuit dès 65 €.
 - **Correction de la note précédente :** ce tarif n'était sans doute pas montré aux clients. La boutique utilise la livraison par **marché**. Le marché France n'a qu'une option active : « Livraison standard (incluse) » à 0 €. **Pour changer la livraison au paiement, modifier le marché France (`marketUpdate`), pas le profil.**
 - À confirmer à l'écran pendant la commande test.
+
+## 22/12/2026, après-midi : rattacher les articles à Printful (demande du fondateur, PAS ENCORE FAIT)
+- **Constat :** l'application Printful est installée et son lieu d'expédition existe dans Shopify, mais aucune variante n'y est rattachée. La carte bancaire est enregistrée dans Printful.
+- **Prêt :** `designs/outils/relier_printful.py` (mode essai par défaut, testé seulement sur un faux serveur) et 5 images « À REMPLACER » dans `designs/printful-a-remplacer/`. 7 articles, 25 variantes.
+- **Pas rattachables ainsi :** les 2 coffrets et le duo de mugs (deux objets pour un seul article). Leurs commandes restent à créer à la main.
+- **Il manque :** une clé Printful « A single store », droit `sync_products` seulement (aucun droit sur les commandes), enregistrée en secret réseau pour `api.printful.com`.
+- **Avant de rattacher :** validation des commandes sur « Manual » dans Printful, confirmée par le fondateur. Sinon l'image « À REMPLACER » pourrait partir à l'impression.
+- **Ordre prévu :** un seul article d'abord (`PT-MUG-11-M1`), contrôle du stock et de la livraison dans Shopify, puis les autres.
+- Effet attendu : la commande arrive toute seule dans Printful en brouillon (client, adresse, bon produit). Il reste à remplacer l'image et à cliquer sur « Submit order ».
