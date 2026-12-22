@@ -227,5 +227,45 @@ def reel_ouverture():
     s.pose(17.2, pop(660), .6); s.pose(19.42, souffle(.35, 600, 2400), .3); s.pose(19.95, pop(520), .9); s.pose(21.38, caisse(), .7); s.pose(22.05, souffle(.35, 600, 2400), .25)
     return m, s
 
-TOUT = {"reel-ouverture": reel_ouverture, "v1-prenom": v1_prenom, "v2-photo-affiche-chien": v2_chien, "v2-photo-affiche-chat": v2_chat, "v3-vote": v3_vote,
+def annonce_ouverture():
+    """Annonce d'ouverture : disco-house en ré majeur, 128 à la minute, 16 mesures. Drops quand le panneau passe sur « Ouvert », sur « Gratuite » et sur la page finale.
+    La voix (voix/annonce.mp3) court du début à la fin ; les instants viennent de source/annonce-ouverture.html."""
+    D_, B_, G_, A_ = ("D2", "F#4", "A4", "D5"), ("B1", "F#4", "B4", "D5"), ("G1", "G4", "B4", "D5"), ("A1", "E4", "A4", "C#5")
+    A = [B_, G_, A_, D_, B_, G_, A_, D_, G_, A_, D_, B_, G_, A_, D_, D_]
+    m = Prod(30, 16, A, graine=118, pompe=.62, large=-9, pluck=-7); s = Bruits(m.d); s.voix = (.1, DV/"annonce.mp3")
+    m.piste("piano", 1, 105, 58, 45); m.piste("cordes", 48, 90, 74, 60); m.piste("guitare", 28, 92, 34, 30); m.piste("clochette", 9, 100, 80, 80)
+    creux = [(0, 3), (10.5, 12), (36, 38), (54.5, 56)]
+    m.frappe("kick", [0, 4, 8, 12], sauf=creux); m.frappe("clap", [4, 12], range(1, 16), sauf=creux); m.frappe("hat", range(16), acc=[.75, .4, .4, .5], sauf=creux)
+    m.frappe("ouvert", [2, 6, 10, 14], range(3, 16), sauf=creux); m.frappe("shaker", range(16), range(3, 16), acc=[1, .5, .7, .5], sauf=creux); m.frappe("conga1", [3, 10], range(3, 16), v=.7, sauf=creux); m.frappe("conga2", [6, 13], range(3, 16), v=.7, sauf=creux)
+    OCT = {"D2": "D3", "B1": "B2", "G1": "G2", "A1": "A2"}; COUPE = {2: 10, 9: 0, 13: 10}      # mesures coupées avant une reprise
+    for i in range(16):
+        fin = COUPE.get(i, 16); o = OCT[A[i][0]]; g = lambda t: " ".join(x for x in t.split() if int(x.split(":")[0]) < fin)
+        if i: m.joue("basse", basse_fm, i, g(f"0:0:1.6 2:{o}:1.4 4:0:1.6 6:{o}:1.4 8:0:1.6 10:{o}:1.4 12:0:1.6 14:{o}:1.4"))
+        m.plaque(i, g("0:2 3:2 6:2 8:1.5 11:2 14:1.5"), .7 if i < 3 else 1, bril=[1500, 1900, 2500][i] if i < 3 else 5800, sombre=800)
+        if i > 2: m.clavier("guitare", i, g("2:1 3:1 6:1 7:1 10:1 11:1 14:1 15:1"), 84); m.clavier("piano", i, g("0:2 3:2 6:2 10:2 13:2"), 92)
+        if i > 2 and i not in COUPE: m.note("cordes", 4*i, 3.7, [n(h)+12 for h in A[i][2:]], 74)
+    H = {0: "0:F#5:2 6:B5:2 10:D6:3", 1: "0:D6:2 3:B5:2 6:G5:3 11:B5:2", 3: "0:F#5:2 3:A5:2 6:D6:3 10:C#6:2 12:D6:2 14:A5:2", 4: "0:B5:2 3:D6:2 6:F#6:3 10:D6:2 13:B5:2", 5: "0:B5:2 3:D6:2 6:G6:3 10:F#6:2 12:D6:2 14:B5:2", 6: "0:C#6:2 3:E6:2 6:A5:3 10:C#6:2 13:E6:2",
+         7: "0:F#6:2 3:D6:2 6:A5:3 10:D6:2 13:A5:2", 8: "0:B5:2 3:D6:2 6:G5:3 10:B5:2", 10: "0:F#5:2 3:A5:2 6:D6:3 10:C#6:2 12:D6:2 14:F#6:2", 11: "0:B5:2 3:D6:2 6:F#6:3 10:D6:2 13:B5:2", 12: "0:B5:2 3:D6:2 6:G6:3 10:F#6:2 12:D6:2 14:B5:2", 13: "0:C#6:2 3:E6:2 6:A5:3", 14: "0:F#5:2 3:A5:2 6:D6:3 10:C#6:2 12:D6:2 14:A5:2", 15: "0:F#6:2 3:D6:2 6:A5:2 8:D6:3"}
+    for i, h in H.items(): m.joue("pluck", pluck, i, h, .7 if i < 3 else 1)
+    m.drop(12, 1.5); m.drop(38, 1.75); m.drop(56, 1.5, .8); m.mets("crash", m.sec(20), SONS["crash"], .5, seul=True); m.mets("crash", m.sec(46.3), SONS["crash"], .7, seul=True)
+    s.pose(.02, pop(300, .16), .8); s.pose(1.06, bogue(.2), .5); s.pose(1.3, bogue(.24), .7); s.pose(1.6, sifflet(.32, 600, 1700), .3); s.pose(1.66, pop(330, .2), 1)      # le chien sort du téléphone
+    s.pose(3.3, souffle(.35, 600, 2200), .25)
+    for k in range(16): s.pose(3.8+.066*k, tique(900+45*k), .3)                          # le rideau se lève
+    s.pose(4.52, pop(420), .5); s.pose(5.02, pop(520), .5); s.pose(5.42, claque(), .7)
+    for j in range(4): m.sync(5.62+.07*j, 1+j, 104, .8, "clochette")                      # clochette de la porte
+    s.pose(6.57, pop(400), .6); s.pose(7.35, souffle(.3, 600, 2600), .3); s.pose(7.43, pop(500), .6); s.pose(8.13, pop(620), .7); s.pose(8.27, pop(700), .7)
+    for x, h in ((9.01, 420), (10.19, 480), (11.39, 540)): s.pose(x-.1, souffle(.3, 600, 2600), .3); s.pose(x+.2, pop(h), .7)
+    s.pose(13, souffle(.5, 500, 2600), .35); s.pose(13.54, pop(560), .8); s.pose(13.92, papier(.3), .5); s.pose(14.6, pop(640), .9)
+    for j in range(3): m.sync(14.68+.07*j, 1+j, 100, .7, "clochette")
+    for k in range(9): s.pose(15.12+.1*k, crayon(.09, 2), .5)                             # l'imprimante
+    s.pose(16, papier(.4), .7)
+    s.pose(16.95, souffle(.4, 500, 2000), .3); s.pose(17.94, pop(460, .16), .9); s.pose(18.1, caisse(), .45)
+    for j in range(9): s.pose(18.8+.085*j, pop(430+45*j, .1), .55, -.4+.1*j)               # les colis arrivent
+    s.pose(20.45, papier(.4), .6); s.pose(20.9, pop(400), .5); s.pose(21.1, pop(480), .5); s.pose(21.7, claque(), .6); s.pose(21.74, pop(360, .18), .9)
+    for j in range(11): s.pose(23.38+.055*j, touche(j), .4)
+    s.pose(24.58, pop(520), .7); s.pose(24.96, pop(660), .7)
+    s.pose(26.12, pop(480), .7); s.pose(26.45, papier(.35), .5); s.pose(28.38, pop(620), .9); s.pose(28.5, caisse(), .7)
+    return m, s
+
+TOUT = {"annonce-ouverture": annonce_ouverture, "reel-ouverture": reel_ouverture, "v1-prenom": v1_prenom, "v2-photo-affiche-chien": v2_chien, "v2-photo-affiche-chat": v2_chat, "v3-vote": v3_vote,
         "v4-pov": v4_pov, "v5-bientot": v5_bientot, "v5-ouverture": v5_ouverture, "v6-etapes": v6_etapes}

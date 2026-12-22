@@ -1,0 +1,136 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Annonce d'ouverture</title>
+<!-- node ../../outils/rendu.cjs video annonce-ouverture.html sortie.mp4 ; seek(-1) = image de couverture. Les plans sont coupés sur la voix son/voix/annonce.mp3 (posée à 0,1 s). -->
+<link rel="stylesheet" href="../../outils/base.css">
+<style>
+body{width:1080px;height:1920px;overflow:hidden;background:var(--rose);position:relative}
+.sc{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}.sc>*{position:absolute}
+.R{background:var(--rose)}.P{background:var(--pale)}.N{background:var(--nuit);color:#fff}
+.h{left:0;width:1080px;text-align:center;font:700 136px/1.03 Fraunces;letter-spacing:-.022em;white-space:nowrap;top:250px}
+.l{display:block;overflow:hidden;padding:.02em 0 .2em;margin-bottom:-.2em}.l>span{display:block}
+.m{left:0;width:1080px;text-align:center;top:200px;font:600 32px/1.3 Inter}
+.px{left:0;width:1080px;text-align:center}.px b{display:inline-block;background:var(--nuit);color:#fff;border-radius:60px;font:700 54px/1 Inter;padding:27px 46px 29px;white-space:nowrap}.px small{font:600 38px/1 Inter}
+.N .px b{background:var(--rose);color:var(--nuit)}
+.an{position:absolute}.an svg{display:block;width:100%;height:100%}
+.tel{border:18px solid var(--nuit);border-radius:92px;background:var(--pale);box-shadow:0 40px 80px rgba(27,42,74,.35)}
+.doigt{left:0;top:0;z-index:9}.doigt i{position:absolute;left:0;top:0;width:92px;height:92px;border-radius:50%}.doigt i:first-child{background:rgba(27,42,74,.88);border:8px solid #fff;box-shadow:0 8px 20px rgba(27,42,74,.35)}.doigt i:last-child{border:7px solid #fff}
+.url{left:70px;width:940px;height:142px;border-radius:71px;background:var(--nuit);color:#fff;font:700 79px/137px Inter;letter-spacing:-.025em;text-align:center}
+.bon{background:#fff;color:var(--nuit);border-radius:28px;text-align:center;box-shadow:0 18px 40px rgba(27,42,74,.28)}
+.bon p{font:700 46px/1.2 Inter;padding-top:32px}.bon p b{color:#A83A5C}.bon .code{border:6px dashed var(--nuit);border-radius:18px;font:700 100px/1 Inter;letter-spacing:.03em}
+.bas{left:90px;width:900px;text-align:center;font:600 30px/1.42 Inter}
+.pd{box-shadow:0 22px 44px rgba(27,42,74,.32)}.mg{filter:drop-shadow(0 22px 24px rgba(27,42,74,.3))}
+.badge{background:#fff;color:var(--nuit);font:700 92px/1 Fraunces;padding:16px 48px 26px;border-radius:22px;box-shadow:0 14px 30px rgba(27,42,74,.25);white-space:nowrap;transform-origin:50% 50%}
+.lab{left:0;width:1080px;text-align:center;font:700 86px/1.05 Fraunces;letter-spacing:-.02em}
+.num{width:132px;height:132px;border-radius:50%;background:var(--nuit);color:#fff;font:700 84px/122px Fraunces;text-align:center;left:474px;top:205px}
+</style><body>
+<section class="sc R" id="s0"><h1 class="h" style="font-size:210px;top:330px"><span class="l"><span>Attends…</span></span></h1><h1 class="h" style="font-size:118px;top:212px"><span class="l"><span>Cette bouille-là</span></span><span class="l"><span>mérite mieux que</span></span><span class="l"><span>ton téléphone !</span></span></h1>
+ <div id="t0" style="left:210px;top:800px;width:660px;height:1300px;transform-origin:50% 60%"><div class="tel" style="position:absolute;inset:0"></div><div id="dans" style="position:absolute;inset:18px;border-radius:74px"><div class="an" id="bis0" style="left:-118px;top:0;width:860px;height:860px"></div></div></div></section>
+<section class="sc P" id="s1"><h1 class="h" style="font-size:170px;top:240px"><span class="l"><span>Ça y est…</span></span></h1><h1 class="h" style="font-size:146px;top:262px"><span class="l"><span>C’est ouvert !</span></span></h1>
+ <svg id="rue" width="1080" height="1920" viewBox="0 0 1080 1920" style="left:0;top:0"><rect y="1640" width="1080" height="280" fill="#E8A0B4"/><rect x="70" y="500" width="940" height="1140" fill="#1B2A4A"/><rect x="50" y="480" width="980" height="36" rx="8" fill="#2B3E68"/>
+  <rect x="120" y="556" width="840" height="150" rx="16" fill="#fff"/><text x="540" y="662" text-anchor="middle" font-family="Fraunces" font-weight="700" font-size="100" fill="#1B2A4A">Petite Truffe</text>
+  <rect x="126" y="880" width="500" height="560" fill="#FCEFF3"/><rect x="690" y="880" width="264" height="760" fill="#E8A0B4"/><rect x="722" y="920" width="200" height="430" rx="8" fill="#FCEFF3"/><circle cx="726" cy="1420" r="15" fill="#1B2A4A"/></svg>
+ <div id="vit" style="left:126px;top:880px;width:500px;height:560px;overflow:hidden"><img src="../../pieces/design-affiche-medaillon.png" width="150" style="position:absolute;left:24px;top:60px"><div class="an" id="bis1" style="left:45px;top:120px;width:520px;height:520px"></div></div>
+ <div id="vit2" style="left:722px;top:920px;width:200px;height:430px;overflow:hidden"><div class="an" id="car1" style="left:-70px;top:150px;width:340px;height:340px"></div></div>
+ <div id="rid" style="left:126px;top:880px;width:500px;height:560px;overflow:hidden"><div style="position:absolute;inset:0;background:repeating-linear-gradient(#D9DEE9 0 40px,#B9C2D6 40px 46px);border-bottom:16px solid #8E9AB5"></div></div>
+ <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="left:0;top:0" id="store"></svg>
+ <div id="panc" style="left:712px;top:1090px;width:220px;height:190px;transform-origin:50% 0"><svg width="220" height="60" style="position:absolute;top:-52px;left:0;overflow:visible"><path d="M40 56 L110 0 L180 56" stroke="#1B2A4A" stroke-width="5" fill="none"/></svg><div id="pt" style="position:absolute;left:-14px;top:0;width:248px;height:128px;border-radius:18px;border:7px solid #fff;text-align:center;font:700 62px/104px Fraunces;color:#fff;box-shadow:0 10px 22px rgba(27,42,74,.35)"></div></div></section>
+<section class="sc R" id="s2"><div style="left:0;top:0;width:1080px;height:850px;overflow:hidden;background:var(--rose)"><p class="lab" style="position:absolute;top:232px" id="lc">Ton chien,</p><div class="an" id="bis2" style="left:210px;top:255px;width:660px;height:660px"></div></div>
+ <div id="nuitc" style="left:0;top:850px;width:1080px;height:1070px;overflow:hidden;background:var(--nuit)"><p class="lab" style="position:absolute;top:42px;color:#fff" id="lch">ou ton chat,</p><div class="an" id="car2" style="left:200px;top:45px;width:680px;height:680px"></div></div>
+ <div class="badge" id="b1" style="left:356px;top:715px">Biscuit</div><div class="badge" id="b2" style="left:334px;top:1400px">Caramel</div></section>
+<section class="sc R" id="s3"><p class="m">Maquette · exemple illustré</p><h1 class="h" style="font-size:166px"><span class="l"><span>En affiche.</span></span></h1><img src="../../pieces/affiche21-arche.png" width="940"><p class="px" style="top:1420px"><b><small>21 × 30 cm ·</small> 34,90 €</b></p></section>
+<section class="sc P" id="s4"><p class="m">Maquette · exemple illustré</p><h1 class="h" style="font-size:160px"><span class="l"><span>Sur un mug.</span></span></h1><img class="mg" src="../../pieces/mug-photo-rose-arche.png" width="880"><p class="px" style="top:1420px"><b><small>Mug photo ·</small> 32,90 €</b></p></section>
+<section class="sc R" id="s5"><p class="m">Maquette · exemple illustré</p><h1 class="h" style="font-size:150px"><span class="l"><span>Sur une toile.</span></span></h1><img src="../../pieces/toile-medaillon.png" width="580" style="object-view-box:inset(0 0 0 4.6%);height:731px;object-fit:fill;box-shadow:0 36px 70px rgba(0,0,0,.5)"><p class="px" style="top:1420px"><b><small>20 × 25 cm ·</small> 59,90 €</b></p></section>
+<section class="sc P" id="s6"><div class="num">1</div><h1 class="h" style="font-size:120px;top:352px"><span class="l"><span>Envoie sa photo.</span></span></h1><h1 class="h" style="font-size:120px;top:352px"><span class="l"><span>Valide l’aperçu.</span></span></h1>
+ <div class="tel" id="t6" style="left:220px;top:560px;width:640px;height:1500px;background:#fff"><p style="text-align:center;font:700 46px/1 Fraunces;padding-top:50px;white-space:nowrap" id="tt"></p>
+  <div id="cadre" style="position:absolute;left:92px;top:140px;width:420px;height:420px;border:6px dashed var(--rose);border-radius:36px;background:var(--pale);text-align:center;font:600 150px/390px Inter;color:var(--rose)">+</div>
+  <img id="ap" class="pd" src="../../pieces/design-affiche-arche.png" style="position:absolute;left:102px;top:132px;width:400px">
+  <div id="ok" style="position:absolute;left:70px;right:70px;top:702px;height:112px;border-radius:56px;text-align:center;font:700 50px/110px Inter"></div><p style="position:absolute;left:20px;right:20px;top:832px;text-align:center;font:600 32px/1.3 Inter">Exemple dessiné. Sur le tien,<br>c’est sa vraie photo.</p></div>
+ <div id="ph6" style="left:330px;top:718px;width:420px;height:420px;overflow:hidden;border-radius:36px;border:14px solid #fff;box-shadow:0 24px 50px rgba(27,42,74,.35)"><img src="../../pieces/animal-chien.png" style="width:100%;height:100%"></div></section>
+<section class="sc R" id="s7"><div class="num">3</div><h1 class="h" style="font-size:142px;top:348px"><span class="l"><span>On l’imprime,</span></span></h1><h1 class="h main" style="font:700 118px/1.1 Caveat;top:492px;letter-spacing:0"><span class="l"><span>rien que pour toi.</span></span></h1>
+ <div style="left:200px;top:758px;width:680px;height:1000px;overflow:hidden"><img id="imp" src="../../pieces/design-affiche-arche.png" style="position:absolute;left:97px;top:0;width:486px"></div>
+ <div id="mach" style="left:110px;top:660px;width:860px;height:140px;border-radius:44px;background:var(--nuit);box-shadow:0 24px 40px rgba(27,42,74,.35)"><i style="position:absolute;left:70px;right:70px;bottom:28px;height:16px;border-radius:8px;background:#0E1830"></i><i id="led" style="position:absolute;left:70px;top:36px;width:26px;height:26px;border-radius:50%"></i></div>
+ <p class="m" style="top:1452px;font-size:35px">Exemple dessiné. Sur le tien, c’est sa vraie photo.</p></section>
+<section class="sc N" id="s8"><h1 class="h" style="font-size:146px;top:240px"><span class="l"><span>La livraison ?</span></span></h1><h1 class="h" style="font-size:176px;top:215px;line-height:.98"><span class="l"><span>Livraison</span></span><span class="l"><span>gratuite !</span></span></h1>
+ <svg id="carte" width="760" height="751" viewBox="0 0 782 773" style="left:160px;top:562px;overflow:visible"></svg>
+ <div id="zero" style="left:400px;top:812px;width:280px;height:280px;border-radius:50%;background:#fff;color:var(--nuit);text-align:center;font:700 136px/262px Fraunces;letter-spacing:-.03em;white-space:nowrap;box-shadow:0 24px 50px rgba(0,0,0,.35)">0 €</div>
+ <p class="px" id="fm" style="top:1326px"><b style="font-size:46px;background:#fff">partout en France métropolitaine</b></p><p class="bas" id="jan" style="top:1446px;font-size:37px">Commandes de fin d’année livrées en janvier.</p></section>
+<section class="sc R" id="s9"><h1 class="h" style="font-size:77px;top:230px"><span class="l"><span>Sur ta première commande</span></span></h1><p id="dix" style="left:0;top:290px;width:1080px;text-align:center;font:700 340px/1.1 Fraunces;letter-spacing:-.045em;white-space:nowrap">−10 %</p>
+ <div id="couple" style="left:0;top:640px;width:1080px;height:430px;overflow:hidden"><div class="an" id="bis9" style="left:40px;top:-30px;width:560px;height:560px"></div><div class="an" id="car9" style="left:490px;top:-45px;width:560px;height:560px"></div></div>
+ <div class="bon" id="tk" style="left:70px;top:1060px;width:940px;height:320px"><p id="alc">avec le code</p><div class="code" style="margin:20px 44px 0;height:168px;font-size:106px;line-height:156px"></div></div>
+ <div id="pat"></div>
+ <p class="bas" style="top:1408px;font-size:38px">Une fois par client, non cumulable.</p></section>
+<section class="sc P" id="s10"><p class="lab" style="top:205px;font-size:112px" id="fonce">Fonce sur</p><div class="url" style="top:346px">atelierpetitetruffe.fr</div>
+ <img class="pd" src="../../pieces/design-affiche-arche.png" width="300"><img class="pd" src="../../pieces/toile-medaillon.png" width="312"><img class="mg" src="../../pieces/mug-photo-rose-arche.png" width="400">
+ <p class="px" id="lg" style="top:962px"><b style="background:var(--rose);color:var(--nuit);font-size:41px;padding:22px 36px 24px">Livraison gratuite en France métropolitaine</b></p>
+ <div class="bon" id="fb" style="left:90px;top:1078px;width:900px;height:256px;background:var(--nuit);color:#fff"><p style="padding-top:26px;font-size:43px"><b style="color:var(--rose)">−10 %</b> sur ta première commande</p><div class="code" style="border-color:var(--rose);margin:16px 60px 0;height:128px;font-size:90px;line-height:114px">BIENVENUE10</div></div>
+ <p class="bas" style="left:40px;width:1000px;top:1356px;font-size:34px"><b style="font-size:39px">Commandes de fin d’année livrées en janvier.</b><br>Code : une fois par client, non cumulable. Exemples illustrés.</p></section>
+<canvas id="conf" width="1080" height="1920" style="position:absolute;left:0;top:0"></canvas><div class="doigt" style="position:absolute"><i></i><i></i></div>
+<script src="v5-v6-commun.js"></script><script src="personnages.js"></script><script src="carte-france.js"></script><script>
+window.DUREE=30;
+const C=[0,3.36,6.61,9.01,10.19,11.39,12.7,15.05,16.95,20.36,25.6], S=[...Array(11)].map((_,i)=>$('#s'+i));   // début de chaque plan
+for(const e of $$('[id^=bis]'))e.innerHTML=CHIEN; for(const e of $$('[id^=car]:not(#carte)'))e.innerHTML=CHAT;
+$('#store').innerHTML=[...Array(9)].map((_,i)=>`<path d="M${50+i*980/9} 740 h${980/9} v120 a${490/9} 46 0 0 1 ${-980/9} 0 Z" fill="${i%2?'#fff':'#E8A0B4'}"/>`).join('')+'<rect x="40" y="722" width="1000" height="24" rx="8" fill="#2B3E68"/><path d="M50 746 h980 v16 h-980Z" fill="#1B2A4A" opacity=".12"/>';
+const COLIS='<g><rect x="-27" y="-24" width="54" height="46" rx="5" fill="#D9A56C"/><rect x="-6" y="-24" width="12" height="46" fill="#F4E6D2"/><path d="M0 -30 c-10 -16 -26 -4 0 14 c26 -18 10 -30 0 -14Z" fill="#A83A5C"/></g>';
+$('#carte').innerHTML=`<path d="${FRANCE}" fill="#E8A0B4"/><path d="${CORSE}" fill="#E8A0B4"/>`+VILLES.map(()=>`<g class="v">${COLIS}</g>`).join('');
+$('#pat').innerHTML=[['#C98B4F',150],['#C98B4F',370],['#D67C39',610],['#D67C39',830]].map(([c,x])=>`<div class="pa" style="position:absolute;left:${x}px;top:1000px;width:112px;height:84px">${PATTE(c)}</div>`).join('');
+const pose=(e,x,y,s=1,r=0)=>{const w=+e.getAttribute('width'),h=e.offsetHeight;e.style.transform=`translate(${x-w/2}px,${y-h/2}px) rotate(${r}deg) scale(${Math.max(.001,s)})`};
+const bat=(x,k=6)=>x<0?0:Math.exp(-x*k)*Math.sin(Math.min(x*11,Math.PI));
+const ech=(e,s,r=0)=>e.style.transform=`scale(${Math.max(.001,s)}) rotate(${r}deg)`;
+const vis=(e,o)=>e.style.visibility=o?'inherit':'hidden';
+const ctx=$('#conf').getContext('2d'), hz=i=>{const x=Math.sin(i*127.1+3.7)*43758.5453;return x-Math.floor(x)};
+function confettis(u,x,y,n=90,haut=0,coul=['#E8A0B4','#fff','#A83A5C','#1B2A4A','#F4E6D2']){ if(u<=0||u>2.6)return; ctx.save();ctx.beginPath();ctx.rect(0,haut,1080,1920-haut);ctx.clip();   // jamais devant un texte
+  for(let i=0;i<n;i++){const a=-Math.PI/2+(hz(i)-.5)*2.7,v=900+hz(i+99)*1500,d=1-Math.exp(-u*2.4),X=x+Math.cos(a)*v*d*.5,Y=y+Math.sin(a)*v*d*.62+620*u*u,r=i+u*(5+hz(i+7)*9);
+    ctx.save();ctx.translate(X,Y);ctx.rotate(r);ctx.scale(1,Math.cos(r*1.7));ctx.globalAlpha=1-p(u,1.9,.7);ctx.fillStyle=coul[i%coul.length];const s=16+hz(i+31)*20;ctx.fillRect(-s/2,-s/3,s,s*.62);ctx.restore()} ctx.restore()}
+window.seek=t=>{
+  const couv=t<0; if(couv)t=6.02;
+  let k=C.findIndex((c,i)=>t>=c&&t<(C[i+1]??99)); const u=t-C[k];
+  S.forEach((s,i)=>s.style.visibility=i===k?'visible':'hidden'); ctx.clearRect(0,0,1080,1920);
+  const dg=$('.doigt'); dg.style.visibility='hidden'; dg.querySelectorAll('i').forEach(i=>i.style.opacity=0);
+  const H=$$('.h',S[k]), im=j=>$$('img',S[k])[j]; S[k].style.transform='none';
+  if(k===0){lignes(H[0],t,-1,.78,.05,.3,.18);lignes(H[1],t,.95,null,.0,.3);$$('.l>span',H[1]).forEach((s,i)=>{s.style.transform=`translateY(${(1-sort(p(t,[.95,1.55,2.3][i],.3)))*118}%)`});
+    const j=ressort(p(t,1.62,.5),1.5), sort1=t>1.62; $('#dans').style.overflow=sort1?'visible':'hidden'; $('#dans').style.clipPath=sort1?'inset(-900px -400px -60px -400px)':'none';
+    $('#bis0').style.transform=`translateY(${mix(215,-312,j)}px) scale(${mix(.94,1.13,j)})`;
+    vie($('#bis0'),t,{tilt:t<1.62?mix(0,-13,inout(p(t,.15,.4)))*(1-p(t,1.5,.12)):Math.sin((t-1.6)*8)*5*Math.exp(-(t-1.6)*1.1),joie:p(t,1.6,.3)});
+    $('#t0').style.transform=`rotate(${3*bat(t-1.62)*-1+Math.sin(t*34)*1.1*(p(t,1.1,.3)-p(t,1.62,.1))}deg) scale(${1+.02*t/3.3})`;}
+  if(k===1){const F=5.5;lignes(H[0],t,3.3,5.24,.05,.32,.2);lignes(H[1],t,5.34,null,.05,.3);H[1].style.transform=`scale(${1+.09*bat(t-5.6)})`;
+    const r=inout(p(t,3.75,1.15));$('#rid').firstElementChild.style.transform=`translateY(${-r*600+3*Math.sin(t*60)*(r>0&&r<1)}px)`;
+    const f=p(t,F-.12,.34), o=f>=.5, pt=$('#pt');pt.textContent=o?'Ouvert':'Fermé';pt.style.background=o?'#A83A5C':'#1B2A4A';pt.style.transform=`scaleX(${Math.max(.03,Math.abs(1-2*doux(f)))}) scale(${1+.35*bat(t-F-.12,4)})`;
+    $('#panc').style.transform=`rotate(${Math.sin((t-3.3)*6)*(t<F?3:9*Math.exp(-(t-F)*1.4))}deg)`;
+    $('#bis1').style.transform=`translateY(${(1-ressort(p(t,4.5,.5),1.5))*420}px)`;$('#car1').style.transform=`translateY(${(1-ressort(p(t,5,.45),1.3))*420}px)`;
+    vie($('#bis1'),t,{tilt:Math.sin(t*4)*5*p(t,F,.2),joie:p(t,F-.1,.2)});vie($('#car1'),t,{ph:2,tilt:-6});
+    const z=1.0+.035*sort(p(t,F,.5)); S[1].style.transformOrigin='50% 60%';S[1].style.transform=`scale(${z+.02*bat(t-F)})`;
+    const w=couv?1.75:t-F;confettis(w,300,1100,70,couv?0:712);confettis(w-.05,800,1100,70,couv?0:712);}
+  if(k===2){const a=ressort(p(u,-.05,.42),1.2),b=ressort(p(t,7.39,.42),.5);$('#bis2').style.transform=`translateY(${(1-a)*560}px)`;$('#car2').style.transform=`translateY(${(1-b)*760}px)`;
+    $('#nuitc').style.transform=`translateY(${(1-sort(p(u,-.06,.3)))*1080}px)`;ech($('#lc'),ressort(p(u,.02,.3),1.6));ech($('#lch'),ressort(p(t,7.47,.3),1.6));
+    ech($('#b1'),ressort(p(t,8.11,.32),2)*(1+.05*bat(t-8.5)),-4);ech($('#b2'),ressort(p(t,8.25,.32),2)*(1+.05*bat(t-8.5)),4);
+    vie($('#bis2'),t,{tilt:Math.sin(t*5)*7,joie:.9});vie($('#car2'),t,{ph:1,tilt:mix(0,11,inout(p(t,7.85,.4)))});}
+  const prod=(x,y,am)=>{lignes(H[0],t,C[k]-.06,null,.06,.3);const g=ressort(p(u,-.04,.34),1.5);pose(im(0),x,y,.7+.3*g+.05*p(u,.3,1),Math.sin(u*2.4)*.8+am*(1-g));$('.px',S[k]).style.transform=`scale(${Math.max(.001,ressort(p(u,-.08,.2),1.2))})`};
+  if(k===3)prod(540,962,-8); if(k===4)prod(588,930,9); if(k===5)prod(540,960,-6);
+  if(k===6){const T2=13.94,TP=14.6,ok=t>TP+.03,v=inout(p(t,13,.55));lignes(H[0],t,12.66,T2-.12,.05,.3,.16);lignes(H[1],t,T2-.02,null,.05,.3);
+    const nu=$('.num',S[6]);nu.textContent=t<T2?1:2;ech(nu,t<T2?ressort(p(u,-.02,.3),1.8):1+.22*bat(t-T2));
+    $('#tt').textContent=t<T2?'Sa photo':'Ton aperçu par e-mail';$('#t6').style.transform=`translateY(${(1-ressort(p(u,-.05,.4),.8))*1300}px)`;
+    const f=$('#ph6');f.style.transform=`translate(${mix(-560,0,v)}px,${mix(620,0,v)-160*Math.sin(v*Math.PI)}px) rotate(${mix(-24,0,v)}deg) scale(${mix(1.35,1,v)*(1-.05*bat(t-13.55))*(1-p(t,T2-.06,.12))})`;
+    vis($('#cadre'),t<T2);const a=$('#ap');vis(a,t>=T2-.02);ech(a,mix(.6,1,ressort(p(t,T2-.02,.34),1.5)));
+    const b=$('#ok');b.textContent=t<T2?(v>=1?'Photo reçue':'Ajouter sa photo'):ok?'Validé ✓':'OK pour moi';b.style.background=ok||(t<T2&&v>=1)?'#E8A0B4':'#1B2A4A';b.style.color=ok||(t<T2&&v>=1)?'#1B2A4A':'#fff';b.style.transform=`scale(${1-.1*bat(t-TP+.05,9)+.12*bat(t-TP-.1)+.05*bat(t-13.55)})`;
+    dg.style.visibility='visible';appui(dg,t,TP,760,1340);}
+  if(k===7){lignes(H[0],t,15,null,.05,.3);lignes(H[1],t,15.86,null,.05,.32);ech($('.num',S[7]),ressort(p(u,-.02,.3),1.8));
+    const e=.5*p(t,15.1,.95)+.5*doux(p(t,15.1,.95)), pas=e>=1?1:Math.floor(e*14)/14*.4+e*.6;$('#imp').style.transform=`translateY(${(pas-1)*750+18*bat(t-16.05)}px)`;
+    $('#mach').style.transform=`translate(${Math.sin(t*70)*2.5*(e<1)}px,${Math.sin(t*53)*2*(e<1)}px)`;$('#led').style.background=e<1?(Math.floor(t*8)%2?'#E8A0B4':'#5B6475'):'#8DB35A';}
+  if(k===8){const G=17.86;lignes(H[0],t,16.92,G-.2,.05,.3,.16);lignes(H[1],t,G-.06,null,.08,.3);H[1].style.transform=`scale(${1+.07*bat(t-G-.2)})`;
+    const c=$('#carte');c.style.transformOrigin='50% 50%';c.style.transform=`scale(${Math.max(.001,ressort(p(u,.02,.5),1))*(1+.03*bat(t-18.7))})`;
+    ech($('#zero'),ressort(p(t,G+.06,.4),2)*(1+.07*bat(t-18.6)),-8+3*Math.sin(t*2.5));
+    $$('.v',c).forEach((g,i)=>{const a=18.64+i*.085,q=ressort(p(t,a,.36),2),y=(1-sort(p(t,a,.26)))*-260;g.setAttribute('transform',`translate(${VILLES[i][0]} ${VILLES[i][1]+y-8*Math.abs(Math.sin((t-a)*5))*Math.exp(-(t-a)*1.5)}) scale(${Math.max(.001,q)*1.25}) rotate(${(hz(i)-.5)*16})`)});
+    $('#jan').style.opacity=p(t,18.9,.2);ech($('#fm'),ressort(p(t,18.7,.34),1.6)*(1+.05*bat(t-19.4)));}
+  if(k===9){lignes(H[0],t,20.34,null,.05,.32);const D=21.7;ech($('#dix'),ressort(p(t,D,.36),2.2)*(1+.05*bat(t-22.2)),-2);
+    const tk=$('#tk'),e=ressort(p(t,20.45,.5),1);tk.style.transform=`translateY(${(1-e)*900}px) rotate(${Math.sin(t*1.8)*.5}deg) scale(${1+.045*bat(t-24)+.06*bat(t-24.6)+.06*bat(t-24.96)})`;
+    $('#alc').style.opacity=p(t,22.68,.12);const cd=$('.code',tk),n=Math.floor(lim((t-23.36)/.6)*11+.001);cd.textContent='BIENVENUE10'.slice(0,n);const inv=t>24.58;cd.style.background=inv?'#1B2A4A':'#fff';cd.style.color=inv?'#fff':'#1B2A4A';
+    const mt=(id,a)=>$(id).style.transform=`translateY(${(1-ressort(p(t,a,.42),1.5))*480}px)`;mt('#bis9',20.85);mt('#car9',21.05);
+    $$('.pa').forEach((e,i)=>{const q=sort(p(t,21.02+i*.05,.22));e.style.transform=`translateY(${4*Math.sin(t*6+i)}px) scale(${Math.max(.001,q)})`;e.style.transformOrigin='50% 70%';vis(e,q>.02)});
+    vie($('#bis9'),t,{tilt:t<23.4?Math.sin(t*3)*4:8+Math.sin(t*6)*4,joie:t>D?.95:.3});vie($('#car9'),t,{ph:1.3,tilt:t<23.4?Math.sin(t*2.5)*4:-8});
+    $('.bas',S[9]).style.opacity=p(t,21,.2);confettis(t-D,540,1000,80,655,['#fff','#1B2A4A','#A83A5C','#F4E6D2']);}
+  if(k===10){$('.bas',S[10]).style.opacity=p(t,26.55,.2);ech($('#fonce'),ressort(p(u,-.02,.3),1.6)*(1+.1*bat(t-26.16)));const a=ressort(p(t,26.12,.36),1.4);$('.url',S[10]).style.transform=`scale(${Math.max(.001,a*(1+.05*bat(t-26.75)+.05*bat(t-27.8)-.05*bat(t-28.36,9)))})`;
+    [[215,752,-6],[540,738,2],[856,768,0]].forEach(([x,y,r],i)=>{const g=ressort(p(u,.1+i*.09,.45),1.2);pose(im(i),x,y+(1-g)*1650,1,r+Math.sin(t*2+i)*.9)});
+    ech($('#lg'),ressort(p(t,26.25,.34),1.5));const b=ressort(p(t,26.4,.42),1.2);$('#fb').style.transform=`translateY(${(1-b)*900}px) scale(${1+.035*bat(t-28.7)})`;
+    dg.style.visibility='visible';appui(dg,t,28.4,950,462);}
+};
+seek(0);
+</script>

@@ -160,3 +160,10 @@ Prix Printful et port relus en direct ; 1 € = 1,0707 $ (BCE, 21/12) ; TVA à 2
 - L'application Printful a créé aujourd'hui l'article « White glossy mug » (en anglais, 6,16 à 10,65 €, donc au prix coûtant). **Mis en brouillon**, pas supprimé. Il était actif et publié.
 - Les 10 articles vendus sont disponibles et leurs produits Printful sont en stock en Europe. Outil `preparer_commande.py` revérifié (mug, affiche, tote).
 - Restent au fondateur avant de retirer le mot de passe : mentions légales (encore l'adresse de Senlis, sans SIREN), code postal et ville dans l'adresse des politiques, médiateur (CGV vides à cet endroit), adresse dans Paramètres > Général, paiement hors mode test, puis une commande test.
+
+## 22/12/2026, après-midi : vidéo « C'est ouvert ! » (demande du fondateur)
+- `reseaux/videos/annonce-ouverture.mp4` (30 s, voix Chloé, musique originale), avec couverture et légende TikTok/Instagram. Contenu : produits et prix, étapes, livraison gratuite en France métropolitaine, BIENVENUE10, adresse. Sources : `videos/source/annonce-ouverture.html`, `personnages.js` (Biscuit et Caramel animés), `carte-france.js`.
+- À publier seulement quand le mot de passe est retiré et le paiement testé. Valable jusqu'à la mi-janvier (« commandes de fin d'année livrées en janvier »).
+- Prix, code et marché revérifiés dans Shopify le 22/12.
+- **Erreur corrigée :** les images `pieces/affiche-*.png` (personne qui tient l'affiche) montrent la **30 × 40 cm** (44,90 €). Avec le prix 34,90 €, utiliser `pieces/affiche21-*.png`. Corrigé dans `reel-ouverture.mp4`. **Reste à corriger :** `v2-photo-affiche-chien`, `v2-photo-affiche-chat` et `v6-etapes` montrent la grande affiche puis le prix de la petite.
+- Voix enregistrée depuis l'environnement « Default » (la clé ElevenLabs y est) : environ 480 crédits.

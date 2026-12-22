@@ -37,6 +37,7 @@ Elle est fermée tant qu’un mot de passe la protège.
 
 - **Fermée** : publie tout ce qui est marqué « toujours » ou « boutique pas encore ouverte ». Il y a de quoi tenir 11 jours. Pas de lien, pas de code : pour les vidéos, prends la version du dossier `videos/sans-offre/` et enlève la phrase « Commande sur… » de la légende. Seule `videos/v5-bientot.mp4` peut annoncer le code, car elle dit « dès l’ouverture ».
 - **Ouverte** : prends les vidéos du dossier `videos/`. Elles finissent par la page de vente (produit, prix, atelierpetitetruffe.fr, code BIENVENUE10).
+- **Dès que la boutique est ouverte** : publie `videos/annonce-ouverture.mp4` sur TikTok et Instagram (légende dans `videos/annonce-ouverture-legende.txt`). Elle ne donne aucune date.
 - **Le matin de l’ouverture** : publie `videos/reel-ouverture.mp4` sur Instagram (légende dans `videos/reel-ouverture-legende.txt`), seulement si le paiement marche et que tu ouvres l’après-midi même.
 - **Le jour de l’ouverture** : publie `videos/v5-ouverture.mp4` et la story `stories/01-ouverture.jpg`, puis passe aux bios « boutique ouverte » et ajoute les liens (`textes/PROFILS.md`, parties 2 et 4).
 - **Pas encore ouverte au jour 12 ?** Attends pour les publications marquées « boutique ouverte ». Filme ton animal en attendant (`textes/PROFILS.md`, partie 8).
