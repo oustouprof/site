@@ -113,3 +113,5 @@ Rien n'est créé ni publié sur les réseaux : le fondateur crée les comptes.
 - Choix faits, à faire relire : livraison au plus tard 25 jours ouvrés, photos gardées 6 mois au plus, réexpédition payante seulement avec l'accord du client.
 - **À trancher par le fondateur :** la règle « sans réponse à l'aperçu, on imprime » (CGV 4.4, fiches, FAQ) peut être jugée abusive. Plus sûr : annuler et rembourser.
 - **Reste à faire :** médiateur, bannière cookies, notice européenne « Garantie légale » à afficher (règlement (UE) 2025/1960), fiches produit à compléter avec le fabricant une fois l'adresse publique en ligne.
+- **Suite, 12 h 30 :** le fondateur a reçu un numéro SIREN (validé par l'INSEE le 21/12/2026). Le greffe doit encore valider, et le SIRET reste à relever. La page accepte maintenant un SIREN seul, avec « inscription au RCS et au RNE en cours ». Les valeurs ne sont pas dans le dépôt (public).
+- **À vérifier par le fondateur :** l'adresse de la boutique dans Shopify (Paramètres > Général) est différente de l'adresse déclarée de l'entreprise. Elle doit correspondre pour le paiement.

@@ -2,7 +2,7 @@
 
 Les 5 politiques de la boutique, sans crochet, plus l'ajout à la politique de confidentialité. Elles remplacent les brouillons de `../politiques-a-coller/`.
 
-- `*.html` : les textes. Seules les valeurs que le fondateur est seul à connaître restent sous la forme `{{NOM}}`, `{{ADRESSE}}`, `{{TEL}}`, `{{SIRET}}`, `{{IMMAT}}`, `{{MED_…}}`. **Ne jamais écrire ces valeurs ici : le dépôt est public.**
+- `*.html` : les textes. Seules les valeurs que le fondateur est seul à connaître restent sous la forme `{{NOM}}`, `{{ADRESSE}}`, `{{TEL}}`, `{{TYPE}}` (SIREN ou SIRET), `{{SIRET}}`, `{{IMMAT}}`, `{{MED_…}}`. **Ne jamais écrire ces valeurs ici : le dépôt est public.**
 - `page/` : le formulaire privé où le fondateur tape ses informations et copie chaque page. Reconstruire : `python3 page/construire.py`.
 
 Claude ne peut pas modifier les politiques dans Shopify : le fondateur colle.

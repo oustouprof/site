@@ -11,6 +11,7 @@ DOCS = [
  ("Politique de remboursement", "politique-de-remboursement", P+"Politique de remboursement", [
   "Le formulaire de rétractation : le comparer au modèle officiel sur Légifrance (annexe à l'article R221-1)."]),
  ("Mentions légales", "mentions-legales", P+"Mentions légales", [
+  "« Inscription en cours » : à remplacer par la ville du greffe et le numéro dès que le greffe a validé.",
   "L'adresse de Shopify : elle a changé en 2026. Le téléphone est celui du groupe au Canada, je n'en ai trouvé aucun pour la société irlandaise.",
   "Le fabricant affiché, c'est toi : c'est la consigne de Printful pour un vendeur installé dans l'Union européenne.",
   "La bannière cookies n'est pas encore activée. Quand elle le sera, il faudra citer son lien ici."]),
