@@ -105,3 +105,11 @@ Rien n'est créé ni publié sur les réseaux : le fondateur crée les comptes.
 - **Correction sur la livraison :** la caisse utilise les tarifs du marché France, où il n'y a que « Livraison standard (incluse) » à 0 € (Express est inactif). Le « Standard » à 7,99 € est dans l'ancien profil de livraison, que Shopify dit ne plus utiliser à la caisse. Ce n'est donc plus un point bloquant ; à confirmer pendant la commande test.
 - Modifié dans Shopify : ce tarif à 0 € couvre maintenant aussi le lieu « Printful ».
 - Paiement : Shop Pay, Apple Pay et Google Pay apparaissent maintenant comme actifs. État du compte de paiement non visible d'ici.
+
+## 22/12/2026, midi : pages légales remplies (demande du fondateur)
+- **Nouveau dossier `boutique/politiques-pretes/`** (voir son `LISEZ-MOI.md` : valeurs, sources, points à trancher). Il remplace `politiques-a-coller/`. Plus aucun crochet : seules restent les valeurs que le fondateur est seul à connaître (nom, adresse, téléphone, SIRET, greffe, médiateur).
+- **Page privée « Pages légales Petite Truffe »** : il tape ses informations une fois, puis copie chaque page. Rien n'arrive dans le dépôt ni chez Claude. **Rien n'est encore collé dans Shopify.**
+- Corrigé au passage : adresse de Shopify périmée, article L216-2 au lieu de L216-4, mention de TVA valable aussi en 2027, produits retirés de la vente enlevés des textes.
+- Choix faits, à faire relire : livraison au plus tard 25 jours ouvrés, photos gardées 6 mois au plus, réexpédition payante seulement avec l'accord du client.
+- **À trancher par le fondateur :** la règle « sans réponse à l'aperçu, on imprime » (CGV 4.4, fiches, FAQ) peut être jugée abusive. Plus sûr : annuler et rembourser.
+- **Reste à faire :** médiateur, bannière cookies, notice européenne « Garantie légale » à afficher (règlement (UE) 2025/1960), fiches produit à compléter avec le fabricant une fois l'adresse publique en ligne.
