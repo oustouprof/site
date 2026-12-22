@@ -148,3 +148,9 @@ Prix Printful et port relus en direct ; 1 € = 1,0707 $ (BCE, 21/12) ; TVA à 2
 - **Avant de rattacher :** validation des commandes sur « Manual » dans Printful, confirmée par le fondateur. Sinon l'image « À REMPLACER » pourrait partir à l'impression.
 - **Ordre prévu :** un seul article d'abord (`PT-MUG-11-M1`), contrôle du stock et de la livraison dans Shopify, puis les autres.
 - Effet attendu : la commande arrive toute seule dans Printful en brouillon (client, adresse, bon produit). Il reste à remplacer l'image et à cliquer sur « Submit order ».
+
+### Suite du 22/12 : clé Printful enregistrée, mais la boutique Shopify n'est pas dans ce compte Printful
+- La clé fonctionne. Le compte Printful qu'elle ouvre contient une seule boutique, de type « native » (commande manuelle), 0 article, 0 commande. Aucune boutique Shopify.
+- Côté Shopify, l'application Printful et son lieu d'expédition existent depuis le 21/12. Deux explications possibles : connexion pas terminée, ou boutique reliée à un autre compte Printful. À vérifier par le fondateur (la carte bancaire est peut-être aussi sur l'autre compte).
+- La clé a plus de droits que demandé (commandes comprises, accès au compte entier). Ne l'utiliser que pour les produits : ne jamais créer ni confirmer de commande avec.
+- `relier_printful.py` cherche maintenant tout seul la boutique Shopify du compte et s'arrête s'il n'y en a pas. Rien n'a été modifié dans Printful ni dans Shopify.

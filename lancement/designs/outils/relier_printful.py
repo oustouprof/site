@@ -66,9 +66,26 @@ def images():
         im.quantize(4).save(os.path.join(IMAGES, nom + ".png"), optimize=True, dpi=(300, 300)); print(nom, l, h)
 
 
-def appel(methode, chemin, corps=None):
+def boutique():
+    """Numéro de la boutique Shopify dans Printful. Refuse une boutique « native » : elle n'est pas reliée à Shopify."""
+    if "id" not in _BOUTIQUE:
+        r = appel("GET", "/stores", tete=False); liste = r.get("result", [])
+        shop = [b for b in liste if b.get("type") == "shopify"] if isinstance(liste, list) else []
+        if len(shop) != 1:
+            sys.exit(f"{len(shop)} boutique Shopify dans ce compte Printful (il en faut une). Vu : {[(b['name'], b['type']) for b in liste]}")
+        _BOUTIQUE["id"] = str(shop[0]["id"]); print("Boutique :", shop[0]["name"])
+    return _BOUTIQUE["id"]
+
+
+_BOUTIQUE = {}
+
+
+def appel(methode, chemin, corps=None, tete=True):
+    entetes = {"Content-Type": "application/json", "User-Agent": "boutique-outil/1.0"}
+    if tete:
+        entetes["X-PF-Store-Id"] = boutique()
     req = urllib.request.Request(API + chemin, method=methode, data=json.dumps(corps).encode() if corps is not None else None,
-                                 headers={"Content-Type": "application/json", "User-Agent": "boutique-outil/1.0"})
+                                 headers=entetes)
     try:
         with urllib.request.urlopen(req, timeout=40) as r:
             return json.load(r)
