@@ -1,7 +1,7 @@
 <!doctype html><html lang="fr"><meta charset="utf-8"><title>n1 · Son bandana, à son prénom</title>
-<!-- node ../../outils/rendu.cjs video n1-bandana.html muet.mp4 ; son : son/morceaux_n.py ; voix et instants : son/voix_locale.py ; seek(-1) = couverture -->
+<!-- node ../../outils/rendu.cjs video n1-bandana.html muet.mp4 ; son : son/morceaux_n.py ; voix et instants : son/voix_eleven.py ; seek(-1) = couverture -->
 <link rel="stylesheet" href="../../outils/base.css"><body><script src="voix-n.js"></script><script src="vivant.js"></script><script>
-window.N={nom:'n1-bandana',couv:6.6,coupes:[[1,3],[3,1,1],[2,2,4],[3],[2],[3],[2,4,3],[3,3,4],[3,2]],
+window.N={nom:'n1-bandana',couv:()=>O.W(2,'bandana')+.35,coupes:[[1,3],[3,1,1],[2,2,4],[3],[2],[3],[2,4,3],[3,3,4],[3,2]],
 chocs:O=>[O.W(2,'boum'),O.T(3),O.T(4),O.T(5),O.W(8,'incluse')],
 scenes:[
 {l:0,fond:'rgb(254,237,237)',y:200,html:'<div class="c" style="position:absolute;left:0;top:0;width:1330px;height:1330px"><canvas width="1330" height="1330" style="position:absolute"></canvas><img class="b" style="position:absolute;left:0;top:0;width:1330px;transform-origin:50% 60%"></div>',

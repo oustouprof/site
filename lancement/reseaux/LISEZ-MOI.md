@@ -2,7 +2,7 @@
 
 Tout est prêt à publier depuis ton téléphone. Suis cette page de haut en bas. **En cas de différence avec un autre document, c’est cette page qui a raison**, pour l’ordre comme pour les légendes.
 
-> **22/12/2026 :** les comptes @atelierpetitetruffe sont créés et les 2 premières vidéos publiées. **La suite se trouve dans `videos/PROCHAINES-VIDEOS.md`** : 4 vidéos animées avec une voix du début à la fin, du 23 au 27/12. Pour ces jours-là, elle remplace le calendrier ci-dessous.
+> **22/12/2026 :** les comptes @atelierpetitetruffe sont créés et les 2 premières vidéos publiées. **La suite se trouve dans `videos/PROCHAINES-VIDEOS.md`** : 5 vidéos animées avec une voix du début à la fin, du 22 au 27/12. Pour ces jours-là, elle remplace le calendrier ci-dessous.
 
 ## Avant la première publication
 

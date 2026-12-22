@@ -1,4 +1,4 @@
-"""Musique et bruitages des vidéos n1 à n4 : la voix (voix/<nom>.mp3, instants dans voix/n.json) court du début à la fin.
+"""Musique et bruitages des vidéos n1 à n5 : la voix (voix/<nom>.mp3, instants dans voix/n.json) court du début à la fin.
 python3 morceaux_n.py images_muettes/ [nom…] : pose le son sur les images et écrit ../../<nom>.mp4"""
 import sys, pathlib, json
 from concurrent.futures import ProcessPoolExecutor
@@ -95,8 +95,33 @@ def n4():
     choc(m, s, W(k, 2, "affiche"), 1); s.pose(T(k, 3)-.12, souffle(.35, 600, 2600), .4); choc(m, s, W(k, 3, "toile"), .9); s.pose(T(k, 4)-.15, souffle(.35), .3); choc(m, s, W(k, 4, "mug"), .8); s.pose(T(k, 5)-.1, souffle(.4), .3)
     for i in range(6): s.pose(T(k, 5)+.2+.1*i, crayon(.09, 2), .4)
     t = W(k, 5, "oui"); s.pose(t, declic(), .9); saut(s, t, 680); colis(m, s, k, 6); fin(m, s, k); return m, s
+def n5():
+    """Électro pop à fond, 126. Coupure avant « On a changé nos prix », puis tout lâche sur « prix » ; un tiroir-caisse à chaque prix."""
+    k = "n5-tarifs"; A = [("C2", "E5", "G5", "C6"), ("G1", "D5", "G5", "B5"), ("A1", "E5", "A5", "C6"), ("F1", "F5", "A5", "C6")]
+    m, s, N = base(k, A, graine=75, pompe=.6); m.piste("piano", 1, 100, 60, 45); m.piste("glock", 9, 90, 84, 70); m.piste("cuivres", 61, 92, 72, 45); m.ROLES = {**m.ROLES, "cuivres": -8}; b = m.temps; P = W(k, 1, "prix"); d = round(P/b); c = [(d-1.5, d)]
+    q = lambda i, p: not any(x <= 4*i+p/4 < y for x, y in c); g = lambda i, t: " ".join(x for x in t.split() if q(i, float(x.split(":")[0])))
+    m.frappe("kick", [0, 4, 8, 12], sauf=c); m.frappe("clap", [4, 12], sauf=c); m.frappe("snap", [4, 12], sauf=c); m.frappe("ouvert", [2, 6, 10, 14], sauf=[(0, d)]); m.frappe("hat", range(16), acc=[.8, .4, .6, .4], sauf=c); m.frappe("shaker", range(16), acc=[1, .5, .8, .5], sauf=[(0, d)])
+    H = ["0:G5:2 3:C6:2 6:E6:2 8:G6:3 12:E6:2 14:C6:2", "0:B5:2 3:D6:2 6:G6:2 8:D6:3 12:B5:2 14:D6:2", "0:C6:2 3:E6:2 6:A6:2 8:E6:3 12:C6:2 14:E6:2", "0:A5:2 3:C6:2 6:F6:2 8:A6:3 12:G6:2 14:F6:2"]
+    for i in range(N):
+        for nom_, txt in (("p", "0:2 3:2 6:2 10:2 12:2"), ("b", "0:0:1.5 2:0:1.5 4:0:1.5 6:0:1.5 8:0:1.5 10:0:1.5 12:0:1.5 14:0:1.5"), ("h", H[i % 4]), ("c", "0:2 6:2 12:2")):
+            txt = g(i, txt)
+            if not txt: continue
+            if nom_ == "p": m.clavier("piano", i, txt, 96, -1)
+            elif nom_ == "b": m.joue("basse", basse_fm, i, txt)
+            elif nom_ == "c": (4*i >= d) and m.clavier("cuivres", i, txt, 88)
+            else: m.air("glock", i, txt, 80); m.joue("pluck", pluck, i, txt, .7)
+        if 4*i >= d: m.plaque(i, "2:1.5 6:1.5 10:1.5 14:1.5", .8)
+    m.drop(d, 2)
+    for i in range(3): choc(m, s, W(k, 0, "stop", i), .55)
+    choc(m, s, W(k, 0, "nouvelle"), .7); t0 = T(k, 1)
+    for i in range(12): s.pose(t0+(P-t0)*(i/12)**.8, tique(1500+60*i), .5)
+    s.pose(P-.45, souffle(.45, 400, 3600, .95), .45); choc(m, s, P, 1); s.pose(P+.05, caisse(), .7)
+    for l, mot, prix in ((2, "bandana", "29"), (3, "mug", "29"), (4, "toile", "54"), (5, "affiche", "57")): s.pose(T(k, l)-.15, souffle(.35, 500, 2600), .35); choc(m, s, W(k, l, mot), .5); t = W(k, l, prix); choc(m, s, t, .85); s.pose(t+.04, caisse(), .7)
+    saut(s, W(k, 5, "mug"), 560); s.pose(W(k, 2, "bandana")-.4, sifflet(.38, 1900, 500), .35)
+    for i in range(4): s.pose(T(k, 7)-.1+.11*i, pop(420+80*i), .8)
+    colis(m, s, k, 6); fin(m, s, k); return m, s
 so.CREUX = {k: .77 for k in J}
-so.TOUT = {"n1-bandana": n1, "n2-chat": n2, "n3-maman": n3, "n4-photo": n4}
+so.TOUT = {"n1-bandana": n1, "n2-chat": n2, "n3-maman": n3, "n4-photo": n4, "n5-tarifs": n5}
 if __name__ == "__main__":
     so.IMG = pathlib.Path(sys.argv[1])
     with ProcessPoolExecutor(4) as ex: print(*ex.map(so.un, sys.argv[2:] or so.TOUT), sep="\n")

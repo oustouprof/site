@@ -1,4 +1,4 @@
-/* Moteur des vidéos n1 à n4 : la voix court du début à la fin et tout s'anime sur ses mots (voix-n.js, écrit par son/voix_locale.py).
+/* Moteur des vidéos n1 à n5 : la voix court du début à la fin et tout s'anime sur ses mots (voix-n.js, écrit par son/voix_eleven.py).
    La page pose window.N = {nom, couv, scenes:[{l: phrase où elle commence (ou t: secondes), dt, fond, encre, y: hauteur des sous-titres, entree, html, f(t,u,el,D)}], fin:{titre,img,prix,nom}, chocs:[secondes]}
    Outils dans window.O : T(l) début d'une phrase, W(l,'mot') instant d'un mot, vivant(), chien(), chat(), eclat(), monte(), vapeur(), dodo()…
    Rendu : node ../../outils/rendu.cjs video n1-bandana.html muet.mp4 ; seek(-1) = couverture */
@@ -84,13 +84,13 @@ body{width:1080px;height:1920px;overflow:hidden;background:#1B2A4A;position:rela
 document.body.insertAdjacentHTML('beforeend','<div id="tout" style="position:absolute;inset:0;width:1080px;height:1920px"></div><div id="flash"></div><div id="mots"></div>');
 const tout=document.getElementById('tout'),flash=document.getElementById('flash');
 const COUPE=T(L.length-2)-.2, FIN=L.length-2;
-const S=N.scenes.map((s,i)=>{const d=document.createElement('div');d.className='sc';d.style.zIndex=i+1;d.style.background=s.fond||'#fff';d.innerHTML=s.html||'';tout.appendChild(d);s.d=d;s.t0=i?(s.t!==undefined?s.t:T(s.l)-.1)+(s.dt||0):0;if(s.init)s.init(d);return s});
+const S=N.scenes.map((s,i)=>{const d=document.createElement('div');d.className='sc';d.style.zIndex=i+1;d.style.background=s.fond||'#fff';d.innerHTML=s.html||'';tout.appendChild(d);s.d=d;s.t0=i?(typeof s.t==='function'?s.t(window.O):s.t!==undefined?s.t:T(s.l)-.1)+(s.dt||0):0;if(s.init)s.init(d);return s});
 S.forEach((s,i)=>s.t1=i+1<S.length?S[i+1].t0:COUPE);
 /* sous-titres : morceaux de phrase, chaque mot saute quand la voix le dit */
 const M=document.getElementById('mots'),C=[];
-L.slice(0,FIN).forEach((r,l)=>{let G=[],n=0;const q=[];(N.coupes?N.coupes[l]:[]).reduce((x,y)=>{q.push(x);return x+y},0);const pousse=()=>{if(G.length){C.push({m:G});G=[];n=0}};
+L.slice(0,FIN).forEach((r,l)=>{let G=[],n=0;const q=[];(N.coupes?N.coupes[l]:[]).reduce((x,y)=>{q.push(x);return x+y},0);const pousse=()=>{if(G.length){if(!/^\d\d,/.test(G[0][0]))C.push({m:G});else if(C.length)C[C.length-1].stop=G[0][1]-.1;G=[];n=0}};
   r.m.forEach((m,i)=>{if(N.coupes&&q.includes(i))pousse();G.push([m[0].replace(/\u00a0/g,'\u00a0'),m[1],m[2]]);n+=m[0].length+1;if(!N.coupes&&n>19)pousse()});pousse()});
-C.forEach((c,i)=>{c.a=i?c.m[0][1]-.06:0;c.b=i+1<C.length?C[i+1].m[0][1]-.06:COUPE;c.b=Math.min(c.b,c.m[c.m.length-1][2]+.9);const s=[...S].reverse().find(s=>c.a>=s.t0-.12)||S[0];const e=document.createElement('div'),lum=s.encre==='#fff';
+C.forEach((c,i)=>{c.a=i?c.m[0][1]-.06:0;c.b=i+1<C.length?C[i+1].m[0][1]-.06:COUPE;c.b=Math.min(c.b,c.m[c.m.length-1][2]+.9,c.stop||99);const s=[...S].reverse().find(s=>c.a>=s.t0-.12)||S[0];const e=document.createElement('div'),lum=s.encre==='#fff';
   const long=c.m.reduce((x,m)=>x+m[0].length+1,0);e.style.cssText=`top:${s.y||210}px;color:${s.encre||NUIT};font-size:${long<=15?142:long<=24?124:108}px;text-shadow:${[...Array(16)].map((_,k)=>`${(Math.cos(k*.3927)*9).toFixed(1)}px ${(Math.sin(k*.3927)*9).toFixed(1)}px 0 ${lum?NUIT:'#fff'}`).join(',')}`;e.innerHTML=c.m.map(m=>`<span>${m[0]}</span>`).join(' ');M.appendChild(e);c.e=e;c.s=[...e.children];c.lum=lum});
 const c=N.fin,V={site:W(FIN,'atelier')-COUPE,offre:T(FIN+1)-COUPE,code:W(FIN+1,'BIENVENUE')-COUPE,fin:L[FIN+1].fin-COUPE},SI=V.site-.2,OF=V.offre-.15;
 document.body.insertAdjacentHTML('beforeend',`<div id="anneau"></div><div id="vente"><div id="lueur" style="z-index:-2;left:-460px;top:-280px;width:2000px;height:2000px;border-radius:50%;background:repeating-conic-gradient(rgba(255,255,255,.20) 0 10deg,transparent 10deg 20deg);-webkit-mask:radial-gradient(closest-side,#000 30%,transparent)"></div><h1>${c.titre.map(l=>`<span><i>${l}</i></span>`).join('')}</h1>
@@ -108,7 +108,7 @@ const chocs=N.chocs?N.chocs(window.O):[];
 const pretes=(async()=>{if(!toiles.length)return;await new Promise(r=>{const x=document.createElement('script');x.src='n-photos/tex.js';x.onload=r;document.head.appendChild(x)});window.TEXIMG={};
   for(const o of toiles){if(!TEXIMG[o.nom]){const i=new Image();i.src=TEX[o.nom];await i.decode();TEXIMG[o.nom]=i}o.v=new Vivant(o.cv,o.nom)}})();
 window.seek=async t=>{
-  await pretes;const couv=t<0;if(couv)t=N.couv;
+  await pretes;const couv=t<0;if(couv)t=typeof N.couv==='function'?N.couv(window.O):N.couv;
   S.forEach((s,i)=>{const u=t-s.t0,D=s.t1-s.t0,vu=(i===0||u>=0)&&t<s.t1+.4;s.d.style.display=vu?'block':'none';if(!vu)return;
     const e=s.entree||'coup';let tr='',cl='none';
     if(i&&e==='coup'){const k=1-sort(p(u,0,.38));tr=`scale(${1+.16*k}) rotate(${-1.6*k}deg)`}

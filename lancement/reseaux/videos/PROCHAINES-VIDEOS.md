@@ -1,11 +1,12 @@
-# Tes 4 prochaines vidéos (voix du début à la fin, tout bouge)
+# Tes 5 prochaines vidéos (voix enthousiaste du début à la fin, tout bouge)
 
-**Version 2 du 22/12, mêmes noms de fichiers :** utilise celles-ci, pas la première version. Elles durent 24 à 27 secondes.
+**Version 3 du 22/12, voix ElevenLabs (Chloé) et nouveaux prix :** supprime les anciennes de ton téléphone, les noms de fichiers sont les mêmes. Elles durent 21 à 31 secondes.
 
 Même fichier pour TikTok et Instagram. Les heures sont des hypothèses : garde celles qui marchent chez toi.
 
 | Ordre | Quand | Vidéo | Couverture |
 |---|---|---|---|
+| 0 | mardi 22/12, 18 h 30 (ce soir) | `n5-tarifs.mp4` | `n5-tarifs-couverture.jpg` |
 | 1 | mercredi 23/12, 18 h 30 | `n1-bandana.mp4` | `n1-bandana-couverture.jpg` |
 | 2 | jeudi 24/12, 11 h | `n2-chat.mp4` | `n2-chat-couverture.jpg` |
 | 3 | samedi 26/12, 18 h 30 | `n3-maman.mp4` | `n3-maman-couverture.jpg` |
@@ -17,6 +18,30 @@ Même fichier pour TikTok et Instagram. Les heures sont des hypothèses : garde 
 - TikTok : Plus d'options, Divulgation de contenu, **Ta marque**.
 - Garde le son de la vidéo : la voix parle tout le long, n'ajoute pas de chanson.
 - Réponds à tous les commentaires pendant la première heure.
+
+## 0 · On a changé nos prix
+
+```
+Stop, stop, stop ! On a changé nos prix. 🎉
+
+🐾 Bandana avec son prénom : 29,90 €
+☕ Mug avec sa photo : 29,90 €
+🖼️ Toile 20 × 25 cm : 54,90 €
+🎁 Coffret affiche + mug : 57,90 €
+Livraison incluse en France métropolitaine.
+
+Tu craques pour lequel ?
+
+👉 atelierpetitetruffe.fr
+−10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#chien #chat #cadeaupersonnalisé #bandanachien #mugpersonnalisé
+```
+Commentaire à épingler : `Bandana, mug, toile ou coffret : tu craques pour lequel ? 🐾`
+
+Si tu changes encore un prix, ne publie plus cette vidéo : demande-moi une nouvelle version.
 
 ## 1 · Il est parfait. Enfin… presque (bandana)
 
