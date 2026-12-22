@@ -223,7 +223,7 @@ Les noms des menus changent souvent. Si un mot diffère, choisis le plus proche.
 7. **Passer en professionnel :** profil, menu ☰, **Type de compte et outils**, **Passer à un compte professionnel**. Choisis la catégorie, puis **Entreprise** (et pas « Créateur » : Instagram conseille Entreprise aux commerces et aux marques). Le compte devient public.
 8. **Écran « Coordonnées » :** l’e-mail de la boutique seulement. **Écran « Page Facebook » :** passe l’étape.
 9. **Double authentification :** menu ☰, **Espace Comptes**, **Mot de passe et sécurité**, **Authentification à deux facteurs**, choisis ce compte, puis **Application d’authentification**. Saisis le code. Ensuite **Méthodes supplémentaires**, **Codes de secours** : note-les sur papier.
-10. **Musique :** un compte Entreprise n’a pas forcément accès aux chansons connues. C’est normal. Prends seulement ce que l’application te propose, ou la bibliothèque gratuite de Meta (« Meta Sound Collection »). Ne contourne pas en repassant en compte personnel.
+10. **Musique :** un compte Entreprise n’a pas forcément accès aux chansons connues. C’est normal. Les 8 vidéos du kit ont déjà leur propre musique : n’ajoute rien. Pour une vidéo que tu filmes toi-même, prends seulement ce que l’application te propose, ou la bibliothèque gratuite de Meta (« Meta Sound Collection »). Ne contourne pas en repassant en compte personnel.
 
 ### TikTok
 
@@ -244,10 +244,10 @@ Les noms des menus changent souvent. Si un mot diffère, choisis le plus proche.
 
 ### À chaque publication TikTok : deux écrans importants
 
-**A. Le son.** Tes vidéos sont muettes, le son se choisit dans l’application. Même en compte normal, tu parles de ta marque : il te faut un son autorisé pour un usage commercial.
+**A. Le son.** Les 8 vidéos du kit ont déjà leur musique et leurs bruitages, composés pour elles : publie-les telles quelles. La suite concerne seulement les vidéos que tu filmeras toi-même. Même en compte normal, tu parles de ta marque : il te faut un son autorisé pour un usage commercial.
 - **Ajouter un son**, puis cherche la **bibliothèque musicale commerciale** (« Sons commerciaux »). Prends un instrumental léger et mets le volume assez bas.
 - Tu ne trouves pas cette bibliothèque ? Publie sans musique, ou enregistre ta voix. Ne prends pas une chanson connue, même 3 secondes.
-- Si l’application te demande de confirmer que tu as les droits sur la musique, ne valide que si le son est bien commercial.
+- Si l’application te demande de confirmer que tu as les droits sur la musique, ne valide que si le son est bien commercial. Pour les 8 vidéos du kit, tu peux valider : la musique est originale.
 
 **B. La mention « Promotionnel ».** Quand la vidéo montre tes objets ou ta boutique : **Plus d’options**, **Divulgation de contenu** (ou « Déclarer le contenu publicitaire »), **Ta marque**. La vidéo portera « Contenu promotionnel ». TikTok indique que cela ne change pas sa diffusion. Une fois publiée, l’étiquette ne se modifie plus.
 

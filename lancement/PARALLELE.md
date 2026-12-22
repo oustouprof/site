@@ -57,7 +57,7 @@ Rien n'est créé ni publié sur les réseaux : le fondateur crée les comptes.
 
 - **Tout est dans `reseaux/`.** Commencer par `reseaux/LISEZ-MOI.md` (quoi publier, jour par jour, avec les légendes) et `reseaux/textes/PROFILS.md` (pseudo, bios, création des comptes, réponses types).
 - Pseudo conseillé : `atelierpetitetruffe` (disponibilité à vérifier dans les applications). Nom affiché : « Petite Truffe · chien & chat ».
-- Contenu : 2 photos de profil, 5 couvertures « à la une », 8 vidéos muettes de 8 à 13 s, 3 carrousels, 6 posts, 12 stories. Tout est dessiné et marqué « maquette » ou « exemple illustré ».
+- Contenu : 2 photos de profil, 5 couvertures « à la une », 8 vidéos sonorisées de 8 à 13 s, 3 carrousels, 6 posts, 12 stories. Tout est dessiné et marqué « maquette » ou « exemple illustré ».
 - Page privée pour téléphone : construite par `reseaux/page/construire.py` à partir de `modele.html` et `kit.json`.
 - **Tant que le mot de passe est actif** : bios « ouverture bientôt », pas de lien, pas de code, pas de carrousel 02, pas de stories 01 et 05.
 - **Ouverture aux ventes** : pas possible le 22/12. Il manque le paiement (donc en pratique le SIRET), le médiateur, les pages légales complétées, le tarif « Standard » à supprimer et la commande test. La page d'attente recueille déjà les e-mails.
@@ -67,3 +67,10 @@ Rien n'est créé ni publié sur les réseaux : le fondateur crée les comptes.
 - L'aide de Shopify pour la France (extraits de recherche, page non ouverte) dit de choisir le type « Particulier » quand on n'a pas de SIRET. Le point est donc « à confirmer par écrit auprès du support », pas « impossible ».
 - Les trois messages à envoyer (Shopify, PayPal, médiateur CM2C) sont dans la page privée, avec un bouton Copier (`reseaux/page/construire.py`).
 - Rappel : le début d'activité et la mention provisoire à la place du SIRET sur les factures et les pages légales restent à faire confirmer.
+
+## 22/12/2026 : du son dans les 8 vidéos
+- Chaque vidéo a maintenant sa musique et ses bruitages, calés sur les gestes à l'écran. L'image n'a pas changé, la durée non plus, et la musique boucle.
+- Tout est original : notes écrites pour la boutique, bruitages calculés. Instruments : banque FluidR3 GM (licence MIT). Aucun achat, aucun crédit utilisé, aucun morceau existant.
+- Recette : `reseaux/videos/source/son/` (`morceaux.py` pour les musiques, `sonoriser.py` pour refaire le son, `controle.py` pour les mesures).
+- Contrôlé par mesures seulement (volume -14 LUFS, crêtes sous -2 dB, calage sur l'image). **Personne n'a encore écouté : le fondateur doit le faire avant de publier.**
+- À la publication : garder le son de la vidéo, ne pas ajouter de chanson.
