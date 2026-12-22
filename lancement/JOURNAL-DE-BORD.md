@@ -395,3 +395,6 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - Le fondateur crée une Page Facebook. Prêts : `reseaux/facebook/couverture-facebook.png` et `reseaux/facebook/CREER-LA-PAGE.md` (tous les champs, première publication, partage personnel).
 - Deux comptes Instagram ont proposé de collaborer (une propriétaire de chiot, une photographe débutante). Aucun produit offert. Photos à utiliser seulement après leur accord écrit, et en les identifiant à chaque publication.
 - **Première ambassadrice : accord reçu** pour les réseaux, avec identification à chaque fois. Code −20 % à usage unique créé dans Shopify, aperçus affiche et mug envoyés au fondateur. Photos et code gardés hors du dépôt, qui est public.
+
+## 22/12/2026, soir : comparaison des fournisseurs
+- Demande du fondateur. Seule piste sérieuse : **merchOne pour les affiches**, environ 10 à 11 € livrées au lieu de 15,81 € et 19,31 €, à confirmer dans un compte merchOne. Mugs : moins de 1,50 € d’écart. Toile, bandana, tote : rien de prouvé. Printful Growth : pas rentable avant une dizaine de ventes par mois, au mieux. **Rien n’est changé.** Détail : `produits/comparaison-fournisseurs-2026-12-22.md`.
