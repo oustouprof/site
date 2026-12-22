@@ -20,7 +20,7 @@ Formule : prix × 0,861 − 0,25 € − coût (produit et port Printful). Les 1
 | Coffret toile + mug | 87,90 € | **82,90 €** | 33,53 € (40 %) | séparés chez nous : 89,80 € | Baissé |
 | Plaid 76×102 | 82,90 € | **retiré** | −1,13 € si on le vendait 39,90 € | 27,90 à 44,90 € | Brouillon |
 | Housse de coussin | 49,90 € | **retirée** | 3,96 € à 29,90 € | 15 à 33 € hors port | Brouillon |
-| Bandana | 39,90 € | **retiré** | 2,18 € à 22,50 € | 19 à 24,90 € | Brouillon |
+| Bandana | 39,90 € | **34,90 €** (remis en vente le 22/12) | 2,18 € à 22,50 € | 19 à 24,90 € | Brouillon |
 
 Les trois produits retirés sont en brouillon, pas supprimés. Pour les remettre : Shopify > Produits > le produit > Statut « Actif ».
 

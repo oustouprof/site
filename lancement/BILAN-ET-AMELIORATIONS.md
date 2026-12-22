@@ -53,7 +53,7 @@ Détail et sources : `croissance/etude-niches-reseaux-2026.md`.
 
 | Ordre | Produit | Prix visé | Ce qui manque |
 |---|---|---|---|
-| 1 | Bandana au prénom (Printful, Lettonie) | 39,90 € | **En vente.** À vérifier dans Printful : fichier d'impression et port. Attention : prix haut face au marché (5 à 25 €) |
+| 1 | Bandana au prénom (Printful, Lettonie) | 34,90 € | **En vente.** Fichier d'impression et port vérifiés par l'API. Attention : prix haut face au marché (5 à 25 €) |
 | 2 | Pack collier + médaille gravée | 39,90 € | Prix de Red Dingo : il faut **18,18 € livré au maximum** |
 | 3 | Médaille gravée seule | 19,90 € | Prix de Red Dingo : **8,94 € livré au maximum** |
 | 4 | Kit de balade, tapis de fouille, kit de brossage | 23 à 50 € | Fournisseur européen (Syncee ou BigBuy), quand il y aura des ventes |

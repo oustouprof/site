@@ -30,7 +30,7 @@
 | Fournisseur | **Printful** (impression à la demande en Europe). App installée, commandes en confirmation manuelle |
 | Statut juridique | Micro-entreprise **déclarée le 21/12/2026** sur le guichet unique : vente à distance, début d'activité le 21/12/2026, nom commercial « Petite Truffe ». **SIRET en attente** (1 à 4 semaines) |
 | Modèle économique | Le client paie d'abord. Ensuite, le fondateur crée la commande dans Printful, qui débite sa carte. Pas de stock, pas d'échantillons (décision du fondateur) |
-| Boutique en ligne ? | **Non : protégée par mot de passe.** 10 produits actifs et 3 en brouillon (bandana, plaid, housse), derrière le mot de passe |
+| Boutique en ligne ? | **Non : protégée par mot de passe.** 11 produits actifs et 2 en brouillon (plaid, housse), derrière le mot de passe |
 | Commandes reçues | 0 (aucune commande test non plus) |
 
 **Verdict honnête pour le 22/12.** Ouvrir demain n'est possible que si **deux conditions** sont remplies :
@@ -166,31 +166,34 @@ Un prompt écrit par une autre conversation Claude a été reçu. Il fixe la pri
 - **Bandana porté par le chien** : montage fait ici (`designs/outils/bandana_porte.py`), Printful n'a que des photos sur des humains. À remplacer par une vraie photo de client dès que possible.
 - **Transparence** : une phrase en bas de chaque fiche dit toujours que l'animal et le prénom sont des exemples et que le rendu peut légèrement varier. À garder (information du client).
 - **Tailles d'impression officielles relevées par l'API** (`designs/outils/gabarits.json`) : ce point n'est plus à vérifier à la main. Corrections du script : toile 3300 x 3900 px avec bord prolongé (avant, le texte se serait répété sur la tranche), plaid 4950 x 6450 px, bandana 4125 px, « PAPA DE » en capitales sur les mugs 2 et 3.
-- **Fusion des deux conversations** (`PARALLELE.md`) : prix baissés et bandana, plaid et housse passés en **brouillon** par la deuxième conversation le 21/12 à 22 h 30 (prix jugés trop hauts). **10 produits en vente.** Leurs photos réalistes sont prêtes si on les remet en vente. Les tableaux de prix de la section 3 sont dépassés : voir `PARALLELE.md` (marges recalculées) et `produits/etude-prix-marche-2026-12.md`.
+- **Fusion des deux conversations** (`PARALLELE.md`) : prix baissés et bandana, plaid et housse passés en **brouillon** par la deuxième conversation le 21/12 à 22 h 30 (prix jugés trop hauts). **10 produits en vente** à ce moment-là. Leurs photos réalistes sont prêtes si on les remet en vente. Tableau de la section 3 mis à jour ; détail dans `PARALLELE.md` et `produits/etude-prix-marche-2026-12.md`.
+- **Bandana remis en vente à 34,90 €** (décision du fondateur, 22/12 après-midi) : **11 produits en vente**. Port Printful vers la France vérifié par l'API : 4,49 €. Il reste 13,01 € par vente, 10,01 € avec BIENVENUE10 : c'est sous la règle des 40 %. Le plaid et la housse restent en brouillon.
 - **Orthographe** : « CŒUR » et « cœur » sur les modèles 2 et 3, en photo comme à l'impression.
 - **Outils** : `visuels_v4.py`, `galeries_v4.py`, `bandana_porte.py`, `correspondance_v4.py` ; images dans `designs/maquettes-printful/v4/`.
 
 ---
 
-## 3. Catalogue (13 produits actifs, tous Printful)
+## 3. Catalogue (11 produits actifs et 2 en brouillon, tous Printful)
 
 Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 %), avec le port Europe. Marge nette = prix − coût livré − frais de paiement (1,5 % + 0,25 €) − 12,4 % de cotisations URSSAF.
 
-| Produit (handle) | Prix | Coût livré | Marge nette | Après BIENVENUE10 |
+**Prix en ligne au 22/12, marges recalculées le même jour** (TVA 20 %, cotisations 12,4 % ; les deux brouillons gardent l'ancien calcul). Détail : `PARALLELE.md`.
+
+| Produit (handle) | Prix | Coût livré | Reste | Après BIENVENUE10 |
 |---|---|---|---|---|
-| Affiche portrait 21×30 (`affiche-portrait-animal`) | 39,90 € | 15,58 € | 18,52 € (46 %) | 15,09 € (42 %) |
-| Mug « Maman de » (`mug-maman-de`) | 32,90 € | 12,65 € | 15,43 € (47 %) | 12,59 € (42,5 %) |
-| Coffret affiche + mug (`coffret-affiche-mug`) | 70,90 € | 28,23 € | 32,56 € (46 %) | 26,46 € (41,5 %) |
-| Toile 8×10 po (`toile-portrait-animal`) | **59,90 €** (54,90 € avant le 21/12 au soir) | 24,95 € | 26,37 € (44,0 %) | 21,22 € (39,4 %) |
-| Mug portrait, noir ou blanc intérieur rose (`mug-portrait-animal`) | 34,90 € | 14,90 € | 14,90 € (43 %) | 11,89 € (37,9 %) |
-| Duo de mugs Maman/Papa (`duo-mugs-maman-papa`) | 54,90 € | 21,61 € | 25,41 € (46 %) | 20,68 € (41,9 %) |
-| Coffret toile + mug (`coffret-toile-mug`) | **87,90 €** (82,90 € avant le 21/12 au soir) | 37,60 € | 37,83 € (43,0 %) | 30,26 € (38,3 %) |
-| Grande affiche 30×40 (`affiche-portrait-animal-30x40`) | 49,90 € | 19,02 € | 23,69 € (47,5 %) | 19,40 € (43,2 %) |
-| Housse de coussin 45×45 (`housse-coussin-portrait-animal`) | 49,90 € | 21,53 € | 21,19 € (42,5 %) | 16,89 € (37,6 %) |
-| Tote bag brodé « Maman de » (`tote-bag-brode-maman-de`) | **49,90 €** (39,90 € prévu au départ) | 20,00 € | 22,71 € (45,5 %) | 18,41 € (41,0 %) |
-| Plaid 76×102 (`plaid-portrait-animal`) | 82,90 € | 35,23 € | 35,90 € (43,3 %) | 28,76 € (38,5 %) |
-| Affiche souvenir 21×30 / 30×40 (`affiche-souvenir-animal`) | 39,90 € / 49,90 € | comme l'affiche | comme l'affiche | comme l'affiche |
-| Bandana au prénom (`bandana-personnalise`) | 39,90 € | 16,94 € | 17,20 € (43,1 %) | 13,76 € (38,3 %) |
+| Mug « Maman de » (`mug-maman-de`) | 29,90 € | 13,83 € | 11,66 € (39 %) | 9,09 € (34 %) |
+| Mug photo (`mug-portrait-animal`) | 32,90 € | 15,13 € | 12,95 € (39 %) | 10,11 € (34 %) |
+| Affiche 21×30 (`affiche-portrait-animal`) | 34,90 € | 15,81 € | 13,98 € (40 %) | 10,98 € (35 %) |
+| Bandana (`bandana-personnalise`) | 34,90 € | 16,79 € | 13,01 € (37 %) | 10,01 € (32 %) |
+| Affiche souvenir 21×30 / 30×40 (`affiche-souvenir-animal`) | 34,90 / 44,90 € | comme l'affiche | comme l'affiche | comme l'affiche |
+| Affiche 30×40 (`affiche-portrait-animal-30x40`) | 44,90 € | 19,31 € | 19,10 € (43 %) | 15,23 € (38 %) |
+| Tote brodé (`tote-bag-brode-maman-de`) | 44,90 € | 20,31 € | 18,10 € (40 %) | 14,23 € (35 %) |
+| Duo de mugs (`duo-mugs-maman-papa`) | 54,90 € | 23,92 € | 23,10 € (42 %) | 18,37 € (37 %) |
+| Toile 20×25 (`toile-portrait-animal`) | 59,90 € | 25,33 € | 25,99 € (43 %) | 20,84 € (39 %) |
+| Coffret affiche + mug (`coffret-affiche-mug`) | 61,90 € | 29,64 € | 23,40 € (38 %) | 18,07 € (32 %) |
+| Coffret toile + mug (`coffret-toile-mug`) | 82,90 € | 39,16 € | 31,97 € (39 %) | 24,83 € (33 %) |
+| *Brouillon* : housse (`housse-coussin-portrait-animal`) | 49,90 € | 21,53 € | 21,19 € (42 %) | 16,89 € (38 %) |
+| *Brouillon* : plaid (`plaid-portrait-animal`) | 82,90 € | 35,23 € | 35,90 € (43 %) | 28,76 € (38 %) |
 
 **À savoir sur les marges :**
 - Elles n'ont **jamais été vérifiées sur une vraie facture Printful** (TVA réellement facturée, devise, frais de change).

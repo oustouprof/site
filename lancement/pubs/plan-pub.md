@@ -21,7 +21,7 @@
 | Mug « Maman de [prénom] » 11 oz | 29,90 € | **12,84 €** (43,0 %) | 2e test, angle humour |
 | Coffret affiche + mug | 61,90 € | **24,82 €** (40,1 %, livraison estimée) | Angle cadeau, surtout avant la Saint-Valentin |
 
-Pas en vente : plaid, housse de coussin et bandana (en brouillon depuis le 21/12), gamelle. **Ne jamais les montrer en pub** tant qu'ils ne sont pas en vente. Le plaid pourra revenir comme héros si son coût livré réel est ≤ 27,36 € : refaire alors les sections 6 et 7.
+Pas en vente : plaid et housse de coussin (en brouillon depuis le 21/12), gamelle. Le bandana est en vente depuis le 22/12 à 34,90 € (reste 13,01 €, ou 10,01 € avec BIENVENUE10). **Ne jamais les montrer en pub** tant qu'ils ne sont pas en vente. Le plaid pourra revenir comme héros si son coût livré réel est ≤ 27,36 € : refaire alors les sections 6 et 7.
 
 Honnêteté obligatoire dans toutes les pubs :
 - Le prénom se saisit sur la fiche produit ; la photo est envoyée **par e-mail après la commande** et le visuel est mis en page par nos soins. Le dire, ne pas laisser croire à un outil de personnalisation en ligne.

@@ -3,7 +3,7 @@
 > Version du 22/12/2026, préparée par Claude Code. **Brouillon : rien n'est publié, aucune publicité n'est lancée, aucun compte n'est créé.** C'est le fondateur qui crée les comptes, colle les textes et appuie sur « Publier ».
 > Complète `croissance/plan-acquisition.md` (section 6 : seuils de rentabilité) et `contenu/scripts/`.
 > Visuels prêts : `pubs/visuels-bienvenue10/` (10 images), régénérables avec `python3 pubs/outils/visuels_bienvenue10.py` depuis `lancement/`.
-> **Depuis le 21/12 au soir, ne plus utiliser les 4 images `02-housse-coussin-*` et `03-plaid-*` : la housse, le plaid et le bandana ne sont plus en vente.** Restent utilisables : 01 (affiche 30 × 40), 04 (tote brodé) et 05 (mug « Maman de »). Aucun prix n'est écrit sur les images.
+> **Depuis le 21/12 au soir, ne plus utiliser les 4 images `02-housse-coussin-*` et `03-plaid-*` : la housse et le plaid ne sont plus en vente.** Le bandana est revenu en vente le 22/12 à 34,90 €. Restent utilisables : 01 (affiche 30 × 40), 04 (tote brodé) et 05 (mug « Maman de »). Aucun prix n'est écrit sur les images.
 
 ---
 

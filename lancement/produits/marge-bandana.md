@@ -2,6 +2,19 @@
 
 > Calculé le 21/12/2026, prix Printful relus le même jour. **Aucune facture réelle** : à corriger dès la première commande.
 
+## Mise à jour du 22/12/2026 : 34,90 €, port vérifié
+
+**Prix en ligne : 34,90 €** (décision du fondateur). Prix et port relus dans l'API Printful pour une adresse en France : bandana 9,50 €, port 4,49 €, soit **16,79 € livré** avec 20 % de TVA. Toujours pas de facture réelle.
+
+| Ligne | 34,90 € | Avec −10 % (31,41 €) |
+|---|---|---|
+| Coût livré | − 16,79 € | − 16,79 € |
+| Frais Shopify : 1,5 % + 0,25 € | − 0,77 € | − 0,72 € |
+| Cotisations : 12,4 % | − 4,33 € | − 3,89 € |
+| **Reste** | **13,01 € (37 %)** | **10,01 € (32 %)** |
+
+C'est sous la règle des 40 % (35 % après remise), mais au-dessus de 10 € par vente. Les calculs ci-dessous, à 39,90 €, sont gardés pour mémoire.
+
 ## Résultat
 
 **À 39,90 €, il reste 17,20 € (43,1 %). Avec −10 % (35,91 €), il reste 13,76 € (38,3 %).** La règle de la boutique (40 % et 10 € ; 35 % après BIENVENUE10) est respectée avec Shopify Payments. Le prix minimum pour garder 40 % est de 37,20 €.

@@ -8,7 +8,8 @@ Deux conversations Claude travaillent sur Petite Truffe. Ce fichier dit ce que l
 
 ## Note de la première conversation, 22/12/2026, après-midi
 - Branche `claude/practical-ritchie-3l620e` fusionnée dans `claude/sleepy-johnson-154vq8`. **Merci de repartir de cette version** (scripts d'impression modifiés des deux côtés).
-- 82 images des fiches refaites en photos réalistes, sans bandeau « maquette » ni « Printful » (demande du fondateur). Prix et statuts non touchés.
+- 82 images des fiches refaites en photos réalistes, sans bandeau « maquette » ni « Printful » (demande du fondateur). Prix et statuts non touchés à ce moment-là.
+- **Ensuite, décision du fondateur : bandana remis en vente à 34,90 €** (11 produits actifs). Ne pas le repasser en brouillon. Plaid et housse restent en brouillon.
 - Tailles d'impression officielles dans `designs/outils/gabarits.json` : toile 3300 x 3900, plaid 4950 x 6450, bandana 4125 px.
 
 ## 21/12/2026, soir : outil de commande
