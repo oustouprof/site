@@ -4,6 +4,24 @@ Faite le 21/12/2026. Question posée : nos prix sont-ils défendables face aux a
 Règle gardée : au moins 40 % de marge **et** au moins 10 € par vente au plein tarif, au moins 34 % avec le code BIENVENUE10.
 Formule : prix × 0,861 − 0,25 € − coût (produit et port Printful). Les 13,9 % comptent les frais de paiement et les cotisations.
 
+## Décision du 22/12/2026 : baisse de 6 prix pour lancer les ventes
+
+Demande du fondateur. Le tableau « Verdict » ci-dessous décrit la situation d'avant. Prix en ligne maintenant :
+
+| Produit | Avant | Maintenant | Il reste | Avec BIENVENUE10 |
+|---|---|---|---|---|
+| Mug portrait | 32,90 € | **29,90 €** | 10,36 € (35 %) | 7,79 € |
+| Bandana | 34,90 € | **29,90 €** | 8,70 € (29 %) | 6,13 € |
+| Tote | 44,90 € | **39,90 €** | 13,79 € (35 %) | 10,36 € |
+| Toile | 59,90 € | **54,90 €** | 21,69 € (40 %) | 16,96 € |
+| Coffret affiche + mug | 61,90 € | **57,90 €** | 19,96 € (34 %) | 14,98 € |
+| Coffret toile + mug | 82,90 € | **77,90 €** | 27,66 € (36 %) | 20,95 € |
+
+Inchangés : mug « Maman de » 29,90 €, affiches 34,90 et 44,90 €, duo de mugs 54,90 €.
+Les deux coffrets font économiser 6,90 € par rapport aux articles séparés. Coûts livrés Printful avec TVA 20 % (`PARALLELE.md`), jamais confirmés par une vraie facture ; abonnement Shopify, impôt et publicité non comptés.
+**Limite :** bandana et mug photo laissent peu avec le code (6 à 8 €). Ne pas faire de publicité payante dessus et ne pas ajouter d'autre remise.
+**Revenir en arrière :** remettre les prix de la colonne « Avant » et les 3 fiches sauvegardées dans `boutique/fiches-en-ligne/fiches-avant-baisse-prix-22-12.json`.
+
 ## Verdict par produit
 
 | Produit | Avant | Maintenant | Marge | Prix vus ailleurs | Verdict |

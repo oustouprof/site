@@ -169,7 +169,7 @@ Règles : pas de chiffres inventés (« 87 % des propriétaires… »), sources 
 
 ### 6.1 Seuils recalculés sur les marges actuelles
 
-Tableau recalculé avec les prix en ligne depuis le 21/12/2026 au soir. Méthode : `JOURNAL-DE-BORD.md`, §3 (marge nette = prix − coût livré Printful − frais Shopify Payments 1,5 % + 0,25 € − 12,4 % de cotisations). **Elles n'ont jamais été vérifiées sur une vraie facture Printful** et ne comptent ni l'abonnement Shopify ni le médiateur : à recalculer après les 10 premières commandes.
+Tableau recalculé avec les prix du 21/12/2026 au soir ; mug portrait, toile et coffrets recalculés avec les prix baissés le 22/12 (et leurs coûts revus à TVA 20 %). Méthode : `JOURNAL-DE-BORD.md`, §3 (marge nette = prix − coût livré Printful − frais Shopify Payments 1,5 % + 0,25 € − 12,4 % de cotisations). **Elles n'ont jamais été vérifiées sur une vraie facture Printful** et ne comptent ni l'abonnement Shopify ni le médiateur : à recalculer après les 10 premières commandes.
 
 - **Coût par achat maximal** (CPA max) = marge nette : au-delà, chaque vente fait **perdre** de l'argent.
 - **Coût par achat visé** = la moitié de la marge : la vente rapporte encore la moitié de la marge.
@@ -180,11 +180,11 @@ Tableau recalculé avec les prix en ligne depuis le 21/12/2026 au soir. Méthode
 |---|---|---|---|---|---|---|
 | Mug « Maman de » | 29,90 € | ≈ 12,84 € | **12,84 €** | 10,27 € | ≈ 5,15 € | 2,62 |
 | Affiche | 34,90 € | ≈ 14,22 € | **14,22 €** | 11,21 € | ≈ 5,60 € | 2,80 |
-| Mug portrait | 32,90 € | ≈ 13,18 € | 13,18 € | 10,34 € | ≈ 5,15 € | 2,86 |
-| Toile | 59,90 € | ≈ 26,37 € | **26,37 €** | 21,22 € | ≈ 10,60 € | 2,54 |
+| Mug portrait | 29,90 € | ≈ 10,36 € | 10,36 € | 7,79 € | ≈ 3,89 € | 3,45 |
+| Toile | 54,90 € | ≈ 21,69 € | 21,69 € | 16,96 € | ≈ 8,48 € | 2,91 |
 | Duo de mugs | 54,90 € | ≈ 25,41 € | 25,41 € | 20,68 € | ≈ 10,35 € | 2,39 |
-| Coffret affiche + mug | 61,90 € | ≈ 24,82 € | 24,82 € | 19,49 € | ≈ 9,75 € | 2,86 |
-| Coffret toile + mug | 82,90 € | ≈ 33,53 € | 33,53 € | 26,39 € | ≈ 13,20 € | 2,83 |
+| Coffret affiche + mug | 57,90 € | ≈ 19,96 € | 19,96 € | 14,98 € | ≈ 7,49 € | 3,48 |
+| Coffret toile + mug | 77,90 € | ≈ 27,66 € | 27,66 € | 20,95 € | ≈ 10,48 € | 3,35 |
 
 **Lecture :** une publicité qui vend surtout des mugs « Maman de » doit trouver un acheteur pour **moins de 10,27 €** de dépense, sinon elle coûte de l'argent. Pour une jeune boutique sans avis, c'est un seuil exigeant : la publicité n'a de sens que si les vidéos organiques montrent déjà qu'elles convertissent.
 

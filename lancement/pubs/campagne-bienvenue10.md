@@ -3,7 +3,7 @@
 > Version du 22/12/2026, préparée par Claude Code. **Brouillon : rien n'est publié, aucune publicité n'est lancée, aucun compte n'est créé.** C'est le fondateur qui crée les comptes, colle les textes et appuie sur « Publier ».
 > Complète `croissance/plan-acquisition.md` (section 6 : seuils de rentabilité) et `contenu/scripts/`.
 > Visuels prêts : `pubs/visuels-bienvenue10/` (10 images), régénérables avec `python3 pubs/outils/visuels_bienvenue10.py` depuis `lancement/`.
-> **Depuis le 21/12 au soir, ne plus utiliser les 4 images `02-housse-coussin-*` et `03-plaid-*` : la housse et le plaid ne sont plus en vente.** Le bandana est revenu en vente le 22/12 à 34,90 €. Restent utilisables : 01 (affiche 30 × 40), 04 (tote brodé) et 05 (mug « Maman de »). Aucun prix n'est écrit sur les images.
+> **Depuis le 21/12 au soir, ne plus utiliser les 4 images `02-housse-coussin-*` et `03-plaid-*` : la housse et le plaid ne sont plus en vente.** Le bandana est revenu en vente le 22/12 (29,90 €). Restent utilisables : 01 (affiche 30 × 40), 04 (tote brodé) et 05 (mug « Maman de »). Aucun prix n'est écrit sur les images.
 
 ---
 
@@ -145,7 +145,7 @@ Recalculé avec les prix du 21/12 au soir (prix après −10 % × 0,861 − 0,25
 | Affiche 30 × 40 (visuel 01) | 44,90 € | 15,52 € | ≈ 7,75 € |
 | ~~Housse de coussin (visuel 02)~~ | retirée le 21/12 | ne pas utiliser | — |
 | ~~Plaid (visuel 03)~~ | retiré le 21/12 | ne pas utiliser | — |
-| Tote brodé (visuel 04) | 44,90 € | 14,54 € | ≈ 7,25 € |
+| Tote brodé (visuel 04) | 39,90 € | 10,36 € | ≈ 5,20 € |
 | Mug « Maman de » (visuel 05) | 29,90 € | 10,27 € | ≈ 5,15 € |
 
 **Lecture :** au-delà du coût par achat maximal, chaque vente fait **perdre** de l'argent.

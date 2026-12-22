@@ -52,8 +52,8 @@ Le GPSR est le règlement européen sur la sécurité des produits (UE 2023/988)
 
 ## 5. Fiches produits, images et prix
 
-- [ ] Exactement **11 produits actifs** (tous Printful) ; le plaid et la housse de coussin sont en brouillon depuis le 21/12 au soir ; le bandana est revenu en vente le 22/12 à 34,90 € ; les 6 produits Bien-être restent en brouillon ; la gamelle reste archivée. **API** *(à revérifier : la gamme a changé le 21/12 au soir)*
-- [ ] Les prix sont : affiche 21×30 34,90 €, affiche 30×40 44,90 €, affiche souvenir 34,90 € / 44,90 €, mug « Maman de » 29,90 €, mug portrait 32,90 €, duo de mugs 54,90 €, toile 59,90 €, tote brodé 44,90 €, coffret affiche + mug 61,90 €, coffret toile + mug 82,90 € (nouveaux prix du 21/12 au soir). **API** *(à revérifier : les prix ont changé après la dernière vérification)*
+- [ ] Exactement **11 produits actifs** (tous Printful) ; le plaid et la housse de coussin sont en brouillon depuis le 21/12 au soir ; le bandana est revenu en vente le 22/12, à 29,90 € ; les 6 produits Bien-être restent en brouillon ; la gamelle reste archivée. **API** *(à revérifier : la gamme a changé le 21/12 au soir)*
+- [ ] Les prix sont : affiche 21×30 34,90 €, affiche 30×40 44,90 €, affiche souvenir 34,90 € / 44,90 €, mug « Maman de » 29,90 €, mug portrait 29,90 €, duo de mugs 54,90 €, toile 54,90 €, tote brodé 39,90 €, bandana 29,90 €, coffret affiche + mug 57,90 €, coffret toile + mug 77,90 € (nouveaux prix du 22/12 après-midi). **API** *(à revérifier : les prix ont changé après la dernière vérification)*
 - [x] Aucun prix barré, aucun faux stock, aucune fausse urgence (compte à rebours, « plus que 2 »…). **API** *(vérifié par Claude via l'API le 21/12/2026)*
 - [ ] Aucun crochet « [À COMPLÉTER] » ou « [À VÉRIFIER] » visible sur les 7 fiches, l'accueil et les collections. **API**
 - [x] Chaque fiche a ses 3 photos (maquettes Printful) avec la mention « Maquette : photo du produit Printful + notre design (prénom d'exemple) ». **API** *(vérifié par Claude via l'API le 21/12/2026)*

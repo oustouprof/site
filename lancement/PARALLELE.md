@@ -181,3 +181,19 @@ Prix Printful et port relus en direct ; 1 € = 1,0707 $ (BCE, 21/12) ; TVA à 2
 - Le mug « Papa de » se vend seulement en duo (54,90 €) : ne pas l'annoncer seul.
 - La clé ElevenLabs répond « Invalid API key » depuis cette session.
 - **Refaites le soir même** (mêmes noms) : voix continue (`source/son/voix_locale.py`, voix libre), animaux animés (`source/vivant.js`), instants de la voix dans `source/voix-n.js`. Le fondateur veut une voix pendant toute la vidéo, toujours.
+
+## 22/12/2026, après-midi : 6 prix baissés (demande du fondateur)
+| Article | Avant | Maintenant | Il reste | Avec BIENVENUE10 |
+|---|---|---|---|---|
+| Mug portrait (`mug-portrait-animal`) | 32,90 € | **29,90 €** | 10,36 € | 7,79 € |
+| Bandana (`bandana-personnalise`) | 34,90 € | **29,90 €** | 8,70 € | 6,13 € |
+| Tote (`tote-bag-brode-maman-de`) | 44,90 € | **39,90 €** | 13,79 € | 10,36 € |
+| Toile (`toile-portrait-animal`) | 59,90 € | **54,90 €** | 21,69 € | 16,96 € |
+| Coffret affiche + mug (`coffret-affiche-mug`) | 61,90 € | **57,90 €** | 19,96 € | 14,98 € |
+| Coffret toile + mug (`coffret-toile-mug`) | 82,90 € | **77,90 €** | 27,66 € | 20,95 € |
+- Inchangés : mug « Maman de » 29,90 €, affiches 34,90 / 44,90 €, duo 54,90 €. Aucun prix barré.
+- **En ligne et contrôlé sur le site public :** prix des 6 articles, textes des 2 coffrets (économie de 6,90 €), et l'affiche 30 × 40 qui annonçait encore la petite à 39,90 € (34,90 €).
+- **PAS encore en ligne :** l'encart « Pour offrir » des modèles `product.cadeau` et `product.toile` (57,90 € au lieu de 64,80 € ; 77,90 € au lieu de 84,80 €). Enregistré dans le thème, il attend l'accord du fondateur pour `theme_publish`.
+- Vidéos `n1-bandana`, `annonce-ouverture` et `reel-ouverture` : image refaite avec les nouveaux prix, son identique. Légendes, kit, e-mails et documents mis en accord.
+- **Attention :** bandana et mug photo laissent 6 à 8 € avec le code : pas de publicité payante dessus, pas d'autre remise.
+- Revenir en arrière : colonne « Avant » et `boutique/fiches-en-ligne/fiches-avant-baisse-prix-22-12.json`.

@@ -156,7 +156,7 @@ Dans le tableau de bord Printful : **Orders** > **New order** (commande manuelle
 | Grande affiche 30×40 (ajoutée le 22/12) | Affiche 30×40 cm | 268 | 8948 |
 | Housse de coussin 45×45 (ajoutée le 22/12, **en brouillon depuis le 21/12**) | All-Over Print Basic Pillow Case 18″×18″ | 89 | 4568 |
 | Tote bag brodé « Maman de » (ajouté le 22/12) | Westford Mill W101, naturel, **broderie** | 1553 | 49323 |
-| Bandana au prénom (**en vente depuis le 22/12, 34,90 €**) | All-Over Print Bandana (Lettonie), prénom + modèle composés avec `designs/outils/bandana_designs.py` | 630 | S 16031, M 16032, L 16033 |
+| Bandana au prénom (**en vente depuis le 22/12, 29,90 €**) | All-Over Print Bandana (Lettonie), prénom + modèle composés avec `designs/outils/bandana_designs.py` | 630 | S 16031, M 16032, L 16033 |
 | Plaid 76×102 (ajouté le 22/12, **en brouillon depuis le 21/12**) | Throw Blanket 30″×40″ | 395 | 22609 |
 | Affiche souvenir 21×30 / 30×40 (ajoutée le 22/12) | Affiche 21×30 ou 30×40 cm | 268 | 8947 / 8948 |
 
