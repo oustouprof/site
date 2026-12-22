@@ -30,7 +30,7 @@
 | Fournisseur | **Printful** (impression à la demande en Europe). App installée, commandes en confirmation manuelle |
 | Statut juridique | Micro-entreprise **déclarée le 21/12/2026** sur le guichet unique : vente à distance, début d'activité le 21/12/2026, nom commercial « Petite Truffe ». **SIRET en attente** (1 à 4 semaines) |
 | Modèle économique | Le client paie d'abord. Ensuite, le fondateur crée la commande dans Printful, qui débite sa carte. Pas de stock, pas d'échantillons (décision du fondateur) |
-| Boutique en ligne ? | **Non : protégée par mot de passe.** 13 produits actifs, derrière le mot de passe |
+| Boutique en ligne ? | **Non : protégée par mot de passe.** 10 produits actifs et 3 en brouillon (bandana, plaid, housse), derrière le mot de passe |
 | Commandes reçues | 0 (aucune commande test non plus) |
 
 **Verdict honnête pour le 22/12.** Ouvrir demain n'est possible que si **deux conditions** sont remplies :
@@ -166,6 +166,8 @@ Un prompt écrit par une autre conversation Claude a été reçu. Il fixe la pri
 - **Bandana porté par le chien** : montage fait ici (`designs/outils/bandana_porte.py`), Printful n'a que des photos sur des humains. À remplacer par une vraie photo de client dès que possible.
 - **Transparence** : une phrase en bas de chaque fiche dit toujours que l'animal et le prénom sont des exemples et que le rendu peut légèrement varier. À garder (information du client).
 - **Tailles d'impression officielles relevées par l'API** (`designs/outils/gabarits.json`) : ce point n'est plus à vérifier à la main. Corrections du script : toile 3300 x 3900 px avec bord prolongé (avant, le texte se serait répété sur la tranche), plaid 4950 x 6450 px, bandana 4125 px, « PAPA DE » en capitales sur les mugs 2 et 3.
+- **Fusion des deux conversations** (`PARALLELE.md`) : prix baissés et bandana, plaid et housse passés en **brouillon** par la deuxième conversation le 21/12 à 22 h 30 (prix jugés trop hauts). **10 produits en vente.** Leurs photos réalistes sont prêtes si on les remet en vente. Les tableaux de prix de la section 3 sont dépassés : voir `PARALLELE.md` (marges recalculées) et `produits/etude-prix-marche-2026-12.md`.
+- **Orthographe** : « CŒUR » et « cœur » sur les modèles 2 et 3, en photo comme à l'impression.
 - **Outils** : `visuels_v4.py`, `galeries_v4.py`, `bandana_porte.py`, `correspondance_v4.py` ; images dans `designs/maquettes-printful/v4/`.
 
 ---
