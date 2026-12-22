@@ -422,7 +422,7 @@ Dès qu'on les a, on lance la nouvelle fabrication et on vous tient au courant.
 
 Bonjour {prénom client},
 
-Merci pour votre retour. Une petite différence entre l'écran et l'objet imprimé est normale : un écran est lumineux et chaque téléphone affiche les couleurs à sa façon, alors que l'encre sur le papier, la toile ou la céramique est forcément un peu plus douce. Sur le mug noir, en plus, les couleurs sont plus sombres, comme l'indique la fiche.
+Merci pour votre retour. Une petite différence entre l'écran et l'objet imprimé est normale : un écran est lumineux et chaque téléphone affiche les couleurs à sa façon, alors que l'encre sur le papier, la toile ou la céramique est forcément un peu plus douce.
 
 Pour qu'on puisse en juger, pouvez-vous nous envoyer une photo de votre {produit} à la lumière du jour, près d'une fenêtre, si possible à côté de l'écran qui affiche l'aperçu ?
 

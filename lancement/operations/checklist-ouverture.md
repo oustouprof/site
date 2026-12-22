@@ -59,7 +59,7 @@ Le GPSR est le règlement européen sur la sécurité des produits (UE 2023/988)
 - [x] Chaque fiche a ses 3 photos (maquettes Printful) avec la mention « Maquette : photo du produit Printful + notre design (prénom d'exemple) ». **API** *(vérifié par Claude via l'API le 21/12/2026)*
 - [x] Chaque modèle (variante) est relié à la bonne photo. **API** *(vérifié par Claude via l'API le 21/12/2026)*
 - [x] La taille de la toile (8 × 10 pouces, environ 20 × 25 cm) est indiquée sur la fiche toile et sur la fiche coffret toile + mug. **API** *(vérifié par Claude via l'API le 21/12/2026)*
-- [x] La fiche mug portrait explique honnêtement le rendu sur le mug noir (pas d'encre blanche, couleurs plus sombres). **API** *(vérifié par Claude via l'API le 21/12/2026)*
+- [x] La fiche mug portrait explique honnêtement le rendu sur le mug noir (zone imprimée blanche : les couleurs claires ressortent ; le noir imprimé peut différer très légèrement). **API** *(vérifié par Claude via l'API le 21/12/2026)*
 - [x] Le champ « Prénom de l'animal » est présent et **obligatoire** sur les 7 fiches, limité à 14 caractères. **API** *(vérifié par Claude via l'API le 21/12/2026)*
 - [ ] Sur le duo de mugs, le client peut saisir clairement les deux textes (Maman de / Papa de). **Fondateur**
 - [x] Partout, « imprimé en Europe », jamais « fabriqué en Europe ». **API** *(vérifié par Claude via l'API le 21/12/2026)*

@@ -154,11 +154,19 @@ Un prompt écrit par une autre conversation Claude a été reçu. Il fixe la pri
 - **Fiches réécrites pour Google** (titres, descriptions, SEO, tags) : `boutique/fiches-optimisees/`, avec sauvegarde de l'état d'avant.
 - **71 images remplacées dans Shopify** par la nouvelle identité, toutes vérifiées « prêtes », ordre et liens avec les variantes inchangés (correspondance : `marque/palettes/correspondance-images.json`).
 - **Audit conversion** (`BILAN/audit-conversion-22-12.md`) et corrections faites : FAQ en questions dépliantes, guide photo, Contact et 7 collections raccourcis et cohérents (« ajoutez la photo sur la fiche, ou envoyez-la après ») ; « Livraison incluse » sous le prix ; fiches allégées ; coffret proposé seulement sur l'affiche 21x30, le mug « Maman de » et la toile ; suggestions sans l'affiche de deuil ; mention « propulsé par Shopify » retirée ; duo de mugs « Maman de / Papa de ». Modèles de fiche : `product`, `product.cadeau`, `product.coffret`, `product.toile`, `product.souvenir`.
-- **Mug portrait noir** : imprimé sans encre blanche, donc les zones claires ressortent sombres. La fiche le dit maintenant clairement et conseille le mug blanc, qui est choisi par défaut (avant, c'était le noir). Rendu réel à confirmer auprès de Printful.
+- **Mug portrait noir** : *corrigé le 22/12 en journée.* La zone d'impression du mug noir est blanche (Printful imprime le noir autour) : les couleurs claires ressortent bien. L'avertissement mis dans la fiche pendant la nuit était faux, il est retiré.
 - **Couleurs des descriptions** : 8 fiches alignées sur les nouveaux designs, vérifiées en ligne.
 - **Délais** : « 4 à 10 jours ouvrés le plus souvent, jusqu'à 20 en période chargée » (les deux chiffres viennent de Printful).
 - **Prêts, non activés** : campagne BIENVENUE10 (`pubs/campagne-bienvenue10.md`), calendrier 14 jours (`contenu/calendrier-14-jours-lancement.md`), e-mails automatiques (`emails/automatisations-marketing.md`).
 - **Études** : `croissance/etude-niches-reseaux-2026.md`, `produits/fournisseurs-accessoires-animaux-ue.md`. Bilan général : `BILAN-ET-AMELIORATIONS.md`.
+
+### 22/12, journée : photos réalistes, plus aucun bandeau
+- **Demande du fondateur** : plus aucune mention « maquette » ou « Printful » sur les images, et des photos ultra réalistes qui donnent envie. **Fait : 76 images remplacées, 6 ajoutées, sur les 13 produits.**
+- **Comment** : les mises en situation (personnes, canapé, mur, bureau) viennent du **générateur officiel de Printful** (API, clé du fondateur, gratuit) avec nos fichiers d'impression : elles montrent le vrai produit livré. Les animaux d'exemple (`designs/photos-exemple/`) sont générés par IA : aucun animal réel, aucun accord à demander.
+- **Bandana porté par le chien** : montage fait ici (`designs/outils/bandana_porte.py`), Printful n'a que des photos sur des humains. À remplacer par une vraie photo de client dès que possible.
+- **Transparence** : une phrase en bas de chaque fiche dit toujours que l'animal et le prénom sont des exemples et que le rendu peut légèrement varier. À garder (information du client).
+- **Tailles d'impression officielles relevées par l'API** (`designs/outils/gabarits.json`) : ce point n'est plus à vérifier à la main. Corrections du script : toile 3300 x 3900 px avec bord prolongé (avant, le texte se serait répété sur la tranche), plaid 4950 x 6450 px, bandana 4125 px, « PAPA DE » en capitales sur les mugs 2 et 3.
+- **Outils** : `visuels_v4.py`, `galeries_v4.py`, `bandana_porte.py`, `correspondance_v4.py` ; images dans `designs/maquettes-printful/v4/`.
 
 ---
 
@@ -216,7 +224,7 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - **Rétractation :** page « Renoncer au contrat » publiée, lien dans le pied de page, phrase sous le champ prénom.
 - **Paiement rapide :** Shop Pay et autres boutons masqués sur les fiches (pas de commande sans prénom).
 - **Délais :** bandeau honnête « Commandes de fin d'année livrées en janvier ».
-- **Exploitation :** procédures prêtes dans `operations/`, gabarits d'impression pour les 13 produits (ceux du 22/12 à vérifier dans l'éditeur Printful), e-mails de notification à coller, cartes A5 imprimables.
+- **Exploitation :** procédures prêtes dans `operations/`, gabarits d'impression pour les 13 produits (tailles officielles Printful), e-mails de notification à coller, cartes A5 imprimables.
 
 ---
 
@@ -357,3 +365,4 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - **22/12/2026, nuit :** prix toile et coffret toile, aperçu avant impression partout, accueil refait, 4 collections, FAQ et guide photo, 27 visuels v2 en ligne, 5 nouveaux produits Printful en brouillon, colliers et laisses écartés (fabriqués hors UE), CGV/expédition/remboursement à recoller.
 - **22/12/2026, nuit (suite) :** 5 nouveaux produits actifs (12 en vente), tote à 49,90 €, accueil avec photos d'ambiance et bandeau BIENVENUE10, vignettes plus jolies, photo ajoutable sur la fiche produit, modèle de fiche souvenir, politiques et e-mails mis à jour.
 - **22/12/2026, nuit (fin) :** nouvelle identité et nouveau logo en ligne, bandana (13 produits), fiches SEO, 71 images remplacées, audit et corrections, campagne, contenu et e-mails prêts, études niches et fournisseurs, bilan.
+- **22/12/2026, journée :** 82 images réalistes sans bandeau, bandana porté, tailles d'impression officielles, correction du mug noir.
