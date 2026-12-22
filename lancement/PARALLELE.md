@@ -193,7 +193,7 @@ Prix Printful et port relus en direct ; 1 € = 1,0707 $ (BCE, 21/12) ; TVA à 2
 | Coffret toile + mug (`coffret-toile-mug`) | 82,90 € | **77,90 €** | 27,66 € | 20,95 € |
 - Inchangés : mug « Maman de » 29,90 €, affiches 34,90 / 44,90 €, duo 54,90 €. Aucun prix barré.
 - **En ligne et contrôlé sur le site public :** prix des 6 articles, textes des 2 coffrets (économie de 6,90 €), et l'affiche 30 × 40 qui annonçait encore la petite à 39,90 € (34,90 €).
-- **PAS encore en ligne :** l'encart « Pour offrir » des modèles `product.cadeau` et `product.toile` (57,90 € au lieu de 64,80 € ; 77,90 € au lieu de 84,80 €). Enregistré dans le thème, il attend l'accord du fondateur pour `theme_publish`.
+- **Encart « Pour offrir » en ligne** (accord du fondateur le 22/12) : 57,90 € au lieu de 64,80 € ; 77,90 € au lieu de 84,80 € (modèles `product.cadeau` et `product.toile`). La publication a d'abord été refusée car `templates/index.json` avait changé côté Shopify : `rebase` du thème, contrôle que l'accueil était identique à celui en ligne, puis publication. Ne pas utiliser `force`.
 - Vidéos `n1-bandana`, `annonce-ouverture` et `reel-ouverture` : image refaite avec les nouveaux prix, son identique. Légendes, kit, e-mails et documents mis en accord.
 - **Attention :** bandana et mug photo laissent 6 à 8 € avec le code : pas de publicité payante dessus, pas d'autre remise.
 - Revenir en arrière : colonne « Avant » et `boutique/fiches-en-ligne/fiches-avant-baisse-prix-22-12.json`.
