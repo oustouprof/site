@@ -402,3 +402,4 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 
 ## 23/12/2026
 - Publication de Lemon faite le 22/12 par le fondateur. Il préfère **2 Reels le 23/12** : bandana à 12 h, chat à 18 h 30. Suite avancée d’un cran (voir `reseaux/videos/PROCHAINES-VIDEOS.md`).
+- **Reel n6 (Lemon) prêt** pour dimanche 27/12, 18 h 30 : 26 s, vraie photo du chien, voix de Chloé (environ 600 crédits ElevenLabs), affiche, cadre, mug, BIENVENUE10. Texte et prise de voix dans `reseaux/videos/source/son/` ; images et vidéo gardées hors du dépôt. À faire par le fondateur : écouter le prénom, envoyer la vidéo à la propriétaire, puis publier.

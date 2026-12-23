@@ -12,7 +12,7 @@ Même fichier pour TikTok et Instagram. Les heures sont des hypothèses : garde 
 | 3 | jeudi 24/12, 11 h | `n3-maman.mp4` | `n3-maman-couverture.jpg` |
 | 4 | samedi 26/12, 18 h 30 | `n4-photo.mp4` | `n4-photo-couverture.jpg` |
 
-**23/12 :** le fondateur préfère 2 Reels ce jour-là, le calendrier est avancé d’une vidéo. Dimanche 27/12 : à prévoir.
+**23/12 :** le fondateur préfère 2 Reels ce jour-là, le calendrier est avancé d’une vidéo. Dimanche 27/12, 18 h 30 : Reel de l’ambassadeur Lemon (n6, 26 s). La vidéo a été envoyée au fondateur et **n’est pas dans ce dépôt public**, car elle montre la photo d’une cliente. Avant de publier : l’envoyer à la propriétaire pour accord.
 
 ## À chaque fois
 
