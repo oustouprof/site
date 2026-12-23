@@ -399,3 +399,6 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 ## 22/12/2026, soir : comparaison des fournisseurs
 - Demande du fondateur. Seule piste sérieuse : **merchOne pour les affiches**, affiche 21×30 entre 10 et 12,40 € livrée au lieu de 15,81 € (deux ports différents trouvés), à confirmer dans un compte merchOne. Mugs : moins de 1,50 € d’écart. Toile, bandana, tote : rien de prouvé. Printful Growth : pas rentable avant une dizaine de ventes par mois, au mieux. **Rien n’est changé.** Détail : `produits/comparaison-fournisseurs-2026-12-22.md`.
 - AliExpress depuis l’Europe : des entrepôts existent, mais aucune annonce personnalisée expédiée d’Europe n’a été trouvée (site bloqué d’ici, extraits seulement).
+
+## 23/12/2026
+- Publication de Lemon faite le 22/12 par le fondateur. Il préfère **2 Reels le 23/12** : bandana à 12 h, chat à 18 h 30. Suite avancée d’un cran (voir `reseaux/videos/PROCHAINES-VIDEOS.md`).

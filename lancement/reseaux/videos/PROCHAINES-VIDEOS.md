@@ -7,10 +7,12 @@ Même fichier pour TikTok et Instagram. Les heures sont des hypothèses : garde 
 | Ordre | Quand | Vidéo | Couverture |
 |---|---|---|---|
 | 0 | mardi 22/12, 18 h 30 (ce soir) | `n5-tarifs.mp4` | `n5-tarifs-couverture.jpg` |
-| 1 | mercredi 23/12, 18 h 30 | `n1-bandana.mp4` | `n1-bandana-couverture.jpg` |
-| 2 | jeudi 24/12, 11 h | `n2-chat.mp4` | `n2-chat-couverture.jpg` |
-| 3 | samedi 26/12, 18 h 30 | `n3-maman.mp4` | `n3-maman-couverture.jpg` |
-| 4 | dimanche 27/12, 18 h 30 | `n4-photo.mp4` | `n4-photo-couverture.jpg` |
+| 1 | mercredi 23/12, 12 h | `n1-bandana.mp4` | `n1-bandana-couverture.jpg` |
+| 2 | mercredi 23/12, 18 h 30 | `n2-chat.mp4` | `n2-chat-couverture.jpg` |
+| 3 | jeudi 24/12, 11 h | `n3-maman.mp4` | `n3-maman-couverture.jpg` |
+| 4 | samedi 26/12, 18 h 30 | `n4-photo.mp4` | `n4-photo-couverture.jpg` |
+
+**23/12 :** le fondateur préfère 2 Reels ce jour-là, le calendrier est avancé d’une vidéo. Dimanche 27/12 : à prévoir.
 
 ## À chaque fois
 
