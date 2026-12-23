@@ -11,9 +11,10 @@ S = {
 "n3-maman": ["[playful] Toi aussi, tu lui dis : viens voir maman ?", "[excited] Alors ce mug, il est pour toi !", "[excited] Maman de Moka !", "Maman de Caramel !", "Maman de Pixel !", "[excited] Toi, tu écris son prénom, et c'est tout !", "[warmly] Chaque matin, ton café te fera sourire.", "[excited] Et il existe aussi en duo, avec papa !", "[excited] Et la livraison est incluse !", "[excited] Commande le tien sur atelier petite truffe, point F R !", FIN],
 "n4-photo": ["[surprised] Mille photos de lui dans ton téléphone… et zéro au mur ?", "[excited] Choisis la plus belle !", "[excited] On ajoute son prénom… et hop, une affiche !", "[excited] Une toile !", "Ou ton mug du matin !", "[warmly] Tu reçois un aperçu. Tu dis oui, et on l'imprime !", "[excited] Rien que pour toi, livraison incluse !", "[excited] Commande la sienne sur atelier petite truffe, point F R !", FIN],
 "n5-tarifs": ["[excited] Stop, stop, stop ! J'ai une super nouvelle !", "[shouting] On a changé nos prix !", "[excited] Le bandana, avec son prénom ? Vingt-neuf euros quatre-vingt-dix !", "[excited] Le mug, avec sa photo ? Vingt-neuf euros quatre-vingt-dix aussi !", "[amazed] Sa toile, à accrocher au mur ? Cinquante-quatre euros quatre-vingt-dix !", "[excited] Et le coffret cadeau, affiche et mug ? Cinquante-sept euros quatre-vingt-dix !", "[laughs] Et attends… la livraison est incluse !", "[playful] Alors, tu craques pour lequel ?", "[excited] Allez, fonce sur atelier petite truffe, point F R !", FIN],
+"n6-lemon": ["[excited] Stop ! Regarde cette petite bouille !", "[warmly] Lui, c'est Lémone. [laughs] Et il existe pour de vrai !", "[playful] Une photo toute simple, prise à la maison…", "[excited] On ajoute son prénom…", "[amazed] Et boum ! Son affiche !", "[excited] Au mur, il est trop beau !", "[laughs] Et sur le mug du matin ? À croquer !", "[playful] Et le tien, il s'appelle comment ?", "[warmly] Tu reçois un aperçu. Tu dis oui, et on l'imprime !", "[excited] Et la livraison est incluse !", "[excited] Commande la sienne sur atelier petite truffe, point F R !", FIN],
 }
-PRISE = {"n4-photo": 21, "n5-tarifs": 21}                      # graine choisie par vidéo (7 par défaut)
-BPM = {"n1-bandana": 116, "n2-chat": 84, "n3-maman": 110, "n4-photo": 112, "n5-tarifs": 126}
+PRISE = {"n6-lemon": 21, "n4-photo": 21, "n5-tarifs": 21}                      # graine choisie par vidéo (7 par défaut)
+BPM = {"n1-bandana": 116, "n2-chat": 84, "n3-maman": 110, "n4-photo": 112, "n5-tarifs": 126, "n6-lemon": 118}
 RESP = {"n2-chat": {1: .2}, "n3-maman": {3: .22, 5: .15}, "n5-tarifs": {2: .6, 7: .1}}   # respiration ajoutée avant une phrase
 CHIFFRES = [("Vingt-neuf euros quatre-vingt-dix", "29,90\u00a0€"), ("Cinquante-quatre euros quatre-vingt-dix", "54,90\u00a0€"), ("Cinquante-sept euros quatre-vingt-dix", "57,90\u00a0€")]
 def phrases(n, g):
@@ -34,10 +35,10 @@ def phrases(n, g):
                 if " ".join(q[0].split("\u00a0")[0] for q in M[i:i+N]) == x: M[i:i+N] = [[y+M[i+N-1][0][len(x.split()[-1]):], M[i][1], M[i+N-1][2]]]; break
         R.append((M[0][1], M[-1][2], M))
     return R
-def monter():
+def monter(noms=None):
     import numpy as np, soundfile as sf
     J = {}; SR = 44100
-    for n in S:
+    for n in noms or S:
         g = PRISE.get(n, 7); b = 60/BPM[n]; x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(B/f"{n}-{g}.mp3"), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32); P = phrases(n, g)
         x = x/np.sqrt((x[np.abs(x) > .03]**2).mean())*.13; y = np.zeros(SR*70, np.float32); R = []; t = .08
         h = SR//200; niv = np.array([np.abs(x[i:i+h]).max() for i in range(0, len(x)-h, h)])
