@@ -10,6 +10,7 @@ Même fichier pour TikTok et Instagram. Les heures sont des hypothèses : garde 
 | 1 | mercredi 23/12, 12 h | `n1-bandana.mp4` | `n1-bandana-couverture.jpg` |
 | 2 | mercredi 23/12, 18 h 30 | `n2-chat.mp4` | `n2-chat-couverture.jpg` |
 | 3 | jeudi 24/12, 11 h | `n3-maman.mp4` | `n3-maman-couverture.jpg` |
+| **à publier en premier** | **samedi 26/12, 11 h** | `n17-chez-biscuit.mp4` | `n17-chez-biscuit-couverture.jpg` |
 | 4 | samedi 26/12, 18 h 30 | `n4-photo.mp4` | `n4-photo-couverture.jpg` |
 
 **23/12 :** le fondateur préfère 2 Reels ce jour-là, le calendrier est avancé d’une vidéo. Dimanche 27/12, 18 h 30 : Reel de l’ambassadeur Lemon (n6, 26 s). La vidéo a été envoyée au fondateur et **n’est pas dans ce dépôt public**, car elle montre la photo d’une cliente. Avant de publier : l’envoyer à la propriétaire pour accord.
@@ -22,6 +23,31 @@ Même fichier pour TikTok et Instagram. Les heures sont des hypothèses : garde 
 - Réponds à tous les commentaires pendant la première heure.
 
 > **Prix baissés le 25/12.** Les légendes 0 à 3 ci-dessous vont avec des vidéos déjà publiées aux anciens prix : ne pas les republier. À partir de la vidéo 4, tout est aux nouveaux prix.
+
+## samedi 26/12, 11 h · Chez Biscuit : nos produits et nos petits prix (n17, 30 s)
+
+Prix relus dans Shopify le 25/12. À épingler en haut du profil : elle présente dix créations et leurs prix. À désépingler si un prix change, et après le 15/01 (« livrées en janvier » ne sera plus vrai).
+
+```
+Mon chien a ouvert une boutique. Il vend quoi ? Sa tête. 🐶
+
+☕ Mug « Maman de » : 20,90 €
+📸 Mug avec sa photo : 22,90 €
+🖼️ Affiche 21 × 30 cm : 23,90 €
+🐾 Bandana à son nom : 24,90 €
+👜 Tote bag brodé : 29,90 €
+Et ça marche aussi avec ton chat ! Livraison incluse en France métropolitaine.
+
+Chez toi, c'est qui le patron ? Dis-moi son prénom en commentaire !
+
+👉 atelierpetitetruffe.fr
+−10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#chien #chat #cadeaupersonnalisé #mugpersonnalisé #petitetruffe
+```
+Commentaire à épingler : `10 créations, de 20,90 € à 58,90 €, livraison incluse en France métropolitaine. Tu prends quoi en premier : mug, affiche, toile ou bandana ?`
 
 ## 0 · On a changé nos prix
 

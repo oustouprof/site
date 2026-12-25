@@ -1,6 +1,6 @@
 # Journal de bord : Petite Truffe
 
-> **Dernière mise à jour : 25/12/2026 (10 nouvelles vidéos, voir la dernière section). Avant : 22/12/2026, nuit (13 produits en vente, nouvelle identité bleu nuit et rose en ligne, corrections de l'audit appliquées).** Ce journal est mis à jour après chaque grosse action.
+> **Dernière mise à jour : 25/12/2026 (vidéo « Chez Biscuit » avec tous les prix, voir la dernière section). Avant : 22/12/2026, nuit (13 produits en vente, nouvelle identité bleu nuit et rose en ligne, corrections de l'audit appliquées).** Ce journal est mis à jour après chaque grosse action.
 > Il est fait pour être lu seul, sans la conversation qui l'a produit. Il peut être transmis tel quel à une autre conversation Claude.
 > **Source qui fait foi :** ce fichier, et la boutique Shopify en direct. Certains anciens fichiers du dépôt sont périmés (voir section 8).
 
@@ -425,3 +425,14 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - **Le vrai frein mesuré :** 127 visites du 19 au 25/12, dont 5 seulement les 24 et 25. 2 paiements commencés, 0 terminé (peut-être nos propres essais).
 - **Fournisseurs :** merchOne est moins cher pour l'affiche, la toile et les coffrets ; Printful reste bon pour les mugs, le bandana et le tote brodé. Détail et prix possibles : `produits/fournisseurs-moins-chers-2026-12-25.md`. **Bloqué par la création du compte merchOne, à faire par le fondateur.**
 - **Revenir en arrière :** `boutique/fiches-en-ligne/sauvegarde-avant-baisse-25-12.json`.
+
+## 25/12/2026, nuit : vidéo « Chez Biscuit », dix produits et leurs petits prix (n17)
+
+- **Demande du fondateur :** « fait une vidéo pour annoncer nos produits et nos prix pas cher ».
+- **Fait :** `reseaux/videos/n17-chez-biscuit.mp4` (30 s, 1080 × 1920) et sa couverture. Biscuit a ouvert une boutique et il y vend sa tête : mug photo, affiche, bandana, mug « Maman de », tote brodé, puis un mur avec les dix créations et leurs prix, de 20,90 € à 58,90 €. Voix ElevenLabs du début à la fin, musique électro-swing.
+- **Date conseillée :** samedi 26/12, 11 h, avant n4 (18 h 30, inchangée). À épingler en haut du profil. Description et commentaire dans `reseaux/videos/PROCHAINES-VIDEOS.md`.
+- **Choix :** ni ancien prix, ni prix barré, ni comparaison avec d'autres boutiques. L'affiche souvenir n'y est pas : le ton est trop joyeux pour elle.
+- **Contrôles :** les dix prix comparés à Shopify le 25/12, volume −14 LUFS, voix 10 dB au-dessus du reste. La reconnaissance vocale retrouve tous les mots, prix et code compris.
+- **Trois relectures indépendantes, puis corrections :** le prix du sac est affiché juste dès le début (un compteur montrait de faux montants), « Même pas trente euros » reste entier à l'écran, Biscuit et les croquettes ne cachent plus le mur de prix, et la fin dit « Ton animal partout » pour qu'on comprenne que c'est l'animal du client sur l'objet.
+- **Le ton de la voix n'a pas été jugé à l'oreille :** à écouter avant de publier.
+- **Rien n'a été publié.** Environ 800 crédits ElevenLabs utilisés (trois prises), 24 800 restants sur 40 000, aucun achat.

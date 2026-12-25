@@ -1,4 +1,4 @@
-"""Musique et bruitages des vidéos n7 à n16, un style par vidéo ; mêmes outils que morceaux_n.py.
+"""Musique et bruitages des vidéos n7 à n17, un style par vidéo ; mêmes outils que morceaux_n.py.
 python3 morceaux_n2.py images_muettes/ [nom…] : pose le son sur les images et écrit ../../<nom>.mp4
 Bruitages « type phrase mot [valeur] » : c coup, s saut, v souffle, t frappe clavier, d déclic, p pop, x crayon, b bogue, r renifle, i sifflet, k caisse, u roulement, z ronron"""
 from morceaux_n import *
@@ -99,8 +99,20 @@ def n16():
         [("kick", [0, 6, 8], 1, None), ("clap", [4, 12], .8, None), ("snap", [4, 12], 1, None), ("shaker", tout, .9, [1, .4, .7, .4]), ("hat", range(0, 16, 2), .7, [.7, 1])], "0:0:5 6:0:2 8:0:5 14:0:2", "0:3 3:3 6:2 8:3 11:3 14:2",
         ["0:B5:3 4:D6:3 8:G6:4 12:D6:3", "0:A5:3 4:D6:3 8:F#6:4 12:D6:3", "0:G5:3 4:B5:3 8:E6:4 12:D6:3", "0:C6:3 4:E6:3 8:G6:3 12:E6:3"], lambda k: W(k, 2, "Aujourd'hui"),
         "p 0 dormait 260;s 1 peur 420;c 1 l'aspirateur .5;c 2 Aujourd'hui .9;p 2 toi 420;b 2 bord;v 3 -;s 3 monde 600;v 4 -;s 4 affiche-le 520;s 5 photo 460;t 5 prénom 7;c 5 voilà 1;s 5 chez 640;v 6 -;p 6 imprimée 440;p 6 rien 520;v 7 -", fond=48, son=basse_onde, graine=86, pompe=.3)
+def n17():
+    """Électro-swing de boutique, piano et clarinette, 120 : une clochette de porte à l'ouverture, un tiroir-caisse à chaque prix."""
+    k = "n17-chez-biscuit"; COUPES[k] = W(k, 9, "sur")-.18
+    m, s = morceau(k, [("C2", "E5", "G5", "A5"), ("A1", "C#5", "G5", "A5"), ("D2", "F5", "A5", "C6"), ("G1", "F5", "G5", "B5")], (0, 71),
+        [("kick", q4, 1, None), ("clap", [4, 12], 1, None), ("snap", [4, 12], 1, None), ("ouvert", [2, 6, 10, 14], .9, None), ("hat", tout, .8, [.7, .3, .6, .5]), ("rim", [7, 15], .5, None)], "0:0:2 4:0:2 6:0:1.5 8:0:2 12:0:2 14:0:1.5", "2:1.2 6:1.2 10:1.2 14:1.2",
+        ["0:G5:2 2:A5:1 3:C6:3 8:E6:2 10:C6:1 11:A5:3", "0:G5:2 2:A5:1 3:C#6:3 8:E6:3 12:G5:2 14:A5:2", "0:F6:2 2:D6:1 3:A5:3 8:C6:2 10:A5:1 11:F5:3", "0:G5:2 2:B5:1 3:D6:3 8:F6:3 12:D6:2 14:B5:2"], lambda k: W(k, 1, "tête"),
+        "c 0 boutique .8;s 0 ouvert 560;s 1 vend 380;s 1 quoi 460;c 1 tête 1;p 1 tête 640;v 2 -;c 2 mug .5;v 3 -;c 3 affiche .5;v 4 -;c 4 bandana .5;s 4 nom 620;v 5 -;t 5 payé 8;s 5 mon 480;v 6 -;s 6 brodé 560;u 6 euros;c 6 euros .9;k 6 euros;v 7 -;s 7 Normal 420;c 7 croquettes .6;b 8 mais;p 8 le 260;c 8 chat .8;v 9 -;s 9 préféré 640", graine=87, pompe=.5, swing=.2)
+    s.pose(.02, pop(980, .5), .5); s.pose(.16, pop(1310, .6), .45)          # clochette de la porte
+    for l, x in ((2, "22"), (3, "23"), (4, "24"), (5, "20")): t = W(k, l, x)+.12; choc(m, s, t, .85); s.pose(t+.04, caisse(), .7)
+    for i in range(10): s.pose(T(k, 7)-.05+.085*i, pop(360+45*i), .55)
+    for i in range(14): s.pose(W(k, 7, "payé")+.25+.07*i, pop(200+(i*7 % 5)*40, .05), .35)
+    return m, s
 so.CREUX = {k: .77 for k in J}
-so.TOUT = {"n7-tote": n7, "n8-surnoms": n8, "n9-canape": n9, "n10-resolutions": n10, "n11-defile": n11, "n12-team": n12, "n13-duo": n13, "n14-cadeau": n14, "n15-photo": n15, "n16-adoption": n16}
+so.TOUT = {"n7-tote": n7, "n8-surnoms": n8, "n9-canape": n9, "n10-resolutions": n10, "n11-defile": n11, "n12-team": n12, "n13-duo": n13, "n14-cadeau": n14, "n15-photo": n15, "n16-adoption": n16, "n17-chez-biscuit": n17}
 if __name__ == "__main__":
     so.IMG = pathlib.Path(sys.argv[1])
     with ProcessPoolExecutor(4) as ex: print(*ex.map(so.un, sys.argv[2:] or so.TOUT), sep="\n")

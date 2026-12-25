@@ -1,5 +1,5 @@
-/* Moteur des vidéos n1 à n16 : la voix court du début à la fin et tout s'anime sur ses mots (voix-n.js, écrit par son/voix_eleven.py).
-   La page pose window.N = {nom, couv, scenes:[{l: phrase où elle commence (ou t: secondes), dt, fond, encre, y: hauteur des sous-titres, entree, html, f(t,u,el,D)}], fin:{titre,img,prix,nom}, chocs:[secondes]}
+/* Moteur des vidéos n1 à n17 : la voix court du début à la fin et tout s'anime sur ses mots (voix-n.js, écrit par son/voix_eleven.py).
+   La page pose window.N = {nom, couv, scenes:[{l: phrase où elle commence (ou t: secondes), dt, fond, encre, y: hauteur des sous-titres, taille: leur taille maximale, entree, html, f(t,u,el,D)}], fin:{titre,img,prix,nom}, chocs:[secondes], titreCouv: titre de la couverture à la place du sous-titre, coupe:O=>instant où la page de fin arrive (avant la phrase « … atelier petite truffe » par défaut)}
    Outils dans window.O : T(l) début d'une phrase, W(l,'mot') instant d'un mot, vivant(), chien(), chat(), eclat(), monte(), vapeur(), dodo()…
    Rendu : node ../../outils/rendu.cjs video n1-bandana.html muet.mp4 ; seek(-1) = couverture */
 (()=>{
@@ -85,15 +85,15 @@ body{width:1080px;height:1920px;overflow:hidden;background:#1B2A4A;position:rela
 
 document.body.insertAdjacentHTML('beforeend','<div id="tout" style="position:absolute;inset:0;width:1080px;height:1920px"></div><div id="flash"></div><div id="mots"></div>');
 const tout=document.getElementById('tout'),flash=document.getElementById('flash');
-const COUPE=T(L.length-2)-.2, FIN=L.length-2;
+const COUPE=N.coupe?N.coupe(window.O):T(L.length-2)-.2, FIN=L.length-2;
 const S=N.scenes.map((s,i)=>{const d=document.createElement('div');d.className='sc';d.style.zIndex=i+1;d.style.background=s.fond||'#fff';d.innerHTML=s.html||'';tout.appendChild(d);s.d=d;s.t0=i?(typeof s.t==='function'?s.t(window.O):s.t!==undefined?s.t:T(s.l)-.1)+(s.dt||0):0;if(s.init)s.init(d);return s});
 S.forEach((s,i)=>s.t1=i+1<S.length?S[i+1].t0:COUPE);
 /* sous-titres : morceaux de phrase, chaque mot saute quand la voix le dit */
 const M=document.getElementById('mots'),C=[];
 L.slice(0,FIN).forEach((r,l)=>{let G=[],n=0;const q=[];(N.coupes?N.coupes[l]:[]).reduce((x,y)=>{q.push(x);return x+y},0);const pousse=()=>{if(G.length){if(!/^\d\d,/.test(G[0][0]))C.push({m:G});else if(C.length)C[C.length-1].stop=G[0][1]-.1;G=[];n=0}};
   r.m.forEach((m,i)=>{if(N.coupes&&q.includes(i))pousse();G.push([m[0].replace(/\u00a0/g,'\u00a0'),m[1],m[2]]);n+=m[0].length+1;if(!N.coupes&&n>19)pousse()});pousse()});
-C.forEach((c,i)=>{c.a=i?c.m[0][1]-.06:0;c.b=i+1<C.length?C[i+1].m[0][1]-.06:COUPE;c.b=Math.min(c.b,c.m[c.m.length-1][2]+.9,c.stop||99);const s=[...S].reverse().find(s=>c.a>=s.t0-.12)||S[0];const e=document.createElement('div'),lum=s.encre==='#fff';
-  const long=c.m.reduce((x,m)=>x+m[0].length+1,0);e.style.cssText=`top:${s.y||210}px;color:${s.encre||NUIT};font-size:${long<=15?142:long<=24?124:108}px;text-shadow:${[...Array(16)].map((_,k)=>`${(Math.cos(k*.3927)*9).toFixed(1)}px ${(Math.sin(k*.3927)*9).toFixed(1)}px 0 ${lum?NUIT:'#fff'}`).join(',')}`;e.innerHTML=c.m.map(m=>`<span>${m[0]}</span>`).join(' ');M.appendChild(e);c.e=e;c.s=[...e.children];c.lum=lum});
+C.forEach((c,i)=>{c.a=i?c.m[0][1]-.06:0;c.b=i+1<C.length?C[i+1].m[0][1]-.06:Math.min(COUPE,T(FIN)-.1);c.b=Math.min(c.b,c.m[c.m.length-1][2]+.9,c.stop||99);const s=[...S].reverse().find(s=>c.a>=s.t0-.12)||S[0];const e=document.createElement('div'),lum=s.encre==='#fff';
+  const long=c.m.reduce((x,m)=>x+m[0].length+1,0);e.style.cssText=`top:${s.y||210}px;color:${s.encre||NUIT};font-size:${Math.min(s.taille||142,long<=15?142:long<=24?124:108)}px;text-shadow:${[...Array(16)].map((_,k)=>`${(Math.cos(k*.3927)*9).toFixed(1)}px ${(Math.sin(k*.3927)*9).toFixed(1)}px 0 ${lum?NUIT:'#fff'}`).join(',')}`;e.innerHTML=c.m.map(m=>`<span>${m[0]}</span>`).join(' ');M.appendChild(e);c.e=e;c.s=[...e.children];c.lum=lum});
 const c=N.fin,V={site:W(FIN,'atelier')-COUPE,offre:T(FIN+1)-COUPE,code:W(FIN+1,'BIENVENUE')-COUPE,fin:L[FIN+1].fin-COUPE},SI=V.site-.2,OF=V.offre-.15;
 document.body.insertAdjacentHTML('beforeend',`<div id="anneau"></div><div id="vente"><div id="lueur" style="z-index:-2;left:-460px;top:-280px;width:2000px;height:2000px;border-radius:50%;background:repeating-conic-gradient(rgba(255,255,255,.20) 0 10deg,transparent 10deg 20deg);-webkit-mask:radial-gradient(closest-side,#000 30%,transparent)"></div><h1>${c.titre.map(l=>`<span><i>${l}</i></span>`).join('')}</h1>
 <div class="pr"><div>${c.img.map(s=>`<img src="${s[0].includes('/')?s[0]:'n-photos/'+s[0]}.jpg" style="position:absolute;left:0;top:0;object-position:${s[1]||'50% 50%'};transform:scale(${s[2]||1});transform-origin:${s[3]||'50% 50%'}">`).join('')}</div></div>
@@ -107,6 +107,7 @@ const P=[[390,722,430,-3]],PX=[790,730];
 const tour=u=>{const n=c.img.length;if(n<2||u<1.5)return [0,1];const q=(u-1.5)/1.45,k=Math.floor(q);return [(k+1)%n,Math.max(.02,Math.sin(lim((q-k)/.15)*Math.PI/2))]};
 const PF=parts(F,['coeur','patte'],16,['#fff',FONCE,'#fff'],-1);
 const chocs=N.chocs?N.chocs(window.O):[];
+const TC=document.createElement('div');if(N.titreCouv){TC.className='ti';TC.style.cssText='z-index:91;visibility:hidden;top:200px;font-size:132px;text-shadow:'+[...Array(16)].map((_,k)=>`${(Math.cos(k*.3927)*10).toFixed(1)}px ${(Math.sin(k*.3927)*10).toFixed(1)}px 0 #fff`).join(',');TC.innerHTML=N.titreCouv;document.body.appendChild(TC)}
 const pretes=(async()=>{if(!toiles.length)return;await new Promise(r=>{const x=document.createElement('script');x.src='n-photos/tex.js';x.onload=r;document.head.appendChild(x)});window.TEXIMG={};
   for(const o of toiles){if(!TEXIMG[o.nom]){const i=new Image();i.src=TEX[o.nom];await i.decode();TEXIMG[o.nom]=i}o.v=new Vivant(o.cv,o.nom)}})();
 window.seek=async t=>{
@@ -121,9 +122,10 @@ window.seek=async t=>{
   /* secousse et petit éclair à chaque choc */
   let sx=0,sy=0,fl=0;chocs.forEach(c=>{const u=t-c;if(u>=0&&u<.5){const k=Math.exp(-9*u)*20;sx+=Math.sin(u*70)*k;sy+=Math.cos(u*83)*k;fl=Math.max(fl,.55*(1-p(u,0,.12)))}});
   tout.style.transform=`translate(${sx}px,${sy}px) scale(${1+(sx||sy?.02:0)})`;flash.style.opacity=couv?0:fl;
-  C.forEach(c=>{const v=couv?t>=c.a&&t<c.b:t>=c.a&&t<c.b;c.e.style.visibility=v?'visible':'hidden';if(!v)return;const so=io(p(t,c.b-.09,.09));c.e.style.transform=`translateY(${-60*so}px)`;c.e.style.opacity=1-so;
+  C.forEach(c=>{const v=!(couv&&N.titreCouv)&&t>=c.a&&t<c.b;c.e.style.visibility=v?'visible':'hidden';if(!v)return;const so=io(p(t,c.b-.09,.09));c.e.style.transform=`translateY(${-60*so}px)`;c.e.style.opacity=1-so;
     c.s.forEach((x,i)=>{const [,a,b]=c.m[i],k=couv||c===C[0]&&!i?1:res(p(t,a-.05,.2),2.4),on=!couv&&t>=a-.05&&t<(c.m[i+1]?c.m[i+1][1]-.05:b+.1);x.style.visibility=k>0?'inherit':'hidden';x.style.transform=`translateY(${(1-k)*46}px) scale(${.55+.45*k}) rotate(${(1-k)*(i%2?7:-7)}deg)`;
       x.style.background=on?ROSE:'transparent';x.style.color=on?NUIT:'';x.style.textShadow=on?'none':''})});
+  if(N.titreCouv)TC.style.visibility=couv?'visible':'hidden';
   const u=t-COUPE;
   const w=(e,a)=>{const k=io(p(u,a,.5));e.style.visibility=k>0?'visible':'hidden';e.style.clipPath=k<1?`circle(${k*1130}px at 540px 960px)`:'none'};w(an,-.26);w(F,-.16);
   if(u<-.3)return;

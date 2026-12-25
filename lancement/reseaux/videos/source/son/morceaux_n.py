@@ -16,8 +16,9 @@ def choc(m, s, t, f=.8):
 def saut(s, t, h=480): s.pose(t-.1, souffle(.26, 700, 2600), .28); s.pose(t+.08, pop(h), .7)
 def colis(m, s, nom, l):
     t = T(nom, l)-.1; s.pose(t, souffle(.4, 400, 2000), .35); s.pose(t+.54, papier(.3), .8); s.pose(t+.72, pop(170, .18), .9); choc(m, s, W(nom, l, "incluse"), .8)
+COUPES = {}                                            # instant de la page de fin quand elle n'arrive pas au début de l'avant-dernière phrase
 def fin(m, s, nom):
-    n_ = len(J[nom]["l"]); c = T(nom, n_-2)-.2; S = W(nom, n_-2, "atelier")-.2; O = T(nom, n_-1)-.15
+    n_ = len(J[nom]["l"]); c = COUPES.get(nom, T(nom, n_-2)-.2); S = W(nom, n_-2, "atelier")-.2; O = T(nom, n_-1)-.15
     s.pose(c-.3, souffle(.55, 450, 3200, .55), .42); m.mets("crash", c, SONS["crash"], .8, seul=True)
     for j in range(4): m.sync(c+.02+.07*j, 1+j, 100, .9)
     s.pose(c+.24, papier(.4), .6); s.pose(c+.64, pop(520), .8); s.pose(S+.02, pop(380), .6); s.pose(O-.02, papier(.4), .6)
