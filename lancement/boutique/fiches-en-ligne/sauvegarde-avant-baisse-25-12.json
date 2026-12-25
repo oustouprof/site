@@ -1,0 +1,1005 @@
+[
+ {
+  "id": "gid://shopify/Product/15663690842451",
+  "title": "Affiche personnalisée portrait de chien ou chat – 21×30 cm",
+  "handle": "affiche-portrait-animal",
+  "status": "ACTIVE",
+  "descriptionHtml": "<p><strong>Sa bouille, au mur, avec son prénom.</strong> Votre photo préférée dort dans votre téléphone : on en fait une affiche portrait de votre chien ou de votre chat, dans l'un de nos 3 modèles.</p>\n<ul>\n<li>\n<strong>Vous recevez</strong> : une affiche portrait avec la photo et le prénom de votre animal, dans le modèle choisi.</li>\n<li>\n<strong>Personnalisation</strong> : le prénom de votre animal (14 caractères maximum) et sa photo, à ajouter sur cette page ou à envoyer après la commande.</li>\n<li>\n<strong>Format et matière</strong> : 21 x 30 cm, papier mat, livrée sans cadre.</li>\n<li>\n<strong>Aperçu envoyé avant impression</strong> : vous vérifiez la photo, le cadrage et le prénom, et vous le validez d'un simple « OK ».</li>\n<li>\n<strong>Livraison incluse</strong> en France métropolitaine.</li>\n<li>\n<strong>Commandes de fin d'année livrées en janvier</strong> (pas avant Noël).</li>\n</ul>\n<h3>Les 3 modèles</h3>\n<ul>\n<li>\n<strong>Modèle 1 : Arche</strong> : photo dans une arche, prénom en grandes lettres à empattements, petite phrase en lettres de style manuscrit (« notre petite truffe adorée »), fond blanc.</li>\n<li>\n<strong>Modèle 2 : Médaillon</strong> : photo dans un médaillon rond, prénom sur un ruban blanc aux pointes rose poudré, petite phrase en capitales (« petit cœur à quatre pattes »), fond bleu nuit.</li>\n<li>\n<strong>Modèle 3 : Géométrique</strong> : photo dans un cadre carré, prénom en capitales, formes bleu nuit et rose poudré, petits motifs et petite phrase en lettres de style manuscrit (« petit nom, grand cœur »), fond blanc.</li>\n</ul>\n<h3>Comment ça se passe</h3>\n<ol>\n<li>Choisissez le modèle et indiquez le prénom de votre animal (14 caractères maximum, espaces compris).</li>\n<li>Ajoutez sa photo directement sur cette page (bouton « Choisir sa photo »), ou envoyez-la après la commande en répondant à l'e-mail de confirmation.</li>\n<li>Nous vous envoyons un aperçu par e-mail avant impression (photo, cadrage, prénom) : répondez « OK » pour le valider, ou indiquez-nous vos modifications. Sans réponse de votre part, nous vous envoyons un rappel 2 jours plus tard. Si nous n'avons toujours pas de nouvelles 3 jours ouvrés après ce rappel, nous vous prévenons une dernière fois, puis nous imprimons l'aperçu envoyé (détails dans nos <a href=\"/policies/terms-of-sale\">CGV</a>). Si la photo risque de donner un résultat flou, nous vous le disons avant.</li>\n</ol>\n<h3>Réussir sa photo</h3>\n<ul>\n<li>Lumière du jour, sans flash.</li>\n<li>Photo nette, mise au point sur les yeux.</li>\n<li>Au moins 1 500 pixels de côté : l'original de votre téléphone est idéal (évitez les captures d'écran et les photos reçues par messagerie, souvent compressées).</li>\n<li>Votre animal bien cadré, sans oreilles coupées.</li>\n</ul>\n<p>Tous nos conseils sont dans notre <a href=\"/pages/guide-photo\">guide photo</a>.</p>\n<p>Envie de plus grand ? <a href=\"/products/affiche-portrait-animal-30x40\">La grande affiche 30 x 40 cm</a> reprend les mêmes modèles.</p>\n<h3>Délais</h3>\n<p>Impression à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication à partir de votre validation de l'aperçu, puis 4 à 10 jours ouvrés de livraison le plus souvent, et jusqu'à 20 en période chargée. Les commandes de fin d'année arrivent en janvier.</p>\n<h3>Entretien</h3>\n<p>À conserver à l'abri de l'humidité et de la lumière directe du soleil.</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom et la photo que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu d'impression : Europe (Espagne ou Lettonie). Papier fabriqué au Japon.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n<p><em>Les visuels de cette page sont des maquettes : photo du produit vierge avec notre design, un animal et un prénom d'exemple. Le rendu réel peut légèrement varier.</em></p>\n",
+  "seo": {
+   "title": "Affiche portrait chien ou chat personnalisée | Petite Truffe",
+   "description": "Le portrait de votre chien ou chat en affiche 21 x 30 cm, avec sa photo et son prénom. 3 modèles, aperçu avant impression, livraison incluse en France."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69227994317139",
+     "price": "34.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69227994349907",
+     "price": "34.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69227994382675",
+     "price": "34.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194609337631059",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Affiche portrait chien ou chat personnalisée | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194609337663827",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Le portrait de votre chien ou chat en affiche 21 x 30 cm, avec sa photo et son prénom. 3 modèles, aperçu avant impression, livraison incluse en France."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15663691727187",
+  "title": "Mug « Maman de » personnalisé au prénom de votre chien ou chat",
+  "handle": "mug-maman-de",
+  "status": "ACTIVE",
+  "descriptionHtml": "<p><strong>Pour le café du matin, avec le prénom de celui qui vous réveille.</strong> Un mug « Maman de » suivi du prénom de votre animal, pour vous ou pour une personne qui ne parle que de son chien ou de son chat.</p>\n<ul>\n<li>\n<strong>Vous recevez</strong> : un mug « Maman de » suivi du prénom de votre animal, dans le modèle choisi.</li>\n<li>\n<strong>Personnalisation</strong> : seulement le prénom (14 caractères maximum), saisi sur cette page. Aucune photo à envoyer.</li>\n<li>\n<strong>Format et matière</strong> : céramique blanc brillant, 11 oz (environ 33 cl).</li>\n<li>\n<strong>Aperçu du prénom</strong> affiché en direct sur cette page : il est imprimé tel que vous l'écrivez.</li>\n<li>\n<strong>Livraison incluse</strong> en France métropolitaine.</li>\n<li>\n<strong>Commandes de fin d'année livrées en janvier</strong> (pas avant Noël).</li>\n</ul>\n<h3>Les 3 modèles</h3>\n<ul>\n<li>\n<strong>Modèle 1 : Classique</strong> : « Maman de » en lettres de style manuscrit rose soutenu, prénom en grandes lettres bleu nuit à empattements, petites pattes et un cœur.</li>\n<li>\n<strong>Modèle 2 : Badge et pattes</strong> : « MAMAN DE » et le prénom dans un grand badge rond bleu nuit, petites empreintes de pattes sur le reste du tour du mug.</li>\n<li>\n<strong>Modèle 3 : Étoiles</strong> : « MAMAN DE » en capitales et prénom en bleu nuit, petites étoiles, cœurs, os et poissons.</li>\n</ul>\n<p>Modèles 1 et 3 : le motif est imprimé deux fois, de chaque côté du mug. Modèle 2 : un seul badge.</p>\n<h3>Comment ça se passe</h3>\n<ol>\n<li>Choisissez le modèle et indiquez le prénom de votre animal (14 caractères maximum, espaces compris).</li>\n<li>Aucune photo à envoyer pour le mug : le prénom saisi sur cette page suffit.</li>\n<li>Nous préparons le fichier d'impression avec le prénom tel que vous l'avez écrit : vérifiez bien l'orthographe et les accents.</li>\n</ol>\n<p>Pour deux, il existe aussi <a href=\"/products/duo-mugs-maman-papa\">le duo de mugs « Maman de » et « Papa de »</a>.</p>\n<h3>Délais</h3>\n<p>Impression à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication à partir de la commande, puis 4 à 10 jours ouvrés de livraison le plus souvent, et jusqu'à 20 en période chargée. Les commandes de fin d'année arrivent en janvier.</p>\n<h3>Entretien</h3>\n<p>Pour garder l'impression intacte le plus longtemps possible, nous vous conseillons de laver votre mug à la main.</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu d'impression : Europe (Espagne ou Lettonie). Mug vierge fabriqué en Chine. Matériau : céramique.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n<p><em>Les visuels de cette page sont des maquettes : photo du produit vierge avec notre design, un animal et un prénom d'exemple. Le rendu réel peut légèrement varier.</em></p>\n",
+  "seo": {
+   "title": "Mug Maman de chien ou chat personnalisé | Petite Truffe",
+   "description": "Mug « Maman de » suivi du prénom de votre chien ou de votre chat, céramique 33 cl, 3 modèles. Sans photo à envoyer. Livraison incluse en France."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69227995464019",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69227995496787",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69227995529555",
+     "price": "29.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194609354375507",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Mug Maman de chien ou chat personnalisé | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194609354408275",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Mug « Maman de » suivi du prénom de votre chien ou de votre chat, céramique 33 cl, 3 modèles. Sans photo à envoyer. Livraison incluse en France."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15663692415315",
+  "title": "Coffret cadeau personnalisé chien ou chat : affiche portrait + mug",
+  "handle": "coffret-affiche-mug",
+  "status": "ACTIVE",
+  "descriptionHtml": "<p><strong>Le cadeau complet pour quelqu'un qui aime son animal plus que tout.</strong> L'affiche portrait de son chien ou de son chat et le mug « Maman de » à son prénom, dans deux modèles assortis.</p>\n<ul>\n<li>\n<strong>Vous recevez</strong> : une affiche portrait et un mug « Maman de », avec le même prénom, en modèles assortis.</li>\n<li>\n<strong>Personnalisation</strong> : le prénom de l'animal (14 caractères maximum) et sa photo pour l'affiche, à ajouter sur cette page ou à envoyer après la commande. Le mug porte uniquement le prénom.</li>\n<li>\n<strong>Format et matière</strong> : affiche 21 x 30 cm sur papier mat, livrée sans cadre ; mug en céramique blanc brillant, 11 oz (environ 33 cl).</li>\n<li>\n<strong>Aperçu envoyé avant impression</strong> : vous vérifiez la photo, le cadrage et le prénom, et vous le validez d'un simple « OK ».</li>\n<li>\n<strong>Livraison incluse</strong> en France métropolitaine.</li>\n<li>\n<strong>Commandes de fin d'année livrées en janvier</strong> (pas avant Noël).</li>\n</ul>\n<p>Achetés séparément, l'affiche (34,90 €) et le mug (29,90 €) coûtent 64,80 €. Le coffret est à 57,90 €, soit 6,90 € de moins.</p>\n<p><strong>Bon à savoir</strong> : les deux objets sont imprimés dans des ateliers qui peuvent être différents. Ils peuvent donc arriver en deux colis, à des dates différentes, dans les emballages d'expédition du fabricant (pas de boîte cadeau).</p>\n<h3>Les 3 modèles (paires assorties)</h3>\n<ul>\n<li>\n<strong>Modèle 1</strong> : affiche Arche + mug Classique.</li>\n<li>\n<strong>Modèle 2</strong> : affiche Médaillon + mug Badge et pattes.</li>\n<li>\n<strong>Modèle 3</strong> : affiche Géométrique + mug Étoiles.</li>\n</ul>\n<h3>Comment ça se passe</h3>\n<ol>\n<li>Choisissez le modèle et indiquez le prénom de votre animal (14 caractères maximum, espaces compris).</li>\n<li>Ajoutez sa photo directement sur cette page (bouton « Choisir sa photo »), ou envoyez-la après la commande en répondant à l'e-mail de confirmation. Pour garder la surprise, la personne qui offre peut nous l'envoyer elle-même.</li>\n<li>Nous vous envoyons un aperçu par e-mail avant impression (photo, cadrage, prénom) : répondez « OK » pour le valider, ou indiquez-nous vos modifications. Sans réponse de votre part, nous vous envoyons un rappel 2 jours plus tard. Si nous n'avons toujours pas de nouvelles 3 jours ouvrés après ce rappel, nous vous prévenons une dernière fois, puis nous imprimons l'aperçu envoyé (détails dans nos <a href=\"/policies/terms-of-sale\">CGV</a>). Si la photo risque de donner un résultat flou, nous vous le disons avant.</li>\n</ol>\n<h3>Réussir sa photo</h3>\n<ul>\n<li>Lumière du jour, sans flash.</li>\n<li>Photo nette, mise au point sur les yeux.</li>\n<li>Au moins 1 500 pixels de côté : l'original de votre téléphone est idéal (évitez les captures d'écran et les photos reçues par messagerie, souvent compressées).</li>\n<li>Votre animal bien cadré, sans oreilles coupées.</li>\n</ul>\n<p>Tous nos conseils sont dans notre <a href=\"/pages/guide-photo\">guide photo</a>.</p>\n<h3>Délais</h3>\n<p>Impression à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication à partir de votre validation de l'aperçu, puis 4 à 10 jours ouvrés de livraison le plus souvent, et jusqu'à 20 en période chargée. Les commandes de fin d'année arrivent en janvier.</p>\n<h3>Entretien</h3>\n<p>Affiche : à l'abri de l'humidité et de la lumière directe du soleil. Mug : pour garder l'impression intacte le plus longtemps possible, nous vous conseillons de le laver à la main.</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom et la photo que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu d'impression : Europe (Espagne ou Lettonie). Affiche : papier fabriqué au Japon. Mug : mug vierge fabriqué en Chine, en céramique.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n<p><em>Les visuels de cette page sont des maquettes : photo du produit vierge avec notre design, un animal et un prénom d'exemple. Le rendu réel peut légèrement varier.</em></p>\n",
+  "seo": {
+   "title": "Coffret cadeau chien ou chat personnalisé | Petite Truffe",
+   "description": "Idée cadeau pour une maman de chien ou de chat : son affiche portrait 21 x 30 cm et le mug « Maman de » à son prénom, modèles assortis. Livraison incluse."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69227996283219",
+     "price": "57.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69227996315987",
+     "price": "57.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69227996348755",
+     "price": "57.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194609376231763",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Coffret cadeau chien ou chat personnalisé | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194609376264531",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Idée cadeau pour une maman de chien ou de chat : son affiche portrait 21 x 30 cm et le mug « Maman de » à son prénom, modèles assortis. Livraison incluse."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664476094803",
+  "title": "Toile personnalisée portrait de chien ou chat – 20×25 cm",
+  "handle": "toile-portrait-animal",
+  "status": "ACTIVE",
+  "descriptionHtml": "<p><strong>Son portrait, en version toile.</strong> Les 3 modèles de notre affiche, imprimés sur une toile tendue sur châssis : un vrai tableau de votre chien ou de votre chat, prêt à accrocher au salon.</p>\n<ul>\n<li>\n<strong>Vous recevez</strong> : une toile imprimée avec la photo et le prénom de votre animal, dans le modèle choisi.</li>\n<li>\n<strong>Personnalisation</strong> : le prénom de votre animal (14 caractères maximum) et sa photo, à ajouter sur cette page ou à envoyer après la commande.</li>\n<li>\n<strong>Format et matière</strong> : 8 x 10 pouces (environ 20 x 25 cm), toile tendue sur un châssis en bois.</li>\n<li>\n<strong>Aperçu envoyé avant impression</strong> : vous vérifiez la photo, le cadrage et le prénom, et vous le validez d'un simple « OK ».</li>\n<li>\n<strong>Livraison incluse</strong> en France métropolitaine.</li>\n<li>\n<strong>Commandes de fin d'année livrées en janvier</strong> (pas avant Noël).</li>\n</ul>\n<h3>Les 3 modèles</h3>\n<ul>\n<li>\n<strong>Modèle 1 : Arche</strong> : photo dans une arche, prénom en grandes lettres à empattements, fond blanc.</li>\n<li>\n<strong>Modèle 2 : Médaillon</strong> : photo dans un médaillon rond, prénom sur un ruban blanc aux pointes rose poudré, fond bleu nuit.</li>\n<li>\n<strong>Modèle 3 : Géométrique</strong> : photo dans un cadre carré, prénom en capitales, formes bleu nuit et rose poudré, fond blanc.</li>\n</ul>\n<h3>Comment ça se passe</h3>\n<ol>\n<li>Choisissez le modèle et indiquez le prénom de votre animal (14 caractères maximum, espaces compris).</li>\n<li>Ajoutez sa photo directement sur cette page (bouton « Choisir sa photo »), ou envoyez-la après la commande en répondant à l'e-mail de confirmation.</li>\n<li>Nous vous envoyons un aperçu par e-mail avant impression (photo, cadrage, prénom) : répondez « OK » pour le valider, ou indiquez-nous vos modifications. Sans réponse de votre part, nous vous envoyons un rappel 2 jours plus tard. Si nous n'avons toujours pas de nouvelles 3 jours ouvrés après ce rappel, nous vous prévenons une dernière fois, puis nous imprimons l'aperçu envoyé (détails dans nos <a href=\"/policies/terms-of-sale\">CGV</a>). Si la photo risque de donner un résultat flou, nous vous le disons avant.</li>\n</ol>\n<h3>Réussir sa photo</h3>\n<ul>\n<li>Lumière du jour, sans flash.</li>\n<li>Photo nette, mise au point sur les yeux.</li>\n<li>Au moins 1 500 pixels de côté : l'original de votre téléphone est idéal (évitez les captures d'écran et les photos reçues par messagerie, souvent compressées).</li>\n<li>Votre animal bien cadré, sans oreilles coupées.</li>\n</ul>\n<p>Tous nos conseils sont dans notre <a href=\"/pages/guide-photo\">guide photo</a>.</p>\n<h3>Délais</h3>\n<p>Impression à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication à partir de votre validation de l'aperçu, puis 4 à 10 jours ouvrés de livraison le plus souvent, et jusqu'à 20 en période chargée. Les commandes de fin d'année arrivent en janvier.</p>\n<h3>Entretien</h3>\n<p>Dépoussiérer à sec avec un chiffon doux. À conserver à l'abri de l'humidité et de la lumière directe du soleil.</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom et la photo que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu d'impression : Europe.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n<p><em>Les visuels de cette page sont des maquettes : photo du produit vierge avec notre design, un animal et un prénom d'exemple. Le rendu réel peut légèrement varier.</em></p>\n",
+  "seo": {
+   "title": "Toile portrait chien ou chat personnalisée | Petite Truffe",
+   "description": "Le portrait de votre chien ou chat avec son prénom, sur toile tendue sur châssis en bois, environ 20 x 25 cm. Aperçu avant impression, livraison incluse."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69230250590547",
+     "price": "54.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230250623315",
+     "price": "54.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230250656083",
+     "price": "54.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194629455642963",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Toile portrait chien ou chat personnalisée | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194629455675731",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Le portrait de votre chien ou chat avec son prénom, sur toile tendue sur châssis en bois, environ 20 x 25 cm. Aperçu avant impression, livraison incluse."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664478650707",
+  "title": "Mug photo personnalisé de votre chien ou chat – noir ou blanc",
+  "handle": "mug-portrait-animal",
+  "status": "ACTIVE",
+  "descriptionHtml": "<p><strong>Sa photo et son prénom sur votre mug du matin.</strong> Le portrait de votre animal mis en page dans l'un de nos 3 modèles, sur un mug blanc à intérieur rose ou sur un mug noir brillant.</p>\n<ul>\n<li>\n<strong>Vous recevez</strong> : un mug avec la photo et le prénom de votre animal, dans le modèle choisi.</li>\n<li>\n<strong>Personnalisation</strong> : le prénom de votre animal (14 caractères maximum) et sa photo, à ajouter sur cette page ou à envoyer après la commande.</li>\n<li>\n<strong>Format et matière</strong> : céramique, 11 oz (environ 33 cl), noir brillant ou blanc à intérieur rose selon la version choisie.</li>\n<li>\n<strong>Aperçu envoyé avant impression</strong> : vous vérifiez la photo, le cadrage et le prénom, et vous le validez d'un simple « OK ».</li>\n<li>\n<strong>Livraison incluse</strong> en France métropolitaine.</li>\n<li>\n<strong>Commandes de fin d'année livrées en janvier</strong> (pas avant Noël).</li>\n</ul>\n<h3>Mug blanc ou mug noir ?</h3>\n<p>Le même portrait, deux ambiances. Sur le <strong>mug blanc à intérieur rose</strong>, le portrait se fond dans le blanc du mug. Sur le <strong>mug noir</strong>, il ressort comme un petit tableau. Sur la version noire, le noir autour du portrait est imprimé : il peut être très légèrement différent du noir du reste du mug.</p>\n<h3>Les 3 modèles</h3>\n<ul>\n<li>\n<strong>Modèle 1 : Arche</strong> : photo dans une arche, prénom en grandes lettres à empattements, fond blanc.</li>\n<li>\n<strong>Modèle 2 : Médaillon</strong> : photo dans un médaillon rond, prénom sur un ruban blanc aux pointes rose poudré, fond bleu nuit.</li>\n<li>\n<strong>Modèle 3 : Géométrique</strong> : photo dans un cadre carré, prénom en capitales, formes bleu nuit et rose poudré, fond blanc.</li>\n</ul>\n<h3>Comment ça se passe</h3>\n<ol>\n<li>Choisissez la version du mug, le modèle et indiquez le prénom de votre animal (14 caractères maximum, espaces compris).</li>\n<li>Ajoutez sa photo directement sur cette page (bouton « Choisir sa photo »), ou envoyez-la après la commande en répondant à l'e-mail de confirmation.</li>\n<li>Nous vous envoyons un aperçu par e-mail avant impression (photo, cadrage, prénom) : répondez « OK » pour le valider, ou indiquez-nous vos modifications. Sans réponse de votre part, nous vous envoyons un rappel 2 jours plus tard. Si nous n'avons toujours pas de nouvelles 3 jours ouvrés après ce rappel, nous vous prévenons une dernière fois, puis nous imprimons l'aperçu envoyé (détails dans nos <a href=\"/policies/terms-of-sale\">CGV</a>). Si la photo risque de donner un résultat flou, nous vous le disons avant.</li>\n</ol>\n<h3>Réussir sa photo</h3>\n<ul>\n<li>Lumière du jour, sans flash.</li>\n<li>Photo nette, mise au point sur les yeux.</li>\n<li>Au moins 1 500 pixels de côté : l'original de votre téléphone est idéal (évitez les captures d'écran et les photos reçues par messagerie, souvent compressées).</li>\n<li>Votre animal bien cadré, sans oreilles coupées.</li>\n</ul>\n<p>Tous nos conseils sont dans notre <a href=\"/pages/guide-photo\">guide photo</a>.</p>\n<h3>Délais</h3>\n<p>Impression à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication à partir de votre validation de l'aperçu, puis 4 à 10 jours ouvrés de livraison le plus souvent, et jusqu'à 20 en période chargée. Les commandes de fin d'année arrivent en janvier.</p>\n<h3>Entretien</h3>\n<p>Pour garder l'impression intacte le plus longtemps possible, nous vous conseillons de laver votre mug à la main.</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom et la photo que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu d'impression : Europe. Mug vierge fabriqué en Chine. Matériau : céramique.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n<p><em>Les visuels de cette page sont des maquettes : photo du produit vierge avec notre design, un animal et un prénom d'exemple. Le rendu réel peut légèrement varier.</em></p>",
+  "seo": {
+   "title": "Mug photo chien ou chat personnalisé | Petite Truffe",
+   "description": "Mug avec la photo et le prénom de votre chien ou chat, céramique 33 cl, noir ou blanc à intérieur rose. Aperçu avant impression, livraison incluse."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69230281130323",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230281163091",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230281195859",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230281032019",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230281064787",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230281097555",
+     "price": "29.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194629500109139",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Mug photo chien ou chat personnalisé | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194629500141907",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Mug avec la photo et le prénom de votre chien ou chat, céramique 33 cl, noir ou blanc à intérieur rose. Aperçu avant impression, livraison incluse."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664481141075",
+  "title": "Duo de mugs personnalisés « Maman de » et « Papa de » chien ou chat",
+  "handle": "duo-mugs-maman-papa",
+  "status": "ACTIVE",
+  "descriptionHtml": "<p><strong>Un mug chacun, et son prénom sur les deux.</strong> Deux mugs dans le même modèle, avec le prénom de votre animal : « Maman de » et « Papa de », ou deux fois le même texte si vous préférez.</p>\n<ul>\n<li>\n<strong>Vous recevez</strong> : 2 mugs, avec le texte choisi suivi du prénom de votre animal, dans le même modèle.</li>\n<li>\n<strong>Personnalisation</strong> : la combinaison (Maman de + Papa de, 2 × Maman de ou 2 × Papa de) et le prénom (14 caractères maximum), saisis sur cette page. Aucune photo à envoyer.</li>\n<li>\n<strong>Format et matière</strong> : céramique blanc brillant, 11 oz (environ 33 cl) chacun.</li>\n<li>\n<strong>Aperçu du prénom</strong> affiché en direct sur cette page : il est imprimé tel que vous l'écrivez.</li>\n<li>\n<strong>Livraison incluse</strong> en France métropolitaine.</li>\n<li>\n<strong>Commandes de fin d'année livrées en janvier</strong> (pas avant Noël).</li>\n</ul>\n<p>54,90 € les deux mugs, soit 4,90 € de moins que deux mugs « Maman de » achetés séparément.</p>\n<h3>Les 3 modèles</h3>\n<ul>\n<li>\n<strong>Modèle 1 : Classique</strong> : « Maman de / Papa de » en lettres de style manuscrit rose soutenu, prénom en grandes lettres bleu nuit à empattements, petites pattes et un cœur.</li>\n<li>\n<strong>Modèle 2 : Badge et pattes</strong> : « MAMAN DE / PAPA DE » et le prénom dans un grand badge rond bleu nuit, petites empreintes de pattes autour.</li>\n<li>\n<strong>Modèle 3 : Étoiles</strong> : « MAMAN DE / PAPA DE » en capitales et prénom en bleu nuit, petites étoiles, cœurs, os et poissons.</li>\n</ul>\n<p>Les mugs portent uniquement du texte : aucune photo à envoyer.</p>\n<h3>Comment ça se passe</h3>\n<ol>\n<li>Choisissez la combinaison, le modèle, et indiquez le prénom de votre animal (14 caractères maximum, espaces compris).</li>\n<li>Aucune photo à envoyer : le prénom saisi sur cette page suffit.</li>\n<li>Nous préparons les fichiers d'impression avec le prénom tel que vous l'avez écrit : vérifiez bien l'orthographe et les accents.</li>\n</ol>\n<p><strong>Bon à savoir</strong> : les deux mugs peuvent arriver en deux colis, à des dates différentes, dans les emballages d'expédition du fabricant (pas de boîte cadeau).</p>\n<h3>Délais</h3>\n<p>Impression à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication à partir de la commande, puis 4 à 10 jours ouvrés de livraison le plus souvent, et jusqu'à 20 en période chargée. Les commandes de fin d'année arrivent en janvier.</p>\n<h3>Entretien</h3>\n<p>Pour garder l'impression intacte le plus longtemps possible, nous vous conseillons de laver vos mugs à la main.</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu d'impression : Europe. Mugs vierges fabriqués en Chine. Matériau : céramique.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n<p><em>Les visuels de cette page sont des maquettes : photo du produit vierge avec notre design, un animal et un prénom d'exemple. Le rendu réel peut légèrement varier.</em></p>\n",
+  "seo": {
+   "title": "Duo de mugs Maman de et Papa de chien ou chat",
+   "description": "Deux mugs « Maman de » et « Papa de » au prénom de votre chien ou chat, même modèle, céramique 33 cl. Idée cadeau de couple, livraison incluse en France."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69230310162771",
+     "price": "54.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230310195539",
+     "price": "54.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230310228307",
+     "price": "54.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230310261075",
+     "price": "54.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230310293843",
+     "price": "54.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230310326611",
+     "price": "54.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230310359379",
+     "price": "54.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230310392147",
+     "price": "54.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230310424915",
+     "price": "54.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194629533761875",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Duo de mugs Maman de et Papa de chien ou chat"
+    },
+    {
+     "id": "gid://shopify/Metafield/194629533794643",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Deux mugs « Maman de » et « Papa de » au prénom de votre chien ou chat, même modèle, céramique 33 cl. Idée cadeau de couple, livraison incluse en France."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664483762515",
+  "title": "Coffret cadeau personnalisé chien ou chat : toile portrait + mug",
+  "handle": "coffret-toile-mug",
+  "status": "ACTIVE",
+  "descriptionHtml": "<p><strong>Le grand cadeau pour quelqu'un qui aime son animal plus que tout.</strong> La toile portrait de son chien ou de son chat et le mug « Maman de » à son prénom, dans deux modèles assortis.</p>\n<ul>\n<li>\n<strong>Vous recevez</strong> : une toile portrait et un mug « Maman de », avec le même prénom, en modèles assortis.</li>\n<li>\n<strong>Personnalisation</strong> : le prénom de l'animal (14 caractères maximum) et sa photo pour la toile, à ajouter sur cette page ou à envoyer après la commande. Le mug porte uniquement le prénom.</li>\n<li>\n<strong>Format et matière</strong> : toile 8 x 10 pouces (environ 20 x 25 cm) tendue sur un châssis en bois ; mug en céramique blanc brillant, 11 oz (environ 33 cl).</li>\n<li>\n<strong>Aperçu envoyé avant impression</strong> : vous vérifiez la photo, le cadrage et le prénom, et vous le validez d'un simple « OK ».</li>\n<li>\n<strong>Livraison incluse</strong> en France métropolitaine.</li>\n<li>\n<strong>Commandes de fin d'année livrées en janvier</strong> (pas avant Noël).</li>\n</ul>\n<p>Achetés séparément, la toile (54,90 €) et le mug (29,90 €) coûtent 84,80 €. Le coffret est à 77,90 €, soit 6,90 € de moins.</p>\n<p><strong>Bon à savoir</strong> : les deux objets sont imprimés dans des ateliers qui peuvent être différents. Ils peuvent donc arriver en deux colis, à des dates différentes, dans les emballages d'expédition du fabricant (pas de boîte cadeau).</p>\n<h3>Les 3 modèles (paires assorties)</h3>\n<ul>\n<li>\n<strong>Modèle 1</strong> : toile Arche + mug Classique.</li>\n<li>\n<strong>Modèle 2</strong> : toile Médaillon + mug Badge et pattes.</li>\n<li>\n<strong>Modèle 3</strong> : toile Géométrique + mug Étoiles.</li>\n</ul>\n<h3>Comment ça se passe</h3>\n<ol>\n<li>Choisissez le modèle et indiquez le prénom de votre animal (14 caractères maximum, espaces compris).</li>\n<li>Ajoutez sa photo directement sur cette page (bouton « Choisir sa photo »), ou envoyez-la après la commande en répondant à l'e-mail de confirmation. Pour garder la surprise, la personne qui offre peut nous l'envoyer elle-même.</li>\n<li>Nous vous envoyons un aperçu par e-mail avant impression (photo, cadrage, prénom) : répondez « OK » pour le valider, ou indiquez-nous vos modifications. Sans réponse de votre part, nous vous envoyons un rappel 2 jours plus tard. Si nous n'avons toujours pas de nouvelles 3 jours ouvrés après ce rappel, nous vous prévenons une dernière fois, puis nous imprimons l'aperçu envoyé (détails dans nos <a href=\"/policies/terms-of-sale\">CGV</a>). Si la photo risque de donner un résultat flou, nous vous le disons avant.</li>\n</ol>\n<h3>Réussir sa photo</h3>\n<ul>\n<li>Lumière du jour, sans flash.</li>\n<li>Photo nette, mise au point sur les yeux.</li>\n<li>Au moins 1 500 pixels de côté : l'original de votre téléphone est idéal (évitez les captures d'écran et les photos reçues par messagerie, souvent compressées).</li>\n<li>Votre animal bien cadré, sans oreilles coupées.</li>\n</ul>\n<p>Tous nos conseils sont dans notre <a href=\"/pages/guide-photo\">guide photo</a>.</p>\n<h3>Délais</h3>\n<p>Impression à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication à partir de votre validation de l'aperçu, puis 4 à 10 jours ouvrés de livraison le plus souvent, et jusqu'à 20 en période chargée. Les commandes de fin d'année arrivent en janvier.</p>\n<h3>Entretien</h3>\n<p>Toile : dépoussiérer à sec, à l'abri de l'humidité et de la lumière directe du soleil. Mug : pour garder l'impression intacte le plus longtemps possible, nous vous conseillons de le laver à la main.</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom et la photo que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu d'impression : Europe. Mug : mug vierge fabriqué en Chine, en céramique.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n<p><em>Les visuels de cette page sont des maquettes : photo du produit vierge avec notre design, un animal et un prénom d'exemple. Le rendu réel peut légèrement varier.</em></p>\n",
+  "seo": {
+   "title": "Coffret toile + mug chien ou chat personnalisé",
+   "description": "Le grand cadeau pour une maman de chien ou de chat : sa toile portrait et le mug « Maman de » à son prénom, modèles assortis. Livraison incluse."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69230329168211",
+     "price": "77.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230329200979",
+     "price": "77.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69230329233747",
+     "price": "77.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194629564793171",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Coffret toile + mug chien ou chat personnalisé"
+    },
+    {
+     "id": "gid://shopify/Metafield/194629564825939",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Le grand cadeau pour une maman de chien ou de chat : sa toile portrait et le mug « Maman de » à son prénom, modèles assortis. Livraison incluse."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664485957971",
+  "title": "Tapis de fouille pour chien et chat",
+  "handle": "tapis-de-fouille",
+  "status": "DRAFT",
+  "descriptionHtml": "<p><strong>Un jeu de flair à la maison.</strong> Cachez des croquettes ou des friandises dans les replis du tapis : votre animal les cherche avec le nez.</p>\n<h3>Caractéristiques</h3>\n<ul>\n<li>Dimensions : environ 50 x 35 cm [À VÉRIFIER sur la fiche fournisseur].</li>\n<li>Matière : [À COMPLÉTER selon la fiche fournisseur].</li>\n<li>Entretien : [À COMPLÉTER : lavage selon la fiche fournisseur].</li>\n</ul>\n<p><strong>Conseil d'utilisation</strong> : surveillez votre animal pendant le jeu et retirez l'objet s'il est mâchouillé ou abîmé.</p>\n<h3>Délais</h3>\n<p>[À COMPLÉTER : délai indiqué par l'entrepôt UE du fournisseur.]</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Vous disposez de 14 jours après réception pour changer d'avis (droit de rétractation). <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>[À COMPLÉTER AVANT PUBLICATION : nom, adresse postale et e-mail du fabricant ; personne responsable dans l'UE ; référence ou lot ; avertissements du fabricant.]</p>\n",
+  "seo": {
+   "title": "Tapis de fouille pour chien et chat, jeu de flair | Petite Truffe",
+   "description": "Tapis de fouille : cachez croquettes et friandises dans les replis pour un jeu de flair à la maison. Livraison incluse."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69230358823251",
+     "price": "22.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194629599592787",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Tapis de fouille pour chien et chat, jeu de flair | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194629599625555",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Tapis de fouille : cachez croquettes et friandises dans les replis pour un jeu de flair à la maison. Livraison incluse."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664486023507",
+  "title": "Kit occupation chien : tapis de fouille, tapis à lécher et gamelle à reliefs",
+  "handle": "kit-occupation-chien",
+  "status": "DRAFT",
+  "descriptionHtml": "<p><strong>Trois objets livrés ensemble pour jouer avec ses croquettes.</strong></p>\n<h3>Caractéristiques</h3>\n<ul>\n<li>Un tapis de fouille en tissu, où cacher les croquettes dans les replis (dimensions [À VÉRIFIER]).</li>\n<li>Un tapis à lécher en silicone à ventouses, à garnir de pâtée (dimensions [À VÉRIFIER]).</li>\n<li>Une gamelle à reliefs, avec des motifs entre lesquels se logent les croquettes (dimensions [À VÉRIFIER]).</li>\n<li>Entretien : [À COMPLÉTER selon la fiche fournisseur].</li>\n</ul>\n<p><strong>Conseil d'utilisation</strong> : surveillez votre animal pendant le jeu et retirez l'objet s'il est mâchouillé ou abîmé.</p>\n<h3>Délais</h3>\n<p>[À COMPLÉTER : délai indiqué par l'entrepôt UE du fournisseur.]</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Vous disposez de 14 jours après réception pour changer d'avis (droit de rétractation). <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>[À COMPLÉTER AVANT PUBLICATION : nom, adresse postale et e-mail du fabricant ; personne responsable dans l'UE ; référence ou lot ; avertissements du fabricant.]</p>\n",
+  "seo": {
+   "title": "Kit occupation chien : tapis de fouille et tapis à lécher | Petite Truffe",
+   "description": "Tapis de fouille, tapis à lécher en silicone et gamelle à reliefs pour jouer avec ses croquettes. Livrés ensemble, livraison incluse."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69230358888787",
+     "price": "34.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194629601034579",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Kit occupation chien : tapis de fouille et tapis à lécher | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194629601067347",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Tapis de fouille, tapis à lécher en silicone et gamelle à reliefs pour jouer avec ses croquettes. Livrés ensemble, livraison incluse."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664486121811",
+  "title": "Kit chat curieux : balle à croquettes, gamelle plate à reliefs et tapis à lécher",
+  "handle": "kit-chat-curieux",
+  "status": "DRAFT",
+  "descriptionHtml": "<p><strong>Trois façons de jouer avec ses croquettes.</strong></p>\n<h3>Caractéristiques</h3>\n<ul>\n<li>Une balle distributrice, qui libère des croquettes quand votre chat la fait rouler.</li>\n<li>Une gamelle plate à reliefs, peu profonde.</li>\n<li>Un petit tapis à lécher en silicone, à garnir de pâtée.</li>\n<li>Dimensions, matières et entretien : [À COMPLÉTER selon la fiche fournisseur].</li>\n</ul>\n<p><strong>Conseil d'utilisation</strong> : surveillez votre chat lors des premières utilisations.</p>\n<h3>Délais</h3>\n<p>[À COMPLÉTER : délai indiqué par l'entrepôt UE du fournisseur.]</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Vous disposez de 14 jours après réception pour changer d'avis (droit de rétractation). <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>[À COMPLÉTER AVANT PUBLICATION : nom, adresse postale et e-mail du fabricant ; personne responsable dans l'UE ; référence ou lot ; avertissements du fabricant.]</p>\n",
+  "seo": {
+   "title": "Kit chat curieux : balle à croquettes et gamelle à reliefs | Petite Truffe",
+   "description": "Balle distributrice, gamelle plate à reliefs et tapis à lécher : trois façons de jouer avec ses croquettes. Livraison incluse."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69230358987091",
+     "price": "24.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194629602672979",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Kit chat curieux : balle à croquettes et gamelle à reliefs | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194629602705747",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Balle distributrice, gamelle plate à reliefs et tapis à lécher : trois façons de jouer avec ses croquettes. Livraison incluse."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664488874323",
+  "title": "Lit rond à bords relevés, environ Ø 60 cm",
+  "handle": "lit-donut-60",
+  "status": "DRAFT",
+  "descriptionHtml": "<p><strong>Un coin douillet rien qu'à lui.</strong> Un lit rond en peluche, avec des bords rehaussés sur lesquels il peut poser la tête.</p>\n<h3>Caractéristiques</h3>\n<ul>\n<li>Diamètre : environ 60 cm [À VÉRIFIER], pour un chat ou un petit chien.</li>\n<li>Matières et rembourrage : [À COMPLÉTER selon la fiche fournisseur].</li>\n<li>Entretien : [À COMPLÉTER : housse lavable ou non, température].</li>\n</ul>\n<h3>Délais</h3>\n<p>[À COMPLÉTER : délai indiqué par l'entrepôt UE du fournisseur.]</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Vous disposez de 14 jours après réception pour changer d'avis (droit de rétractation). <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>[À COMPLÉTER AVANT PUBLICATION : nom, adresse postale et e-mail du fabricant ; personne responsable dans l'UE ; référence ou lot ; avertissements du fabricant.]</p>\n",
+  "seo": {
+   "title": "Lit rond à bords relevés pour chat et petit chien | Petite Truffe",
+   "description": "Lit rond en peluche à bords relevés, environ 60 cm de diamètre, pour chat ou petit chien. Livraison incluse en France métropolitaine."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69230384873811",
+     "price": "44.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194629645074771",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Lit rond à bords relevés pour chat et petit chien | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194629645107539",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Lit rond en peluche à bords relevés, environ 60 cm de diamètre, pour chat ou petit chien. Livraison incluse en France métropolitaine."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664489005395",
+  "title": "Paire de gants de brossage en silicone, chien et chat",
+  "handle": "gants-toilettage-silicone",
+  "status": "DRAFT",
+  "descriptionHtml": "<p><strong>Brosser en le caressant.</strong> Deux gants à picots en silicone, conçus pour ramasser les poils pendant le brossage.</p>\n<h3>Caractéristiques</h3>\n<ul>\n<li>Matière : silicone [À VÉRIFIER sur la fiche fournisseur].</li>\n<li>Dimensions : [À COMPLÉTER : taille unique, mesures de la main].</li>\n<li>Entretien : [À COMPLÉTER selon la fiche fournisseur].</li>\n</ul>\n<p><strong>Conseil d'utilisation</strong> : brossez doucement, dans le sens du poil.</p>\n<h3>Délais</h3>\n<p>[À COMPLÉTER : délai indiqué par l'entrepôt UE du fournisseur.]</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Vous disposez de 14 jours après réception pour changer d'avis (droit de rétractation). <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>[À COMPLÉTER AVANT PUBLICATION : nom, adresse postale et e-mail du fabricant ; personne responsable dans l'UE ; référence ou lot ; avertissements du fabricant.]</p>\n",
+  "seo": {
+   "title": "Gants de brossage silicone chien et chat, la paire | Petite Truffe",
+   "description": "Paire de gants à picots en silicone pour ramasser les poils de votre chien ou chat pendant le brossage. Livraison incluse."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69230385037651",
+     "price": "19.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194629646319955",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Gants de brossage silicone chien et chat, la paire | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194629646352723",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Paire de gants à picots en silicone pour ramasser les poils de votre chien ou chat pendant le brossage. Livraison incluse."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664489103699",
+  "title": "Kit brossage de saison : gants silicone et brosse à picots rétractables",
+  "handle": "kit-brossage-saison",
+  "status": "DRAFT",
+  "descriptionHtml": "<p><strong>Pour les périodes où les poils volent partout.</strong></p>\n<h3>Caractéristiques</h3>\n<ul>\n<li>Une paire de gants à picots en silicone.</li>\n<li>Une brosse à picots métalliques avec un bouton qui rétracte les picots, pour retirer d'un geste les poils accumulés. Sans pile ni batterie [À VÉRIFIER auprès du fournisseur].</li>\n<li>Matières et dimensions : [À COMPLÉTER selon la fiche fournisseur].</li>\n</ul>\n<p><strong>Conseil d'utilisation</strong> : brossez doucement, dans le sens du poil.</p>\n<h3>Délais</h3>\n<p>[À COMPLÉTER : délai indiqué par l'entrepôt UE du fournisseur.]</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Vous disposez de 14 jours après réception pour changer d'avis (droit de rétractation). <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>[À COMPLÉTER AVANT PUBLICATION : nom, adresse postale et e-mail du fabricant ; personne responsable dans l'UE ; référence ou lot ; avertissements du fabricant.]</p>\n",
+  "seo": {
+   "title": "Kit brossage chien et chat : gants et brosse à picots | Petite Truffe",
+   "description": "Gants à picots en silicone et brosse à picots rétractables pour le brossage de votre chien ou chat. Livraison incluse."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69230385135955",
+     "price": "34.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194629647139155",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Kit brossage chien et chat : gants et brosse à picots | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194629647171923",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Gants à picots en silicone et brosse à picots rétractables pour le brossage de votre chien ou chat. Livraison incluse."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664489202003",
+  "title": "Gamelle en céramique sur pied pour chat",
+  "handle": "gamelle-surelevee-chat",
+  "status": "ARCHIVED",
+  "descriptionHtml": "<p><strong>Un bol en céramique posé sur un pied.</strong></p>\n<h3>Caractéristiques</h3>\n<ul>\n<li>Hauteur, diamètre et contenance : [À COMPLÉTER selon la fiche fournisseur].</li>\n<li>Matière : céramique ; pied : [À VÉRIFIER].</li>\n<li>Entretien : [À COMPLÉTER selon la fiche fournisseur].</li>\n</ul>\n<h3>Délais</h3>\n<p>[À COMPLÉTER : délai indiqué par l'entrepôt UE du fournisseur.]</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Vous disposez de 14 jours après réception pour changer d'avis (droit de rétractation). <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>[À COMPLÉTER AVANT PUBLICATION : nom, adresse postale et e-mail du fabricant ; personne responsable dans l'UE ; référence ou lot ; avertissements du fabricant.]</p>\n",
+  "seo": {
+   "title": "Gamelle en céramique sur pied pour chat | Petite Truffe",
+   "description": "Bol en céramique posé sur un pied, pour chat. Livraison incluse en France métropolitaine."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69230385234259",
+     "price": "29.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194629648580947",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Gamelle en céramique sur pied pour chat | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194629648613715",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Bol en céramique posé sur un pied, pour chat. Livraison incluse en France métropolitaine."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664933470547",
+  "title": "Grande affiche personnalisée portrait de chien ou chat – 30×40 cm",
+  "handle": "affiche-portrait-animal-30x40",
+  "status": "ACTIVE",
+  "descriptionHtml": "<p><strong>Le même portrait, en plus grand.</strong> Pour le mettre au-dessus du canapé, dans l'entrée ou dans un cadre déjà acheté : votre chien ou votre chat en 30 x 40 cm, avec sa photo et son prénom.</p>\n<ul>\n<li>\n<strong>Vous recevez</strong> : une grande affiche portrait avec la photo et le prénom de votre animal, dans le modèle choisi.</li>\n<li>\n<strong>Personnalisation</strong> : le prénom de votre animal (14 caractères maximum) et sa photo, à ajouter sur cette page ou à envoyer après la commande.</li>\n<li>\n<strong>Format et matière</strong> : 30 x 40 cm, papier mat épais (189 g/m²), livrée sans cadre (format standard, facile à encadrer).</li>\n<li>\n<strong>Aperçu envoyé avant impression</strong> : vous vérifiez la photo, le cadrage et le prénom, et vous le validez d'un simple « OK ».</li>\n<li>\n<strong>Livraison incluse</strong> en France métropolitaine.</li>\n<li>\n<strong>Commandes de fin d'année livrées en janvier</strong> (pas avant Noël).</li>\n</ul>\n<p>Vous préférez plus petit ? <a href=\"/products/affiche-portrait-animal\">L'affiche 21 x 30 cm est à 34,90 €</a>.</p>\n<h3>Les 3 modèles</h3>\n<ul>\n<li>\n<strong>Modèle 1 : Arche</strong> : photo dans une arche, prénom en grandes lettres à empattements, fond blanc.</li>\n<li>\n<strong>Modèle 2 : Médaillon</strong> : photo dans un médaillon rond, prénom sur un ruban blanc aux pointes rose poudré, fond bleu nuit.</li>\n<li>\n<strong>Modèle 3 : Géométrique</strong> : photo dans un cadre carré, prénom en capitales, formes bleu nuit et rose poudré, fond blanc.</li>\n</ul>\n<h3>Comment ça se passe</h3>\n<ol>\n<li>Choisissez le modèle et indiquez le prénom de votre animal (14 caractères maximum, espaces compris).</li>\n<li>Ajoutez sa photo directement sur cette page (bouton « Choisir sa photo »), ou envoyez-la après la commande en répondant à l'e-mail de confirmation.</li>\n<li>Nous vous envoyons un aperçu par e-mail avant impression (photo, cadrage, prénom) : répondez « OK » pour le valider, ou indiquez-nous vos modifications. Sans réponse de votre part, nous vous envoyons un rappel 2 jours plus tard. Si nous n'avons toujours pas de nouvelles 3 jours ouvrés après ce rappel, nous vous prévenons une dernière fois, puis nous imprimons l'aperçu envoyé (détails dans nos <a href=\"/policies/terms-of-sale\">CGV</a>). Si la photo risque de donner un résultat flou, nous vous le disons avant.</li>\n</ol>\n<p>Pour un grand format, la photo compte encore plus : idéalement l'original de votre téléphone, au moins 2 000 pixels de côté. Tous nos conseils sont dans notre <a href=\"/pages/guide-photo\">guide photo</a>.</p>\n<h3>Délais</h3>\n<p>Impression à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication à partir de votre validation de l'aperçu, puis 4 à 10 jours ouvrés de livraison le plus souvent, et jusqu'à 20 en période chargée. Les commandes de fin d'année arrivent en janvier.</p>\n<h3>Entretien</h3>\n<p>À conserver à l'abri de l'humidité et de la lumière directe du soleil.</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom et la photo que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu d'impression : Europe (Espagne ou Lettonie). Papier fabriqué au Japon.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n<p><em>Les visuels de cette page sont des maquettes : photo du produit vierge avec notre design, un animal et un prénom d'exemple. Le rendu réel peut légèrement varier.</em></p>\n",
+  "seo": {
+   "title": "Grande affiche chien ou chat personnalisée 30x40",
+   "description": "Le portrait de votre chien ou chat en grand format 30 x 40 cm, avec sa photo et son prénom, papier mat épais. Aperçu avant impression, livraison incluse."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69232449388883",
+     "price": "44.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69232449421651",
+     "price": "44.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69232449454419",
+     "price": "44.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194645964128595",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Grande affiche chien ou chat personnalisée 30x40"
+    },
+    {
+     "id": "gid://shopify/Metafield/194645964161363",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Le portrait de votre chien ou chat en grand format 30 x 40 cm, avec sa photo et son prénom, papier mat épais. Aperçu avant impression, livraison incluse."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664933503315",
+  "title": "Housse de coussin personnalisée photo de chien ou chat – 45×45 cm",
+  "handle": "housse-coussin-portrait-animal",
+  "status": "DRAFT",
+  "descriptionHtml": "<p><strong>Sa bouille sur le canapé.</strong> Une housse de coussin douce avec la photo et le prénom de votre chien ou de votre chat, pour la déco ou pour offrir.</p>\n<p><strong>Important : c'est une housse seule.</strong> Le coussin intérieur (garnissage) n'est pas fourni. Il se glisse dedans : un coussin standard de 45 x 45 cm convient.</p>\n<ul>\n<li>\n<strong>Vous recevez</strong> : une housse de coussin avec la photo et le prénom de votre animal imprimés sur le devant, dans le modèle choisi.</li>\n<li>\n<strong>Personnalisation</strong> : le prénom de votre animal (14 caractères maximum) et sa photo, à ajouter sur cette page ou à envoyer après la commande.</li>\n<li>\n<strong>Format et matière</strong> : 45 x 45 cm, 100 % polyester (250 g/m²), fermeture éclair cachée. Housse seule.</li>\n<li>\n<strong>Aperçu envoyé avant impression</strong> : vous vérifiez la photo, le cadrage et le prénom, et vous le validez d'un simple « OK ».</li>\n<li>\n<strong>Livraison incluse</strong> en France métropolitaine.</li>\n<li>\n<strong>Commandes de fin d'année livrées en janvier</strong> (pas avant Noël).</li>\n</ul>\n<h3>Les 3 modèles</h3>\n<ul>\n<li>\n<strong>Modèle 1 : Arche</strong> : photo dans une arche, prénom en grandes lettres à empattements, fond blanc.</li>\n<li>\n<strong>Modèle 2 : Médaillon</strong> : photo dans un médaillon rond, prénom sur un ruban blanc aux pointes rose poudré, fond bleu nuit.</li>\n<li>\n<strong>Modèle 3 : Géométrique</strong> : photo dans un cadre carré, prénom en capitales, formes bleu nuit et rose poudré, fond blanc.</li>\n</ul>\n<h3>Comment ça se passe</h3>\n<ol>\n<li>Choisissez le modèle et indiquez le prénom de votre animal (14 caractères maximum, espaces compris).</li>\n<li>Ajoutez sa photo directement sur cette page (bouton « Choisir sa photo »), ou envoyez-la après la commande en répondant à l'e-mail de confirmation.</li>\n<li>Nous vous envoyons un aperçu par e-mail avant impression (photo, cadrage, prénom) : répondez « OK » pour le valider, ou indiquez-nous vos modifications. Sans réponse de votre part, nous vous relançons ; si nous n'avons toujours pas de nouvelles quelques jours après ce rappel, nous imprimons l'aperçu envoyé (détails dans nos <a href=\"/policies/terms-of-service\">CGV</a>). Si la photo risque de donner un résultat flou, nous vous le disons avant.</li>\n</ol>\n<p>Tous nos conseils pour la photo sont dans notre <a href=\"/pages/guide-photo\">guide photo</a>.</p>\n<h3>Délais</h3>\n<p>Impression à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication à partir de votre validation de l'aperçu, puis 4 à 10 jours ouvrés de livraison, soit environ 6 à 15 jours ouvrés au total. Les délais peuvent être plus longs en période de fêtes : les commandes de fin d'année arrivent en janvier.</p>\n<h3>Entretien</h3>\n<p>Housse lavable en machine (indication du fabricant). Retirez le coussin intérieur avant le lavage.</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom et la photo que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu d'impression : Europe (Lettonie). Composants d'origine : Chine et Pologne.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n<p><em>Les visuels de cette page sont des maquettes : photo du produit vierge avec notre design, un animal et un prénom d'exemple. Le rendu réel peut légèrement varier.</em></p>\n",
+  "seo": {
+   "title": "Housse de coussin photo chien ou chat personnalisée",
+   "description": "Housse de coussin 45 x 45 cm avec la photo et le prénom de votre chien ou chat. Housse seule, coussin intérieur non fourni. Livraison incluse en France."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69232449487187",
+     "price": "49.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69232449519955",
+     "price": "49.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69232449552723",
+     "price": "49.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194645965144403",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Housse de coussin photo chien ou chat personnalisée"
+    },
+    {
+     "id": "gid://shopify/Metafield/194645965177171",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Housse de coussin 45 x 45 cm avec la photo et le prénom de votre chien ou chat. Housse seule, coussin intérieur non fourni. Livraison incluse en France."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664933536083",
+  "title": "Tote bag brodé « Maman de » personnalisé au prénom de chien ou chat",
+  "handle": "tote-bag-brode-maman-de",
+  "status": "ACTIVE",
+  "descriptionHtml": "<p><strong>Pour que tout le monde sache de qui vous êtes la maman.</strong> Un tote bag en coton naturel, brodé « Maman de » et le prénom de votre chien ou de votre chat. Pas de photo à envoyer : il suffit de taper le prénom.</p>\n<ul>\n<li>\n<strong>Vous recevez</strong> : un tote bag brodé sur le devant : « Maman de », le prénom de votre animal et le petit motif du modèle choisi.</li>\n<li>\n<strong>Personnalisation</strong> : seulement le prénom (14 caractères maximum), saisi sur cette page. Aucune photo à envoyer.</li>\n<li>\n<strong>Format et matière</strong> : 100 % coton, couleur naturelle, 38 x 42 cm, anses de 67 cm, environ 10 litres.</li>\n<li>\n<strong>Aperçu du prénom</strong> affiché en direct sur cette page : il est brodé tel que vous l'écrivez.</li>\n<li>\n<strong>Livraison incluse</strong> en France métropolitaine.</li>\n<li>\n<strong>Commandes de fin d'année livrées en janvier</strong> (pas avant Noël).</li>\n</ul>\n<h3>Les 3 modèles</h3>\n<ul>\n<li>\n<strong>Modèle 1 : Chien</strong> : une petite silhouette de chien brodée.</li>\n<li>\n<strong>Modèle 2 : Chat</strong> : une petite silhouette de chat brodée.</li>\n<li>\n<strong>Modèle 3 : Pattes</strong> : des petites empreintes de pattes.</li>\n</ul>\n<h3>Comment ça se passe</h3>\n<ol>\n<li>Choisissez le modèle.</li>\n<li>Tapez le prénom de votre animal (14 caractères maximum, espaces compris) et vérifiez son orthographe : il est brodé tel quel.</li>\n<li>C'est tout : la broderie part en fabrication après la commande.</li>\n</ol>\n<p>La broderie rend les lettres un peu plus épaisses qu'à l'écran : les prénoms courts sont les plus lisibles.</p>\n<h3>Délais</h3>\n<p>Brodé à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication, puis 4 à 10 jours ouvrés de livraison le plus souvent, et jusqu'à 20 en période chargée. Les commandes de fin d'année arrivent en janvier.</p>\n<h3>Entretien</h3>\n<p>Lavage délicat à l'envers, à basse température ; ne pas repasser sur la broderie.</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu de broderie : Europe (Lettonie). Sac vierge fabriqué au Pakistan.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n<p><em>Les visuels de cette page sont des maquettes : photo du produit vierge avec notre design, un animal et un prénom d'exemple. Le rendu réel peut légèrement varier.</em></p>\n",
+  "seo": {
+   "title": "Tote bag brodé Maman de chien ou chat personnalisé",
+   "description": "Tote bag en coton naturel brodé « Maman de » et le prénom de votre chien ou de votre chat. Sans photo à envoyer. Brodé en Europe, livraison incluse."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69232449585491",
+     "price": "39.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69232449618259",
+     "price": "39.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69232449651027",
+     "price": "39.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194645965603155",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Tote bag brodé Maman de chien ou chat personnalisé"
+    },
+    {
+     "id": "gid://shopify/Metafield/194645965635923",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Tote bag en coton naturel brodé « Maman de » et le prénom de votre chien ou de votre chat. Sans photo à envoyer. Brodé en Europe, livraison incluse."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664933568851",
+  "title": "Plaid personnalisé avec la photo de votre chien ou chat – 76×102 cm",
+  "handle": "plaid-portrait-animal",
+  "status": "DRAFT",
+  "descriptionHtml": "<p><strong>Les soirées canapé, avec lui deux fois.</strong> Un plaid toucher doux avec la photo et le prénom de votre chien ou de votre chat, à garder pour vous ou à offrir.</p>\n<ul>\n<li>\n<strong>Vous recevez</strong> : un plaid avec la photo et le prénom de votre animal, dans le modèle choisi, imprimé sur une face (envers blanc).</li>\n<li>\n<strong>Personnalisation</strong> : le prénom de votre animal (14 caractères maximum) et sa photo, à ajouter sur cette page ou à envoyer après la commande.</li>\n<li>\n<strong>Format et matière</strong> : 76 x 102 cm (petit plaid, idéal pour les genoux ou un fauteuil), 100 % polyester, toucher doux.</li>\n<li>\n<strong>Aperçu envoyé avant impression</strong> : vous vérifiez la photo, le cadrage et le prénom, et vous le validez d'un simple « OK ».</li>\n<li>\n<strong>Livraison incluse</strong> en France métropolitaine.</li>\n<li>\n<strong>Commandes de fin d'année livrées en janvier</strong> (pas avant Noël).</li>\n</ul>\n<h3>Les 3 modèles</h3>\n<ul>\n<li>\n<strong>Modèle 1 : Arche</strong> : photo dans une arche, prénom en grandes lettres à empattements, fond blanc.</li>\n<li>\n<strong>Modèle 2 : Médaillon</strong> : photo dans un médaillon rond, prénom sur un ruban blanc aux pointes rose poudré, fond bleu nuit.</li>\n<li>\n<strong>Modèle 3 : Géométrique</strong> : photo dans un cadre carré, prénom en capitales, formes bleu nuit et rose poudré, fond blanc.</li>\n</ul>\n<h3>Comment ça se passe</h3>\n<ol>\n<li>Choisissez le modèle et indiquez le prénom de votre animal (14 caractères maximum, espaces compris).</li>\n<li>Ajoutez sa photo directement sur cette page (bouton « Choisir sa photo »), ou envoyez-la après la commande en répondant à l'e-mail de confirmation.</li>\n<li>Nous vous envoyons un aperçu par e-mail avant impression (photo, cadrage, prénom) : répondez « OK » pour le valider, ou indiquez-nous vos modifications. Sans réponse de votre part, nous vous relançons ; si nous n'avons toujours pas de nouvelles quelques jours après ce rappel, nous imprimons l'aperçu envoyé (détails dans nos <a href=\"/policies/terms-of-service\">CGV</a>). Si la photo risque de donner un résultat flou, nous vous le disons avant.</li>\n</ol>\n<p>Sur un plaid, la photo est très agrandie : envoyez l'original de votre téléphone, bien net. Le modèle Médaillon, qui montre la photo plus petite, pardonne mieux une photo moyenne. Tous nos conseils sont dans notre <a href=\"/pages/guide-photo\">guide photo</a>.</p>\n<h3>Délais</h3>\n<p>Impression à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication à partir de votre validation de l'aperçu, puis 4 à 10 jours ouvrés de livraison, soit environ 6 à 15 jours ouvrés au total. Les délais peuvent être plus longs en période de fêtes : les commandes de fin d'année arrivent en janvier.</p>\n<h3>Entretien</h3>\n<p>Lavable en machine (indication du fabricant).</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom et la photo que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu d'impression : Europe (Lettonie). Plaid vierge fabriqué en Chine.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n<p><em>Les visuels de cette page sont des maquettes : photo du produit vierge avec notre design, un animal et un prénom d'exemple. Le rendu réel peut légèrement varier.</em></p>\n",
+  "seo": {
+   "title": "Plaid personnalisé photo chien ou chat | Petite Truffe",
+   "description": "Plaid toucher doux 76 x 102 cm avec la photo et le prénom de votre chien ou chat. Aperçu avant impression, livraison incluse en France métropolitaine."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69232449683795",
+     "price": "82.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69232449716563",
+     "price": "82.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69232449749331",
+     "price": "82.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194645966061907",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Plaid personnalisé photo chien ou chat | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194645966094675",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Plaid toucher doux 76 x 102 cm avec la photo et le prénom de votre chien ou chat. Aperçu avant impression, livraison incluse en France métropolitaine."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15664933601619",
+  "title": "Affiche souvenir chien ou chat « Pour toujours dans nos cœurs »",
+  "handle": "affiche-souvenir-animal",
+  "status": "ACTIVE",
+  "descriptionHtml": "<p><strong>Pour garder sa présence près de vous.</strong> Une affiche sobre et douce avec la photo de votre chien ou de votre chat, son prénom et, si vous le souhaitez, ses années.</p>\n<ul>\n<li>\n<strong>Vous recevez</strong> : une affiche avec sa photo, son prénom et les dates facultatives, dans le modèle choisi.</li>\n<li>\n<strong>Personnalisation</strong> : son prénom (14 caractères maximum), ses années si vous le souhaitez, et sa photo, à ajouter sur cette page ou à envoyer plus tard, quand vous vous en sentez prêt.</li>\n<li>\n<strong>Format et matière</strong> : 21 x 30 cm ou 30 x 40 cm, papier mat épais (189 g/m²), livrée sans cadre.</li>\n<li>\n<strong>Aperçu envoyé avant impression</strong> : pour ce produit, nous n'imprimons jamais sans votre accord écrit.</li>\n<li>\n<strong>Livraison incluse</strong> en France métropolitaine.</li>\n<li>Commandes de fin d'année livrées en janvier.</li>\n</ul>\n<h3>Les 2 modèles</h3>\n<ul>\n<li>\n<strong>Modèle 1 : Étoiles</strong> : la photo entourée de petites étoiles, le prénom, la mention « Pour toujours dans nos cœurs ».</li>\n<li>\n<strong>Modèle 2 : Arc discret</strong> : la photo sous un arc fin, une mise en page très sobre.</li>\n</ul>\n<h3>Comment ça se passe</h3>\n<ol>\n<li>Choisissez le modèle et le format, indiquez son prénom et, si vous le souhaitez, ses années (par exemple « 2011 – 2025 »).</li>\n<li>Ajoutez sa photo sur cette page, ou envoyez-la après la commande en répondant à notre e-mail, quand vous vous en sentez prêt.</li>\n<li>Nous vous envoyons un aperçu avant impression. Pour ce produit, nous n'imprimons jamais sans votre accord écrit, et nous prenons le temps qu'il faut.</li>\n</ol>\n<p>Une photo ancienne ou un peu floue ? Envoyez-la quand même : nous regardons ensemble ce qu'il est possible de faire. Voir aussi notre <a href=\"/pages/guide-photo\">guide photo</a>.</p>\n<h3>Délais</h3>\n<p>Impression à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication à partir de votre validation de l'aperçu, puis 4 à 10 jours ouvrés de livraison le plus souvent, et jusqu'à 20 en période chargée. Les commandes de fin d'année arrivent en janvier.</p>\n<h3>Entretien</h3>\n<p>À conserver à l'abri de l'humidité et de la lumière directe du soleil.</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom et la photo que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu d'impression : Europe (Espagne ou Lettonie). Papier fabriqué au Japon.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n<p><em>Les visuels de cette page sont des maquettes : photo du produit vierge avec notre design, un animal et un prénom d'exemple. Le rendu réel peut légèrement varier.</em></p>\n",
+  "seo": {
+   "title": "Affiche souvenir chien ou chat disparu personnalisée",
+   "description": "Une affiche douce pour garder près de vous le souvenir de votre chien ou de votre chat : sa photo, son prénom et, si vous le souhaitez, ses années."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69232449782099",
+     "price": "34.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69232449814867",
+     "price": "44.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69232449847635",
+     "price": "34.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69232449880403",
+     "price": "44.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194645966750035",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Affiche souvenir chien ou chat disparu personnalisée"
+    },
+    {
+     "id": "gid://shopify/Metafield/194645966782803",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Une affiche douce pour garder près de vous le souvenir de votre chien ou de votre chat : sa photo, son prénom et, si vous le souhaitez, ses années."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15665021288787",
+  "title": "Bandana personnalisé au prénom de votre chien ou chat",
+  "handle": "bandana-personnalise",
+  "status": "ACTIVE",
+  "descriptionHtml": "<p><strong>Son prénom, noué autour du cou.</strong> Un bandana en tissu bleu nuit et rose poudré, avec le prénom de votre chien ou de votre chat écrit en grand dans la pointe. Pas de photo à envoyer : il suffit de taper le prénom.</p>\n<p><strong>Bon à savoir :</strong> c'est un bandana classique, un carré de tissu à plier en triangle et à nouer. Il n'a ni boucle ni attache. Les tailles M et L peuvent aussi se porter par vous.</p>\n<h3>Ce que vous recevez</h3>\n<ul>\n<li>Un bandana carré en tissu léger : 65 % polyester recyclé, 35 % polyester (100 g/m²), bords ourlés.</li>\n<li>Le motif choisi imprimé sur une face, envers blanc.</li>\n<li>Le prénom écrit une fois, dans un coin : il se lit bien droit quand le bandana est plié en triangle, pointe en bas.</li>\n<li>Fabriqué à la demande en Lettonie.</li>\n</ul>\n<h3>Les 3 modèles</h3>\n<ul>\n<li>\n<strong>Pattes</strong> : des petites pattes roses et blanches sur fond bleu nuit.</li>\n<li>\n<strong>Rayures</strong> : de larges rayures bleu nuit et rose poudré.</li>\n<li>\n<strong>Étoiles</strong> : des étoiles roses et blanches sur fond bleu nuit.</li>\n</ul>\n<h3>Quelle taille choisir ?</h3>\n<ul>\n<li>\n<strong>S</strong> : 44 x 44 cm. Plié en triangle : environ 62 cm de long et 31 cm de haut. Tour de cou jusqu'à 35 cm environ.</li>\n<li>\n<strong>M</strong> : 54 x 54 cm. Plié en triangle : environ 76 cm de long et 38 cm de haut. Tour de cou jusqu'à 50 cm environ.</li>\n<li>\n<strong>L</strong> : 64 x 64 cm. Plié en triangle : environ 91 cm de long et 45 cm de haut. Tour de cou jusqu'à 65 cm environ.</li>\n</ul>\n<p>Les tours de cou sont des repères que nous avons calculés : la longueur du triangle, moins 25 cm pour faire le nœud. Mesurez le cou de votre animal avec un mètre souple avant de choisir. Les dimensions réelles peuvent varier d'environ 2,5 cm.</p>\n<p>Pour un chat ou un petit chien, même la taille S est ample : roulez le grand côté du triangle jusqu'à la bonne hauteur avant de nouer, le prénom reste visible.</p>\n<h3>Précaution</h3>\n<p>Bandana en tissu à nouer, ne remplace pas un collier. Ne laissez pas votre animal sans surveillance avec un accessoire autour du cou.</p>\n<h3>Comment se passe la personnalisation</h3>\n<ol>\n<li>Choisissez la taille et le modèle.</li>\n<li>Tapez le prénom de votre animal (14 caractères maximum, espaces compris) et vérifiez son orthographe : il est imprimé tel quel.</li>\n<li>C'est tout : le bandana part en fabrication après la commande.</li>\n</ol>\n<p>Plus le prénom est court, plus les lettres sont grandes.</p>\n<h3>Délais</h3>\n<p>Imprimé à la demande, en Europe. Délais indicatifs : 2 à 5 jours ouvrés de fabrication, puis 4 à 10 jours ouvrés de livraison le plus souvent, et jusqu'à 20 en période chargée. Les commandes de fin d'année arrivent en janvier.</p>\n<h3>Livraison et retours</h3>\n<p>Livraison incluse en France métropolitaine. Ce produit est fabriqué spécialement pour vous, avec le prénom que vous nous donnez : le droit de rétractation ne s'applique donc pas pour un simple changement d'avis (article L221-28, 3° du Code de la consommation). Vos garanties légales restent entières : un produit défectueux, abîmé ou différent de votre commande est remplacé ou remboursé. <a href=\"/policies/refund-policy\">Voir la politique de retours</a>.</p>\n<h3>Informations sur la sécurité du produit</h3>\n<p>Lieu de fabrication : Europe (Lettonie). Composants d'origine : Chine ou Mexique.<br>\nLes coordonnées du fabricant et de la personne responsable dans l'Union européenne vous sont communiquées sur simple demande via notre <a href=\"/pages/contact\">page Contact</a>.</p>\n<p><em>Les visuels de cette page sont des maquettes et des montages réalisés avec notre design, un animal et un prénom d'exemple. Le tombé du tissu et le rendu réel peuvent varier.</em></p>",
+  "seo": {
+   "title": "Bandana au prénom de votre chien ou chat | Petite Truffe",
+   "description": "Bandana à nouer avec le prénom de votre chien ou de votre chat, 3 tailles, 3 modèles. Fabriqué à la demande en Lettonie, livraison incluse en France."
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69233331536211",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69233331568979",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69233331601747",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69233331634515",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69233331667283",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69233331700051",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69233331732819",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69233331765587",
+     "price": "29.90",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69233331798355",
+     "price": "29.90",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Metafield/194648183603539",
+     "namespace": "global",
+     "key": "title_tag",
+     "type": "string",
+     "value": "Bandana au prénom de votre chien ou chat | Petite Truffe"
+    },
+    {
+     "id": "gid://shopify/Metafield/194648183636307",
+     "namespace": "global",
+     "key": "description_tag",
+     "type": "string",
+     "value": "Bandana à nouer avec le prénom de votre chien ou de votre chat, 3 tailles, 3 modèles. Fabriqué à la demande en Lettonie, livraison incluse en France."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15667282575699",
+  "title": "White glossy mug",
+  "handle": "white-glossy-mug",
+  "status": "DRAFT",
+  "descriptionHtml": "Whether you're drinking your morning coffee, evening tea, or something in between—this mug's for you! It's sturdy and glossy with a vivid print that'll withstand the microwave and dishwasher.<br />\n<br />\n• Ceramic<br />\n• 11 oz mug dimensions: 3.8″ (9.6 cm) in height, 3.2″ (8.2 cm) in diameter<br />\n• 15 oz mug dimensions: 4.7″ (11.9 cm) in height, 3.3″ (8.5 cm) in diameter<br />\n• 20 oz mug dimensions: 4.3″ (10.9 cm) in height, 3.7″ (9.3 cm) in diameter<br />\n• Dishwasher and microwave safe<br />\n• Blank product sourced from China",
+  "seo": {
+   "title": null,
+   "description": null
+  },
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/69242458866003",
+     "price": "6.16",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69242458898771",
+     "price": "8.40",
+     "compareAtPrice": null
+    },
+    {
+     "id": "gid://shopify/ProductVariant/69242458931539",
+     "price": "10.65",
+     "compareAtPrice": null
+    }
+   ]
+  },
+  "metafields": {
+   "nodes": []
+  }
+ }
+]

@@ -3,7 +3,7 @@
 > Version du 22/12/2026, préparée par Claude Code. **Brouillon : rien n'est publié, aucune publicité n'est lancée, aucun compte n'est créé.** C'est le fondateur qui crée les comptes, colle les textes et appuie sur « Publier ».
 > Complète `croissance/plan-acquisition.md` (section 6 : seuils de rentabilité) et `contenu/scripts/`.
 > Visuels prêts : `pubs/visuels-bienvenue10/` (10 images), régénérables avec `python3 pubs/outils/visuels_bienvenue10.py` depuis `lancement/`.
-> **Depuis le 21/12 au soir, ne plus utiliser les 4 images `02-housse-coussin-*` et `03-plaid-*` : la housse et le plaid ne sont plus en vente.** Le bandana est revenu en vente le 22/12 (29,90 €). Restent utilisables : 01 (affiche 30 × 40), 04 (tote brodé) et 05 (mug « Maman de »). Aucun prix n'est écrit sur les images.
+> **Depuis le 21/12 au soir, ne plus utiliser les 4 images `02-housse-coussin-*` et `03-plaid-*` : la housse et le plaid ne sont plus en vente.** Le bandana est revenu en vente le 22/12 (24,90 € depuis le 25/12). Restent utilisables : 01 (affiche 30 × 40), 04 (tote brodé) et 05 (mug « Maman de »). Aucun prix n'est écrit sur les images.
 
 ---
 
@@ -138,15 +138,15 @@ Le plan d'acquisition conseillait d'attendre 10 commandes. Le fondateur veut all
 Chaque visuel porte déjà en bas la mention « Maquette : produit Printful + notre design, animal illustré et prénom d'exemple ». Ne pas la recadrer.
 
 ### 4.4 Combien une vente peut coûter au maximum (avec le code)
-Recalculé avec les prix du 21/12 au soir (prix après −10 % × 0,861 − 0,25 € − coût livré). Ces marges ne sont **pas encore vérifiées sur une vraie facture Printful** : à refaire avec les prix affichés dans Printful.
+Recalculé avec les prix du 25/12 (**à ces prix, la publicité payante perd de l'argent : ne pas lancer cette campagne**) (prix après −10 % × 0,861 − 0,25 € − coût livré). Ces marges ne sont **pas encore vérifiées sur une vraie facture Printful** : à refaire avec les prix affichés dans Printful.
 
 | Produit mis en avant | Prix | Marge nette après −10 % = coût par achat maximal | Coût par achat visé (moitié) |
 |---|---|---|---|
-| Affiche 30 × 40 (visuel 01) | 44,90 € | 15,52 € | ≈ 7,75 € |
+| Affiche 30 × 40 (visuel 01) | 29,90 € | 3,61 € | ≈ 1,80 € |
 | ~~Housse de coussin (visuel 02)~~ | retirée le 21/12 | ne pas utiliser | — |
 | ~~Plaid (visuel 03)~~ | retiré le 21/12 | ne pas utiliser | — |
-| Tote brodé (visuel 04) | 39,90 € | 10,36 € | ≈ 5,20 € |
-| Mug « Maman de » (visuel 05) | 29,90 € | 10,27 € | ≈ 5,15 € |
+| Tote brodé (visuel 04) | 29,90 € | 2,61 € | ≈ 1,30 € |
+| Mug « Maman de » (visuel 05) | 20,90 € | 2,12 € | ≈ 1,05 € |
 
 **Lecture :** au-delà du coût par achat maximal, chaque vente fait **perdre** de l'argent.
 

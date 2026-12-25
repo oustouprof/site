@@ -19,6 +19,6 @@ scenes:[
 {l:4,fond:PA,y:190,entree:'coup',html:[['tote-1','Chien'],['tote-2','Chat'],['tote-3','Pattes']].map(([f,n],i)=>carte('k'+i,[50,390,220][i],[600,760,1080][i],vue(GAL+f+'.jpg',450,400,.5,.39,1.9),n)).join('')+'<div class="champ" style="top:1500px"><small>Son prénom</small><span></span></div>',
  init(d){this.P=O.parts(d,['patte','coeur'],26)},f(t,u,d){const {W,p,res,cloche}=O,a=[W(4,'chien'),W(4,'chat'),W(4,'pattes')],ch=W(4,'choisis'),b=W(4,'brode');a.forEach((x,i)=>{const e=$(d,'.k'+i);saute(e,t,x,{dx:i===1?700:-700,b:1.4,r:[-5,5,-2][i],ph:i,z:.9*(1+.13*cloche(t,ch+.12*i,.16)),fin:i<3?0:0})});
   const k=res(p(t,ch+.05,.36),1.5),e=$(d,'.champ');e.style.transform=`translateY(${(1-k)*700}px)`;e.style.zIndex=20;O.tape(e,t,'Biscuit',b-.1,W(4,'prénom')+.3);O.eclat(this.P,t-W(4,'prénom')-.3,540,1500,1.3)}},
-colis(5,GAL+'tote-1.jpg','Tote bag brodé','39,90 €')],
-fin:{titre:['Brode son nom','sur ton sac.'],img:[[GAL+'tote-detail','50% 45%'],[GAL+'tote-2','50% 30%',1.7,'50% 38%'],[GAL+'tote-3','50% 30%',1.7,'50% 38%']],prix:'39,90 €',nom:'Tote bag<br>« Maman de »'}};
+colis(5,GAL+'tote-1.jpg','Tote bag brodé','29,90 €')],
+fin:{titre:['Brode son nom','sur ton sac.'],img:[[GAL+'tote-detail','50% 45%'],[GAL+'tote-2','50% 30%',1.7,'50% 38%'],[GAL+'tote-3','50% 30%',1.7,'50% 38%']],prix:'29,90 €',nom:'Tote bag<br>« Maman de »'}};
 </script><script src="n.js"></script></body></html>

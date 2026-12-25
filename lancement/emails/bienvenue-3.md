@@ -25,16 +25,16 @@ Bonjour {{ customer.first_name }},
 Un objet avec la bouille d'un animal aimé, c'est un cadeau qu'on ne range pas au fond d'un placard. Quelques idées :
 
 **Pour vous, tout simplement**
-L'**affiche portrait** 21 × 30 cm (34,90 €) ou la **toile** 8 × 10 pouces, environ 20 × 25 cm (54,90 €), pour avoir sa bouille au mur.
+L'**affiche portrait** 21 × 30 cm (23,90 €) ou la **toile** 8 × 10 pouces, environ 20 × 25 cm (38,90 €), pour avoir sa bouille au mur.
 
 **Pour le café du matin**
-Le **mug « Maman de »** à son prénom (29,90 €) ou le **mug portrait** avec sa photo, noir ou blanc intérieur rose (29,90 €).
+Le **mug « Maman de »** à son prénom (20,90 €) ou le **mug portrait** avec sa photo, noir ou blanc intérieur rose (22,90 €).
 
 **Pour un couple dont l'animal est « le bébé »**
-Le **duo de mugs « Maman de » et « Papa de »** (54,90 €). Fini les disputes pour savoir à qui est quel mug.
+Le **duo de mugs « Maman de » et « Papa de »** (36,90 €). Fini les disputes pour savoir à qui est quel mug.
 
 **Pour faire les choses en grand**
-Le **coffret affiche + mug** (57,90 €) ou le **coffret toile + mug** (77,90 €).
+Le **coffret affiche + mug** (43,90 €) ou le **coffret toile + mug** (58,90 €).
 
 **Pour une adoption**
 Un portrait fait à partir de ses premières photos à la maison : le plus beau des souvenirs de ses débuts.

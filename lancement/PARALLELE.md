@@ -209,3 +209,6 @@ Prix Printful et port relus en direct ; 1 € = 1,0707 $ (BCE, 21/12) ; TVA à 2
 - `n5-tarifs` : prix écrits dans `source/n5-tarifs.html` et dans le texte de la voix. Si un prix change, refaire les deux.
 - `n.js` accepte maintenant des instants calculés sur la voix (`t:()=>…`, `couv:()=>…`) et cache le sous-titre quand un prix géant s'affiche.
 
+## 25/12/2026, soir : prix baissés partout (objectif 20 % de marge)
+- **Tous les prix plus haut dans ce fichier sont dépassés.** En ligne : mug « Maman de » 20,90 · mug photo 22,90 · affiche 23,90 · affiche 30×40 29,90 · souvenir 23,90 / 29,90 · bandana 24,90 · tote 29,90 · duo 36,90 · toile 38,90 · coffret affiche + mug 43,90 · coffret toile + mug 58,90.
+- Pas d'autre remise ni de publicité payante à ces prix. Suite : `produits/fournisseurs-moins-chers-2026-12-25.md`.

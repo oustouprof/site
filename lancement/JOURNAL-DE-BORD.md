@@ -177,21 +177,21 @@ Un prompt écrit par une autre conversation Claude a été reçu. Il fixe la pri
 
 Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 %), avec le port Europe. Marge nette = prix − coût livré − frais de paiement (1,5 % + 0,25 €) − 12,4 % de cotisations URSSAF.
 
-**Prix en ligne depuis le 22/12 après-midi (6 prix baissés à la demande du fondateur), marges recalculées** (TVA 20 %, cotisations 12,4 % ; les deux brouillons gardent l'ancien calcul). Détail : `PARALLELE.md`.
+**Prix en ligne depuis le 25/12 (11 prix baissés à la demande du fondateur, objectif environ 20 % de marge)** (TVA 20 %, cotisations 12,4 % ; les deux brouillons gardent l'ancien calcul). Prix d'avant : `boutique/fiches-en-ligne/sauvegarde-avant-baisse-25-12.json`.
 
 | Produit (handle) | Prix | Coût livré | Reste | Après BIENVENUE10 |
 |---|---|---|---|---|
-| Mug « Maman de » (`mug-maman-de`) | 29,90 € | 13,83 € | 11,66 € (39 %) | 9,09 € (34 %) |
-| Mug photo (`mug-portrait-animal`) | 29,90 € | 15,13 € | 10,36 € (35 %) | 7,79 € (29 %) |
-| Affiche 21×30 (`affiche-portrait-animal`) | 34,90 € | 15,81 € | 13,98 € (40 %) | 10,98 € (35 %) |
-| Bandana (`bandana-personnalise`) | 29,90 € | 16,79 € | 8,70 € (29 %) | 6,13 € (23 %) |
-| Affiche souvenir 21×30 / 30×40 (`affiche-souvenir-animal`) | 34,90 / 44,90 € | comme l'affiche | comme l'affiche | comme l'affiche |
-| Affiche 30×40 (`affiche-portrait-animal-30x40`) | 44,90 € | 19,31 € | 19,10 € (43 %) | 15,23 € (38 %) |
-| Tote brodé (`tote-bag-brode-maman-de`) | 39,90 € | 20,31 € | 13,79 € (35 %) | 10,36 € (29 %) |
-| Duo de mugs (`duo-mugs-maman-papa`) | 54,90 € | 23,92 € | 23,10 € (42 %) | 18,37 € (37 %) |
-| Toile 20×25 (`toile-portrait-animal`) | 54,90 € | 25,33 € | 21,69 € (40 %) | 16,96 € (34 %) |
-| Coffret affiche + mug (`coffret-affiche-mug`) | 57,90 € | 29,64 € | 19,96 € (34 %) | 14,98 € (29 %) |
-| Coffret toile + mug (`coffret-toile-mug`) | 77,90 € | 39,16 € | 27,66 € (36 %) | 20,95 € (30 %) |
+| Mug « Maman de » (`mug-maman-de`) | 20,90 € | 13,83 € | 3,91 € (19 %) | 2,12 € (11 %) |
+| Mug photo (`mug-portrait-animal`) | 22,90 € | 15,13 € | 4,34 € (19 %) | 2,37 € (11 %) |
+| Affiche 21×30 (`affiche-portrait-animal`) | 23,90 € | 15,81 € | 4,52 € (19 %) | 2,46 € (11 %) |
+| Bandana (`bandana-personnalise`) | 24,90 € | 16,79 € | 4,40 € (18 %) | 2,26 € (10 %) |
+| Affiche souvenir 21×30 / 30×40 (`affiche-souvenir-animal`) | 23,90 / 29,90 € | comme l'affiche | comme l'affiche | comme l'affiche |
+| Affiche 30×40 (`affiche-portrait-animal-30x40`) | 29,90 € | 19,31 € | 6,18 € (21 %) | 3,61 € (13 %) |
+| Tote brodé (`tote-bag-brode-maman-de`) | 29,90 € | 20,31 € | 5,18 € (17 %) | 2,61 € (10 %) |
+| Duo de mugs (`duo-mugs-maman-papa`) | 36,90 € | 23,92 € | 7,60 € (21 %) | 4,42 € (13 %) |
+| Toile 20×25 (`toile-portrait-animal`) | 38,90 € | 25,33 € | 7,91 € (20 %) | 4,56 € (13 %) |
+| Coffret affiche + mug (`coffret-affiche-mug`) | 43,90 € | 29,64 € | 7,91 € (18 %) | 4,13 € (10 %) |
+| Coffret toile + mug (`coffret-toile-mug`) | 58,90 € | 39,16 € | 11,30 € (19 %) | 6,23 € (12 %) |
 | *Brouillon* : housse (`housse-coussin-portrait-animal`) | 49,90 € | 21,53 € | 21,19 € (42 %) | 16,89 € (38 %) |
 | *Brouillon* : plaid (`plaid-portrait-animal`) | 82,90 € | 35,23 € | 35,90 € (43 %) | 28,76 € (38 %) |
 
@@ -414,3 +414,14 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - **Crédits ElevenLabs :** environ 25 800 restants sur 40 000 au 25/12.
 - **À penser après le 15/01/2027 :** retirer « Commandes de fin d'année livrées en janvier » des prochaines vidéos et légendes.
 - **Rien n'a été publié ni dépensé.** La publication reste au fondateur.
+
+## 25/12/2026, soir : tous les prix baissés, objectif 20 % de marge
+
+- **Demandes du fondateur :** « diminue toute les marge […] a 20% par tout », « fait des prix ultra attractif », « prends les fournisseurs les moins cher du marché ».
+- **En ligne et contrôlé sur le site public :** 11 produits, nouveaux prix dans le tableau de la section 3. Marge de 17 à 21 % par vente, avant abonnement Shopify (environ 36 €/mois) et sans publicité. Textes des coffrets, du duo et de la grande affiche, encarts « Pour offrir » et « Dès 20,90 € » de l'accueil mis à jour et publiés. Aucun prix barré.
+- **Collection « À offrir à moins de 40 € »** : toile, duo de mugs, tote et grande affiche ajoutés (8 produits).
+- **Vidéos n4 et n7 à n16 refaites** avec les nouveaux prix, voix et musique inchangées ; légendes corrigées. **Jeter les versions envoyées avant.** Les vidéos déjà publiées (n1, n2, n3, n5 et ouverture) montrent les anciens prix, plus élevés.
+- **Limite :** il reste 4 à 11 € par vente, 2 à 6 € avec BIENVENUE10. **La publicité payante perdrait de l'argent**, et aucune autre remise n'est possible.
+- **Le vrai frein mesuré :** 127 visites du 19 au 25/12, dont 5 seulement les 24 et 25. 2 paiements commencés, 0 terminé (peut-être nos propres essais).
+- **Fournisseurs :** merchOne est moins cher pour l'affiche, la toile et les coffrets ; Printful reste bon pour les mugs, le bandana et le tote brodé. Détail et prix possibles : `produits/fournisseurs-moins-chers-2026-12-25.md`. **Bloqué par la création du compte merchOne, à faire par le fondateur.**
+- **Revenir en arrière :** `boutique/fiches-en-ligne/sauvegarde-avant-baisse-25-12.json`.

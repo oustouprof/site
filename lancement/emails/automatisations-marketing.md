@@ -476,10 +476,10 @@ Chaque nouvelle commande relance le compteur de 60 jours ; grâce à la conditio
 > Petite question : vous connaissez la date d'anniversaire de votre compagnon ? Ou le jour de son arrivée à la maison ? Beaucoup de familles fêtent l'un ou l'autre, avec une friandise de plus et une photo de trop.
 >
 > Si vous cherchez une idée pour marquer le coup, ou pour faire plaisir à un proche qui adore son animal :
-> - le **mug « Maman de »** à son prénom (29,90 €), pour le café du matin ;
-> - la **grande affiche 30 × 40** (44,90 €), pour avoir sa bouille au mur ;
-> - le **duo de mugs « Maman de » et « Papa de »** (54,90 €), pour les petits-déjeuners à deux ;
-> - le **tote brodé « Maman de »** (39,90 €), pour l'emmener partout.
+> - le **mug « Maman de »** à son prénom (20,90 €), pour le café du matin ;
+> - la **grande affiche 30 × 40** (29,90 €), pour avoir sa bouille au mur ;
+> - le **duo de mugs « Maman de » et « Papa de »** (36,90 €), pour les petits-déjeuners à deux ;
+> - le **tote brodé « Maman de »** (29,90 €), pour l'emmener partout.
 >
 > Livraison incluse en France métropolitaine. Pour une date précise, prévoyez environ trois semaines : le temps de la photo et de l'aperçu, 2 à 5 jours ouvrés de fabrication, puis 4 à 10 jours ouvrés de livraison.
 >

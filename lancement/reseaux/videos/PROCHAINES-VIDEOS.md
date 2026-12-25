@@ -21,6 +21,8 @@ Même fichier pour TikTok et Instagram. Les heures sont des hypothèses : garde 
 - Garde le son de la vidéo : la voix parle tout le long, n'ajoute pas de chanson.
 - Réponds à tous les commentaires pendant la première heure.
 
+> **Prix baissés le 25/12.** Les légendes 0 à 3 ci-dessous vont avec des vidéos déjà publiées aux anciens prix : ne pas les republier. À partir de la vidéo 4, tout est aux nouveaux prix.
+
 ## 0 · On a changé nos prix
 
 ```
@@ -103,7 +105,7 @@ Choisis la plus belle, on ajoute son prénom : affiche, toile ou mug.
 Tu reçois un aperçu par e-mail, et rien n'est imprimé avant ton accord.
 
 👉 atelierpetitetruffe.fr
-Affiche 21 × 30 cm : 34,90 €. Mug photo : 29,90 €. Toile 20 × 25 cm : 54,90 €. Livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+Affiche 21 × 30 cm : 23,90 €. Mug photo : 22,90 €. Toile 20 × 25 cm : 38,90 €. Livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
 
 Photos d'exemple et voix créées par IA.
 
@@ -140,7 +142,7 @@ Le canapé, c'est interdit aux chiens. Voilà voilà. 🛋️
 Il a craqué sur quoi, le tien : le canapé, le lit, ou les deux ?
 
 👉 atelierpetitetruffe.fr
-Toile 20 × 25 cm avec sa photo et son prénom, tendue sur un cadre en bois : 54,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+Toile 20 × 25 cm avec sa photo et son prénom, tendue sur un cadre en bois : 38,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
 
 Photos d'exemple et voix créées par IA.
 
@@ -158,7 +160,7 @@ Officiellement, il s'appelle Biscuit. À la maison, c'est Patate. 🥔
 Et le tien, c'est quoi son pire surnom ?
 
 👉 atelierpetitetruffe.fr
-Mug « Maman de » avec son vrai prénom (ou pas) : 29,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+Mug « Maman de » avec son vrai prénom (ou pas) : 20,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
 
 Photos d'exemple et voix créées par IA.
 
@@ -176,7 +178,7 @@ Il a mis un bandana… et il se prend pour un mannequin. 😎
 Pattes, étoiles ou rayures : tu votes pour lequel ?
 
 👉 atelierpetitetruffe.fr
-Bandana avec son prénom, tailles S, M ou L (mesure bien son cou avant de choisir) : 29,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+Bandana avec son prénom, tailles S, M ou L (mesure bien son cou avant de choisir) : 24,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
 
 Photos d'exemple et voix créées par IA.
 
@@ -194,7 +196,7 @@ Mon chat a pris quatre bonnes résolutions pour 2027. 😼
 C'est quoi, celles du tien ?
 
 👉 atelierpetitetruffe.fr
-Mug avec sa photo et son prénom : 29,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+Mug avec sa photo et son prénom : 22,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
 
 Photos d'exemple et voix créées par IA.
 
@@ -212,7 +214,7 @@ Ton chien t'adore. Ton chat te tolère. 🐶🐱
 Alors, team chien ou team chat ?
 
 👉 atelierpetitetruffe.fr
-Affiche 21 × 30 cm avec sa photo et son prénom, sans cadre : 34,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+Affiche 21 × 30 cm avec sa photo et son prénom, sans cadre : 23,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
 
 Photos d'exemple et voix créées par IA.
 
@@ -230,7 +232,7 @@ Le premier soir, il dormait tout au bord du tapis. Aujourd'hui, c'est toi qui do
 Il est arrivé quand chez toi, le tien ?
 
 👉 atelierpetitetruffe.fr
-Affiche 21 × 30 cm avec sa photo et son prénom, sans cadre : 34,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+Affiche 21 × 30 cm avec sa photo et son prénom, sans cadre : 23,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
 
 Photos d'exemple et voix créées par IA.
 
@@ -248,7 +250,7 @@ Elle a fait broder le nom de son chien sur son sac. 👀
 Tu oserais au marché, toi ?
 
 👉 atelierpetitetruffe.fr
-Tote bag « Maman de » brodé avec son prénom (petit chien, petit chat ou petites pattes) : 39,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+Tote bag « Maman de » brodé avec son prénom (petit chien, petit chat ou petites pattes) : 29,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
 
 Photos d'exemple et voix créées par IA.
 
@@ -266,7 +268,7 @@ Le préféré du chien, c'est maman… ou papa ? 👀
 Identifie la personne qui va perdre.
 
 👉 atelierpetitetruffe.fr
-Duo de mugs avec son prénom (maman et papa, deux mamans ou deux papas) : 54,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+Duo de mugs avec son prénom (maman et papa, deux mamans ou deux papas) : 36,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
 
 Photos d'exemple et voix créées par IA.
 
@@ -284,7 +286,7 @@ Floue, trop sombre, juste une oreille… il gâche toutes les photos ? 📸
 Montre-moi ta pire photo de lui !
 
 👉 atelierpetitetruffe.fr
-Grande affiche 30 × 40 cm avec sa photo et son prénom, sans cadre : 44,90 €, livraison incluse en France métropolitaine. Photo pas terrible ? On te prévient avant d'imprimer. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+Grande affiche 30 × 40 cm avec sa photo et son prénom, sans cadre : 29,90 €, livraison incluse en France métropolitaine. Photo pas terrible ? On te prévient avant d'imprimer. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
 
 Photos d'exemple et voix créées par IA.
 
@@ -302,7 +304,7 @@ Elle te parle de son chien avant de te parler de ses enfants ? J'ai trouvé son 
 Identifie-la, elle va se reconnaître.
 
 👉 atelierpetitetruffe.fr
-Coffret affiche 21 × 30 cm + mug « Maman de », avec son prénom : 57,90 €, livraison incluse en France métropolitaine. L'affiche est livrée sans cadre. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+Coffret affiche 21 × 30 cm + mug « Maman de », avec son prénom : 43,90 €, livraison incluse en France métropolitaine. L'affiche est livrée sans cadre. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
 
 Photos d'exemple et voix créées par IA.
 
