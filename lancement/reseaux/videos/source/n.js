@@ -1,4 +1,4 @@
-/* Moteur des vidéos n1 à n5 : la voix court du début à la fin et tout s'anime sur ses mots (voix-n.js, écrit par son/voix_eleven.py).
+/* Moteur des vidéos n1 à n16 : la voix court du début à la fin et tout s'anime sur ses mots (voix-n.js, écrit par son/voix_eleven.py).
    La page pose window.N = {nom, couv, scenes:[{l: phrase où elle commence (ou t: secondes), dt, fond, encre, y: hauteur des sous-titres, entree, html, f(t,u,el,D)}], fin:{titre,img,prix,nom}, chocs:[secondes]}
    Outils dans window.O : T(l) début d'une phrase, W(l,'mot') instant d'un mot, vivant(), chien(), chat(), eclat(), monte(), vapeur(), dodo()…
    Rendu : node ../../outils/rendu.cjs video n1-bandana.html muet.mp4 ; seek(-1) = couverture */
@@ -26,21 +26,22 @@ const dodo=(el,n=3,c='#fff')=>{const Z=[...Array(n)].map((_,i)=>{const e=documen
 /* animaux vivants */
 const toiles=[];const vivant=(cv,nom)=>{const o={cv,nom,v:null};toiles.push(o);return x=>o.v&&o.v.dessine(x)};
 const clins=(t,L)=>Math.max(0,...L.map(c=>cloche(t,c,.11)));
-const chien=(d,t,o={})=>d({souffle:Math.sin(t*2.7),langue:.35+.65*Math.sin(t*15)*Math.max(0,Math.sin(t*1.3+.6)),...o,tete:(o.tete||0)+.022*Math.sin(t*1.9),oreilles:(o.oreilles||0)+.03*Math.sin(t*1.9-.6)});
+const chien=(d,t,o={})=>d({souffle:Math.sin(t*2.7),langue:.35+.65*Math.sin(t*15)*Math.max(0,Math.sin(t*1.3+.6)),...o,tete:(o.tete||0)+.022*Math.sin(t*1.9),oreilles:.075*Math.tanh(((o.oreilles||0)+.03*Math.sin(t*1.9-.6))/.075)});
 const chat=(d,t,o={})=>d({souffle:Math.sin(t*2.1),oreilles:.0+.20*(cloche(t%3.1,.55,.10)+.8*cloche(t%3.1,.80,.09)),...o});
 /* un produit qui se pose dans la photo (vide + objet découpé), avec le choc à l'instant c */
 const pose=(e,t,c)=>{const k=p(t,c-.24,.24),v=k>0;e.style.visibility=v?'visible':'hidden';const r=ressort(t-c,20,8);e.style.transform=`scale(${1+2.2*Math.pow(1-k,2)-.05*r}) rotate(${(1-k)*-16+1.6*r}deg)`;e.style.opacity=lim(k*3)};
 /* téléphone avec l'aperçu, puis le doigt appuie sur le bouton à l'instant c */
-const apercu=img=>`<div class="tel"><div class="ec"><p>Ton aperçu</p><img src="../../../designs/maquettes-printful/v4/sources/${img}.jpg"><div class="bt"></div></div></div>`;
+const lien=(i,d)=>i.includes('/')?i:d+i+'.jpg';
+const apercu=img=>`<div class="tel"><div class="ec"><p>Ton aperçu</p><img src="${lien(img,'../../../designs/maquettes-printful/v4/sources/')}"><div class="bt"></div></div></div>`;
 const valide=(d,t,u,c)=>{const b=d.querySelector('.bt'),k=t>=c;b.textContent=k?'Validé ✓':'Oui, j’adore !';b.style.background=k?ROSE:NUIT;b.style.color=k?NUIT:'#fff';b.style.transform=`scale(${1-.14*cloche(t,c,.13)+.05*ressort(t-c,14,5)})`;const r=res(p(u,.02,.5),1.1);d.querySelector('.tel').style.transform=`translateY(${(1-r)*900}px) rotate(${(1-r)*10+Math.sin(u*2.2)*1.3}deg) scale(${1+.03*ressort(t-c,14,5)})`;d.querySelector('.ec>img').style.clipPath=`inset(0 0 ${100-100*io(p(u,.25,.6))}% 0)`};
 /* le colis : le produit tombe dedans, il se ferme, le tampon tombe à l'instant c */
-const colis=img=>`<div class="pdt" style="position:absolute;left:365px;top:0;width:350px;padding:12px;background:#fff;border-radius:22px;box-shadow:0 20px 40px rgba(0,0,0,.3)"><img src="n-photos/${img}.jpg" style="display:block;width:100%;border-radius:12px"></div>
+const colis=(img,prix)=>`<div class="pdt" style="position:absolute;left:365px;top:0;width:350px;padding:12px;background:#fff;border-radius:22px;box-shadow:0 20px 40px rgba(0,0,0,.3)"><img src="${lien(img,'n-photos/')}" style="display:block;width:326px;height:326px;object-fit:cover;border-radius:12px"></div>
 <div class="colis"><svg viewBox="0 0 650 560" style="position:absolute;inset:0;overflow:visible"><g class="r0"><path d="M30 120L620 120 580 60 70 60z" fill="#C9768D"/></g></svg></div><div class="colis dv"><svg viewBox="0 0 650 560" style="position:absolute;inset:0;overflow:visible">
 <path class="vg" d="M30 120L-60 20 -10 0 70 110z" fill="#F3BCCB"/><path class="vd" d="M620 120L710 20 660 0 580 110z" fill="#F3BCCB"/>
 <rect x="30" y="112" width="590" height="430" rx="14" fill="#E8A0B4"/><rect class="cv" x="18" y="92" width="614" height="74" rx="14" fill="#F3BCCB"/><rect x="288" y="92" width="74" height="450" fill="#fff" opacity=".55"/>
 <rect x="70" y="330" width="250" height="160" rx="16" fill="#fff"/><g transform="translate(92 352) scale(.5)" fill="#1B2A4A">${FORME.patte}</g><path d="M160 372h130M160 402h100M92 440h200" stroke="#1B2A4A" stroke-width="12" stroke-linecap="round" opacity=".25"/></svg>
-<div class="tp" style="position:absolute;left:250px;top:226px;padding:20px 30px 24px;border:9px solid #1B2A4A;border-radius:22px;background:#fff;font:700 58px/1.08 Inter;color:#1B2A4A;text-align:center">Livraison<br>incluse</div></div>`;
-const colisF=(d,t,u,c)=>{const q=x=>d.querySelector(x),k=p(u,.12,.42),y=640+k*k*330;const f=io(p(u,.52,.2));q('.pdt').style.transform=`translateY(${y-(1-Math.min(1,u/.12))*500}px) rotate(${(1-k)*-9}deg)`;q('.pdt').style.visibility=f>=1?'hidden':'visible';
+<div class="tp" style="position:absolute;left:250px;top:226px;padding:20px 30px 24px;border:9px solid #1B2A4A;border-radius:22px;background:#fff;font:700 58px/1.08 Inter;color:#1B2A4A;text-align:center">Livraison<br>incluse${prix?'<small style="display:block;font:700 25px/1.2 Inter;padding-top:8px">en France métropolitaine</small>':''}</div></div>${prix?`<div class="tarif"><span>${prix[0]}</span><b>${prix[1]}</b></div>`:''}`;
+const colisF=(d,t,u,c)=>{const ta=d.querySelector('.tarif');if(ta){const k=res(p(u,.3,.4),1.7);ta.style.transform=`translateY(${(1-k)*500}px) rotate(${-2+(1-k)*8+1.2*Math.sin(t*3)}deg) scale(${1+.06*ressort(t-c,16,5)})`}const q=x=>d.querySelector(x),k=p(u,.12,.42),y=640+k*k*330;const f=io(p(u,.52,.2));q('.pdt').style.transform=`translateY(${y-(1-Math.min(1,u/.12))*500}px) rotate(${(1-k)*-9}deg)`;q('.pdt').style.visibility=f>=1?'hidden':'visible';
   q('.vg').style.opacity=q('.vd').style.opacity=1-f;q('.cv').style.opacity=f;const e=res(p(u,0,.4),1.3);const h=.05*ressort(u-.72,18,6)+.04*ressort(t-c,18,6);[...d.querySelectorAll('.colis')].forEach(x=>{x.style.transformOrigin='50% 100%';x.style.transform=`translateY(${(1-e)*900}px) scale(${1+h},${1-h})`});
   const s=p(t,c-.16,.16);q('.tp').style.visibility=s>0?'visible':'hidden';q('.tp').style.transform=`scale(${1+1.8*(1-s)**2}) rotate(-8deg)`};
 /* champ où le prénom se tape entre a et b */
@@ -65,6 +66,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#1B2A4A;position:rela
 .tel{position:absolute;left:225px;top:560px;width:630px;height:1240px;border-radius:92px;background:#1B2A4A;box-shadow:0 40px 80px rgba(27,42,74,.35)}.tel .ec{position:absolute;inset:20px;border-radius:74px;background:#fff;overflow:hidden;text-align:center}.tel .ec>p{font:700 48px/1 Inter;padding:66px 0 26px}
 .tel .ec>img{display:block;width:500px;margin:0 auto;box-shadow:0 10px 26px rgba(27,42,74,.25)}.tel .bt{position:absolute;left:50px;right:50px;top:966px;height:120px;border-radius:60px;font:700 50px/120px Inter}
 .champ{position:absolute;left:140px;width:800px;height:150px;border-radius:34px;background:#fff;border:7px solid #1B2A4A;box-shadow:0 20px 44px rgba(27,42,74,.22);font:700 84px/132px Fraunces;padding-left:44px;color:#1B2A4A;white-space:pre}.champ small{position:absolute;left:36px;top:-32px;background:#E8A0B4;border-radius:30px;padding:0 26px;font:700 34px/52px Inter}
+.tarif{position:absolute;left:140px;top:1475px;width:800px;height:150px;border-radius:75px;background:#fff;color:#1B2A4A;display:flex;align-items:center;justify-content:center;gap:26px;box-shadow:0 20px 44px rgba(0,0,0,.28);white-space:nowrap}.tarif span{font:700 42px/1 Inter}.tarif b{font:700 84px/1 Fraunces;color:#C2496F;letter-spacing:-.02em;padding-bottom:12px}
 #flash{position:absolute;inset:0;background:#fff;z-index:89;opacity:0}
 #anneau,#vente{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;z-index:95}#anneau{background:#1B2A4A}#vente{background:#E8A0B4;z-index:96}#vente>*{position:absolute}
 #vente h1{left:0;width:1080px;top:226px;text-align:center;font:700 104px/1.05 Fraunces;letter-spacing:-.02em;white-space:nowrap}

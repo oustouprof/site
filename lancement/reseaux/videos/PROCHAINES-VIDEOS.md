@@ -1,4 +1,4 @@
-# Tes 5 prochaines vidéos (voix enthousiaste du début à la fin, tout bouge)
+# Tes prochaines vidéos (voix enthousiaste du début à la fin, tout bouge)
 
 **Version 3 du 22/12, voix ElevenLabs (Chloé) et nouveaux prix :** supprime les anciennes de ton téléphone, les noms de fichiers sont les mêmes. Elles durent 21 à 31 secondes.
 
@@ -110,6 +110,205 @@ Photos d'exemple et voix créées par IA.
 #portraitchien #portraitchat #cadeaupersonnalisé #chien #chat
 ```
 Commentaire à épingler : `Affiche, toile ou mug : tu choisis quoi pour le tien ?`
+
+## Les 10 suivantes, du 28/12 au 10/01 (n7 à n16)
+
+Voix ElevenLabs du début à la fin, 23 à 30 secondes, une musique différente à chaque fois. Prix relus dans Shopify le 25/12. Écoute chaque vidéo avant de la publier : le ton de la voix, personne ne l’a encore jugé à l’oreille.
+
+| Quand | Vidéo | Couverture |
+|---|---|---|
+| lundi 28/12, 18 h 30 | `n9-canape.mp4` | `n9-canape-couverture.jpg` |
+| mardi 29/12, 18 h 30 | `n8-surnoms.mp4` | `n8-surnoms-couverture.jpg` |
+| mercredi 30/12, 18 h 30 | `n11-defile.mp4` | `n11-defile-couverture.jpg` |
+| jeudi 31/12, 11 h | `n10-resolutions.mp4` | `n10-resolutions-couverture.jpg` |
+| samedi 2/01, 11 h | `n12-team.mp4` | `n12-team-couverture.jpg` |
+| dimanche 3/01, 18 h 30 | `n16-adoption.mp4` | `n16-adoption-couverture.jpg` |
+| mardi 5/01, 18 h 30 | `n7-tote.mp4` | `n7-tote-couverture.jpg` |
+| jeudi 7/01, 18 h 30 | `n13-duo.mp4` | `n13-duo-couverture.jpg` |
+| samedi 9/01, 11 h | `n15-photo.mp4` | `n15-photo-couverture.jpg` |
+| dimanche 10/01, 18 h 30 | `n14-cadeau.mp4` | `n14-cadeau-couverture.jpg` |
+
+Les conseils « À chaque fois » plus haut valent aussi pour celles-ci. Si un prix change dans la boutique, ne publie plus la vidéo concernée et demande une nouvelle version.
+
+### lundi 28/12, 18 h 30 · Interdit de canapé (toile)
+
+Fichier : `n9-canape.mp4`
+
+```
+Le canapé, c'est interdit aux chiens. Voilà voilà. 🛋️
+
+Il a craqué sur quoi, le tien : le canapé, le lit, ou les deux ?
+
+👉 atelierpetitetruffe.fr
+Toile 20 × 25 cm avec sa photo et son prénom, tendue sur un cadre en bois : 54,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#chien #chienmignon #canape #portraitchien #cadeaupersonnalisé
+```
+Commentaire à épingler : `Canapé autorisé ou interdit chez toi ? Et en vrai ? 😅`
+
+### mardi 29/12, 18 h 30 · Son vrai prénom (mug « Maman de »)
+
+Fichier : `n8-surnoms.mp4`
+
+```
+Officiellement, il s'appelle Biscuit. À la maison, c'est Patate. 🥔
+
+Et le tien, c'est quoi son pire surnom ?
+
+👉 atelierpetitetruffe.fr
+Mug « Maman de » avec son vrai prénom (ou pas) : 29,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#chien #mamanchien #surnom #mugpersonnalisé #cadeaupersonnalisé
+```
+Commentaire à épingler : `Son vrai prénom + son pire surnom. Je commence : Biscuit, alias Patate 🥔`
+
+### mercredi 30/12, 18 h 30 · Le défilé de bandanas
+
+Fichier : `n11-defile.mp4`
+
+```
+Il a mis un bandana… et il se prend pour un mannequin. 😎
+
+Pattes, étoiles ou rayures : tu votes pour lequel ?
+
+👉 atelierpetitetruffe.fr
+Bandana avec son prénom, tailles S, M ou L (mesure bien son cou avant de choisir) : 29,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#bandanachien #chien #chiendetiktok #accessoirechien #cadeaupersonnalisé
+```
+Commentaire à épingler : `1 pattes, 2 étoiles, 3 rayures : tu votes quoi ? 🐾`
+
+### jeudi 31/12, 11 h · Les résolutions de mon chat (mug photo)
+
+Fichier : `n10-resolutions.mp4`
+
+```
+Mon chat a pris quatre bonnes résolutions pour 2027. 😼
+
+C'est quoi, celles du tien ?
+
+👉 atelierpetitetruffe.fr
+Mug avec sa photo et son prénom : 29,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#chat #chatroux #bonnesresolutions #nouvelan #mugpersonnalisé
+```
+Commentaire à épingler : `La résolution de ton chat pour 2027 ? 😼`
+
+### samedi 2/01, 11 h · Team chien ou team chat (affiche)
+
+Fichier : `n12-team.mp4`
+
+```
+Ton chien t'adore. Ton chat te tolère. 🐶🐱
+
+Alors, team chien ou team chat ?
+
+👉 atelierpetitetruffe.fr
+Affiche 21 × 30 cm avec sa photo et son prénom, sans cadre : 34,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#teamchien #teamchat #chien #chat #cadeaupersonnalisé
+```
+Commentaire à épingler : `Team chien 🐶 ou team chat 🐱 ? On compte les votes ici.`
+
+### dimanche 3/01, 18 h 30 · Il est chez lui (affiche)
+
+Fichier : `n16-adoption.mp4`
+
+```
+Le premier soir, il dormait tout au bord du tapis. Aujourd'hui, c'est toi qui dors au bord du lit. 🥹
+
+Il est arrivé quand chez toi, le tien ?
+
+👉 atelierpetitetruffe.fr
+Affiche 21 × 30 cm avec sa photo et son prénom, sans cadre : 34,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#adoption #chienadopté #chien #chat #cadeaupersonnalisé
+```
+Commentaire à épingler : `Raconte-moi son premier soir à la maison 🥹`
+
+### mardi 5/01, 18 h 30 · Son nom brodé sur ton sac (tote bag)
+
+Fichier : `n7-tote.mp4`
+
+```
+Elle a fait broder le nom de son chien sur son sac. 👀
+
+Tu oserais au marché, toi ?
+
+👉 atelierpetitetruffe.fr
+Tote bag « Maman de » brodé avec son prénom (petit chien, petit chat ou petites pattes) : 39,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#mamanchien #mamanchat #totebag #broderie #cadeaupersonnalisé
+```
+Commentaire à épingler : `Petit chien, petit chat ou petites pattes ? Et quel prénom on brode ? 🐾`
+
+### jeudi 7/01, 18 h 30 · Le préféré de Biscuit (duo de mugs)
+
+Fichier : `n13-duo.mp4`
+
+```
+Le préféré du chien, c'est maman… ou papa ? 👀
+
+Identifie la personne qui va perdre.
+
+👉 atelierpetitetruffe.fr
+Duo de mugs avec son prénom (maman et papa, deux mamans ou deux papas) : 54,90 €, livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#chien #mamanchien #papachien #couple #mugpersonnalisé
+```
+Commentaire à épingler : `Son préféré à la maison, honnêtement ? Et non, pas le facteur 😅`
+
+### samedi 9/01, 11 h · Il gâche toutes les photos (grande affiche)
+
+Fichier : `n15-photo.mp4`
+
+```
+Floue, trop sombre, juste une oreille… il gâche toutes les photos ? 📸
+
+Montre-moi ta pire photo de lui !
+
+👉 atelierpetitetruffe.fr
+Grande affiche 30 × 40 cm avec sa photo et son prénom, sans cadre : 44,90 €, livraison incluse en France métropolitaine. Photo pas terrible ? On te prévient avant d'imprimer. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#chien #photochien #portraitchien #affichepersonnalisée #cadeaupersonnalisé
+```
+Commentaire à épingler : `Combien de photos de lui dans ton téléphone ? Et combien de réussies ? 📸`
+
+### dimanche 10/01, 18 h 30 · Le cadeau de la maman de chien (coffret)
+
+Fichier : `n14-cadeau.mp4`
+
+```
+Elle te parle de son chien avant de te parler de ses enfants ? J'ai trouvé son cadeau. 🎁
+
+Identifie-la, elle va se reconnaître.
+
+👉 atelierpetitetruffe.fr
+Coffret affiche 21 × 30 cm + mug « Maman de », avec son prénom : 57,90 €, livraison incluse en France métropolitaine. L'affiche est livrée sans cadre. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#ideecadeau #mamanchien #cadeaupersonnalisé #anniversaire #chien
+```
+Commentaire à épingler : `Identifie celle qui a plus de photos de son chien que de ses enfants 😂`
 
 ## Et ensuite
 

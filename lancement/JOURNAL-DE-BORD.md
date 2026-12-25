@@ -1,6 +1,6 @@
 # Journal de bord : Petite Truffe
 
-> **Dernière mise à jour : 22/12/2026, nuit (13 produits en vente, nouvelle identité bleu nuit et rose en ligne, corrections de l'audit appliquées).** Ce journal est mis à jour après chaque grosse action.
+> **Dernière mise à jour : 25/12/2026 (10 nouvelles vidéos, voir la dernière section). Avant : 22/12/2026, nuit (13 produits en vente, nouvelle identité bleu nuit et rose en ligne, corrections de l'audit appliquées).** Ce journal est mis à jour après chaque grosse action.
 > Il est fait pour être lu seul, sans la conversation qui l'a produit. Il peut être transmis tel quel à une autre conversation Claude.
 > **Source qui fait foi :** ce fichier, et la boutique Shopify en direct. Certains anciens fichiers du dépôt sont périmés (voir section 8).
 
@@ -403,3 +403,14 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 ## 23/12/2026
 - Publication de Lemon faite le 22/12 par le fondateur. Il préfère **2 Reels le 23/12** : bandana à 12 h, chat à 18 h 30. Suite avancée d’un cran (voir `reseaux/videos/PROCHAINES-VIDEOS.md`).
 - **Reel n6 (Lemon) prêt** pour dimanche 27/12, 18 h 30 : 26 s, vraie photo du chien, voix de Chloé (environ 600 crédits ElevenLabs), affiche, cadre, mug, BIENVENUE10. Texte et prise de voix dans `reseaux/videos/source/son/` ; images et vidéo gardées hors du dépôt. À faire par le fondateur : écouter le prénom, envoyer la vidéo à la propriétaire, puis publier.
+
+## 25/12/2026 : les 10 vidéos suivantes (n7 à n16), du 28/12 au 10/01
+
+- **Demande du fondateur :** préparer les 10 prochaines vidéos et donner la description de chacune.
+- **Fait :** 10 vidéos verticales 1080 × 1920, de 23 à 30 secondes, avec couvertures : tote brodé, mug « Maman de », toile, mug photo, bandanas, affiche chien et chat, duo de mugs, coffret, grande affiche, adoption. Voix ElevenLabs du début à la fin, une musique différente pour chacune.
+- **Où :** `reseaux/videos/n7-tote.mp4` à `n16-adoption.mp4`. Dates, légendes à copier et commentaires à épingler dans `reseaux/videos/PROCHAINES-VIDEOS.md`.
+- **Prix** relus dans Shopify le 25/12. Si un prix change, ne plus publier la vidéo concernée.
+- **Contrôles :** volume (−14 LUFS), voix au moins 10 dB au-dessus de la musique, textes de la voix relus par reconnaissance vocale, images vérifiées. **Personne n'a encore jugé le ton de la voix à l'oreille :** le fondateur doit écouter avant de publier.
+- **Crédits ElevenLabs :** environ 25 800 restants sur 40 000 au 25/12.
+- **À penser après le 15/01/2027 :** retirer « Commandes de fin d'année livrées en janvier » des prochaines vidéos et légendes.
+- **Rien n'a été publié ni dépensé.** La publication reste au fondateur.

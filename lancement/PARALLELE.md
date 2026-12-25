@@ -12,6 +12,9 @@ Deux conversations Claude travaillent sur Petite Truffe. Ce fichier dit ce que l
 - **Ensuite, décision du fondateur : bandana remis en vente à 34,90 €** (11 produits actifs). Ne pas le repasser en brouillon. Plaid et housse restent en brouillon.
 - Tailles d'impression officielles dans `designs/outils/gabarits.json` : toile 3300 x 3900, plaid 4950 x 6450, bandana 4125 px.
 
+## 25/12/2026 : vidéos n7 à n16
+- 10 vidéos prêtes, à publier du 28/12 au 10/01, avec légendes dans `reseaux/videos/PROCHAINES-VIDEOS.md`. **Ne pas changer ces prix sans prévenir**, ils sont dits ou affichés dans les vidéos.
+
 ## 22/12/2026, soir : Page Facebook
 - Couverture et textes prêts dans `reseaux/facebook/`. Deux collaborations Instagram en discussion, la première a dit oui le 22/12 pour les réseaux, avec identification. Son code −20 % est créé dans Shopify (une seule utilisation, non cumulable) : ne pas l'écrire dans ce dépôt public. Ses aperçus sont envoyés au fondateur, ses photos restent hors du dépôt.
 

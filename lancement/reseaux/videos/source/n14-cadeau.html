@@ -1,0 +1,30 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>n14 · Le cadeau de la maman de chien</title>
+<!-- node ../../outils/rendu.cjs video n14-cadeau.html muet.mp4 ; son : son/morceaux_n2.py ; voix et instants : son/voix_eleven.py ; seek(-1) = couverture ; prix relevés dans Shopify le 25/12/2026 -->
+<link rel="stylesheet" href="../../outils/base.css"><body><script src="voix-n.js"></script><script src="vivant.js"></script><script src="n-scenes.js"></script><script>
+const {$,$$,GAL,SRC,PC,PH,RO,NU,FO,PA,soleil,tourne,div,im,saute,tampon,vue,carte,bulle,animal,bandana,apercu,colis,svg,DESSIN,mug,etq}=G;
+const MUR=(h,ph='affiche-1-vide')=>`<div class="px" style="--h:linear-gradient(90deg,rgb(240,241,244),rgb(242,243,245) 50%,rgb(241,242,244))"><img src="n-photos/${ph}.jpg">${h}</div>`;
+const AFF=(c,f,x,y,w)=>`<div class="${c}" style="position:absolute;left:${x}px;top:${y}px;width:${w}px;box-shadow:0 10px 24px rgba(20,28,48,.30),0 2px 5px rgba(20,28,48,.25)"><img src="${SRC+f}.jpg" style="position:static;display:block;width:100%"></div>`;
+const PATTE=svg(100,100,`<g fill="${FO}"><ellipse cx="50" cy="66" rx="25" ry="21"/><ellipse cx="17" cy="44" rx="10" ry="14"/><ellipse cx="38" cy="24" rx="10.5" ry="15"/><ellipse cx="63" cy="24" rx="10.5" ry="15"/><ellipse cx="84" cy="44" rx="10" ry="14"/></g>`);
+
+/* conversation : [côté, texte ou photo] */
+const msg=(l,o={})=>`<div class="tel" style="left:130px;top:${o.y||520}px;width:820px;height:1300px"><div class="ec" style="background:${o.f||'#fff'}"><p style="position:relative;z-index:3;background:${o.f||'#fff'};color:${o.e||NU};padding-bottom:22px;border-bottom:3px solid rgba(120,130,150,.25)">${o.t||'Julie'}</p><div class="fil" style="position:absolute;left:0;top:140px;width:780px">${l.map(([c,x],i)=>`<div class="g${i}" style="position:relative;display:flex;justify-content:${c?'flex-end':'flex-start'};padding:12px 26px;transform-origin:${c?'100%':'0'} 100%"><div style="max-width:640px;border-radius:38px;overflow:hidden;font:600 46px/1.25 Inter;text-align:left;${x.startsWith('<')?'':`padding:24px 34px;background:${c?FO:'#EEF1F7'};color:${c?'#fff':NU}`}">${x}</div></div>`).join('')}</div></div></div>`;
+const ph=(f,cx,cy,z,w=330,h=300)=>vue(f,w,h,cx,cy,z,34);
+window.N={nom:'n14-cadeau',couv:()=>O.W(3,'Biscuit')+.3,coupes:[[3,3,4,3],[3,2],[2,3,3],[4,3],[4,4,3],[2,3,3],[4,3,3],[3,2]],
+chocs:O=>[O.W(0,'enfants'),O.W(1,'cadeau'),O.W(2,'affiche'),O.W(3,'mug'),O.W(4,'photo'),O.W(7,'incluse')],
+scenes:[
+{l:0,fond:RO,y:180,html:msg([[0,'Regarde Biscuit !!'],[0,ph('biscuit',.5,.45,1.2)],[0,'Et là, il sourit !'],[0,ph('chien-sans',.5,.42,1.7)],[1,'Trop beau&nbsp;! Et les enfants&nbsp;?'],[0,'Qui&nbsp;?']]),
+ f(t,u,d){const {W,p,io}=O,a=[.15,W(0,'parle'),W(0,'son'),W(0,'chien')+.1,W(0,'parler'),W(0,'enfants')+.12];a.forEach((x,i)=>saute($(d,'.g'+i),t,x,{av:i?.08:.15}));$(d,'.fil').style.transform=`translateY(${-210*io(p(t,a[4]-.1,.3))}px)`;$(d,'.tel').style.transform=`rotate(${1.2*Math.sin(t*3)}deg) scale(${1+.04*O.ressort(t-a[5],16,5)})`}},
+{l:1,fond:NU,encre:'#fff',y:200,entree:'rond',html:soleil('rgba(232,160,180,.22)')+im('a',SRC+'affiche-1.jpg',150,640,480,'filter:brightness(0) opacity(.55)')+mug('m','maman-biscuit',500,1080,520).replace('transform-origin','filter:brightness(0) opacity(.8);transform-origin')+div('q',290,820,500,'?',`font:700 620px/1 Fraunces;color:${RO};text-align:center`),
+ init(d){this.P=O.parts(d,['coeur','etoile'],40,['#fff',RO,'#F6D06F'])},f(t,u,d){const {W}=O,c=W(1,'cadeau');tourne(d,t,34);saute($(d,'.a'),t,W(1,'trouvé'),{dx:-800,r:-5,b:2});saute($(d,'.m'),t,W(1,'son'),{dx:800,b:3,ph:1});tampon($(d,'.q'),t,c,-6);O.eclat(this.P,t-c,540,1100,1.8)}},
+{l:2,fond:'rgb(240,241,244)',y:200,entree:'coup',html:MUR(AFF('ob','affiche-1',295,183,380)),
+ init(d){this.P=O.parts(d,['coeur','etoile'],32)},f(t,u,d){const {W,p,io}=O,c=W(2,'affiche');O.pose($(d,'.ob'),t,c);O.cam($(d,'.px'),1.45+.5*io(p(t,W(2,'photo')-.2,.6)),485,430,540,1130,.8*Math.sin(t*1.6));O.eclat(this.P,t-c,540,1100,1.5)}},
+{l:3,fond:'rgb(233,234,234)',y:200,entree:'coup',html:`<div class="px" style="--h:linear-gradient(90deg,rgb(230,231,231),rgb(234,235,235) 50%,rgb(236,236,236))"><img src="n-photos/mug-maman-1-vide.jpg"><img class="ob" src="n-photos/mug-maman-1-objet.png" style="left:575px;top:520px"></div>`,
+ init(d){this.s=O.vapeur(d);this.P=O.parts(d,['coeur','patte'],32)},f(t,u,d){const {W,p,io}=O,c=W(3,'mug'),b=W(3,'Biscuit');O.pose($(d,'.ob'),t,c);O.cam($(d,'.px'),1.32+.10*io(p(t,W(3,'Maman')-.1,.5)),850,850,540,1205,0);this.s(t,560,800,300,360,t>c?.8:0);O.eclat(this.P,t-b,560,1150,1.5)}},
+{l:4,fond:PA,y:190,entree:'glisse',html:'<div class="champ" style="top:720px"><small>Le prénom du chien</small><span></span></div>'+carte('ph',250,1000,'<img src="n-photos/biscuit.jpg" style="display:block;width:548px;border-radius:22px">','La photo')+div('c1',900,690,130,DESSIN.coche())+div('c2',800,900,130,DESSIN.coche()),
+ init(d){this.P=O.parts(d,['patte','coeur'],28)},f(t,u,d){const {W}=O,a=W(4,'prénom'),b=W(4,'photo');saute($(d,'.champ'),t,W(4,'faut'),{dy:300});O.tape($(d,'.champ'),t,'Biscuit',a-.1,W(4,'chien')+.25);tampon($(d,'.c1'),t,W(4,'chien')+.3,0);saute($(d,'.ph'),t,b,{dy:1100,r:-2,b:1.4});tampon($(d,'.c2'),t,b+.35,0);O.eclat(this.P,t-b,540,1250,1.4)}},
+{l:5,fond:'#101B33',encre:'#fff',y:190,entree:'coup',html:msg([[1,'Au fait… t’as une belle photo de Biscuit ?'],[1,'Comme ça. Pour rien.'],[0,ph('biscuit',.5,.45,1.2,460,420)],[0,'J’en ai 800 !']],{f:'#1B2A4A',e:'#fff',y:590}),
+ f(t,u,d){const {W}=O,a=[O.T(5)+.12,W(5,'demandes'),W(5,'rien')-.1,W(5,'rien')+.2];a.forEach((x,i)=>saute($(d,'.g'+i),t,x));$(d,'.tel').style.transform=`rotate(${1.5*Math.sin(t*2)}deg)`}},
+apercu(6,'affiche-1'),
+colis(7,GAL+'coffret-affiche-1.jpg','Affiche + mug','57,90 €')],
+fin:{titre:['Le cadeau qui','parle de lui.'],img:[[GAL+'coffret-affiche-1','50% 50%'],[GAL+'coffret-affiche-2','50% 50%'],[GAL+'coffret-affiche-3','50% 50%']],prix:'57,90 €',nom:'Coffret<br>affiche + mug'}};
+</script><script src="n.js"></script></body></html>

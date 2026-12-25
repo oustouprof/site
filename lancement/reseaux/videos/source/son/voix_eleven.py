@@ -25,7 +25,7 @@ S = {
 }
 PRISE = {"n6-lemon": 21, "n4-photo": 21, "n5-tarifs": 21}                      # graine choisie par vidéo (7 par défaut)
 BPM = {"n1-bandana": 116, "n2-chat": 84, "n3-maman": 110, "n4-photo": 112, "n5-tarifs": 126, "n6-lemon": 118,
-       "n7-tote": 108, "n8-surnoms": 100, "n9-canape": 96, "n10-resolutions": 92, "n11-defile": 122, "n12-team": 112, "n13-duo": 106, "n14-cadeau": 114, "n15-photo": 118, "n16-adoption": 90}
+       "n7-tote": 104, "n8-surnoms": 100, "n9-canape": 96, "n10-resolutions": 98, "n11-defile": 122, "n12-team": 112, "n13-duo": 106, "n14-cadeau": 114, "n15-photo": 118, "n16-adoption": 90}
 RESP = {"n2-chat": {1: .2}, "n3-maman": {3: .22, 5: .15}, "n5-tarifs": {2: .6, 7: .1}}   # respiration ajoutée avant une phrase
 CHIFFRES = [("Vingt-neuf euros quatre-vingt-dix", "29,90\u00a0€"), ("Cinquante-quatre euros quatre-vingt-dix", "54,90\u00a0€"), ("Cinquante-sept euros quatre-vingt-dix", "57,90\u00a0€")]
 def phrases(n, g):
@@ -55,10 +55,10 @@ def monter(noms=None):
         h = SR//200; niv = np.array([np.abs(x[i:i+h]).max() for i in range(0, len(x)-h, h)])
         coupe = [0]                 # on coupe au plus calme entre deux phrases
         for i in range(1, len(P)):
-            u, v = P[i-1][1]-.08, P[i][0]+.08; k0 = max(0, round(u*200)); k1 = max(k0+1, round(v*200)); f = np.convolve(niv, np.ones(5)/5, "same")[k0:k1]; coupe.append((k0+int(np.argmin(f)))/200)
+            u, v = P[i-1][1]-.08, P[i][0]+.08; k0 = max(0, round(u*200)); k1 = max(k0+1, round(v*200)); f = np.convolve(niv, np.ones(5)/5, "same")[k0:k1]; coupe.append(min((k0+int(np.argmin(f)))/200, max(P[i][0]-.03, P[i-1][1])))
         coupe.append(len(x)/SR)
         for i, (d, f, M) in enumerate(P):
-            d0 = max(coupe[i], d-.12); f0 = min(coupe[i+1], f+.35)
+            d0 = max(coupe[i], d-.2); f0 = min(coupe[i+1], f+.35)
             if i: t = max(math.ceil((t+RESP.get(n, {}).get(i, 0)+.05)/(b/2))*b/2, .0)
             s = x[round(d0*SR):round(f0*SR)].copy(); r = min(220, len(s)//2); s[:r] *= np.linspace(0, 1, r); s[-r*3:] *= np.linspace(1, 0, r*3); dec = t-d; k = round((d0+dec)*SR)
             if k < 0: s = s[-k:]; k = 0
