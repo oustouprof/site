@@ -99,8 +99,14 @@ def n16():
         [("kick", [0, 6, 8], 1, None), ("clap", [4, 12], .8, None), ("snap", [4, 12], 1, None), ("shaker", tout, .9, [1, .4, .7, .4]), ("hat", range(0, 16, 2), .7, [.7, 1])], "0:0:5 6:0:2 8:0:5 14:0:2", "0:3 3:3 6:2 8:3 11:3 14:2",
         ["0:B5:3 4:D6:3 8:G6:4 12:D6:3", "0:A5:3 4:D6:3 8:F#6:4 12:D6:3", "0:G5:3 4:B5:3 8:E6:4 12:D6:3", "0:C6:3 4:E6:3 8:G6:3 12:E6:3"], lambda k: W(k, 2, "Aujourd'hui"),
         "p 0 dormait 260;s 1 peur 420;c 1 l'aspirateur .5;c 2 Aujourd'hui .9;p 2 toi 420;b 2 bord;v 3 -;s 3 monde 600;v 4 -;s 4 affiche-le 520;s 5 photo 460;t 5 prénom 7;c 5 voilà 1;s 5 chez 640;v 6 -;p 6 imprimée 440;p 6 rien 520;v 7 -", fond=48, son=basse_onde, graine=86, pompe=.3)
+def n17():
+    """Électro-swing de marché, piano bastringue et clarinette, 120 : la petite boutique."""
+    return morceau("n17-chez-biscuit", [("C2", "E5", "G5", "C6"), ("A1", "E5", "A5", "C6"), ("D2", "F5", "A5", "C6"), ("G1", "F5", "G5", "B5")], (3, 71),
+        [("kick", q4, 1, None), ("clap", [4, 12], .8, None), ("snap", [4, 12], 1, None), ("hat", range(0, 16, 2), .8, [.6, 1]), ("rim", [7, 15], .5, None)], "0:0:3 4:2:3 8:0:3 12:2:3", "4:2 12:2",
+        ["0:G5:2 3:E5:2 6:G5:2 8:C6:3 12:A5:2 14:G5:2", "0:A5:2 3:C6:2 6:E6:2 8:C6:4 14:A5:2", "0:F5:2 3:A5:2 6:D6:3 10:C6:2 14:A5:2", "0:B5:2 3:D6:2 6:G5:2 8:F5:3 12:G5:2 14:B5:2"], lambda k: W(k, 1, "tête"),
+        "s 0 ouvert 480;c 0 boutique .9;k 0 boutique;p 1 quoi 520;u 1 tête;c 1 tête 1;s 2 Sur 420;k 2 22;s 3 En 460;k 3 23;s 4 Son 500;k 4 24;s 5 Même 540;k 5 20;s 6 Mon 580;k 6 trente;s 7 prix 440;p 7 Normal 300;t 7 payé 5;u 7 croquettes;s 7 croquettes 600;d 8 incluse;p 8 mais 300;b 8 chat", swing=.12, graine=87, pompe=.35)
 so.CREUX = {k: .77 for k in J}
-so.TOUT = {"n7-tote": n7, "n8-surnoms": n8, "n9-canape": n9, "n10-resolutions": n10, "n11-defile": n11, "n12-team": n12, "n13-duo": n13, "n14-cadeau": n14, "n15-photo": n15, "n16-adoption": n16}
+so.TOUT = {"n7-tote": n7, "n8-surnoms": n8, "n9-canape": n9, "n10-resolutions": n10, "n11-defile": n11, "n12-team": n12, "n13-duo": n13, "n14-cadeau": n14, "n15-photo": n15, "n16-adoption": n16, "n17-chez-biscuit": n17}
 if __name__ == "__main__":
     so.IMG = pathlib.Path(sys.argv[1])
     with ProcessPoolExecutor(4) as ex: print(*ex.map(so.un, sys.argv[2:] or so.TOUT), sep="\n")

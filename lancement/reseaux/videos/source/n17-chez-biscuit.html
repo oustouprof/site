@@ -1,0 +1,30 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>n17 · Chez Biscuit</title>
+<!-- node ../../outils/rendu.cjs video n17-chez-biscuit.html muet.mp4 ; son : son/morceaux_n2.py ; voix et instants : son/voix_eleven.py ; seek(-1) = couverture ; prix : ceux des légendes du 25/12/2026 -->
+<link rel="stylesheet" href="../../outils/base.css"><body><script src="voix-n.js"></script><script src="vivant.js"></script><script src="n-scenes.js"></script><script>
+const {$,$$,GAL,SRC,PC,PH,RO,NU,FO,PA,soleil,tourne,div,im,saute,tampon,vue,carte,bulle,animal,colis,svg,DESSIN,etq}=G;
+const prix=(n,p)=>`<div class="tarif" style="z-index:8"><span>${n}</span><b>${p}</b></div>`;
+/* le produit seul dans sa carte, son étiquette tombe quand la voix dit le prix */
+const rayon=(l,fond,img,nom,p,mot,o={})=>({l,fond,y:170,entree:'glisse',html:soleil(o.c)+carte('k',90,500,vue(img,868,868,o.cx||.5,o.cy||.5,o.z||1))+prix(nom,p),
+ init(d){this.P=O.parts(d,['coeur','patte'],28,o.p)},f(t,u,d){const {W}=O,c=W(l,mot);tourne(d,t);saute($(d,'.k'),t,O.T(l),{b:1.4,r:o.r||-2,av:0});tampon($(d,'.tarif'),t,c,-3);O.eclat(this.P,t-c,540,1500,1.4)}});
+const ENSEIGNE=div('en',90,540,900,svg(900,300,`<rect x="30" y="0" width="840" height="190" rx="36" fill="${NU}"/><text x="450" y="132" text-anchor="middle" font-family="Fraunces" font-weight="700" font-size="112" fill="#fff">Chez Biscuit</text><g>${[...Array(9)].map((_,i)=>`<path d="M${i*100} 176h100v50a50 50 0 0 1-100 0z" fill="${i%2?'#fff':FO}"/>`).join('')}</g>`),'z-index:5');
+window.N={nom:'n17-chez-biscuit',couv:()=>O.W(0,'boutique')+.52,
+coupes:[[3,3],[3,2],[3,1],[2,1],[2,3,1],[2,4,1],[3,4],[3,1,3,2],[4,4]],
+chocs:O=>[O.W(0,'boutique'),O.W(1,'tête'),O.W(2,'22'),O.W(3,'23'),O.W(4,'24'),O.W(5,'20'),O.W(6,'trente'),O.W(8,'incluse'),O.W(8,'chat')],
+scenes:[
+animal('chien',{l:0,y:170,fond:'rgb(254,238,238)',html:ENSEIGNE,pre(d){this.P=O.parts(d,['coeur','etoile','patte'],40)},
+ joue(t,u,d){const {W,ressort,clins,cloche}=O,o=W(0,'ouvert'),b=W(0,'boutique');saute($(d,'.en'),t,o,{dy:-900,b:.8,av:.2});O.eclat(this.P,t-b,540,700,1.6);return {tete:.14*ressort(t-b,10,3),oreilles:.3*ressort(t-b,14,4),clin:clins(t,[b+.4]),cam:[.96,660,620,540,1460-30*cloche(t,b,.15),0]}}}),
+{l:1,fond:RO,y:210,entree:'rond',html:soleil()+im('a',PH+'biscuit-decoupe.webp',140,700,800)+div('q',300,480,480,'?',`font:700 420px/1 Fraunces;color:#fff;text-align:center`)+div('tp',250,1500,580,'Sa tête !',`border:12px solid ${FO};color:${FO};background:#fff;border-radius:30px;font:700 116px/1.45 Fraunces;text-align:center`),
+ init(d){this.P=O.parts(d,['coeur','etoile'],36,['#fff',FO])},f(t,u,d){const {W,ressort}=O,q=W(1,'quoi'),c=W(1,'tête');tourne(d,t,34);saute($(d,'.q'),t,q,{b:8,v:6,fin:c-.25,fy:-800});saute($(d,'.a'),t,O.T(1),{dy:1100,b:1});$(d,'.a').style.scale=1+.06*ressort(t-c,14,4);tampon($(d,'.tp'),t,c,-6);O.eclat(this.P,t-c,540,1100,1.8)}},
+rayon(2,PA,GAL+'rose-1.jpg','Mug photo','22,90 €','22',{c:'rgba(232,160,180,.25)',z:1.5,cx:.53,cy:.43}),
+rayon(3,NU,SRC+'affiche-1.jpg','Affiche 21 × 30','23,90 €','23',{c:'rgba(232,160,180,.18)',r:2}),
+rayon(4,RO,GAL+'bandana-porte-pattes.jpg','Bandana','24,90 €','24'),
+rayon(5,PA,GAL+'mug-maman-1.jpg','Mug « Maman de »','20,90 €','20',{c:'rgba(232,160,180,.25)',z:1.35,cx:.52,cy:.52,r:2}),
+rayon(6,NU,GAL+'tote-1.jpg','Tote brodé','29,90 €','trente',{c:'rgba(232,160,180,.18)',z:1.8,cy:.4}),
+{l:7,fond:RO,y:210,entree:'coup',html:soleil()+im('a',PH+'biscuit-decoupe.webp',100,760,880)+div('os',0,0,190,DESSIN.os('#F2C14E'),'z-index:7')+div('o1',60,560,240,DESSIN.os('#F2C14E'))+div('o2',790,640,220,DESSIN.os('#F2C14E'))+div('tp',190,1520,700,'Payé en croquettes',`background:${NU};color:#fff;border-radius:60px;font:700 62px/130px Inter;text-align:center`),
+ init(d){$(d,'.os').remove();this.Q=[...Array(34)].map((_,i)=>{const e=document.createElement('div');e.style.cssText='position:absolute;left:0;top:0;width:62px;height:50px;border-radius:46%;background:#8E5A2B;box-shadow:inset -8px -8px 0 #6F431F;z-index:6';d.appendChild(e);return e})},
+ f(t,u,d){const {W,p,al,ressort}=O,c=W(7,'croquettes');tourne(d,t,30);saute($(d,'.a'),t,O.T(7),{dy:900,b:1.5});saute($(d,'.o1'),t,W(7,'prix'),{b:9,r:-18});saute($(d,'.o2'),t,W(7,'Normal'),{b:9,r:20,ph:2});tampon($(d,'.tp'),t,W(7,'payé'),-4);
+  this.Q.forEach((e,i)=>{const k=p(t,c-.1+al(i)*.5,.9+al(i+40)*.5);e.style.visibility=k>0&&k<1?'visible':'hidden';e.style.transform=`translate(${40+al(i+7)*940}px,${-80+2050*k*k}px) rotate(${k*500*(al(i+3)-.5)}deg) scale(${.8+al(i+9)*.8})`})}},
+{l:8,fond:NU,encre:'#fff',y:300,entree:'monte',init(d){d.innerHTML=O.colis(GAL+'rose-1.jpg',['',''])+div('ch',600,560,400,'<img src="n-photos/caramel.jpg" style="display:block;width:100%;border-radius:50%">','padding:12px;background:#fff;border-radius:50%;box-shadow:0 26px 54px rgba(0,0,0,.4);z-index:6')+div('no',870,860,170,DESSIN.croix(),'z-index:7');$(d,'.tarif').remove();this.P=O.parts(d,['coeur','patte'],16,['#fff',RO])},
+ f(t,u,d){const {W}=O,c=W(8,'incluse'),m=W(8,'mais'),h=W(8,'chat');O.colisF(d,t,u,c);saute($(d,'.ch'),t,m,{dy:-900,b:4,v:5});tampon($(d,'.no'),t,h,0);O.eclat(this.P,t-c,540,1180,1)}}],
+fin:{titre:['Chez Biscuit,','tout est lui.'],img:[[GAL+'rose-1','50% 45%',1.3],[GAL+'affiche-3','50% 50%',1.9,'22% 22%'],[GAL+'bandana-porte-pattes','50% 50%'],[GAL+'tote-1','50% 40%',1.7,'50% 36%']],prix:'20,90 €',nom:'À partir de'}};
+</script><script src="n.js"></script></body></html>

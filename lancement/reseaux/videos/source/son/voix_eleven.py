@@ -27,7 +27,7 @@ S = {
 PRISE = {"n6-lemon": 21, "n4-photo": 21, "n5-tarifs": 21, "n17-chez-biscuit": 42}                      # graine choisie par vidéo (7 par défaut)
 BPM = {"n1-bandana": 116, "n2-chat": 84, "n3-maman": 110, "n4-photo": 112, "n5-tarifs": 126, "n6-lemon": 118,
        "n7-tote": 104, "n8-surnoms": 100, "n9-canape": 96, "n10-resolutions": 98, "n11-defile": 122, "n12-team": 112, "n13-duo": 106, "n14-cadeau": 114, "n15-photo": 118, "n16-adoption": 90, "n17-chez-biscuit": 120}
-RESP = {"n2-chat": {1: .2}, "n3-maman": {3: .22, 5: .15}, "n5-tarifs": {2: .6, 7: .1}}   # respiration ajoutée avant une phrase
+RESP = {"n2-chat": {1: .2}, "n3-maman": {3: .22, 5: .15}, "n5-tarifs": {2: .6, 7: .1}, "n17-chez-biscuit": {9: .6}}   # respiration ajoutée avant une phrase
 CHIFFRES = [("Vingt-neuf euros quatre-vingt-dix", "29,90\u00a0€"), ("Cinquante-quatre euros quatre-vingt-dix", "54,90\u00a0€"), ("Cinquante-sept euros quatre-vingt-dix", "57,90\u00a0€"),
             ("vingt-deux euros quatre-vingt-dix", "22,90\u00a0€"), ("vingt-trois euros quatre-vingt-dix", "23,90\u00a0€"), ("Vingt-quatre euros quatre-vingt-dix", "24,90\u00a0€"), ("Vingt euros quatre-vingt-dix", "20,90\u00a0€")]
 def phrases(n, g):

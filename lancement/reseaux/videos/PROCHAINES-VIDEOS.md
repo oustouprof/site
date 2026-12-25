@@ -312,6 +312,24 @@ Photos d'exemple et voix créées par IA.
 ```
 Commentaire à épingler : `Identifie celle qui a plus de photos de son chien que de ses enfants 😂`
 
+### mardi 12/01, 18 h 30 · Chez Biscuit (toute la boutique)
+
+Fichier : `n17-chez-biscuit.mp4`
+
+```
+Mon chien a ouvert une boutique. Il vend quoi ? Sa tête. 🐶
+
+Si le tien ouvrait la sienne, elle s'appellerait comment ?
+
+👉 atelierpetitetruffe.fr
+Mug « Maman de » 20,90 €, mug photo 22,90 €, affiche 21 × 30 cm sans cadre 23,90 €, bandana 24,90 €, tote brodé 29,90 €. Livraison incluse en France métropolitaine. −10 % sur ta première commande avec BIENVENUE10 (une fois par client, non cumulable). Commandes de fin d'année livrées en janvier.
+
+Photos d'exemple et voix créées par IA.
+
+#chien #chiendetiktok #humourchien #boutique #cadeaupersonnalisé
+```
+Commentaire à épingler : `Le nom de sa boutique ? Je commence : Chez Biscuit 🐾`
+
 ## Et ensuite
 
 Regarde laquelle a le plus de vues et surtout le plus de commentaires après 48 h : on en refait trois dans le même style. Les prochaines les plus fortes seront celles avec **un vrai chien ou un vrai chat** filmé par toi ou un proche, avec son accord.
