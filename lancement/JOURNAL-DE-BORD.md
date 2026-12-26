@@ -1,6 +1,6 @@
 # Journal de bord : Petite Truffe
 
-> **Dernière mise à jour : 25/12/2026 (vidéo « Chez Biscuit » avec tous les prix, voir la dernière section). Avant : 22/12/2026, nuit (13 produits en vente, nouvelle identité bleu nuit et rose en ligne, corrections de l'audit appliquées).** Ce journal est mis à jour après chaque grosse action.
+> **Dernière mise à jour : 26/12/2026 (vidéo « Chez Biscuit » avec tous les prix, voir la dernière section). Avant : 22/12/2026, nuit (13 produits en vente, nouvelle identité bleu nuit et rose en ligne, corrections de l'audit appliquées).** Ce journal est mis à jour après chaque grosse action.
 > Il est fait pour être lu seul, sans la conversation qui l'a produit. Il peut être transmis tel quel à une autre conversation Claude.
 > **Source qui fait foi :** ce fichier, et la boutique Shopify en direct. Certains anciens fichiers du dépôt sont périmés (voir section 8).
 
@@ -436,3 +436,11 @@ Les coûts viennent du catalogue public Printful (1 $ ≈ 1,104 € TTC, TVA 19 
 - **Trois relectures indépendantes, puis corrections :** le prix du sac est affiché juste dès le début (un compteur montrait de faux montants), « Même pas trente euros » reste entier à l'écran, Biscuit et les croquettes ne cachent plus le mur de prix, et la fin dit « Ton animal partout » pour qu'on comprenne que c'est l'animal du client sur l'objet.
 - **Le ton de la voix n'a pas été jugé à l'oreille :** à écouter avant de publier.
 - **Rien n'a été publié.** Environ 800 crédits ElevenLabs utilisés (trois prises), 24 800 restants sur 40 000, aucun achat.
+
+## 26/12/2026 : première demande sérieuse, 4 mugs sur mesure
+
+- **D'où elle vient :** un commentaire sous la vidéo « Chez Biscuit » sur TikTok (242 vues, 8 j'aime en 12 heures), puis un message privé. La personne demande 4 mugs avec un sapin de Noël et le texte « Bonne et heureuse année 2027 ».
+- **Préparé :** aperçu à lui envoyer et fichier d'impression dans `designs/mug-bonne-annee/` (script `designs/outils/mug_bonne_annee.py`). Rien n'est imprimé ni commandé.
+- **Prix proposé :** 4 × 20,90 € = 83,60 €, livraison incluse. Coût livré estimé : environ 44 € (13,83 € le premier mug, environ 10,10 € chaque mug suivant). Reste environ 27 €, ou 20 € si BIENVENUE10 est utilisé. À vérifier dans Printful avant de confirmer.
+- **Délai annoncé :** 6 à 15 jours ouvrés, donc une arrivée en janvier, après le jour de l'An.
+- **Ensuite :** attendre son accord écrit sur l'aperçu, faire payer **sur le site uniquement**, et seulement après créer la commande dans Printful.

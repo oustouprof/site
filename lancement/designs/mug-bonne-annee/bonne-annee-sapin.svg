@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Petite Truffe - modèle de design. Mug 11 oz, tour complet 2700 x 1050 px (9 x 3,5 po à 300 dpi) PAR HYPOTHÈSE, à vérifier avec le gabarit Printful. Fond transparent. Anse sur les bords gauche/droit : rien d'important à moins de 150 px des bords.
+     Prénom : élément id="prenom" (texte réel, police nommée). Photo : groupe id="zone-photo".
+     Pour un fichier final, préférer outils/petite_truffe_designs.py (ajuste la taille du prénom). -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2700" height="1050" viewBox="0 0 2700 1050">
+<defs></defs>
+<rect x="651" y="491" width="47" height="60" rx="8" fill="#7A5A48"/>
+<path fill="#25583F" d="M675.0,332.3 C723.9,410.0 792.3,470.5 870.5,497.7 Q772.7,528.6 675.0,515.9 Q577.3,528.6 479.5,497.7 C557.7,470.5 626.1,410.0 675.0,332.3Z"/>
+<path fill="#2F6B4F" d="M675.0,214.1 C712.5,289.8 765.0,348.6 825.0,375.0 Q750.0,405.9 675.0,393.2 Q600.0,405.9 525.0,375.0 C585.0,348.6 637.5,289.8 675.0,214.1Z"/>
+<path fill="#25583F" d="M675.0,105.0 C701.1,174.5 737.7,228.6 779.5,252.3 Q727.3,283.2 675.0,270.5 Q622.7,283.2 570.5,252.3 C612.3,228.6 648.9,174.5 675.0,105.0Z"/>
+<path d="M620,212 Q671,233 722,200" fill="none" stroke="#E2B13C" stroke-width="8.2" stroke-linecap="round" stroke-dasharray="1 19"/>
+<path d="M580,332 Q671,359 762,312" fill="none" stroke="#E2B13C" stroke-width="8.2" stroke-linecap="round" stroke-dasharray="1 19"/>
+<path d="M540,456 Q670,489 800,434" fill="none" stroke="#E2B13C" stroke-width="8.2" stroke-linecap="round" stroke-dasharray="1 19"/>
+<circle cx="662" cy="180" r="12.7" fill="#E8A0B4"/><circle cx="658" cy="175" r="3.2" fill="#fff" opacity=".7"/>
+<circle cx="628" cy="291" r="16.4" fill="#B84A70"/><circle cx="623" cy="286" r="4.1" fill="#fff" opacity=".7"/>
+<circle cx="717" cy="287" r="14.5" fill="#E8A0B4"/><circle cx="712" cy="282" r="3.6" fill="#fff" opacity=".7"/>
+<circle cx="577" cy="419" r="17.3" fill="#E8A0B4"/><circle cx="572" cy="413" r="4.3" fill="#fff" opacity=".7"/>
+<circle cx="682" cy="412" r="18.2" fill="#B84A70"/><circle cx="677" cy="406" r="4.5" fill="#fff" opacity=".7"/>
+<circle cx="744" cy="343" r="12.7" fill="#fff"/><circle cx="740" cy="339" r="3.2" fill="#fff" opacity=".7"/>
+<circle cx="731" cy="470" r="16.4" fill="#E8A0B4"/><circle cx="726" cy="465" r="4.1" fill="#fff" opacity=".7"/>
+<circle cx="620" cy="480" r="15.5" fill="#fff"/><circle cx="616" cy="474" r="3.9" fill="#fff" opacity=".7"/>
+<g transform="translate(675.0,97.7) rotate(0) scale(0.8000)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(345.0,200.0) rotate(-18) scale(0.6200)" fill="#E8A0B4"><ellipse cx="0" cy="18" rx="30" ry="25"/><ellipse cx="-34" cy="-14" rx="12" ry="16" transform="rotate(-20 -34 -14)"/><ellipse cx="-12" cy="-34" rx="12" ry="17" transform="rotate(-6 -12 -34)"/><ellipse cx="12" cy="-34" rx="12" ry="17" transform="rotate(6 12 -34)"/><ellipse cx="34" cy="-14" rx="12" ry="16" transform="rotate(20 34 -14)"/></g>
+<g transform="translate(1005.0,190.0) rotate(18) scale(0.6200)" fill="#E8A0B4"><ellipse cx="0" cy="18" rx="30" ry="25"/><ellipse cx="-34" cy="-14" rx="12" ry="16" transform="rotate(-20 -34 -14)"/><ellipse cx="-12" cy="-34" rx="12" ry="17" transform="rotate(-6 -12 -34)"/><ellipse cx="12" cy="-34" rx="12" ry="17" transform="rotate(6 12 -34)"/><ellipse cx="34" cy="-14" rx="12" ry="16" transform="rotate(20 34 -14)"/></g>
+<g transform="translate(280.0,420.0) rotate(-26) scale(0.5000)" fill="#E8A0B4"><ellipse cx="0" cy="18" rx="30" ry="25"/><ellipse cx="-34" cy="-14" rx="12" ry="16" transform="rotate(-20 -34 -14)"/><ellipse cx="-12" cy="-34" rx="12" ry="17" transform="rotate(-6 -12 -34)"/><ellipse cx="12" cy="-34" rx="12" ry="17" transform="rotate(6 12 -34)"/><ellipse cx="34" cy="-14" rx="12" ry="16" transform="rotate(20 34 -14)"/></g>
+<g transform="translate(1070.0,410.0) rotate(26) scale(0.5000)" fill="#E8A0B4"><ellipse cx="0" cy="18" rx="30" ry="25"/><ellipse cx="-34" cy="-14" rx="12" ry="16" transform="rotate(-20 -34 -14)"/><ellipse cx="-12" cy="-34" rx="12" ry="17" transform="rotate(-6 -12 -34)"/><ellipse cx="12" cy="-34" rx="12" ry="17" transform="rotate(6 12 -34)"/><ellipse cx="34" cy="-14" rx="12" ry="16" transform="rotate(20 34 -14)"/></g>
+<g transform="translate(440.0,300.0) rotate(0) scale(0.3400)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(915.0,300.0) rotate(0) scale(0.3400)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(395.0,90.0) rotate(0) scale(0.2800)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(950.0,85.0) rotate(0) scale(0.2800)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(375.0,520.0) rotate(0) scale(0.2800)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(975.0,515.0) rotate(0) scale(0.2800)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<text x="675" font-family="Caveat" font-weight="bold" font-size="150" fill="#B84A70" text-anchor="middle"><tspan x="675" y="735.0">Bonne et heureuse</tspan></text>
+<text x="675" font-family="Fraunces" font-weight="bold" font-size="162" fill="#1B2A4A" text-anchor="middle"><tspan x="675" y="910.0">année 2027</tspan></text>
+<rect x="2001" y="491" width="47" height="60" rx="8" fill="#7A5A48"/>
+<path fill="#25583F" d="M2025.0,332.3 C2073.9,410.0 2142.3,470.5 2220.5,497.7 Q2122.7,528.6 2025.0,515.9 Q1927.3,528.6 1829.5,497.7 C1907.7,470.5 1976.1,410.0 2025.0,332.3Z"/>
+<path fill="#2F6B4F" d="M2025.0,214.1 C2062.5,289.8 2115.0,348.6 2175.0,375.0 Q2100.0,405.9 2025.0,393.2 Q1950.0,405.9 1875.0,375.0 C1935.0,348.6 1987.5,289.8 2025.0,214.1Z"/>
+<path fill="#25583F" d="M2025.0,105.0 C2051.1,174.5 2087.7,228.6 2129.5,252.3 Q2077.3,283.2 2025.0,270.5 Q1972.7,283.2 1920.5,252.3 C1962.3,228.6 1998.9,174.5 2025.0,105.0Z"/>
+<path d="M1970,212 Q2021,233 2072,200" fill="none" stroke="#E2B13C" stroke-width="8.2" stroke-linecap="round" stroke-dasharray="1 19"/>
+<path d="M1930,332 Q2021,359 2112,312" fill="none" stroke="#E2B13C" stroke-width="8.2" stroke-linecap="round" stroke-dasharray="1 19"/>
+<path d="M1890,456 Q2020,489 2150,434" fill="none" stroke="#E2B13C" stroke-width="8.2" stroke-linecap="round" stroke-dasharray="1 19"/>
+<circle cx="2012" cy="180" r="12.7" fill="#E8A0B4"/><circle cx="2008" cy="175" r="3.2" fill="#fff" opacity=".7"/>
+<circle cx="1978" cy="291" r="16.4" fill="#B84A70"/><circle cx="1973" cy="286" r="4.1" fill="#fff" opacity=".7"/>
+<circle cx="2067" cy="287" r="14.5" fill="#E8A0B4"/><circle cx="2062" cy="282" r="3.6" fill="#fff" opacity=".7"/>
+<circle cx="1927" cy="419" r="17.3" fill="#E8A0B4"/><circle cx="1922" cy="413" r="4.3" fill="#fff" opacity=".7"/>
+<circle cx="2032" cy="412" r="18.2" fill="#B84A70"/><circle cx="2027" cy="406" r="4.5" fill="#fff" opacity=".7"/>
+<circle cx="2094" cy="343" r="12.7" fill="#fff"/><circle cx="2090" cy="339" r="3.2" fill="#fff" opacity=".7"/>
+<circle cx="2081" cy="470" r="16.4" fill="#E8A0B4"/><circle cx="2076" cy="465" r="4.1" fill="#fff" opacity=".7"/>
+<circle cx="1970" cy="480" r="15.5" fill="#fff"/><circle cx="1966" cy="474" r="3.9" fill="#fff" opacity=".7"/>
+<g transform="translate(2025.0,97.7) rotate(0) scale(0.8000)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(1695.0,200.0) rotate(-18) scale(0.6200)" fill="#E8A0B4"><ellipse cx="0" cy="18" rx="30" ry="25"/><ellipse cx="-34" cy="-14" rx="12" ry="16" transform="rotate(-20 -34 -14)"/><ellipse cx="-12" cy="-34" rx="12" ry="17" transform="rotate(-6 -12 -34)"/><ellipse cx="12" cy="-34" rx="12" ry="17" transform="rotate(6 12 -34)"/><ellipse cx="34" cy="-14" rx="12" ry="16" transform="rotate(20 34 -14)"/></g>
+<g transform="translate(2355.0,190.0) rotate(18) scale(0.6200)" fill="#E8A0B4"><ellipse cx="0" cy="18" rx="30" ry="25"/><ellipse cx="-34" cy="-14" rx="12" ry="16" transform="rotate(-20 -34 -14)"/><ellipse cx="-12" cy="-34" rx="12" ry="17" transform="rotate(-6 -12 -34)"/><ellipse cx="12" cy="-34" rx="12" ry="17" transform="rotate(6 12 -34)"/><ellipse cx="34" cy="-14" rx="12" ry="16" transform="rotate(20 34 -14)"/></g>
+<g transform="translate(1630.0,420.0) rotate(-26) scale(0.5000)" fill="#E8A0B4"><ellipse cx="0" cy="18" rx="30" ry="25"/><ellipse cx="-34" cy="-14" rx="12" ry="16" transform="rotate(-20 -34 -14)"/><ellipse cx="-12" cy="-34" rx="12" ry="17" transform="rotate(-6 -12 -34)"/><ellipse cx="12" cy="-34" rx="12" ry="17" transform="rotate(6 12 -34)"/><ellipse cx="34" cy="-14" rx="12" ry="16" transform="rotate(20 34 -14)"/></g>
+<g transform="translate(2420.0,410.0) rotate(26) scale(0.5000)" fill="#E8A0B4"><ellipse cx="0" cy="18" rx="30" ry="25"/><ellipse cx="-34" cy="-14" rx="12" ry="16" transform="rotate(-20 -34 -14)"/><ellipse cx="-12" cy="-34" rx="12" ry="17" transform="rotate(-6 -12 -34)"/><ellipse cx="12" cy="-34" rx="12" ry="17" transform="rotate(6 12 -34)"/><ellipse cx="34" cy="-14" rx="12" ry="16" transform="rotate(20 34 -14)"/></g>
+<g transform="translate(1790.0,300.0) rotate(0) scale(0.3400)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(2265.0,300.0) rotate(0) scale(0.3400)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(1745.0,90.0) rotate(0) scale(0.2800)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(2300.0,85.0) rotate(0) scale(0.2800)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(1725.0,520.0) rotate(0) scale(0.2800)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<g transform="translate(2325.0,515.0) rotate(0) scale(0.2800)"><polygon fill="#E2B13C" points="0.00,-48.00 11.76,-16.18 45.65,-14.83 19.02,6.18 28.21,38.83 0.00,20.00 -28.21,38.83 -19.02,6.18 -45.65,-14.83 -11.76,-16.18"/></g>
+<text x="2025" font-family="Caveat" font-weight="bold" font-size="150" fill="#B84A70" text-anchor="middle"><tspan x="2025" y="735.0">Bonne et heureuse</tspan></text>
+<text x="2025" font-family="Fraunces" font-weight="bold" font-size="162" fill="#1B2A4A" text-anchor="middle"><tspan x="2025" y="910.0">année 2027</tspan></text>
+</svg>
